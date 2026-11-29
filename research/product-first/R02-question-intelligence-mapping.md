@@ -1,0 +1,13 @@
+# R02 产品问题语义与设计意图
+状态：阶段性设计研究。以下用途均为自主推导，不是原版算法证据。Q 为逻辑信息项而非真实卡片编号。
+## 逐项映射
+Q01 姓名→称呼；Q02 性别→自述身份；Q03 对象选择→双向资格；Q04 生日→成年及年龄；Q05 年龄范围→伴侣区间，硬软待确认；Q06 约会地点→可达性；Q07 交通方式→路线；Q08 最大时间→通勤约束；Q09 族裔、Q10 族裔偏好→敏感，国内默认不进入匹配；Q11 理想角色、Q12 自述角色→私密条件，独立审查；Q13 身高→事实；Q14 对方身高→区间/不在意；Q15 兴趣→自身参与；Q16 烹饪、Q17 音乐、Q18 旅行、Q19 阅读、Q20 健身、Q21 游戏、Q22 影视、Q23 艺术→共同体验发现而非人格推断；Q24 照片→授权展示及视觉理解；Q25 活体→安全独立域；Q26 关系目标→多选意愿；Q27 匹配节奏→服务策略；Q28 职业→背景非收入；Q29 预算→约会可行性非财富；Q30 来源→运营；Q31 雷区→语义边界与偏好；Q32 学历→事实；Q33 对方学历→条件及强度；Q34–37 政治宗教及重要性→敏感独立审查；Q38 第一话→公开表达；Q39 教练→辅助需求；Q40 邮箱→安全；Q41 Ideal Look→授权审美；Q42 Blocklist→确定性禁止。
+## 兴趣逐选项
+当前 Cooking: Quick meals 便捷方式；Following recipes 按食谱；Making my own recipes 自主尝试；Baking 烘焙；Cooking for friends 社交场景；Just getting into it 探索阶段；Down to do this on a date 共同参与意愿；Other 开放文本。Favorite part 问动机而非菜名。Music: Listening solo 独自欣赏；Small shows 小型演出；Concerts 演唱会；Karaoke 唱歌；Record stores 唱片文化；Playing an instrument 演奏；Making music 创作；Dancing 舞蹈；Just getting into it 探索；Down to do this on a date 意愿；Other 开放。Experience 问愿再投入时间的体验。未选择不等于拒绝。
+历史 Cooking: Italian, Asian, Mexican, Comfort food, Baking, Grilling, Healthy bowls, Brunch。Music: Pop, Hip-hop, Indie, Electronic, R&B, Rock, Country, Jazz, Classical, K-pop, Latin。Travel: Backpacking, Luxury, Foodie tours, Adventure, Beach + sun, City-hopping, Solo travel, Road trips。Reading: Lit fic, Fantasy, Sci-fi, Mystery, Romance, Memoir, Self-help, Poetry, Classics, Smut idk。Gym: Lifting, Running, Yoga, Pilates, Crossfit, Boxing, Dance, Cycling, Climbing。Gaming: FPS, RPG, Sports games, MOBA, Strategy, Indie, Sims/cozy, Fighting, MMO。Movies/TV: Indie, Horror, Rom-com, Action, Sci-fi, Documentary, A24 stuff, Foreign, Anime, Reality TV。Art: Drawing, Painting, Digital, Pottery, Sculpture, Collage, Crafts, Mixed media。各有 Other。历史转录待复核；新版六分支未知。每项只说明所选活动/类别，不能自动推断人格、伴侣要求或共同参与意愿。
+## 关系与策略
+Life partner/Serious relationship/Casual dates/New friends/Not sure yet 五项允许同时选；不确定不是全接受。More dates faster/A steady mix/Fewer better matches/Wait for the one 四档是服务策略而非恋爱节奏；阈值未知。预算 under $20/$20–50/$50–100/$100+/no preference 用于场景；不做财富评价。学历历史 same as mine 不等于至少，当前重要性 doesn't matter/kinda matters/super important 不是硬边界证明。
+## 语义原则
+事实、偏好、边界、假设、未知分离；No Preference、Prefer not to say、未答分开；自由文本解析对象、否定、程度、条件、例外，不能因卡片名而强行分类；硬边界须用户确认。公开第一句话不意味着全部画像公开。照片不推断敏感身份、性格、财富，不建颜值排行；活体独立。教练七项：approaching people、keeping a convo going、telling if they're into me、being more confident、figuring out what i want、the date itself、just get me a date；不参与负面评价。
+## 业务能力
+身份资格、自身理解、伴侣理解、边界、关系意图、匹配策略、共同体验、可行性、教练及记忆。能力不等于 Agent 或微服务。完整原始选项见 R01 指向的 JSON；本阶段尚未完成全部历史选项逐项证据复核。
