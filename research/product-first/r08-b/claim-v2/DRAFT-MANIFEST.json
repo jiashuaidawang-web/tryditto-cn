@@ -1,0 +1,74 @@
+{
+  "version": "claim-v2-research-0.1",
+  "status": "DRAFT_PINNED_NOT_EXPERIMENT_FREEZE",
+  "basis": {
+    "caseReviewCommits": [
+      "efd62e3f91a2e929e0555b91c3d7009cd25c35cb",
+      "9fdf7ca5e7b7e14db1021ea16d88ac027344c6f1"
+    ],
+    "originalModelCalls": 40,
+    "reviewedPredictions": 195
+  },
+  "assets": [
+    {
+      "file": "CLAIM-V2-CONTRACT.md",
+      "gitBlobSha": "b5adf6dc2c60978d09f71ae5d8d605321181f18c",
+      "length": 10951
+    },
+    {
+      "file": "predicate-dictionary.json",
+      "gitBlobSha": "3ecfe5c4aa2f842726bf312483d9f3fc0bd6a8c1",
+      "length": 10503
+    },
+    {
+      "file": "candidate-output.schema.json",
+      "gitBlobSha": "561a8f15488868d5112200e5aa0ff320af253a12",
+      "length": 10497
+    },
+    {
+      "file": "challenge-inputs.json",
+      "gitBlobSha": "f6ad293642120b43dd767d482aab030c9a9f505b",
+      "length": 1560
+    },
+    {
+      "file": "challenge-references.json",
+      "gitBlobSha": "acfbdd33a4322317430cf00e956e95f90bad689b",
+      "length": 11799
+    },
+    {
+      "file": "challenge-static-check.json",
+      "gitBlobSha": "d7c9f74992756c070c3e7a22a02530b19e08a9d7",
+      "length": 1602
+    },
+    {
+      "file": "PROMPT-V2.md",
+      "gitBlobSha": "f71695fa7a76d4aae03995ecf26f3ddee28efd82",
+      "length": 2472
+    },
+    {
+      "file": "EXPERIMENT-PROTOCOL.md",
+      "gitBlobSha": "3eebe555c84f14435265bca3f42dac3f32520276",
+      "length": 4948
+    }
+  ],
+  "staticChecks": {
+    "evidenceSpans": "28/28",
+    "referenceDictionaryDomainActorOperatorValueStateMismatches": 0,
+    "scope": "JS checks on draft reference atoms only; no full JSON schema runtime tests, no semantic independent gold"
+  },
+  "blockers": [
+    "Complete source-first challenge reference review, including N06 and N11; fix any mapping/typed-value/role ambiguity before freeze.",
+    "Complete per-predicate operator/type and condition validation; test actual candidate payloads, no activation.",
+    "Render P0/P1 prompts and pin SHA-256 of full inputs, gold, configs and rendered prompt; Git blob IDs here are not SHA-256 manifest.",
+    "User budget approval before external calls; optional P2 separately authorized.",
+    "F01 remains blocking B04; Holdout not authorized."
+  ],
+  "externalModelCallsThisStage": 0,
+  "productionChanges": 0,
+  "gates": {
+    "engineering": "PARTIAL",
+    "model": "PARTIAL",
+    "product": "NOT_RUN",
+    "production": "NO-GO"
+  }
+}
