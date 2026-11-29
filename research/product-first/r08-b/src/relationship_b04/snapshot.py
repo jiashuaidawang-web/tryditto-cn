@@ -15,6 +15,12 @@ from relationship_b04 import DICTIONARY_VERSION, POLICY_VERSION, SCHEMA_VERSION
 
 ACCEPTED_PROVENANCE = {"REVIEWED_SYNTHETIC", "DETERMINISTIC_QUESTIONNAIRE"}
 QUARANTINE_PROVENANCE = "AI_CANDIDATE"
+ACCEPTED_CONSENT = {"SYNTHETIC_RESEARCH", "DETERMINISTIC_QUESTIONNAIRE"}
+REVOCATION_CONSENT = {"REVOKED", "WITHDRAWN"}
+EXPECTED_CONSENT = {
+    "REVIEWED_SYNTHETIC": "SYNTHETIC_RESEARCH",
+    "DETERMINISTIC_QUESTIONNAIRE": "DETERMINISTIC_QUESTIONNAIRE",
+}
 REQUIRED_FIELDS = (
     "ownerId",
     "snapshotRevision",
@@ -246,6 +252,42 @@ def build_research_snapshot(
     return snapshot
 
 
+def _embedded_consent(receipt: dict) -> object:
+    kind = receipt.get("consentKind")
+    state = receipt.get("consentState")
+    if kind is not None and state is not None and kind != state:
+        return ("MISMATCH", kind, state)
+    return kind if kind is not None else state
+
+
+def _consent_problems(provenance: object, consent: dict, receipt: dict) -> list[str]:
+    """The embedded receipt must pass authorization on its own."""
+    found = []
+    context_kind = consent.get("kind")
+    embedded = _embedded_consent(receipt)
+    embedded_conflict = isinstance(embedded, tuple)
+    embedded_consent = None if embedded_conflict else embedded
+    status = receipt.get("status")
+    if status in REVOCATION_CONSENT or embedded_consent in REVOCATION_CONSENT or context_kind in REVOCATION_CONSENT:
+        found.append("RECEIPT_REVOKED")
+        return found
+    if embedded_conflict:
+        found.append("CONSENT_MISMATCH")
+    if context_kind not in ACCEPTED_CONSENT:
+        found.append("CONSENT_UNKNOWN")
+    if embedded_consent not in ACCEPTED_CONSENT:
+        found.append("RECEIPT_CONSENT_UNKNOWN")
+    if context_kind in ACCEPTED_CONSENT and embedded_consent in ACCEPTED_CONSENT and context_kind != embedded_consent:
+        found.append("CONSENT_MISMATCH")
+    expected = EXPECTED_CONSENT.get(provenance)
+    if expected is not None:
+        if context_kind in ACCEPTED_CONSENT and context_kind != expected:
+            found.append("CONSENT_MISMATCH")
+        if embedded_consent in ACCEPTED_CONSENT and embedded_consent != expected:
+            found.append("CONSENT_MISMATCH")
+    return found
+
+
 def validate_research_snapshot(snapshot: dict, *, now: str | None = None) -> list[str]:
     problems = []
     for key in REQUIRED_FIELDS:
@@ -271,6 +313,7 @@ def validate_research_snapshot(snapshot: dict, *, now: str | None = None) -> lis
             problems.append("RECEIPT_" + key)
     if receipt.get("realUserAuthorization") is not False:
         problems.append("RECEIPT_REAL_AUTHORIZATION")
+    problems.extend(_consent_problems(snapshot.get("provenance"), consent, receipt))
     if snapshot.get("publishesMatch") is not False or snapshot.get("realPublicationCapability") is not False:
         problems.append("PUBLICATION")
     if snapshot.get("realUserAuthorization") is not False:

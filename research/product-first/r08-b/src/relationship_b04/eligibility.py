@@ -72,6 +72,8 @@ CLARIFY = frozenset({
     "SNAPSHOT_TIME_INVALID",
     "SNAPSHOT_DIGEST_MISMATCH",
     "SNAPSHOT_VERSION_MISMATCH",
+    "SNAPSHOT_CONSENT_UNKNOWN",
+    "SNAPSHOT_CONSENT_MISMATCH",
     "SNAPSHOT_PENDING_RESTRICTION",
     "UNVERIFIED_MODEL_OUTPUT",
     "SNAPSHOT_NOT_USABLE_FOR_RECOMMENDATION",
@@ -263,6 +265,12 @@ def _snapshot_reasons(snapshot: dict | None, direction: dict, as_of: str) -> lis
         reasons.add("SNAPSHOT_TIME_INVALID")
     if "DIGEST" in problems:
         reasons.add("SNAPSHOT_DIGEST_MISMATCH")
+    if "RECEIPT_REVOKED" in problems:
+        reasons.add("CONSENT_REVOKED")
+    if "CONSENT_UNKNOWN" in problems or "RECEIPT_CONSENT_UNKNOWN" in problems:
+        reasons.add("SNAPSHOT_CONSENT_UNKNOWN")
+    if "CONSENT_MISMATCH" in problems:
+        reasons.add("SNAPSHOT_CONSENT_MISMATCH")
     if problems & SNAPSHOT_VERSION_PROBLEMS:
         reasons.add("SNAPSHOT_VERSION_MISMATCH")
     if "RECEIPT_ownerId" in problems or snapshot.get("ownerId") != direction.get("ownerId"):
@@ -292,6 +300,10 @@ def _snapshot_reasons(snapshot: dict | None, direction: dict, as_of: str) -> lis
         "NOT_YET_EFFECTIVE",
         "TIME_INVALID",
         "DIGEST",
+        "RECEIPT_REVOKED",
+        "CONSENT_UNKNOWN",
+        "RECEIPT_CONSENT_UNKNOWN",
+        "CONSENT_MISMATCH",
         "AI_CANDIDATE_AUTHORIZED",
         "PUBLICATION",
         "PROVENANCE",
@@ -397,7 +409,13 @@ def _align(directions: list[dict], values) -> list:
     return aligned[:len(directions)]
 
 
-def _structural_pool_reason(group: list[dict], meta: dict | None, metadata_required: bool) -> str | None:
+def _valid_subject(value: object) -> bool:
+    return isinstance(value, str) and bool(value.strip())
+
+
+def _structural_pool_reason(group: list[dict], metas: list[dict], metadata_required: bool) -> str | None:
+    if any(not _valid_subject(item.get("ownerId")) or not _valid_subject(item.get("candidateId")) for item in group):
+        return "PAIR_SUBJECT_INVALID"
     if any(item.get("ownerId") == item.get("candidateId") for item in group):
         return "PAIR_SELF"
     if len(group) < 2:
@@ -414,8 +432,9 @@ def _structural_pool_reason(group: list[dict], meta: dict | None, metadata_requi
     if left.get("purpose") != right.get("purpose"):
         return "PAIR_PURPOSE_MISMATCH"
     if metadata_required:
-        if not isinstance(meta, dict):
-            return "PAIR_METADATA_MISMATCH"
+        if len(metas) != 1:
+            return "PAIR_METADATA_DUPLICATE" if metas else "PAIR_METADATA_MISMATCH"
+        meta = metas[0]
         subjects = {left.get("ownerId"), left.get("candidateId")}
         if {meta.get("leftId"), meta.get("rightId")} != subjects or meta.get("purpose") != left.get("purpose"):
             return "PAIR_METADATA_MISMATCH"
@@ -424,8 +443,8 @@ def _structural_pool_reason(group: list[dict], meta: dict | None, metadata_requi
     return None
 
 
-def _apply_pool(group: list[dict], meta: dict | None, metadata_required: bool) -> None:
-    structural = _structural_pool_reason(group, meta, metadata_required)
+def _apply_pool(group: list[dict], metas: list[dict], metadata_required: bool) -> None:
+    structural = _structural_pool_reason(group, metas, metadata_required)
     if structural is not None:
         for item in group:
             item["mayEnterCandidatePool"] = False
@@ -470,12 +489,12 @@ def project_directions(directions: list[dict], *, receipts=None, pairs=None, sna
     for item in projected:
         grouped[item["pairId"]].append(item)
     metadata_required = pairs is not None
-    meta_by_id = {}
+    metas_by_id = defaultdict(list)
     if metadata_required:
         for pair in pairs:
-            meta_by_id.setdefault(pair.get("pairId"), pair)
+            metas_by_id[pair.get("pairId")].append(pair)
     for pair_id, group in grouped.items():
-        _apply_pool(group, meta_by_id.get(pair_id), metadata_required)
+        _apply_pool(group, metas_by_id.get(pair_id, []), metadata_required)
     return projected
 
 
@@ -490,16 +509,35 @@ def project_dataset(document: dict, *, receipts=None, snapshots=None, as_of: str
     by_pair = defaultdict(list)
     for item in directions:
         by_pair[item["pairId"]].append(item)
+    metas_by_id = defaultdict(list)
+    for pair in document["pairs"]:
+        metas_by_id[pair["pairId"]].append(pair)
     pairs = []
     for pair in document["pairs"]:
-        group = by_pair[pair["pairId"]]
+        pair_id = pair["pairId"]
+        if any(item["pairId"] == pair_id for item in pairs):
+            continue
+        group = by_pair[pair_id]
+        metas = metas_by_id[pair_id]
         decision = _pair_pool_decision(group)
+        if len(metas) == 1:
+            chosen = metas[0]
+            left_id = chosen.get("leftId")
+            right_id = chosen.get("rightId")
+            purpose = chosen.get("purpose")
+            scenario = chosen.get("primaryScenario")
+        else:
+            anchor = group[0] if group else {}
+            left_id = anchor.get("ownerId")
+            right_id = anchor.get("candidateId")
+            purpose = anchor.get("purpose") if all(item.get("purpose") == anchor.get("purpose") for item in group) else None
+            scenario = None
         pairs.append({
-            "pairId": pair["pairId"],
-            "leftId": pair["leftId"],
-            "rightId": pair["rightId"],
-            "purpose": pair["purpose"],
-            "primaryScenario": pair.get("primaryScenario"),
+            "pairId": pair_id,
+            "leftId": left_id,
+            "rightId": right_id,
+            "purpose": purpose,
+            "primaryScenario": scenario,
             "effectiveRecommendations": {
                 f"{item['ownerId']}>{item['candidateId']}": item["effectiveRecommendation"] for item in group
             },

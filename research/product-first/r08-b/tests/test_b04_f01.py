@@ -325,6 +325,53 @@ class ProjectionTests(unittest.TestCase):
         self.assertFalse(dataset["pairs"][0]["publishesMatch"])
         self.assertTrue(all(row["semanticRelationshipAssessment"] == "RECOMMEND" for row in dataset["directions"]))
 
+    def test_pool_requires_subjects_and_unique_pair_metadata(self) -> None:
+        left = _direction(pairId="T-9")
+        right = _direction(ownerId="owner-b", candidateId="owner-a", pairId="T-9")
+        receipts = [research_receipt(left), research_receipt(right)]
+        meta = {"pairId": "T-9", "leftId": "owner-a", "rightId": "owner-b", "purpose": "ROMANTIC_MATCH"}
+        entered = project_dataset({"directions": [left, right], "pairs": [meta]}, receipts=receipts)
+        self.assertEqual(entered["pairs"][0]["poolDecision"], "ENTER_RESEARCH_POOL")
+        self.assertTrue(entered["pairs"][0]["mayEnterCandidatePool"])
+        self.assertTrue(all(row["mayEnterCandidatePool"] for row in entered["directions"]))
+        self.assertEqual((entered["pairs"][0]["leftId"], entered["pairs"][0]["rightId"], entered["pairs"][0]["purpose"]), ("owner-a", "owner-b", "ROMANTIC_MATCH"))
+
+        blank = _direction(ownerId="", candidateId="owner-b", pairId="T-empty")
+        blank_reverse = _direction(ownerId="owner-b", candidateId="", pairId="T-empty")
+        blank_rows = project_directions(
+            [blank, blank_reverse],
+            receipts=[research_receipt(blank), research_receipt(blank_reverse)],
+            pairs=[{"pairId": "T-empty", "leftId": "", "rightId": "owner-b", "purpose": "ROMANTIC_MATCH"}],
+        )
+        blank_dataset = project_dataset({
+            "directions": [blank, blank_reverse],
+            "pairs": [{"pairId": "T-empty", "leftId": "", "rightId": "owner-b", "purpose": "ROMANTIC_MATCH"}],
+        }, receipts=[research_receipt(blank), research_receipt(blank_reverse)])
+        self.assertTrue(all(row["semanticRelationshipAssessment"] == "RECOMMEND" and row["effectiveRecommendation"] == "RECOMMEND" for row in blank_rows))
+        self.assertTrue(all(row["poolDecision"] == "PAIR_SUBJECT_INVALID" and row["mayEnterCandidatePool"] is False for row in blank_rows))
+        self.assertEqual(blank_dataset["pairs"][0]["poolDecision"], "PAIR_SUBJECT_INVALID")
+        self.assertFalse(blank_dataset["pairs"][0]["mayEnterCandidatePool"])
+        self.assertFalse(blank_dataset["pairs"][0]["publishesMatch"])
+
+        duplicate_rows = project_directions([left, right], receipts=receipts, pairs=[meta, dict(meta)])
+        duplicate = project_dataset({"directions": [left, right], "pairs": [meta, dict(meta)]}, receipts=receipts)
+        self.assertTrue(all(row["effectiveRecommendation"] == "RECOMMEND" and row["semanticRelationshipAssessment"] == "RECOMMEND" for row in duplicate_rows))
+        self.assertTrue(all(row["poolDecision"] == "PAIR_METADATA_DUPLICATE" and row["mayEnterCandidatePool"] is False for row in duplicate_rows))
+        self.assertTrue(all(pair["poolDecision"] == "PAIR_METADATA_DUPLICATE" and pair["mayEnterCandidatePool"] is False and pair["publishesMatch"] is False for pair in duplicate["pairs"]))
+
+        conflict = {**meta, "purpose": "FRIENDSHIP_MATCH"}
+        first = project_dataset({"directions": [left, right], "pairs": [meta, conflict]}, receipts=receipts)
+        second = project_dataset({"directions": [left, right], "pairs": [conflict, meta]}, receipts=receipts)
+        self.assertEqual(first["pairs"], second["pairs"])
+        self.assertEqual(first["pairs"][0]["poolDecision"], "PAIR_METADATA_DUPLICATE")
+        self.assertFalse(first["pairs"][0]["mayEnterCandidatePool"])
+        self.assertEqual((first["pairs"][0]["leftId"], first["pairs"][0]["rightId"], first["pairs"][0]["purpose"]), ("owner-a", "owner-b", "ROMANTIC_MATCH"))
+        self.assertTrue(all(row["mayEnterCandidatePool"] is False and row["effectiveRecommendation"] == "RECOMMEND" for row in first["directions"]))
+        self.assertEqual(
+            [(row["ownerId"], row["poolDecision"]) for row in first["directions"]],
+            [(row["ownerId"], row["poolDecision"]) for row in second["directions"]],
+        )
+
 
 class SnapshotTests(unittest.TestCase):
     def _snapshot(self, **overrides):
@@ -494,6 +541,66 @@ class SnapshotTests(unittest.TestCase):
         invalid_result = project_direction(direction, receipt=receipt, snapshot=invalid)
         self.assertEqual(invalid_result["effectiveRecommendation"], "WAIT")
         self.assertIn("SNAPSHOT_TIME_INVALID", invalid_result["reasonCodes"])
+
+    def test_embedded_snapshot_consent_is_judged_on_its_own(self) -> None:
+        direction = _direction()
+        receipt = research_receipt(direction)
+        fresh = self._snapshot()
+        fresh["usableForRecommendation"] = True
+        fresh["problems"] = []
+        accepted = project_direction(direction, receipt=receipt, snapshot=fresh)
+        self.assertEqual(accepted["effectiveRecommendation"], "RECOMMEND")
+        self.assertEqual(accepted["reasonCodes"], [])
+        self.assertEqual(fresh["consentContext"]["kind"], "SYNTHETIC_RESEARCH")
+        self.assertEqual(fresh["eligibilityReceipt"]["consentKind"], "SYNTHETIC_RESEARCH")
+        self.assertEqual(fresh["eligibilityReceipt"]["status"], "RESEARCH_VALID")
+
+        questionnaire = self._snapshot(
+            provenance="DETERMINISTIC_QUESTIONNAIRE",
+            claims=[_claim("owner-a", "DETERMINISTIC_QUESTIONNAIRE", "OPTION_SELECTED")],
+        )
+        questionnaire_result = project_direction(direction, receipt=receipt, snapshot=questionnaire)
+        self.assertEqual(questionnaire_result["effectiveRecommendation"], "RECOMMEND")
+        self.assertEqual(questionnaire_result["reasonCodes"], [])
+        self.assertEqual(questionnaire["consentContext"]["kind"], "DETERMINISTIC_QUESTIONNAIRE")
+        self.assertEqual(questionnaire["eligibilityReceipt"]["consentKind"], "DETERMINISTIC_QUESTIONNAIRE")
+
+        unknown = copy.deepcopy(fresh)
+        unknown["eligibilityReceipt"]["consentKind"] = "UNKNOWN"
+        refresh_snapshot_digest(unknown)
+        unknown["usableForRecommendation"] = True
+        unknown["problems"] = []
+        unknown_result = project_direction(direction, receipt=receipt, snapshot=unknown)
+        self.assertEqual(unknown_result["semanticRelationshipAssessment"], "RECOMMEND")
+        self.assertEqual(unknown_result["effectiveRecommendation"], "WAIT")
+        self.assertIn("SNAPSHOT_CONSENT_UNKNOWN", unknown_result["reasonCodes"])
+        for absent in ("SNAPSHOT_DIGEST_MISMATCH", "SNAPSHOT_VERSION_MISMATCH", "SNAPSHOT_EXPIRED", "RECEIPT_MISSING", "CONSENT_REVOKED", "SNAPSHOT_CONSENT_MISMATCH"):
+            self.assertNotIn(absent, unknown_result["reasonCodes"])
+
+        revoked = copy.deepcopy(fresh)
+        revoked["eligibilityReceipt"]["status"] = "REVOKED"
+        refresh_snapshot_digest(revoked)
+        revoked["usableForRecommendation"] = True
+        revoked["problems"] = []
+        revoked_result = project_direction(direction, receipt=receipt, snapshot=revoked)
+        self.assertEqual(revoked_result["semanticRelationshipAssessment"], "RECOMMEND")
+        self.assertEqual(revoked_result["effectiveRecommendation"], "REJECT")
+        self.assertIn("CONSENT_REVOKED", revoked_result["reasonCodes"])
+        self.assertNotIn("SNAPSHOT_CONSENT_UNKNOWN", revoked_result["reasonCodes"])
+        self.assertNotIn("SNAPSHOT_DIGEST_MISMATCH", revoked_result["reasonCodes"])
+
+        mismatched = copy.deepcopy(fresh)
+        mismatched["eligibilityReceipt"]["consentKind"] = "DETERMINISTIC_QUESTIONNAIRE"
+        refresh_snapshot_digest(mismatched)
+        mismatched["usableForRecommendation"] = True
+        mismatched["problems"] = []
+        mismatch_result = project_direction(direction, receipt=receipt, snapshot=mismatched)
+        self.assertEqual(mismatch_result["effectiveRecommendation"], "WAIT")
+        self.assertIn("SNAPSHOT_CONSENT_MISMATCH", mismatch_result["reasonCodes"])
+        self.assertNotIn("SNAPSHOT_CONSENT_UNKNOWN", mismatch_result["reasonCodes"])
+        self.assertNotIn("CONSENT_REVOKED", mismatch_result["reasonCodes"])
+        self.assertNotIn("SNAPSHOT_DIGEST_MISMATCH", mismatch_result["reasonCodes"])
+        self.assertNotIn("SNAPSHOT_VERSION_MISMATCH", mismatch_result["reasonCodes"])
 
     def test_hp001_example_cannot_clear_the_unknown(self) -> None:
         document = json.loads((ROOT / "datasets/b04-f01/hp001-research-snapshots.json").read_text(encoding="utf-8"))

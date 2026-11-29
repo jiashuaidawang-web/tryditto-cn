@@ -17,6 +17,8 @@
     "RECEIPT_TIME_INVALID",
     "RECEIPT_VERSION_MISMATCH",
     "RELATIONSHIP_INTENT_UNCONFIRMED",
+    "SNAPSHOT_CONSENT_MISMATCH",
+    "SNAPSHOT_CONSENT_UNKNOWN",
     "SNAPSHOT_DIGEST_MISMATCH",
     "SNAPSHOT_EXPIRED",
     "SNAPSHOT_MISMATCH",
@@ -54,8 +56,8 @@
     "publishesMatch and publishableCandidate stay false",
     "a research receipt cannot set realUserAuthorization",
     "the general entry blocks when a direction receipt is missing",
-    "snapshot consumption revalidates the digest, versions, and time window",
-    "research pool entry requires exactly two reciprocal directions of one purpose"
+    "snapshot consumption revalidates the digest, versions, time window, and embedded consent",
+    "research pool entry requires two non-empty reciprocal subjects and one pair metadata record"
   ],
   "observed": {
     "effectiveRecommendation": {
