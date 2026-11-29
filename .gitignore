@@ -10,6 +10,7 @@ docs/research/tools/.ditto-state.json
 *.webm
 *.mp4
 docs/research/assets/ditto-hero/_video_raw/
+docs/ditto截图.zip
 
 # generated comparison output
 web/compare/ours/
