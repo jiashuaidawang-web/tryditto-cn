@@ -2,3 +2,5 @@
 2026-11-29 | 研究分支 research/ditto-product-first
 R01 阶段性归档 71ff77a；R02 阶段性归档 a2ad66b；R03 阶段性归档 912aca7；R04 User Agent 设计草案 fb6e377，待产品确认；R05 下一阶段：双向关系推理与 Date Simulation；R06 匹配决策与约会；R07 记忆反馈成长；R08 端到端实验；R09 架构与技术选型；R10 研发及验收。
 未运行真实模型，未修改业务代码，未部署，未冻结新算法。下一轮先读 README、R01–R04、DECISIONS、OPEN-QUESTIONS。
+
+R05 更新：双向关系推理及 Date Simulation 设计草案已归档 823355390d4c1e6203cced7669d2c8b1f8a009a3，待产品确认。当前 R01–R05 均有阶段性文档，下一阶段 R06 匹配决策与约会执行。续接先读 README、R01–R05、DECISIONS、OPEN-QUESTIONS、RESEARCH-STATUS。未运行 E0–E4 实验，未改业务代码或部署。
