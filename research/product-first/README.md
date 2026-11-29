@@ -60,3 +60,7 @@ GitHub 已核验 feature/v4-shadow-matching 尖端 2b845abc85822cd33fe3df51556ad
 
 ## R07 续接更新
 [R07 Memory、Feedback & Learning](R07-memory-and-learning.md) 草案已提交 53ad9bdc468b39fd853899d82891677eabb4499a。个人与平台双学习闭环，真实事件与推断分离，偏好提案经本人确认，记忆按用途检索，平台策略离线验证与审批发布。R08 下一步：端到端实验与算法验证。未运行真实实验或训练。
+
+
+## R08 阶段一续接
+[R08 端到端实验](R08-end-to-end-experiment.md) 82950e1996ea1ce7f9823364b1a4d91bb3dc420b；[样本](r08/fixtures.json)、[运行器](r08/smoke.mjs)、[实际结果](r08/smoke-results.json)。56/56 确定性局部冒烟；发现分支默认值缺陷，完整工程/模型/真实效果 NOT_RUN，生产 NO-GO。R08 保持开放，下一步修复并冻结独立评估集，R09仅可条件性设计。
