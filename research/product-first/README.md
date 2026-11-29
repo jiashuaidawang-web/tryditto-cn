@@ -44,3 +44,7 @@ R01/R02/R03 阶段性研究；R04 下一步 User Agent 深度设计（六核心�
 
 ## 归档补充
 GitHub 已核验 feature/v4-shadow-matching 尖端 2b845abc85822cd33fe3df51556ad49a610dfa5e，提交说明明确截图压缩包有 aa、ab、ac、ad 四片；尚未解压核验。研究分支从该提交创建。ChatGPT 研究索引：https://chatgpt.com/space/page_44e7e60763e48191b65c0941c1fa757f
+
+
+## 2026-11-29 R04 续接更新
+历史研究独立报告：[R01](R01-original-product-evidence.md)、[R02](R02-question-intelligence-mapping.md)、[R03](R03-matching-mechanism.md)。[R04 User Agent 设计](R04-user-agent-design.md) 已提交草案，待产品确认。Voice 统一此前 Expression 命名；Claim/Evidence 为新提案。参见 [决策](DECISIONS.md)、[开放问题](OPEN-QUESTIONS.md)、[进度](RESEARCH-STATUS.md)。下一步 R05。此前关于未修改 GitHub 的表述仅指归档前，本研究分支已有文档提交；业务代码与生产未修改。
