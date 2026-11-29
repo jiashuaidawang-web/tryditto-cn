@@ -1,0 +1,17 @@
+{
+  "schemaId": "urn:ditto:claim-v2:candidate:0.1",
+  "predicateEnumCount": 44,
+  "dictionaryCount": 44,
+  "enumEqualsDictionary": true,
+  "modelRelations": [
+    "COEXISTS",
+    "CONTRADICTS",
+    "DEPENDS_ON",
+    "EXCEPTION_TO",
+    "POTENTIAL_CONFLICT",
+    "REFINES",
+    "SUPPORTS"
+  ],
+  "modelCanEmitSupersedes": false,
+  "additionalProperties": false
+}

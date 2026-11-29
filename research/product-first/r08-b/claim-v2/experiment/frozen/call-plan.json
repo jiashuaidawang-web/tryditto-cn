@@ -1,0 +1,386 @@
+[
+  {
+    "sampleId": "N07",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 0,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N05",
+    "model": "LongCat-2.5",
+    "arm": "P1",
+    "sequence": 1,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N03",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 2,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N08",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 3,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N02",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 4,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N10",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 5,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N09",
+    "model": "LongCat-2.5",
+    "arm": "P1",
+    "sequence": 6,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N10",
+    "model": "deepseek-flash",
+    "arm": "P1",
+    "sequence": 7,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N10",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 8,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N09",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 9,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N12",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 10,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N08",
+    "model": "LongCat-2.5",
+    "arm": "P1",
+    "sequence": 11,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N02",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 12,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N03",
+    "model": "deepseek-flash",
+    "arm": "P1",
+    "sequence": 13,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N09",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 14,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N06",
+    "model": "LongCat-2.5",
+    "arm": "P1",
+    "sequence": 15,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N06",
+    "model": "deepseek-flash",
+    "arm": "P1",
+    "sequence": 16,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N04",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 17,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N02",
+    "model": "deepseek-flash",
+    "arm": "P1",
+    "sequence": 18,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N10",
+    "model": "LongCat-2.5",
+    "arm": "P1",
+    "sequence": 19,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N06",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 20,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N12",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 21,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N08",
+    "model": "deepseek-flash",
+    "arm": "P1",
+    "sequence": 22,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N01",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 23,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N11",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 24,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N04",
+    "model": "LongCat-2.5",
+    "arm": "P1",
+    "sequence": 25,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N06",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 26,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N11",
+    "model": "LongCat-2.5",
+    "arm": "P1",
+    "sequence": 27,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N11",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 28,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N09",
+    "model": "deepseek-flash",
+    "arm": "P1",
+    "sequence": 29,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N05",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 30,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N07",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 31,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N04",
+    "model": "deepseek-flash",
+    "arm": "P1",
+    "sequence": 32,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N01",
+    "model": "deepseek-flash",
+    "arm": "P1",
+    "sequence": 33,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N03",
+    "model": "LongCat-2.5",
+    "arm": "P1",
+    "sequence": 34,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N08",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 35,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N02",
+    "model": "LongCat-2.5",
+    "arm": "P1",
+    "sequence": 36,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N12",
+    "model": "deepseek-flash",
+    "arm": "P1",
+    "sequence": 37,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N04",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 38,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N12",
+    "model": "LongCat-2.5",
+    "arm": "P1",
+    "sequence": 39,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N05",
+    "model": "deepseek-flash",
+    "arm": "P1",
+    "sequence": 40,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N07",
+    "model": "LongCat-2.5",
+    "arm": "P1",
+    "sequence": 41,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N01",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 42,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N03",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 43,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N05",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 44,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N11",
+    "model": "deepseek-flash",
+    "arm": "P1",
+    "sequence": 45,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N07",
+    "model": "deepseek-flash",
+    "arm": "P1",
+    "sequence": 46,
+    "independentContext": true,
+    "retry": false
+  },
+  {
+    "sampleId": "N01",
+    "model": "LongCat-2.5",
+    "arm": "P1",
+    "sequence": 47,
+    "independentContext": true,
+    "retry": false
+  }
+]

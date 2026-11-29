@@ -1,0 +1,28 @@
+{
+  "authorizedCalls": 0,
+  "executedCalls": 0,
+  "proposedCalls": 48,
+  "models": [
+    "LongCat-2.5",
+    "deepseek-flash"
+  ],
+  "arms": [
+    "P0",
+    "P1"
+  ],
+  "temperature": 0,
+  "maxTokens": 2000,
+  "thinking": "disabled",
+  "retry": false,
+  "p2Calls": 0,
+  "cost": "unavailable",
+  "costSource": "B03-A model-info and cost files record unavailable; no new price was verified",
+  "estimateMethod": "character counts only; not a tokenizer and not a bill",
+  "p0SystemChars": 1126,
+  "p1SystemChars": 25158,
+  "inputTextCharsMin": 30,
+  "inputTextCharsMax": 42,
+  "outputTokenCeiling": 96000,
+  "contextWindow": "unavailable",
+  "contextRisk": "P1 injects the full schema and dictionary. Whether both models accept that prompt at max_tokens 2000 was not tested."
+}

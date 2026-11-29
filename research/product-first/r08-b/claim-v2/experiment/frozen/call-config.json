@@ -1,0 +1,22 @@
+{
+  "models": [
+    "LongCat-2.5",
+    "deepseek-flash"
+  ],
+  "arms": [
+    "P0",
+    "P1"
+  ],
+  "temperature": 0,
+  "maxTokens": 2000,
+  "responseFormat": "json_object",
+  "thinking": "disabled",
+  "retry": false,
+  "fallback": false,
+  "orderSeed": 20261129,
+  "p2": "NOT_RUN",
+  "callsAuthorized": false,
+  "executedCalls": 0,
+  "providerSeedParameter": "not added; B03-A client did not send one",
+  "contextWindow": "unavailable"
+}

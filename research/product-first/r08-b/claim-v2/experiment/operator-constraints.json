@@ -1,0 +1,34 @@
+{
+  "status": "EXPERIMENTAL_PROTOCOL_NOT_PRODUCTION",
+  "note": "Completes only the type and operator checks the research dictionary left open. A missing combination is NEEDS_CONFIRMATION, not a newly invented business rule.",
+  "valueTypes": {
+    "boolean": {"jsonTypes": ["boolean"], "closed": true},
+    "text": {"jsonTypes": ["string"], "closed": true},
+    "number_cm": {"jsonTypes": ["number"], "closed": true},
+    "number_minutes": {"jsonTypes": ["number"], "closed": true},
+    "activity": {"jsonTypes": ["string"], "closed": false},
+    "activity+mode": {"jsonTypes": ["object", "string"], "closed": false},
+    "skill": {"jsonTypes": ["string"], "closed": false},
+    "enum": {"jsonTypes": ["string"], "closed": false},
+    "enum_set": {"jsonTypes": ["array"], "closed": false},
+    "original_option": {"jsonTypes": ["string"], "closed": false},
+    "range_years": {"jsonTypes": ["object"], "closed": false},
+    "range_cm": {"jsonTypes": ["object"], "closed": false},
+    "currency_range": {"jsonTypes": ["object"], "closed": false},
+    "quantity_or_text": {"jsonTypes": ["number", "string"], "closed": false},
+    "coarse_location": {"jsonTypes": ["string"], "closed": false},
+    "goal_set": {"jsonTypes": ["array", "string"], "closed": false},
+    "event_tuple": {"jsonTypes": ["object"], "closed": false},
+    "purpose_enum": {"jsonTypes": ["string"], "closed": false},
+    "purpose_or_reported_text": {"jsonTypes": ["string"], "closed": false}
+  },
+  "hardOperatorConstraints": [
+    {
+      "operator": "IS_NOT",
+      "valueJsonType": "boolean",
+      "decision": "REJECT",
+      "reason": "IS_NOT combined with a boolean is a double negation."
+    }
+  ],
+  "modality": "No complete operator-modality matrix is declared. Unlisted pairs stay NEEDS_CONFIRMATION."
+}
