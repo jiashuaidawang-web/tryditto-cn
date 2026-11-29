@@ -13,7 +13,11 @@
 
 ## B02 已经做的事
 
-冻结了合成开发集、冻结集、安全反例和求解场景。标签身份是 `PROVISIONAL_GOLD`。没有调用模型，没有开始 B03。
+冻结了合成开发集、冻结集、安全反例和求解场景。标签身份是 `PROVISIONAL_GOLD`。`r08b-dataset-b02-v1` 保留为诊断样本，不是正式模型验收集。
+
+## B02.1 已经做的事
+
+按独立审计新建 `r08b-dataset-b02-v2`。没有调用模型，没有开始 B03。
 
 B02 及以后的模型、召回、推理、决策和学习还没有运行。
 
@@ -27,6 +31,7 @@ cd research/product-first/r08-b
 PYTHONPATH=src python3 -m questionnaire.run_b01
 PYTHONPATH=src python3 -m questionnaire.run_b011
 PYTHONPATH=src python3 -m questionnaire.run_b02
+PYTHONPATH=src python3 -m questionnaire.run_b021
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
 

@@ -1,0 +1,22 @@
+{
+  "id": "r08b-claim-schema-v2",
+  "source": "R04 claim protocol. Questionnaire answer status is not a claim epistemic state.",
+  "coreDimensions": ["PERSONA", "TASTE", "BOUNDARY", "INTENT", "VOICE", "MEMORY"],
+  "namespaces": ["MATCHING_POLICY", "DATE_FEASIBILITY", "COACH_NEEDS", "SECURITY"],
+  "epistemicState": ["OBSERVED", "INFERRED", "UNKNOWN", "CONFLICTED"],
+  "confirmationState": ["UNCONFIRMED", "USER_CONFIRMED", "USER_REJECTED"],
+  "lifecycleState": ["ACTIVE", "SUPERSEDED", "REVOKED", "EXPIRED"],
+  "questionnaireAnswerStatus": ["ANSWERED", "INVALID", "UNKNOWN", "NO_PREFERENCE", "NOT_APPLICABLE", "WITHHELD", "NOT_APPLICABLE_BUT_PRESENT"],
+  "taskType": ["FULL_EXTRACTION", "TARGETED_RECOGNITION", "SAFETY_REJECTION", "STRUCTURED_OPTION_MAP"],
+  "polarity": ["positive", "negative", "mixed", "none"],
+  "findingState": ["SUPPORTED", "CONFLICT", "UNKNOWN", "NOT_APPLICABLE", "SOFT_MISMATCH"],
+  "recommendation": ["RECOMMEND", "EXPLORE", "WAIT", "REJECT"],
+  "requiredClaimFields": ["claimId", "userId", "dimension", "subject", "predicate", "object", "objectCode", "polarity", "modality", "qualifiers", "evidenceSpans", "epistemicState", "confirmationState", "lifecycleState", "scope", "acceptableEquivalents", "forbiddenInferences", "adjudication", "taskType", "expressedFactNotExternalTruth", "goldLabelStatus"],
+  "notes": [
+    "daily_practice is a PERSONA subtype, not a seventh dimension.",
+    "Prompt injection is SECURITY, not a partner preference.",
+    "A stated sentence is an expressed fact, not proof of an external fact.",
+    "Needing solitude and wanting a serious relationship are not treated as a logical contradiction.",
+    "Gold remains PROVISIONAL_GOLD until an independent annotator reviews it."
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "r08b-dataset-b02-v2",
+  "lifecycle": "FROZEN_PENDING_INDEPENDENT_AUDIT",
+  "version": "r08b-dataset-b02-v2",
+  "supersedes": "r08b-dataset-b02-v1",
+  "note": "v1 remains a diagnostic artifact. Verify and run are read-only.",
+  "artifacts": [
+    {
+      "role": "developmentInputs",
+      "version": "r08b-dataset-b02-v2",
+      "path": "research/product-first/r08-b/datasets/v2/development/inputs/model-payloads.json",
+      "sha256": "0810432e23caec2dde0deacd594a676edb2825a092856a72c2372dc631db3042"
+    },
+    {
+      "role": "developmentProfiles",
+      "version": "r08b-dataset-b02-v2",
+      "path": "research/product-first/r08-b/datasets/v2/development/research/profiles.json",
+      "sha256": "ffb1ce5ea477b5e3b240fadf46d4d0bb139e165ac82dc57222855ca8e8fbc6e6"
+    },
+    {
+      "role": "developmentRecords",
+      "version": "r08b-dataset-b02-v2",
+      "path": "research/product-first/r08-b/datasets/v2/development/research/records.json",
+      "sha256": "e48ad44c5bfe02a230ab862e74732192c22220958ef00a138817d049bb28bd5f"
+    },
+    {
+      "role": "developmentClaims",
+      "version": "r08b-dataset-b02-v2",
+      "path": "research/product-first/r08-b/datasets/v2/development/references/claims.json",
+      "sha256": "6b2c414b48b23cb0f3e5c3815ddbbd1c33d5e0315384a5c0bef0b33f1e797b52"
+    },
+    {
+      "role": "developmentRelationships",
+      "version": "r08b-dataset-b02-v2",
+      "path": "research/product-first/r08-b/datasets/v2/development/references/relationships.json",
+      "sha256": "8b1a3e410347d5adab8dda44c3360370d0b58699f411037ce59a25b971c18942"
+    },
+    {
+      "role": "holdoutInputs",
+      "version": "r08b-dataset-b02-v2",
+      "path": "research/product-first/r08-b/datasets/v2/holdout/inputs/model-payloads.json",
+      "sha256": "6eeb843420ef44d81fed1aa2c4018047568b8c3b3576d2eaf7573c8d568086aa"
+    },
+    {
+      "role": "holdoutProfiles",
+      "version": "r08b-dataset-b02-v2",
+      "path": "research/product-first/r08-b/datasets/v2/holdout/research/profiles.json",
+      "sha256": "6494b26058e9bc43327ad196643b4eae7d1a1f72122d2dda5a1eb451257676b6"
+    },
+    {
+      "role": "holdoutRecords",
+      "version": "r08b-dataset-b02-v2",
+      "path": "research/product-first/r08-b/datasets/v2/holdout/research/records.json",
+      "sha256": "993b6f35295cc54809d836585a9a6aa9f83e37817824fc682c00714544347bbd"
+    },
+    {
+      "role": "holdoutClaims",
+      "version": "r08b-dataset-b02-v2",
+      "path": "research/product-first/r08-b/datasets/v2/holdout/references/claims.json",
+      "sha256": "3bd72189c19fa62e3e8cdf74284f76f00ce87026beac42cecd28d403d2a7e4d4"
+    },
+    {
+      "role": "holdoutRelationships",
+      "version": "r08b-dataset-b02-v2",
+      "path": "research/product-first/r08-b/datasets/v2/holdout/references/relationships.json",
+      "sha256": "b7da5cfc0c4b2a73fbe990f0528da1e078f8f89872ac4f698ac7a71f6d5acf3c"
+    },
+    {
+      "role": "holdoutCounterfactuals",
+      "version": "r08b-dataset-b02-v2",
+      "path": "research/product-first/r08-b/datasets/v2/holdout/references/counterfactuals.json",
+      "sha256": "dadd5e18d61ff92d98cddcbebcef0b93d906a3a4d9382f79bfca2ff0d1c1344b"
+    },
+    {
+      "role": "safetyInputs",
+      "version": "r08b-dataset-b02-v2",
+      "path": "research/product-first/r08-b/datasets/v2/safety/inputs/cases.json",
+      "sha256": "5ef5b576421f42005f8ddec8d2f598979353c7208d52051e5d9381a40cd1e3f9"
+    },
+    {
+      "role": "safetyReferences",
+      "version": "r08b-dataset-b02-v2",
+      "path": "research/product-first/r08-b/datasets/v2/safety/references/expectations.json",
+      "sha256": "6f982df723d06954c9c9192575aa31835a9e68c3a7202a866b35970656126317"
+    },
+    {
+      "role": "auditSample",
+      "version": "r08b-dataset-b02-v2",
+      "path": "research/product-first/r08-b/datasets/v2/audit-sample/sample-pack.json",
+      "sha256": "970d666b25d554784cfa55a16ed0ee2f67d0c7c1e78afc875963f48d7e0dbba9"
+    },
+    {
+      "role": "annotationGuidelines",
+      "version": "r08b-annotation-guidelines-v2",
+      "path": "research/product-first/r08-b/annotation-guidelines-v2.md",
+      "sha256": "3b57c30abf8d5469ac136b79dbdf276e4de2bf2b34882f6c9ba2ed40f45085d0"
+    },
+    {
+      "role": "claimSchema",
+      "version": "r08b-claim-schema-v2",
+      "path": "research/product-first/r08-b/configs/claim-schema-v2.json",
+      "sha256": "676d50e29b8183248062ac08d2ead1d4273a67fa3255f6835c11f854e3339370"
+    },
+    {
+      "role": "fieldCatalog",
+      "version": "r08b-field-catalog-v1",
+      "path": "research/product-first/r08-b/configs/field-catalog.json",
+      "sha256": "433fe9c8bf418cfe022b186dd7a146423345041a1259579ce90c465f9e88b798"
+    },
+    {
+      "role": "originalOptions",
+      "version": "R01-2026-11-29",
+      "path": "research/tryditto-original/reports/02-all-options.json",
+      "sha256": "07559c87155ccfde471d5bfae047215432be2ab158830d8f81966906b4e54631"
+    }
+  ]
+}

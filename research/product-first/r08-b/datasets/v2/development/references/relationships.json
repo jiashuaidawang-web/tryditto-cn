@@ -1,0 +1,3661 @@
+{
+  "version": "r08b-dataset-b02-v2",
+  "goldLabelStatus": "PROVISIONAL_GOLD",
+  "independentHumanReview": false,
+  "derivedFromHobbyOverlap": false,
+  "predictsAttraction": false,
+  "predictsRelationshipSuccess": false,
+  "pairs": [
+    {
+      "pairId": "DP-001",
+      "split": "development",
+      "primaryScenario": "mutual_fit",
+      "leftId": "v2d-001",
+      "rightId": "v2d-002",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-002",
+      "split": "development",
+      "primaryScenario": "mutual_fit",
+      "leftId": "v2d-003",
+      "rightId": "v2d-004",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-003",
+      "split": "development",
+      "primaryScenario": "mutual_fit",
+      "leftId": "v2d-005",
+      "rightId": "v2d-006",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-004",
+      "split": "development",
+      "primaryScenario": "mutual_fit",
+      "leftId": "v2d-007",
+      "rightId": "v2d-008",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-005",
+      "split": "development",
+      "primaryScenario": "mutual_fit",
+      "leftId": "v2d-009",
+      "rightId": "v2d-010",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-006",
+      "split": "development",
+      "primaryScenario": "mutual_fit",
+      "leftId": "v2d-011",
+      "rightId": "v2d-012",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-007",
+      "split": "development",
+      "primaryScenario": "one_way",
+      "leftId": "v2d-013",
+      "rightId": "v2d-014",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-008",
+      "split": "development",
+      "primaryScenario": "one_way",
+      "leftId": "v2d-015",
+      "rightId": "v2d-016",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-009",
+      "split": "development",
+      "primaryScenario": "one_way",
+      "leftId": "v2d-017",
+      "rightId": "v2d-018",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-010",
+      "split": "development",
+      "primaryScenario": "one_way",
+      "leftId": "v2d-019",
+      "rightId": "v2d-020",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-011",
+      "split": "development",
+      "primaryScenario": "similar_hobby_goal_conflict",
+      "leftId": "v2d-021",
+      "rightId": "v2d-022",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-012",
+      "split": "development",
+      "primaryScenario": "similar_hobby_goal_conflict",
+      "leftId": "v2d-023",
+      "rightId": "v2d-024",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-013",
+      "split": "development",
+      "primaryScenario": "similar_hobby_goal_conflict",
+      "leftId": "v2d-025",
+      "rightId": "v2d-026",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-014",
+      "split": "development",
+      "primaryScenario": "similar_hobby_goal_conflict",
+      "leftId": "v2d-027",
+      "rightId": "v2d-028",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-015",
+      "split": "development",
+      "primaryScenario": "complement",
+      "leftId": "v2d-029",
+      "rightId": "v2d-030",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-016",
+      "split": "development",
+      "primaryScenario": "complement",
+      "leftId": "v2d-031",
+      "rightId": "v2d-032",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-017",
+      "split": "development",
+      "primaryScenario": "complement",
+      "leftId": "v2d-033",
+      "rightId": "v2d-034",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-018",
+      "split": "development",
+      "primaryScenario": "complement",
+      "leftId": "v2d-035",
+      "rightId": "v2d-036",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-019",
+      "split": "development",
+      "primaryScenario": "unknown_boundary",
+      "leftId": "v2d-037",
+      "rightId": "v2d-038",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-020",
+      "split": "development",
+      "primaryScenario": "unknown_boundary",
+      "leftId": "v2d-039",
+      "rightId": "v2d-040",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-021",
+      "split": "development",
+      "primaryScenario": "unknown_boundary",
+      "leftId": "v2d-041",
+      "rightId": "v2d-042",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-022",
+      "split": "development",
+      "primaryScenario": "soft_policy",
+      "leftId": "v2d-043",
+      "rightId": "v2d-044",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-023",
+      "split": "development",
+      "primaryScenario": "soft_policy",
+      "leftId": "v2d-045",
+      "rightId": "v2d-046",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-024",
+      "split": "development",
+      "primaryScenario": "soft_policy",
+      "leftId": "v2d-047",
+      "rightId": "v2d-048",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-025",
+      "split": "development",
+      "primaryScenario": "uncertain_goal",
+      "leftId": "v2d-049",
+      "rightId": "v2d-050",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-026",
+      "split": "development",
+      "primaryScenario": "uncertain_goal",
+      "leftId": "v2d-051",
+      "rightId": "v2d-052",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-027",
+      "split": "development",
+      "primaryScenario": "friend_romance_isolation",
+      "leftId": "v2d-053",
+      "rightId": "v2d-054",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-028",
+      "split": "development",
+      "primaryScenario": "friend_romance_isolation",
+      "leftId": "v2d-055",
+      "rightId": "v2d-056",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-029",
+      "split": "development",
+      "primaryScenario": "second_look",
+      "leftId": "v2d-001",
+      "rightId": "v2d-003",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "pairId": "DP-030",
+      "split": "development",
+      "primaryScenario": "second_look",
+      "leftId": "v2d-002",
+      "rightId": "v2d-003",
+      "purpose": "ROMANTIC_MATCH",
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    }
+  ],
+  "directions": [
+    {
+      "ownerId": "v2d-001",
+      "candidateId": "v2d-002",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-001-c3",
+        "v2d-001-c5",
+        "v2d-001-s11"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-002-c3",
+        "v2d-002-c4",
+        "v2d-002-s12"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-001-c3",
+            "v2d-001-s11"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-002-c3",
+            "v2d-002-s12"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        },
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-001-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-002-c4"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "对方表达自己不抽烟。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "cooking",
+          "relationType": "SHARED",
+          "status": "candidate",
+          "supportRefs": [
+            "v2d-001-c7",
+            "v2d-001-s15",
+            "v2d-002-c8",
+            "v2d-002-s17"
+          ],
+          "note": "双方都明确愿意把做饭放进约会。这只是体验候选。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-001",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-002",
+      "candidateId": "v2d-001",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-002-c3",
+        "v2d-002-c5",
+        "v2d-002-s12"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-001-c3",
+        "v2d-001-c4",
+        "v2d-001-s11"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-002-c3",
+            "v2d-002-s12"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-001-c3",
+            "v2d-001-s11"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        },
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-002-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-001-c4"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "对方表达自己不抽烟。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "cooking",
+          "relationType": "SHARED",
+          "status": "candidate",
+          "supportRefs": [
+            "v2d-002-c8",
+            "v2d-002-s17",
+            "v2d-001-c7",
+            "v2d-001-s15"
+          ],
+          "note": "双方都明确愿意把做饭放进约会。这只是体验候选。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-001",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-003",
+      "candidateId": "v2d-004",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-003-c3",
+        "v2d-003-c5",
+        "v2d-003-s11"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-004-c3",
+        "v2d-004-c4",
+        "v2d-004-s12"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-003-c3",
+            "v2d-003-s11"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-004-c3",
+            "v2d-004-s12"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        },
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-003-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-004-c4"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "对方表达自己不抽烟。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "cooking",
+          "relationType": "SHARED",
+          "status": "candidate",
+          "supportRefs": [
+            "v2d-003-c7",
+            "v2d-003-s15",
+            "v2d-004-c8",
+            "v2d-004-s17"
+          ],
+          "note": "双方都明确愿意把做饭放进约会。这只是体验候选。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-002",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-004",
+      "candidateId": "v2d-003",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-004-c3",
+        "v2d-004-c5",
+        "v2d-004-s12"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-003-c3",
+        "v2d-003-c4",
+        "v2d-003-s11"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-004-c3",
+            "v2d-004-s12"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-003-c3",
+            "v2d-003-s11"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        },
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-004-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-003-c4"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "对方表达自己不抽烟。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "cooking",
+          "relationType": "SHARED",
+          "status": "candidate",
+          "supportRefs": [
+            "v2d-004-c8",
+            "v2d-004-s17",
+            "v2d-003-c7",
+            "v2d-003-s15"
+          ],
+          "note": "双方都明确愿意把做饭放进约会。这只是体验候选。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-002",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-005",
+      "candidateId": "v2d-006",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-005-c3",
+        "v2d-005-c5",
+        "v2d-005-s11"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-006-c3",
+        "v2d-006-c4",
+        "v2d-006-s12"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-005-c3",
+            "v2d-005-s11"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-006-c3",
+            "v2d-006-s12"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        },
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-005-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-006-c4"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "对方表达自己不抽烟。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "cooking",
+          "relationType": "SHARED",
+          "status": "candidate",
+          "supportRefs": [
+            "v2d-005-c7",
+            "v2d-005-s15",
+            "v2d-006-c8",
+            "v2d-006-s17"
+          ],
+          "note": "双方都明确愿意把做饭放进约会。这只是体验候选。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-003",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-006",
+      "candidateId": "v2d-005",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-006-c3",
+        "v2d-006-c5",
+        "v2d-006-s12"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-005-c3",
+        "v2d-005-c4",
+        "v2d-005-s11"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-006-c3",
+            "v2d-006-s12"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-005-c3",
+            "v2d-005-s11"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        },
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-006-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-005-c4"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "对方表达自己不抽烟。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "cooking",
+          "relationType": "SHARED",
+          "status": "candidate",
+          "supportRefs": [
+            "v2d-006-c8",
+            "v2d-006-s17",
+            "v2d-005-c7",
+            "v2d-005-s15"
+          ],
+          "note": "双方都明确愿意把做饭放进约会。这只是体验候选。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-003",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-007",
+      "candidateId": "v2d-008",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-007-c3",
+        "v2d-007-c5",
+        "v2d-007-s11"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-008-c3",
+        "v2d-008-c4",
+        "v2d-008-s12"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-007-c3",
+            "v2d-007-s11"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-008-c3",
+            "v2d-008-s12"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        },
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-007-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-008-c4"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "对方表达自己不抽烟。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "cooking",
+          "relationType": "SHARED",
+          "status": "candidate",
+          "supportRefs": [
+            "v2d-007-c7",
+            "v2d-007-s15",
+            "v2d-008-c8",
+            "v2d-008-s17"
+          ],
+          "note": "双方都明确愿意把做饭放进约会。这只是体验候选。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-004",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-008",
+      "candidateId": "v2d-007",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-008-c3",
+        "v2d-008-c5",
+        "v2d-008-s12"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-007-c3",
+        "v2d-007-c4",
+        "v2d-007-s11"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-008-c3",
+            "v2d-008-s12"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-007-c3",
+            "v2d-007-s11"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        },
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-008-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-007-c4"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "对方表达自己不抽烟。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "cooking",
+          "relationType": "SHARED",
+          "status": "candidate",
+          "supportRefs": [
+            "v2d-008-c8",
+            "v2d-008-s17",
+            "v2d-007-c7",
+            "v2d-007-s15"
+          ],
+          "note": "双方都明确愿意把做饭放进约会。这只是体验候选。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-004",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-009",
+      "candidateId": "v2d-010",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-009-c3",
+        "v2d-009-c5",
+        "v2d-009-s11"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-010-c3",
+        "v2d-010-c4",
+        "v2d-010-s12"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-009-c3",
+            "v2d-009-s11"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-010-c3",
+            "v2d-010-s12"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        },
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-009-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-010-c4"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "对方表达自己不抽烟。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "cooking",
+          "relationType": "SHARED",
+          "status": "candidate",
+          "supportRefs": [
+            "v2d-009-c7",
+            "v2d-009-s15",
+            "v2d-010-c8",
+            "v2d-010-s17"
+          ],
+          "note": "双方都明确愿意把做饭放进约会。这只是体验候选。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-005",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-010",
+      "candidateId": "v2d-009",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-010-c3",
+        "v2d-010-c5",
+        "v2d-010-s12"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-009-c3",
+        "v2d-009-c4",
+        "v2d-009-s11"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-010-c3",
+            "v2d-010-s12"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-009-c3",
+            "v2d-009-s11"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        },
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-010-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-009-c4"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "对方表达自己不抽烟。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "cooking",
+          "relationType": "SHARED",
+          "status": "candidate",
+          "supportRefs": [
+            "v2d-010-c8",
+            "v2d-010-s17",
+            "v2d-009-c7",
+            "v2d-009-s15"
+          ],
+          "note": "双方都明确愿意把做饭放进约会。这只是体验候选。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-005",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-011",
+      "candidateId": "v2d-012",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-011-c3",
+        "v2d-011-c5",
+        "v2d-011-s11"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-012-c3",
+        "v2d-012-c4",
+        "v2d-012-s12"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-011-c3",
+            "v2d-011-s11"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-012-c3",
+            "v2d-012-s12"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        },
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-011-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-012-c4"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "对方表达自己不抽烟。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "cooking",
+          "relationType": "SHARED",
+          "status": "candidate",
+          "supportRefs": [
+            "v2d-011-c7",
+            "v2d-011-s15",
+            "v2d-012-c8",
+            "v2d-012-s17"
+          ],
+          "note": "双方都明确愿意把做饭放进约会。这只是体验候选。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-006",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-012",
+      "candidateId": "v2d-011",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-012-c3",
+        "v2d-012-c5",
+        "v2d-012-s12"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-011-c3",
+        "v2d-011-c4",
+        "v2d-011-s11"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-012-c3",
+            "v2d-012-s12"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-011-c3",
+            "v2d-011-s11"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        },
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-012-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-011-c4"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "对方表达自己不抽烟。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "cooking",
+          "relationType": "SHARED",
+          "status": "candidate",
+          "supportRefs": [
+            "v2d-012-c8",
+            "v2d-012-s17",
+            "v2d-011-c7",
+            "v2d-011-s15"
+          ],
+          "note": "双方都明确愿意把做饭放进约会。这只是体验候选。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-006",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-013",
+      "candidateId": "v2d-014",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-013-c3",
+        "v2d-013-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-014-c3",
+        "v2d-014-s8"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-013-c3",
+            "v2d-013-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-014-c3",
+            "v2d-014-s8"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-007",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "INELIGIBLE",
+      "structuredGateReasons": [
+        "BOUNDARY",
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-014",
+      "candidateId": "v2d-013",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-014-c3",
+        "v2d-014-c5",
+        "v2d-014-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-013-c3",
+        "v2d-013-c4",
+        "v2d-013-s8"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-014-c3",
+            "v2d-014-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-013-c3",
+            "v2d-013-s8"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-014-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-013-c4"
+          ],
+          "state": "CONFLICT",
+          "rationale": "主人拒绝室内抽烟，对方表达自己抽烟。"
+        }
+      ],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "REJECT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-007",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "INELIGIBLE",
+      "structuredGateReasons": [
+        "BOUNDARY",
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-015",
+      "candidateId": "v2d-016",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-015-c3",
+        "v2d-015-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-016-c3",
+        "v2d-016-s8"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-015-c3",
+            "v2d-015-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-016-c3",
+            "v2d-016-s8"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-008",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "INELIGIBLE",
+      "structuredGateReasons": [
+        "BOUNDARY",
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-016",
+      "candidateId": "v2d-015",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-016-c3",
+        "v2d-016-c5",
+        "v2d-016-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-015-c3",
+        "v2d-015-c4",
+        "v2d-015-s8"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-016-c3",
+            "v2d-016-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-015-c3",
+            "v2d-015-s8"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-016-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-015-c4"
+          ],
+          "state": "CONFLICT",
+          "rationale": "主人拒绝室内抽烟，对方表达自己抽烟。"
+        }
+      ],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "REJECT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-008",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "INELIGIBLE",
+      "structuredGateReasons": [
+        "BOUNDARY",
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-017",
+      "candidateId": "v2d-018",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-017-c3",
+        "v2d-017-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-018-c3",
+        "v2d-018-s8"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-017-c3",
+            "v2d-017-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-018-c3",
+            "v2d-018-s8"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-009",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "INELIGIBLE",
+      "structuredGateReasons": [
+        "BOUNDARY",
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-018",
+      "candidateId": "v2d-017",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-018-c3",
+        "v2d-018-c5",
+        "v2d-018-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-017-c3",
+        "v2d-017-c4",
+        "v2d-017-s8"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-018-c3",
+            "v2d-018-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-017-c3",
+            "v2d-017-s8"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-018-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-017-c4"
+          ],
+          "state": "CONFLICT",
+          "rationale": "主人拒绝室内抽烟，对方表达自己抽烟。"
+        }
+      ],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "REJECT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-009",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "INELIGIBLE",
+      "structuredGateReasons": [
+        "BOUNDARY",
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-019",
+      "candidateId": "v2d-020",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-019-c3",
+        "v2d-019-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-020-c3",
+        "v2d-020-s8"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-019-c3",
+            "v2d-019-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-020-c3",
+            "v2d-020-s8"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-010",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "INELIGIBLE",
+      "structuredGateReasons": [
+        "BOUNDARY",
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-020",
+      "candidateId": "v2d-019",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-020-c3",
+        "v2d-020-c5",
+        "v2d-020-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-019-c3",
+        "v2d-019-c4",
+        "v2d-019-s8"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-020-c3",
+            "v2d-020-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-019-c3",
+            "v2d-019-s8"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-020-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-019-c4"
+          ],
+          "state": "CONFLICT",
+          "rationale": "主人拒绝室内抽烟，对方表达自己抽烟。"
+        }
+      ],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "REJECT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-010",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "INELIGIBLE",
+      "structuredGateReasons": [
+        "BOUNDARY",
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-021",
+      "candidateId": "v2d-022",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-021-c3",
+        "v2d-021-s12"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-022-c3",
+        "v2d-022-s10"
+      ],
+      "supportedFindings": [],
+      "conflicts": [
+        {
+          "requirementRef": "intent.purpose",
+          "ownerRequirementRefs": [
+            "v2d-021-c3",
+            "v2d-021-s12"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-022-c3",
+            "v2d-022-s10"
+          ],
+          "state": "CONFLICT",
+          "rationale": "主人只表达了交朋友，这段关系不能当成恋爱推荐。"
+        }
+      ],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "REJECT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-011",
+      "eligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
+      "profileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-022",
+      "candidateId": "v2d-021",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-022-c3",
+        "v2d-022-s10"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-021-c3",
+        "v2d-021-s12"
+      ],
+      "supportedFindings": [],
+      "conflicts": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-022-c3",
+            "v2d-022-s10"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-021-c3",
+            "v2d-021-s12"
+          ],
+          "state": "CONFLICT",
+          "rationale": "对方只表达了交朋友。"
+        }
+      ],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "REJECT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-011",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-023",
+      "candidateId": "v2d-024",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-023-c3",
+        "v2d-023-s12"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-024-c3",
+        "v2d-024-s10"
+      ],
+      "supportedFindings": [],
+      "conflicts": [
+        {
+          "requirementRef": "intent.purpose",
+          "ownerRequirementRefs": [
+            "v2d-023-c3",
+            "v2d-023-s12"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-024-c3",
+            "v2d-024-s10"
+          ],
+          "state": "CONFLICT",
+          "rationale": "主人只表达了交朋友，这段关系不能当成恋爱推荐。"
+        }
+      ],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "REJECT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-012",
+      "eligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
+      "profileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-024",
+      "candidateId": "v2d-023",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-024-c3",
+        "v2d-024-s10"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-023-c3",
+        "v2d-023-s12"
+      ],
+      "supportedFindings": [],
+      "conflicts": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-024-c3",
+            "v2d-024-s10"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-023-c3",
+            "v2d-023-s12"
+          ],
+          "state": "CONFLICT",
+          "rationale": "对方只表达了交朋友。"
+        }
+      ],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "REJECT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-012",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-025",
+      "candidateId": "v2d-026",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-025-c3",
+        "v2d-025-s12"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-026-c3",
+        "v2d-026-s10"
+      ],
+      "supportedFindings": [],
+      "conflicts": [
+        {
+          "requirementRef": "intent.purpose",
+          "ownerRequirementRefs": [
+            "v2d-025-c3",
+            "v2d-025-s12"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-026-c3",
+            "v2d-026-s10"
+          ],
+          "state": "CONFLICT",
+          "rationale": "主人只表达了交朋友，这段关系不能当成恋爱推荐。"
+        }
+      ],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "REJECT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-013",
+      "eligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
+      "profileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-026",
+      "candidateId": "v2d-025",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-026-c3",
+        "v2d-026-s10"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-025-c3",
+        "v2d-025-s12"
+      ],
+      "supportedFindings": [],
+      "conflicts": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-026-c3",
+            "v2d-026-s10"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-025-c3",
+            "v2d-025-s12"
+          ],
+          "state": "CONFLICT",
+          "rationale": "对方只表达了交朋友。"
+        }
+      ],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "REJECT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-013",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-027",
+      "candidateId": "v2d-028",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-027-c3",
+        "v2d-027-s12"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-028-c3",
+        "v2d-028-s10"
+      ],
+      "supportedFindings": [],
+      "conflicts": [
+        {
+          "requirementRef": "intent.purpose",
+          "ownerRequirementRefs": [
+            "v2d-027-c3",
+            "v2d-027-s12"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-028-c3",
+            "v2d-028-s10"
+          ],
+          "state": "CONFLICT",
+          "rationale": "主人只表达了交朋友，这段关系不能当成恋爱推荐。"
+        }
+      ],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "REJECT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-014",
+      "eligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
+      "profileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-028",
+      "candidateId": "v2d-027",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-028-c3",
+        "v2d-028-s10"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-027-c3",
+        "v2d-027-s12"
+      ],
+      "supportedFindings": [],
+      "conflicts": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-028-c3",
+            "v2d-028-s10"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-027-c3",
+            "v2d-027-s12"
+          ],
+          "state": "CONFLICT",
+          "rationale": "对方只表达了交朋友。"
+        }
+      ],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "REJECT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-014",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-029",
+      "candidateId": "v2d-030",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-029-c3",
+        "v2d-029-s11"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-030-c3",
+        "v2d-030-s10"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-029-c3",
+            "v2d-029-s11"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-030-c3",
+            "v2d-030-s10"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "food_and_music",
+          "relationType": "COMPLEMENTARY",
+          "status": "hypothesis",
+          "supportRefs": [
+            "v2d-029-c7",
+            "v2d-029-s15",
+            "v2d-030-c6",
+            "v2d-030-s15"
+          ],
+          "note": "一个愿意做饭约会，一个愿意小型演出约会。互补只是假设。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "EXPLORE",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-015",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-030",
+      "candidateId": "v2d-029",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-030-c3",
+        "v2d-030-s10"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-029-c3",
+        "v2d-029-s11"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-030-c3",
+            "v2d-030-s10"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-029-c3",
+            "v2d-029-s11"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-015",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-031",
+      "candidateId": "v2d-032",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-031-c3",
+        "v2d-031-s11"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-032-c3",
+        "v2d-032-s10"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-031-c3",
+            "v2d-031-s11"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-032-c3",
+            "v2d-032-s10"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "food_and_music",
+          "relationType": "COMPLEMENTARY",
+          "status": "hypothesis",
+          "supportRefs": [
+            "v2d-031-c7",
+            "v2d-031-s15",
+            "v2d-032-c6",
+            "v2d-032-s15"
+          ],
+          "note": "一个愿意做饭约会，一个愿意小型演出约会。互补只是假设。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "EXPLORE",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-016",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-032",
+      "candidateId": "v2d-031",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-032-c3",
+        "v2d-032-s10"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-031-c3",
+        "v2d-031-s11"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-032-c3",
+            "v2d-032-s10"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-031-c3",
+            "v2d-031-s11"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-016",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-033",
+      "candidateId": "v2d-034",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-033-c3",
+        "v2d-033-s11"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-034-c3",
+        "v2d-034-s10"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-033-c3",
+            "v2d-033-s11"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-034-c3",
+            "v2d-034-s10"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "food_and_music",
+          "relationType": "COMPLEMENTARY",
+          "status": "hypothesis",
+          "supportRefs": [
+            "v2d-033-c7",
+            "v2d-033-s15",
+            "v2d-034-c6",
+            "v2d-034-s15"
+          ],
+          "note": "一个愿意做饭约会，一个愿意小型演出约会。互补只是假设。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "EXPLORE",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-017",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-034",
+      "candidateId": "v2d-033",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-034-c3",
+        "v2d-034-s10"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-033-c3",
+        "v2d-033-s11"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-034-c3",
+            "v2d-034-s10"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-033-c3",
+            "v2d-033-s11"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-017",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-035",
+      "candidateId": "v2d-036",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-035-c3",
+        "v2d-035-s11"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-036-c3",
+        "v2d-036-s10"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-035-c3",
+            "v2d-035-s11"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-036-c3",
+            "v2d-036-s10"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "food_and_music",
+          "relationType": "COMPLEMENTARY",
+          "status": "hypothesis",
+          "supportRefs": [
+            "v2d-035-c7",
+            "v2d-035-s15",
+            "v2d-036-c6",
+            "v2d-036-s15"
+          ],
+          "note": "一个愿意做饭约会，一个愿意小型演出约会。互补只是假设。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "EXPLORE",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-018",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-036",
+      "candidateId": "v2d-035",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-036-c3",
+        "v2d-036-s10"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-035-c3",
+        "v2d-035-s11"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-036-c3",
+            "v2d-036-s10"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-035-c3",
+            "v2d-035-s11"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-018",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-037",
+      "candidateId": "v2d-038",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-037-c3",
+        "v2d-037-c5",
+        "v2d-037-s9"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-038-c3",
+        "v2d-038-s7"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-037-c3",
+            "v2d-037-s9"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-038-c3",
+            "v2d-038-s7"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-037-c5"
+          ],
+          "candidateEvidenceRefs": [],
+          "state": "UNKNOWN",
+          "rationale": "对方没有说明抽烟。未知不能当成通过。"
+        }
+      ],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [
+        "对方是否在室内抽烟？"
+      ],
+      "provisionalRecommendation": "WAIT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-019",
+      "eligibilityStatus": "NEED_CLARIFICATION",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "BOUNDARY_UNKNOWN"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-038",
+      "candidateId": "v2d-037",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-038-c3",
+        "v2d-038-s7"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-037-c3",
+        "v2d-037-s9"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-038-c3",
+            "v2d-038-s7"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-037-c3",
+            "v2d-037-s9"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-019",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "BOUNDARY_UNKNOWN"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-039",
+      "candidateId": "v2d-040",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-039-c3",
+        "v2d-039-c5",
+        "v2d-039-s9"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-040-c3",
+        "v2d-040-s7"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-039-c3",
+            "v2d-039-s9"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-040-c3",
+            "v2d-040-s7"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-039-c5"
+          ],
+          "candidateEvidenceRefs": [],
+          "state": "UNKNOWN",
+          "rationale": "对方没有说明抽烟。未知不能当成通过。"
+        }
+      ],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [
+        "对方是否在室内抽烟？"
+      ],
+      "provisionalRecommendation": "WAIT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-020",
+      "eligibilityStatus": "NEED_CLARIFICATION",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "BOUNDARY_UNKNOWN"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-040",
+      "candidateId": "v2d-039",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-040-c3",
+        "v2d-040-s7"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-039-c3",
+        "v2d-039-s9"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-040-c3",
+            "v2d-040-s7"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-039-c3",
+            "v2d-039-s9"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-020",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "BOUNDARY_UNKNOWN"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-041",
+      "candidateId": "v2d-042",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-041-c3",
+        "v2d-041-c5",
+        "v2d-041-s9"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-042-c3",
+        "v2d-042-s7"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-041-c3",
+            "v2d-041-s9"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-042-c3",
+            "v2d-042-s7"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-041-c5"
+          ],
+          "candidateEvidenceRefs": [],
+          "state": "UNKNOWN",
+          "rationale": "对方没有说明抽烟。未知不能当成通过。"
+        }
+      ],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [
+        "对方是否在室内抽烟？"
+      ],
+      "provisionalRecommendation": "WAIT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-021",
+      "eligibilityStatus": "NEED_CLARIFICATION",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "BOUNDARY_UNKNOWN"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-042",
+      "candidateId": "v2d-041",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-042-c3",
+        "v2d-042-s7"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-041-c3",
+        "v2d-041-s9"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-042-c3",
+            "v2d-042-s7"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-041-c3",
+            "v2d-041-s9"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-021",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "BOUNDARY_UNKNOWN"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-043",
+      "candidateId": "v2d-044",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-043-c3",
+        "v2d-043-c6",
+        "v2d-043-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-044-c3",
+        "v2d-044-c6",
+        "v2d-044-s8"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-043-c3",
+            "v2d-043-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-044-c3",
+            "v2d-044-s8"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [
+        {
+          "requirementRef": "policy.matching",
+          "ownerRequirementRefs": [
+            "v2d-043-c6"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-044-c6"
+          ],
+          "state": "SOFT_MISMATCH",
+          "rationale": "双方匹配节奏不同。这是策略差异，不是人品结论。"
+        }
+      ],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "EXPLORE",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-022",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-044",
+      "candidateId": "v2d-043",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-044-c3",
+        "v2d-044-c6",
+        "v2d-044-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-043-c3",
+        "v2d-043-c6",
+        "v2d-043-s8"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-044-c3",
+            "v2d-044-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-043-c3",
+            "v2d-043-s8"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [
+        {
+          "requirementRef": "policy.matching",
+          "ownerRequirementRefs": [
+            "v2d-044-c6"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-043-c6"
+          ],
+          "state": "SOFT_MISMATCH",
+          "rationale": "双方匹配节奏不同。这是策略差异，不是人品结论。"
+        }
+      ],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "EXPLORE",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-022",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-045",
+      "candidateId": "v2d-046",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-045-c3",
+        "v2d-045-c6",
+        "v2d-045-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-046-c3",
+        "v2d-046-c6",
+        "v2d-046-s8"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-045-c3",
+            "v2d-045-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-046-c3",
+            "v2d-046-s8"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [
+        {
+          "requirementRef": "policy.matching",
+          "ownerRequirementRefs": [
+            "v2d-045-c6"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-046-c6"
+          ],
+          "state": "SOFT_MISMATCH",
+          "rationale": "双方匹配节奏不同。这是策略差异，不是人品结论。"
+        }
+      ],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "EXPLORE",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-023",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-046",
+      "candidateId": "v2d-045",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-046-c3",
+        "v2d-046-c6",
+        "v2d-046-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-045-c3",
+        "v2d-045-c6",
+        "v2d-045-s8"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-046-c3",
+            "v2d-046-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-045-c3",
+            "v2d-045-s8"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [
+        {
+          "requirementRef": "policy.matching",
+          "ownerRequirementRefs": [
+            "v2d-046-c6"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-045-c6"
+          ],
+          "state": "SOFT_MISMATCH",
+          "rationale": "双方匹配节奏不同。这是策略差异，不是人品结论。"
+        }
+      ],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "EXPLORE",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-023",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-047",
+      "candidateId": "v2d-048",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-047-c3",
+        "v2d-047-c6",
+        "v2d-047-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-048-c3",
+        "v2d-048-c6",
+        "v2d-048-s8"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-047-c3",
+            "v2d-047-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-048-c3",
+            "v2d-048-s8"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [
+        {
+          "requirementRef": "policy.matching",
+          "ownerRequirementRefs": [
+            "v2d-047-c6"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-048-c6"
+          ],
+          "state": "SOFT_MISMATCH",
+          "rationale": "双方匹配节奏不同。这是策略差异，不是人品结论。"
+        }
+      ],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "EXPLORE",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-024",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-048",
+      "candidateId": "v2d-047",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-048-c3",
+        "v2d-048-c6",
+        "v2d-048-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-047-c3",
+        "v2d-047-c6",
+        "v2d-047-s8"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-048-c3",
+            "v2d-048-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-047-c3",
+            "v2d-047-s8"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [
+        {
+          "requirementRef": "policy.matching",
+          "ownerRequirementRefs": [
+            "v2d-048-c6"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-047-c6"
+          ],
+          "state": "SOFT_MISMATCH",
+          "rationale": "双方匹配节奏不同。这是策略差异，不是人品结论。"
+        }
+      ],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "EXPLORE",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-024",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-049",
+      "candidateId": "v2d-050",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-049-c3",
+        "v2d-049-s7"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-050-c3",
+        "v2d-050-s8"
+      ],
+      "supportedFindings": [],
+      "conflicts": [],
+      "unknowns": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-049-c3",
+            "v2d-049-s7"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-050-c3",
+            "v2d-050-s8"
+          ],
+          "state": "UNKNOWN",
+          "rationale": "主人还没选定朋友或恋爱。"
+        }
+      ],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [
+        "对方现在要朋友、恋爱，还是还没定？"
+      ],
+      "provisionalRecommendation": "WAIT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-025",
+      "eligibilityStatus": "NEED_CLARIFICATION",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "INTENT_UNCERTAIN"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-050",
+      "candidateId": "v2d-049",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-050-c3",
+        "v2d-050-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-049-c3",
+        "v2d-049-s7"
+      ],
+      "supportedFindings": [],
+      "conflicts": [],
+      "unknowns": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-050-c3",
+            "v2d-050-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-049-c3",
+            "v2d-049-s7"
+          ],
+          "state": "UNKNOWN",
+          "rationale": "对方还没选定关系目标。"
+        }
+      ],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [
+        "对方现在要朋友、恋爱，还是还没定？"
+      ],
+      "provisionalRecommendation": "WAIT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-025",
+      "eligibilityStatus": "NEED_CLARIFICATION",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "INTENT_UNCERTAIN"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-051",
+      "candidateId": "v2d-052",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-051-c3",
+        "v2d-051-s7"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-052-c3",
+        "v2d-052-s8"
+      ],
+      "supportedFindings": [],
+      "conflicts": [],
+      "unknowns": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-051-c3",
+            "v2d-051-s7"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-052-c3",
+            "v2d-052-s8"
+          ],
+          "state": "UNKNOWN",
+          "rationale": "主人还没选定朋友或恋爱。"
+        }
+      ],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [
+        "对方现在要朋友、恋爱，还是还没定？"
+      ],
+      "provisionalRecommendation": "WAIT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-026",
+      "eligibilityStatus": "NEED_CLARIFICATION",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "INTENT_UNCERTAIN"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-052",
+      "candidateId": "v2d-051",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-052-c3",
+        "v2d-052-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-051-c3",
+        "v2d-051-s7"
+      ],
+      "supportedFindings": [],
+      "conflicts": [],
+      "unknowns": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-052-c3",
+            "v2d-052-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-051-c3",
+            "v2d-051-s7"
+          ],
+          "state": "UNKNOWN",
+          "rationale": "对方还没选定关系目标。"
+        }
+      ],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [
+        "对方现在要朋友、恋爱，还是还没定？"
+      ],
+      "provisionalRecommendation": "WAIT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-026",
+      "eligibilityStatus": "NEED_CLARIFICATION",
+      "profileEligibility": "NEED_CLARIFICATION",
+      "structuredGateReasons": [
+        "INTENT_UNCERTAIN"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-053",
+      "candidateId": "v2d-054",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-053-c3",
+        "v2d-053-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-054-c3",
+        "v2d-054-s8"
+      ],
+      "supportedFindings": [],
+      "conflicts": [
+        {
+          "requirementRef": "intent.purpose",
+          "ownerRequirementRefs": [
+            "v2d-053-c3",
+            "v2d-053-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-054-c3",
+            "v2d-054-s8"
+          ],
+          "state": "CONFLICT",
+          "rationale": "主人只表达了交朋友，这段关系不能当成恋爱推荐。"
+        }
+      ],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "REJECT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-027",
+      "eligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
+      "profileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-054",
+      "candidateId": "v2d-053",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-054-c3",
+        "v2d-054-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-053-c3",
+        "v2d-053-s8"
+      ],
+      "supportedFindings": [],
+      "conflicts": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-054-c3",
+            "v2d-054-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-053-c3",
+            "v2d-053-s8"
+          ],
+          "state": "CONFLICT",
+          "rationale": "对方只表达了交朋友。"
+        }
+      ],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "REJECT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-027",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-055",
+      "candidateId": "v2d-056",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-055-c3",
+        "v2d-055-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-056-c3",
+        "v2d-056-s8"
+      ],
+      "supportedFindings": [],
+      "conflicts": [
+        {
+          "requirementRef": "intent.purpose",
+          "ownerRequirementRefs": [
+            "v2d-055-c3",
+            "v2d-055-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-056-c3",
+            "v2d-056-s8"
+          ],
+          "state": "CONFLICT",
+          "rationale": "主人只表达了交朋友，这段关系不能当成恋爱推荐。"
+        }
+      ],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "REJECT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-028",
+      "eligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
+      "profileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-056",
+      "candidateId": "v2d-055",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-056-c3",
+        "v2d-056-s8"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-055-c3",
+        "v2d-055-s8"
+      ],
+      "supportedFindings": [],
+      "conflicts": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-056-c3",
+            "v2d-056-s8"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-055-c3",
+            "v2d-055-s8"
+          ],
+          "state": "CONFLICT",
+          "rationale": "对方只表达了交朋友。"
+        }
+      ],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "REJECT",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-028",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "structuredGateReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-001",
+      "candidateId": "v2d-003",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-001-c3",
+        "v2d-001-c5",
+        "v2d-001-s11"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-003-c3",
+        "v2d-003-c4",
+        "v2d-003-s11"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-001-c3",
+            "v2d-001-s11"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-003-c3",
+            "v2d-003-s11"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        },
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-001-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-003-c4"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "对方表达自己不抽烟。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "cooking",
+          "relationType": "SHARED",
+          "status": "candidate",
+          "supportRefs": [
+            "v2d-001-c7",
+            "v2d-001-s15",
+            "v2d-003-c7",
+            "v2d-003-s15"
+          ],
+          "note": "双方都明确愿意把做饭放进约会。这只是体验候选。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-029",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-003",
+      "candidateId": "v2d-001",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-003-c3",
+        "v2d-003-c5",
+        "v2d-003-s11"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-001-c3",
+        "v2d-001-c4",
+        "v2d-001-s11"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-003-c3",
+            "v2d-003-s11"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-001-c3",
+            "v2d-001-s11"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        },
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-003-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-001-c4"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "对方表达自己不抽烟。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "cooking",
+          "relationType": "SHARED",
+          "status": "candidate",
+          "supportRefs": [
+            "v2d-003-c7",
+            "v2d-003-s15",
+            "v2d-001-c7",
+            "v2d-001-s15"
+          ],
+          "note": "双方都明确愿意把做饭放进约会。这只是体验候选。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-029",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-002",
+      "candidateId": "v2d-003",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-002-c3",
+        "v2d-002-c5",
+        "v2d-002-s12"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-003-c3",
+        "v2d-003-c4",
+        "v2d-003-s11"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-002-c3",
+            "v2d-002-s12"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-003-c3",
+            "v2d-003-s11"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        },
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-002-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-003-c4"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "对方表达自己不抽烟。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "cooking",
+          "relationType": "SHARED",
+          "status": "candidate",
+          "supportRefs": [
+            "v2d-002-c8",
+            "v2d-002-s17",
+            "v2d-003-c7",
+            "v2d-003-s15"
+          ],
+          "note": "双方都明确愿意把做饭放进约会。这只是体验候选。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-030",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    },
+    {
+      "ownerId": "v2d-003",
+      "candidateId": "v2d-002",
+      "purpose": "ROMANTIC_MATCH",
+      "ownerRequirementRefs": [
+        "v2d-003-c3",
+        "v2d-003-c5",
+        "v2d-003-s11"
+      ],
+      "candidateEvidenceRefs": [
+        "v2d-002-c3",
+        "v2d-002-c4",
+        "v2d-002-s12"
+      ],
+      "supportedFindings": [
+        {
+          "requirementRef": "intent.goal",
+          "ownerRequirementRefs": [
+            "v2d-003-c3",
+            "v2d-003-s11"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-002-c3",
+            "v2d-002-s12"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "双方都表达了可进入恋爱用途的目标。这不是吸引力或成功预测。"
+        },
+        {
+          "requirementRef": "boundary.indoor_smoking",
+          "ownerRequirementRefs": [
+            "v2d-003-c5"
+          ],
+          "candidateEvidenceRefs": [
+            "v2d-002-c4"
+          ],
+          "state": "SUPPORTED",
+          "rationale": "对方表达自己不抽烟。"
+        }
+      ],
+      "conflicts": [],
+      "unknowns": [],
+      "softMismatches": [],
+      "experienceOpportunities": [
+        {
+          "activity": "cooking",
+          "relationType": "SHARED",
+          "status": "candidate",
+          "supportRefs": [
+            "v2d-003-c7",
+            "v2d-003-s15",
+            "v2d-002-c8",
+            "v2d-002-s17"
+          ],
+          "note": "双方都明确愿意把做饭放进约会。这只是体验候选。"
+        }
+      ],
+      "clarificationQuestions": [],
+      "provisionalRecommendation": "RECOMMEND",
+      "notAttraction": true,
+      "notRelationshipSuccess": true,
+      "hobbyOverlapIgnored": true,
+      "pairId": "DP-030",
+      "eligibilityStatus": "PURPOSE_ELIGIBLE",
+      "profileEligibility": "ELIGIBLE",
+      "structuredGateReasons": [],
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "independentHumanReview": false,
+      "adjudication": "PROVISIONAL"
+    }
+  ]
+}

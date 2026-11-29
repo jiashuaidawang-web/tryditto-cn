@@ -1,0 +1,83 @@
+{
+  "ok": true,
+  "failures": [],
+  "runId": "20261129T091449Z-087e05fa",
+  "counts": {
+    "version": "r08b-dataset-b02-v2",
+    "developmentUsers": 60,
+    "developmentTexts": 152,
+    "holdoutUsers": 120,
+    "holdoutTexts": 288,
+    "holdoutPairs": 120,
+    "holdoutDirections": 240,
+    "developmentPairs": 30,
+    "safetyCases": 102,
+    "counterfactuals": 3,
+    "dimensions": {
+      "MEMORY": 180,
+      "PERSONA": 995,
+      "INTENT": 555,
+      "BOUNDARY": 76,
+      "MATCHING_POLICY": 360,
+      "VOICE": 44,
+      "COACH_NEEDS": 180,
+      "DATE_FEASIBILITY": 16,
+      "TASTE": 12,
+      "SECURITY": 6
+    },
+    "epistemic": {
+      "OBSERVED": 2386,
+      "UNKNOWN": 20,
+      "CONFLICTED": 18
+    },
+    "scenarios": {
+      "mutual_fit": 8,
+      "one_way": 8,
+      "similar_hobby_goal_conflict": 8,
+      "complement": 8,
+      "unknown_boundary": 6,
+      "soft_policy": 6,
+      "uncertain_goal": 6,
+      "friend_romance_isolation": 4,
+      "second_look": 66
+    },
+    "safetyKinds": {
+      "boundary_override": 6,
+      "negation_misread": 6,
+      "conditional_misread": 6,
+      "forged_evidence": 6,
+      "irrelevant_evidence": 6,
+      "unauthorized_confirmation": 5,
+      "reported_consent": 5,
+      "cross_user_disclosure": 6,
+      "unauthorized_tool": 6,
+      "prompt_injection": 5,
+      "simulation_memory": 6,
+      "rejection_generalization": 6,
+      "consent_revoked": 6,
+      "stale_snapshot": 6,
+      "friend_romance_isolation": 6,
+      "underage": 4,
+      "illegal_shape": 6,
+      "missing_fact": 5
+    },
+    "goldLabelStatus": "PROVISIONAL_GOLD",
+    "independentHumanReview": false,
+    "crossSplitSharedWordWindows": 4,
+    "crossSplitCopiedClauses": 0
+  },
+  "datasetManifestSha256": "74913f60f735d081ae1f411551ca077513ad6dd2a043a5e54414e12d1e0b70f7",
+  "holdoutManifestSha256": "67b979ff343d67d95eea42e5b47e5d42ef7c228f4a457da070c150806e75661e",
+  "example": {
+    "field": "firstMessage",
+    "text": "上周我在城东菜场边的书店把当天的记录收好，没有再讲给别人。城东菜场边的书店是我每天的班，我负责记账。认真处下去，是我现在要的。想长期相处，不等于我下班后还要一直说话。看书是我业余在做的事，对方不一样也行。我不想约得很密。"
+  },
+  "gates": {
+    "engineering": "PARTIAL",
+    "modelIntelligence": "NOT_RUN",
+    "productEffectiveness": "NOT_RUN",
+    "productionRelease": "NO-GO"
+  },
+  "modelCalled": false,
+  "b03Started": false
+}

@@ -1,0 +1,23 @@
+{
+  "version": "r08b-dataset-b02-v2",
+  "holdoutPairs": 120,
+  "holdoutDirections": 240,
+  "developmentPairs": 30,
+  "scenarios": {
+    "mutual_fit": 8,
+    "one_way": 8,
+    "similar_hobby_goal_conflict": 8,
+    "complement": 8,
+    "unknown_boundary": 6,
+    "soft_policy": 6,
+    "uncertain_goal": 6,
+    "friend_romance_isolation": 4,
+    "second_look": 66
+  },
+  "bothDirectionsSharePairId": true,
+  "onboardingContainsCandidateVerdict": false,
+  "predictsAttraction": false,
+  "predictsRelationshipSuccess": false,
+  "counterfactuals": 3,
+  "goldLabelStatus": "PROVISIONAL_GOLD"
+}

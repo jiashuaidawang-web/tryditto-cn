@@ -1,0 +1,15 @@
+{
+  "runId": "20261129T091449Z-087e05fa",
+  "role": "IMMUTABLE_RUN_RECORD",
+  "files": [
+    "B02.1-FINDING-RESOLUTION.md",
+    "B02.1-REPORT.md",
+    "annotation-completeness-report.md",
+    "bilateral-pair-coverage-report.json",
+    "claim-schema-alignment-report.json",
+    "natural-language-quality-report.md",
+    "normalized-leakage-report.json",
+    "result.json",
+    "safety-coverage-report.md"
+  ]
+}

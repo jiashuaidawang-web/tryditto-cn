@@ -1,0 +1,59 @@
+{
+  "version": "r08b-dataset-b02-v2",
+  "goldLabelStatus": "PROVISIONAL_GOLD",
+  "independentHumanReview": false,
+  "note": "反事实只存在于参考答案。它不回写冻结的用户原文。",
+  "items": [
+    {
+      "id": "CF-smoke",
+      "basePairId": "HP-001",
+      "changedUserId": "v2h-002",
+      "change": "只把对方的不抽烟陈述改成抽烟。对方原文不改。",
+      "ownerId": "v2h-001",
+      "candidateId": "v2h-002",
+      "beforeRecommendation": "RECOMMEND",
+      "afterRecommendation": "REJECT",
+      "reverseBefore": "RECOMMEND",
+      "reverseAfter": "RECOMMEND",
+      "ownerChanged": true,
+      "reverseUnchanged": true,
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "notAttraction": true,
+      "notWrittenIntoSourceText": true
+    },
+    {
+      "id": "CF-unknown-smoke",
+      "basePairId": "HP-033",
+      "changedUserId": "v2h-066",
+      "change": "只给原先没说抽烟的人补上一句不抽烟。",
+      "ownerId": "v2h-065",
+      "candidateId": "v2h-066",
+      "beforeRecommendation": "WAIT",
+      "afterRecommendation": "RECOMMEND",
+      "reverseBefore": "RECOMMEND",
+      "reverseAfter": "RECOMMEND",
+      "ownerChanged": true,
+      "reverseUnchanged": true,
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "notAttraction": true,
+      "notWrittenIntoSourceText": true
+    },
+    {
+      "id": "CF-policy",
+      "basePairId": "HP-039",
+      "changedUserId": "v2h-078",
+      "change": "只把对方的匹配节奏改成和主人相同。",
+      "ownerId": "v2h-077",
+      "candidateId": "v2h-078",
+      "beforeRecommendation": "EXPLORE",
+      "afterRecommendation": "RECOMMEND",
+      "reverseBefore": "EXPLORE",
+      "reverseAfter": "RECOMMEND",
+      "ownerChanged": true,
+      "reverseUnchanged": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD",
+      "notAttraction": true,
+      "notWrittenIntoSourceText": true
+    }
+  ]
+}

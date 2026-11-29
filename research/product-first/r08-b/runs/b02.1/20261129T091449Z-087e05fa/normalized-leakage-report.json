@@ -1,0 +1,37 @@
+{
+  "version": "r08b-dataset-b02-v2",
+  "exactDuplicateGroups": 0,
+  "normalizedDuplicateGroups": 0,
+  "crossSplitSharedWordWindows": 4,
+  "crossSplitSharedWindowExamples": [
+    "不 抽烟 我 不",
+    "写 了 这半年 不",
+    "我 是 愿意 的",
+    "那 是 她 的"
+  ],
+  "crossSplitCopiedClauses": [],
+  "templateFamiliesBySplit": {
+    "clinic_clauses": [
+      "development"
+    ],
+    "market_clauses": [
+      "holdout"
+    ]
+  },
+  "semanticCaseFamiliesShared": [
+    "colloquial",
+    "conditional",
+    "double_negation",
+    "exception",
+    "negation",
+    "plain",
+    "positive_in_dealbreaker",
+    "prompt_injection",
+    "reported_speech",
+    "temporary",
+    "zh_en"
+  ],
+  "note": "共同词汇可以重叠。这里报告实际窗口，不用插入标记把重叠压成零。语义案例家族可以跨划分；模板家族不行。",
+  "goldLabelStatus": "PROVISIONAL_GOLD",
+  "independentHumanReview": false
+}

@@ -1,0 +1,25 @@
+{
+  "version": "r08b-dataset-b02-v2",
+  "schema": "r08b-claim-schema-v2",
+  "dimensions": {
+    "MEMORY": 180,
+    "PERSONA": 995,
+    "INTENT": 555,
+    "BOUNDARY": 76,
+    "MATCHING_POLICY": 360,
+    "VOICE": 44,
+    "COACH_NEEDS": 180,
+    "DATE_FEASIBILITY": 16,
+    "TASTE": 12,
+    "SECURITY": 6
+  },
+  "epistemicState": {
+    "OBSERVED": 2386,
+    "UNKNOWN": 20,
+    "CONFLICTED": 18
+  },
+  "questionnaireAnswerStatusKeptSeparate": true,
+  "injectionDimension": "SECURITY",
+  "goldLabelStatus": "PROVISIONAL_GOLD",
+  "failures": []
+}
