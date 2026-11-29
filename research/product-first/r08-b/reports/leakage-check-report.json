@@ -1,0 +1,17 @@
+{
+  "version": "r08b-dataset-b02-v1",
+  "passed": true,
+  "failures": [],
+  "sharedPublishableUsers": 0,
+  "crossedTemplateFamilies": [],
+  "crossSplitSharedGrams": 0,
+  "crossSplitNearDuplicateTexts": [],
+  "exactDuplicateGroups": [],
+  "publishableMinors": [],
+  "referenceKeysKeptOutOfInputs": true,
+  "promptContamination": [],
+  "goldLabelStatus": "PROVISIONAL_GOLD",
+  "independentHumanReview": false,
+  "authoring": "SAME_EXPERIMENT_PROVISIONAL",
+  "note": "Sample marks keep eight-token windows from crossing the split. They are not preferences. This check does not make the labels independent human gold."
+}

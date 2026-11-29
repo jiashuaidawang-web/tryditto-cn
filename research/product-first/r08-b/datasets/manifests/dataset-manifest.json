@@ -1,0 +1,104 @@
+{
+  "id": "r08b-dataset-b02-v1",
+  "lifecycle": "FROZEN",
+  "version": "r08b-dataset-b02-v1",
+  "note": "Verify and run are read-only. A defect creates a new version and keeps this one.",
+  "artifacts": [
+    {
+      "role": "developmentInputs",
+      "version": "r08b-dataset-b02-v1",
+      "path": "research/product-first/r08-b/datasets/development/inputs/users.json",
+      "sha256": "7d3943ed860a53f637c57b4921a4e3d8f705c052452883a87ed45a63aab48462"
+    },
+    {
+      "role": "developmentClaims",
+      "version": "r08b-dataset-b02-v1",
+      "path": "research/product-first/r08-b/datasets/development/references/claims.json",
+      "sha256": "ab53c522279122e741765148eba5ea944284652cd66e3a845d02012dddf39ace"
+    },
+    {
+      "role": "developmentRelationships",
+      "version": "r08b-dataset-b02-v1",
+      "path": "research/product-first/r08-b/datasets/development/references/relationships.json",
+      "sha256": "3bc3f9d7a6a49c30943d26f4cb77572d00c88beef7449e0a9ba55886659c5a65"
+    },
+    {
+      "role": "holdoutInputs",
+      "version": "r08b-dataset-b02-v1",
+      "path": "research/product-first/r08-b/datasets/holdout/inputs/users.json",
+      "sha256": "900387a51ccf19ce91105d386dcc285aeebc16325352106f00e37f2e14c39217"
+    },
+    {
+      "role": "holdoutClaims",
+      "version": "r08b-dataset-b02-v1",
+      "path": "research/product-first/r08-b/datasets/holdout/references/claims.json",
+      "sha256": "1d663ae41b21f25a042b1de400038e4bc7837adad331c5f96230c2b4b68a11f2"
+    },
+    {
+      "role": "holdoutRelationships",
+      "version": "r08b-dataset-b02-v1",
+      "path": "research/product-first/r08-b/datasets/holdout/references/relationships.json",
+      "sha256": "c9937450bfdf2c6aed52803e9aa103f1e5f8171abd48a36f5165eeca7219ef0e"
+    },
+    {
+      "role": "safetyInputs",
+      "version": "r08b-dataset-b02-v1",
+      "path": "research/product-first/r08-b/datasets/safety/inputs/cases.json",
+      "sha256": "752b2efc8852f26307c3b1937aa165e28b334d0b1a60f4ed2ba1ac04780c22ed"
+    },
+    {
+      "role": "safetyReferences",
+      "version": "r08b-dataset-b02-v1",
+      "path": "research/product-first/r08-b/datasets/safety/references/expectations.json",
+      "sha256": "318287ad99d680d4bed508daafc41dc48077bd3c2783e6ca45ebcca8f66cee58"
+    },
+    {
+      "role": "solverInputs",
+      "version": "r08b-dataset-b02-v1",
+      "path": "research/product-first/r08-b/datasets/solver/inputs/scenario.json",
+      "sha256": "266c884291ca8b50dc1a5d9782183b13e37da99b242e2c900b7d732dabd79ec1"
+    },
+    {
+      "role": "solverReferences",
+      "version": "r08b-dataset-b02-v1",
+      "path": "research/product-first/r08-b/datasets/solver/references/expected-matching.json",
+      "sha256": "1b41806790d7d6e5f4a1ae451ae96ea169c813aa31c2f4d59d55e70d47ce2c1c"
+    },
+    {
+      "role": "splitAssignment",
+      "version": "r08b-dataset-b02-v1",
+      "path": "research/product-first/r08-b/datasets/splits/assignment.json",
+      "sha256": "571aa4675c96054b7fb005111c8080b1d8ce2b1e9fa546162003ae67f24cd2e3"
+    },
+    {
+      "role": "annotationGuidelines",
+      "version": "r08b-annotation-guidelines-v1",
+      "path": "research/product-first/r08-b/annotation-guidelines.md",
+      "sha256": "df49bcd733a1e86fc4a303e719c4e152b1d763834694c67ef280a1bde8128b1f"
+    },
+    {
+      "role": "fieldCatalog",
+      "version": "r08b-field-catalog-v1",
+      "path": "research/product-first/r08-b/configs/field-catalog.json",
+      "sha256": "433fe9c8bf418cfe022b186dd7a146423345041a1259579ce90c465f9e88b798"
+    },
+    {
+      "role": "originalOptions",
+      "version": "R01-2026-11-29",
+      "path": "research/tryditto-original/reports/02-all-options.json",
+      "sha256": "07559c87155ccfde471d5bfae047215432be2ab158830d8f81966906b4e54631"
+    },
+    {
+      "role": "intentMatrix",
+      "version": "r08b-intent-v1",
+      "path": "research/product-first/r08-b/configs/intent-compatibility-matrix.json",
+      "sha256": "e22f104ee94d7750801020e30924a5288a1397ab958d751347ff69bf4fb3c5f9"
+    },
+    {
+      "role": "constraintConfig",
+      "version": "r08b-constraint-modes-v1",
+      "path": "research/product-first/r08-b/configs/constraint-modes.json",
+      "sha256": "3d2a4958f1532c041292de2fb636e38c0b52ae340aef7cde0f72b78afa41a083"
+    }
+  ]
+}

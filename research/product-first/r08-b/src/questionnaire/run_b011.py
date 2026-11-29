@@ -43,7 +43,8 @@ def execute_b011() -> dict:
     frozen_unchanged = before == after and (ROOT / MANIFEST_REL).read_bytes() == manifest_bytes
     catalog = _load(CONFIGS / "field-catalog.json")
     options = _load(OPTIONS)["cards"]
-    matrix = load_matrix(_load(CONFIGS / "intent-compatibility-matrix.json"))
+    raw_matrix = _load(CONFIGS / "intent-compatibility-matrix.json")
+    matrix = load_matrix(raw_matrix)
     constraints = _load(CONFIGS / "constraint-modes.json")
     checks = run_b011_checks(
         _load(DATASETS / "fixtures-v2.json"),
@@ -53,6 +54,7 @@ def execute_b011() -> dict:
         matrix,
         constraints,
         date(2026, 11, 29),
+        matrix_document=raw_matrix,
     )
     tamper = run_tamper_checks(ROOT)
     failures = list(first["failures"]) + list(second["failures"]) + list(checks["failures"]) + list(tamper["failures"])

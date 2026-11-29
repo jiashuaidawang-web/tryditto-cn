@@ -1,4 +1,9 @@
-"""Validator-issued profile receipts. Callers cannot mint one with a boolean or an empty finding list."""
+"""Validator-issued profile receipts for this experiment process.
+
+The in-process issuer token only stops ordinary Python callers from constructing a
+receipt with a boolean or an empty finding list. It is not a production
+authentication mechanism, not a signature, and not a claim about another process.
+"""
 
 from __future__ import annotations
 
@@ -20,15 +25,22 @@ def source_hash(record: dict) -> str | None:
     return hashlib.sha256(blob.encode("utf-8")).hexdigest()
 
 
-def config_fingerprint(catalog: dict, matrix: dict, constraints: dict) -> str:
+def canonical_json(payload) -> str:
+    return json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+
+
+def config_fingerprint(catalog: dict, options: dict, matrix_document: dict, constraints: dict, age_mode: str, height_mode: str, as_of: date) -> str:
+    """Hash the config documents actually used, not only their version labels."""
     payload = {
-        "catalog": catalog.get("version"),
-        "matrix": matrix.get("id"),
-        "matrixStatus": matrix.get("status"),
-        "constraints": constraints.get("id"),
+        "catalog": catalog,
+        "options": options,
+        "matrix": matrix_document,
+        "constraints": constraints,
+        "ageMode": age_mode,
+        "heightMode": height_mode,
+        "asOf": as_of.isoformat(),
     }
-    blob = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
-    return hashlib.sha256(blob.encode("utf-8")).hexdigest()
+    return hashlib.sha256(canonical_json(payload).encode("utf-8")).hexdigest()
 
 
 class ValidatedProfile:
@@ -44,7 +56,8 @@ class ValidatedProfile:
         "findings",
         "epistemic",
         "context_epistemic",
-        "snapshot",
+        "_snapshot_canonical",
+        "_seal",
         "_issued",
     )
 
@@ -74,8 +87,14 @@ class ValidatedProfile:
             context = record.get("context") if isinstance(record.get("context"), dict) else {}
             revision = context.get("revision")
             user_id = record.get("id")
-            valid = bool(checked["inputValid"]) and digest is not None and isinstance(user_id, str) and user_id != ""
-        return cls(
+            valid = (
+                bool(checked["inputValid"])
+                and digest is not None
+                and isinstance(user_id, str)
+                and user_id.strip() != ""
+                and user_id == user_id.strip()
+            )
+        issued = cls(
             _ISSUER,
             user_id=user_id,
             revision=revision,
@@ -83,13 +102,40 @@ class ValidatedProfile:
             catalog_version=catalog.get("version") if isinstance(catalog, dict) else None,
             config_hash=config_hash,
             input_valid=valid,
-            findings=checked["findings"],
-            epistemic=checked["epistemic"],
-            context_epistemic=checked["contextEpistemic"],
-            snapshot=snapshot,
+            findings=json.loads(canonical_json(checked["findings"])),
+            epistemic=json.loads(canonical_json(checked["epistemic"])),
+            context_epistemic=json.loads(canonical_json(checked["contextEpistemic"])),
+            _snapshot_canonical=canonical_json(snapshot),
+            _seal="",
+            _issued=True,
         )
+        issued._seal = issued._compute_seal()
+        return issued
+
+    @property
+    def snapshot(self) -> dict:
+        """Return a fresh copy. Mutating it does not change the receipt."""
+        return json.loads(self._snapshot_canonical)
+
+    def _compute_seal(self) -> str:
+        payload = {
+            "user_id": self.user_id,
+            "revision": self.revision,
+            "source_hash": self.source_hash,
+            "catalog_version": self.catalog_version,
+            "config_hash": self.config_hash,
+            "input_valid": self.input_valid,
+            "findings": self.findings,
+            "snapshot": self._snapshot_canonical,
+        }
+        return hashlib.sha256(canonical_json(payload).encode("utf-8")).hexdigest()
+
+    def intact(self) -> bool:
+        return self._seal == self._compute_seal() and bool(self._issued)
 
     def rejection(self, current, catalog_version: str, config_hash: str) -> str | None:
+        if not self.intact():
+            return "TAMPERED_RECEIPT"
         if not isinstance(current, dict):
             return "UNVALIDATED_PROFILE"
         if catalog_version != self.catalog_version or config_hash != self.config_hash:

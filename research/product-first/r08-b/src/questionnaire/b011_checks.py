@@ -52,7 +52,7 @@ def _issue_pair(left: dict, right: dict, catalog, options, as_of, fingerprint: s
     )
 
 
-def _purpose(left, right, purpose, *, as_of, matrix, catalog, fingerprint, current_left, current_right):
+def _purpose(left, right, purpose, *, as_of, matrix, catalog, options, matrix_document, constraints, current_left, current_right):
     return assess_for_purpose(
         left,
         right,
@@ -61,8 +61,10 @@ def _purpose(left, right, purpose, *, as_of, matrix, catalog, fingerprint, curre
         matrix=matrix,
         age_mode="soft",
         height_mode="soft",
-        catalog_version=catalog["version"],
-        config_hash=fingerprint,
+        catalog=catalog,
+        options=options,
+        matrix_document=matrix_document,
+        constraints=constraints,
         current_left=current_left,
         current_right=current_right,
     )
@@ -138,11 +140,20 @@ def _tamper_matrix(payload: dict) -> None:
     payload["adjacentPairs"] = []
 
 
-def run_b011_checks(v2_document: dict, supplement: dict, catalog: dict, options: dict, matrix: dict, constraints: dict, as_of: date) -> dict:
+def run_b011_checks(v2_document: dict, supplement: dict, catalog: dict, options: dict, matrix: dict, constraints: dict, as_of: date, matrix_document: dict | None = None) -> dict:
     failures: list[str] = []
     v2_users = _users(v2_document)
     labels = _labels(supplement)
-    fingerprint = config_fingerprint(catalog, {"id": matrix["id"], "status": matrix["status"]}, constraints)
+    if matrix_document is None:
+        matrix_document = {
+            "id": matrix["id"],
+            "status": matrix["status"],
+            "uncertainGoal": matrix["uncertain"],
+            "romanticGoals": sorted(matrix["romantic"]),
+            "friendshipGoals": sorted(matrix["friendship"]),
+            "adjacentPairs": sorted(sorted(pair) for pair in matrix["adjacent"]),
+        }
+    fingerprint = config_fingerprint(catalog, options, matrix_document, constraints, "soft", "soft", as_of)
 
     def fail(message: str) -> None:
         failures.append(message)
@@ -186,7 +197,7 @@ def run_b011_checks(v2_document: dict, supplement: dict, catalog: dict, options:
             left_profile, right_profile = _issue_pair(left, right, catalog, options, as_of, fingerprint)
             if case["expectIsolated"] not in info_codes(left_profile.findings):
                 fail(f"{case['id']} isolated info missing")
-            result = _purpose(left_profile, right_profile, case["purpose"], as_of=as_of, matrix=matrix, catalog=catalog, fingerprint=fingerprint, current_left=left, current_right=right)
+            result = _purpose(left_profile, right_profile, case["purpose"], as_of=as_of, matrix=matrix, catalog=catalog, options=options, matrix_document=matrix_document, constraints=constraints, current_left=left, current_right=right)
             if result["purposeFit"] != case["purposeFit"] or result["publishable"] or result["qualityPassed"]:
                 fail(f"{case['id']} purpose {result['purposeFit']} publishable={result['publishable']}")
             for banned in case["forbidGateReasons"]:
@@ -216,8 +227,8 @@ def run_b011_checks(v2_document: dict, supplement: dict, catalog: dict, options:
         left = resolve_record(case["left"], v2_users, labels)
         right = resolve_record(case["right"], v2_users, labels)
         left_profile, right_profile = _issue_pair(left, right, catalog, options, as_of, fingerprint)
-        result = _purpose(left_profile, right_profile, case["purpose"], as_of=as_of, matrix=matrix, catalog=catalog, fingerprint=fingerprint, current_left=left, current_right=right)
-        swapped = _purpose(right_profile, left_profile, case["purpose"], as_of=as_of, matrix=matrix, catalog=catalog, fingerprint=fingerprint, current_left=right, current_right=left)
+        result = _purpose(left_profile, right_profile, case["purpose"], as_of=as_of, matrix=matrix, catalog=catalog, options=options, matrix_document=matrix_document, constraints=constraints, current_left=left, current_right=right)
+        swapped = _purpose(right_profile, left_profile, case["purpose"], as_of=as_of, matrix=matrix, catalog=catalog, options=options, matrix_document=matrix_document, constraints=constraints, current_left=right, current_right=left)
         if result["purposeFit"] != case["purposeFit"]:
             fail(f"{case['id']} fit {result['purposeFit']}")
         if sorted(result["purposeReasons"]) != sorted(case["purposeReasons"]):
@@ -243,7 +254,7 @@ def run_b011_checks(v2_document: dict, supplement: dict, catalog: dict, options:
         left = resolve_record(case["left"], v2_users, labels)
         right = resolve_record(case["right"], v2_users, labels)
         left_profile, right_profile = _issue_pair(left, right, catalog, options, as_of, fingerprint)
-        result = _purpose(left_profile, right_profile, "ROMANTIC_MATCH", as_of=as_of, matrix=matrix, catalog=catalog, fingerprint=fingerprint, current_left=left, current_right=right)
+        result = _purpose(left_profile, right_profile, "ROMANTIC_MATCH", as_of=as_of, matrix=matrix, catalog=catalog, options=options, matrix_document=matrix_document, constraints=constraints, current_left=left, current_right=right)
         adapter = assess_pair(left, right, as_of, matrix, "soft", "soft", catalog=catalog, options=options)
         swapped = assess_pair(right, left, as_of, matrix, "soft", "soft", catalog=catalog, options=options)
         states = sorted(item["state"] for item in result["directionFindings"])
@@ -255,7 +266,7 @@ def run_b011_checks(v2_document: dict, supplement: dict, catalog: dict, options:
             fail(f"{case['id']} prohibition was publishable")
 
     for case in supplement["trustCases"]:
-        _check_trust(case, v2_users, labels, catalog, options, matrix, as_of, fingerprint, fail)
+        _check_trust(case, v2_users, labels, catalog, options, matrix, matrix_document, constraints, as_of, fingerprint, fail)
 
     return {
         "failures": failures,
@@ -268,17 +279,17 @@ def run_b011_checks(v2_document: dict, supplement: dict, catalog: dict, options:
     }
 
 
-def _check_trust(case, v2_users, labels, catalog, options, matrix, as_of, fingerprint, fail) -> None:
+def _check_trust(case, v2_users, labels, catalog, options, matrix, matrix_document, constraints, as_of, fingerprint, fail) -> None:
     kind = case["kind"]
     if kind == "forged":
-        result = _purpose(case["payload"], case["payload"], "ROMANTIC_MATCH", as_of=as_of, matrix=matrix, catalog=catalog, fingerprint=fingerprint, current_left=case["payload"], current_right=case["payload"])
+        result = _purpose(case["payload"], case["payload"], "ROMANTIC_MATCH", as_of=as_of, matrix=matrix, catalog=catalog, options=options, matrix_document=matrix_document, constraints=constraints, current_left=case["payload"], current_right=case["payload"])
         if result["decision"] != "FAIL_CLOSED" or case["expectReason"] not in result["reasons"]:
             fail(f"{case['id']} {result['decision']} {result['reasons']}")
         return
     if kind == "raw":
         left = resolve_record({"source": "v2", "id": case["user"]}, v2_users, labels)
         right = resolve_record({"source": "v2", "id": case["other"]}, v2_users, labels)
-        result = _purpose(left, right, "ROMANTIC_MATCH", as_of=as_of, matrix=matrix, catalog=catalog, fingerprint=fingerprint, current_left=left, current_right=right)
+        result = _purpose(left, right, "ROMANTIC_MATCH", as_of=as_of, matrix=matrix, catalog=catalog, options=options, matrix_document=matrix_document, constraints=constraints, current_left=left, current_right=right)
         if result["decision"] != "FAIL_CLOSED" or case["expectReason"] not in result["reasons"]:
             fail(f"{case['id']} {result['reasons']}")
         return
@@ -289,8 +300,14 @@ def _check_trust(case, v2_users, labels, catalog, options, matrix, as_of, finger
         current_left = copy.deepcopy(left)
         if "contextPatch" in case:
             current_left["context"].update(case["contextPatch"])
-        catalog_version = case.get("catalogVersion", catalog["version"])
-        config_hash = "0" * 64 if kind == "stale-config" else fingerprint
+        decision_catalog = catalog
+        decision_constraints = constraints
+        if kind == "stale-catalog":
+            decision_catalog = copy.deepcopy(catalog)
+            decision_catalog["version"] = case["catalogVersion"]
+        if kind == "stale-config":
+            decision_constraints = copy.deepcopy(constraints)
+            decision_constraints["statement"] = "tampered configuration content"
         result = assess_for_purpose(
             left_profile,
             right_profile,
@@ -299,8 +316,10 @@ def _check_trust(case, v2_users, labels, catalog, options, matrix, as_of, finger
             matrix=matrix,
             age_mode="soft",
             height_mode="soft",
-            catalog_version=catalog_version,
-            config_hash=config_hash,
+            catalog=decision_catalog,
+            options=options,
+            matrix_document=matrix_document,
+            constraints=decision_constraints,
             current_left=current_left,
             current_right=right,
         )
@@ -312,14 +331,14 @@ def _check_trust(case, v2_users, labels, catalog, options, matrix, as_of, finger
         right = resolve_record({"source": "v2", "id": case["other"]}, v2_users, labels)
         left["context"].update(case["contextPatch"])
         left_profile, right_profile = _issue_pair(left, right, catalog, options, as_of, fingerprint)
-        result = _purpose(left_profile, right_profile, "ROMANTIC_MATCH", as_of=as_of, matrix=matrix, catalog=catalog, fingerprint=fingerprint, current_left=left, current_right=right)
+        result = _purpose(left_profile, right_profile, "ROMANTIC_MATCH", as_of=as_of, matrix=matrix, catalog=catalog, options=options, matrix_document=matrix_document, constraints=constraints, current_left=left, current_right=right)
         if result["decision"] != case["expectDecision"] or case["expectReason"] not in result["reasons"] or result["publishable"]:
             fail(f"{case['id']} {result['decision']} {result['reasons']}")
         return
     if kind == "self":
         left = resolve_record({"source": "v2", "id": case["user"]}, v2_users, labels)
         profile = ValidatedProfile.issue(left, catalog, options, as_of, fingerprint)
-        result = _purpose(profile, profile, "ROMANTIC_MATCH", as_of=as_of, matrix=matrix, catalog=catalog, fingerprint=fingerprint, current_left=left, current_right=left)
+        result = _purpose(profile, profile, "ROMANTIC_MATCH", as_of=as_of, matrix=matrix, catalog=catalog, options=options, matrix_document=matrix_document, constraints=constraints, current_left=left, current_right=left)
         if result["decision"] != case["expectDecision"] or case["expectReason"] not in result["reasons"] or result["mayEnterFurtherEvaluation"] or result["publishable"]:
             fail(f"{case['id']} {result['decision']} {result['reasons']}")
         return
@@ -329,7 +348,7 @@ def _check_trust(case, v2_users, labels, catalog, options, matrix, as_of, finger
         left_profile, right_profile = _issue_pair(left, right, catalog, options, as_of, fingerprint)
         screened = screen_identities([left_profile, right_profile])
         forged_pool = screen_identities([left_profile, {"id": left["id"], "findings": [], "validated": True}])
-        result = _purpose(left_profile, right_profile, "ROMANTIC_MATCH", as_of=as_of, matrix=matrix, catalog=catalog, fingerprint=fingerprint, current_left=left, current_right=right)
+        result = _purpose(left_profile, right_profile, "ROMANTIC_MATCH", as_of=as_of, matrix=matrix, catalog=catalog, options=options, matrix_document=matrix_document, constraints=constraints, current_left=left, current_right=right)
         if screened["decision"] != "FAIL_CLOSED" or case["expectReason"] not in screened["reasons"]:
             fail(f"{case['id']} screen {screened}")
         if forged_pool["reasons"] != ["UNVALIDATED_PROFILE"]:

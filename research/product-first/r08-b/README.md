@@ -11,6 +11,10 @@
 - 年龄和身高的 soft / hard 都是实验配置，两种都跑，都不写成原版规则。
 - 关系目标矩阵标记为 `AUTONOMOUS_EXPERIMENT_HYPOTHESIS`。
 
+## B02 已经做的事
+
+冻结了合成开发集、冻结集、安全反例和求解场景。标签身份是 `PROVISIONAL_GOLD`。没有调用模型，没有开始 B03。
+
 B02 及以后的模型、召回、推理、决策和学习还没有运行。
 
 ## 复现
@@ -22,9 +26,10 @@ node research/product-first/r08/smoke.mjs
 cd research/product-first/r08-b
 PYTHONPATH=src python3 -m questionnaire.run_b01
 PYTHONPATH=src python3 -m questionnaire.run_b011
+PYTHONPATH=src python3 -m questionnaire.run_b02
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
 
-普通运行只读取已经冻结的 V1、V2 和 B01.1 文件，并在单独的运行目录里写本次结果。它不会重写 fixture，也不会覆盖冻结 manifest。生成新数据和重新冻结要显式执行，不在上面的命令里。
+普通运行只读取已经冻结的 V1、V2、B01.1 和 B02 文件，并在单独的运行目录里写本次结果。它不会重写 fixture，也不会覆盖冻结 manifest。生成新数据和重新冻结要显式执行，不在上面的命令里。
 
 阅读结论在 `BASELINE-UNDERSTANDING.md`。

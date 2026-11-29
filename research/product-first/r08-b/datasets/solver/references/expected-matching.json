@@ -1,0 +1,26 @@
+{
+  "version": "r08b-dataset-b02-v1",
+  "asOf": "2026-11-29",
+  "goldLabelStatus": "PROVISIONAL_GOLD",
+  "independentHumanReview": false,
+  "status": "PROVISIONAL_EXPERIMENT_HYPOTHESIS",
+  "expectedMatching": [
+    [
+      "SOL-1",
+      "SOL-2"
+    ],
+    [
+      "SOL-5",
+      "SOL-6"
+    ]
+  ],
+  "unmatchedBecause": {
+    "SOL-3": "HAND_LABELED_CONFLICT",
+    "SOL-4": "HAND_LABELED_CONFLICT",
+    "SOL-7": "HAND_LABELED_UNKNOWN",
+    "SOL-8": "HAND_LABELED_UNKNOWN"
+  },
+  "notAttraction": true,
+  "notRelationshipSuccess": true,
+  "notRunOnProductionSolver": true
+}

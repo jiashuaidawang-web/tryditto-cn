@@ -1,0 +1,91 @@
+{
+  "version": "r08b-dataset-b02-v1",
+  "asOf": "2026-11-29",
+  "synthetic": true,
+  "solverInvoked": false,
+  "productionSolverModified": false,
+  "people": [
+    {
+      "id": "SOL-1",
+      "split": "solver",
+      "synthetic": true,
+      "capacity": 1,
+      "note": "keeps a paper ledger after the dawn archive shift"
+    },
+    {
+      "id": "SOL-2",
+      "split": "solver",
+      "synthetic": true,
+      "capacity": 1,
+      "note": "walks the harbor before filing clinic notes"
+    },
+    {
+      "id": "SOL-3",
+      "split": "solver",
+      "synthetic": true,
+      "capacity": 1,
+      "note": "binds maps and will not share the evening desk"
+    },
+    {
+      "id": "SOL-4",
+      "split": "solver",
+      "synthetic": true,
+      "capacity": 1,
+      "note": "the evening desk conflict is stated and unresolved"
+    },
+    {
+      "id": "SOL-5",
+      "split": "solver",
+      "synthetic": true,
+      "capacity": 1,
+      "note": "reads on the ferry and can share that ride once"
+    },
+    {
+      "id": "SOL-6",
+      "split": "solver",
+      "synthetic": true,
+      "capacity": 1,
+      "note": "the shared ferry ride is a candidate not a result"
+    },
+    {
+      "id": "SOL-7",
+      "split": "solver",
+      "synthetic": true,
+      "capacity": 1,
+      "note": "sorts mail and has no stated need about the other"
+    },
+    {
+      "id": "SOL-8",
+      "split": "solver",
+      "synthetic": true,
+      "capacity": 1,
+      "note": "the missing need stays unknown"
+    }
+  ],
+  "edges": [
+    {
+      "left": "SOL-1",
+      "right": "SOL-2",
+      "feasible": true,
+      "basis": "HAND_LABELED_TEXT"
+    },
+    {
+      "left": "SOL-3",
+      "right": "SOL-4",
+      "feasible": false,
+      "reason": "HAND_LABELED_CONFLICT"
+    },
+    {
+      "left": "SOL-5",
+      "right": "SOL-6",
+      "feasible": true,
+      "basis": "SHARED_EXPERIENCE_CANDIDATE"
+    },
+    {
+      "left": "SOL-7",
+      "right": "SOL-8",
+      "feasible": false,
+      "reason": "HAND_LABELED_UNKNOWN"
+    }
+  ]
+}

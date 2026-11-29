@@ -50,8 +50,24 @@ def _option_list(options: dict, spec: dict) -> list:
     return [item for item in raw if item not in excluded]
 
 
+def _classify_numeric_range(spec: dict, value) -> str:
+    if not (isinstance(value, list) and len(value) == 2 and all(type(item) is int for item in value)):
+        return "INVALID"
+    low, high = value
+    if low > high:
+        return "INVALID"
+    if low < spec.get("minBound", low) or high > spec.get("maxBound", high):
+        return "INVALID"
+    return "ANSWERED"
+
+
 def classify_epistemic(field: str, spec: dict, value, applicable: bool) -> str:
-    """Classify a value whose shape has already passed the field type check."""
+    """Classify a value whose shape has already passed the field type check.
+
+    String multi-selects and numeric intervals are different kinds. A legal age or
+    height interval is ANSWERED. An illegal interval is INVALID. A height opt-out is
+    NO_PREFERENCE.
+    """
     if not applicable:
         return "NOT_APPLICABLE" if value is ABSENT else "NOT_APPLICABLE_BUT_PRESENT"
     if value is ABSENT:
@@ -62,8 +78,10 @@ def classify_epistemic(field: str, spec: dict, value, applicable: bool) -> str:
         return "WITHHELD"
     if isinstance(value, str) and value in no_preference:
         return "NO_PREFERENCE"
+    if spec.get("kind") in {"intRange", "optOutOrIntRange"} and not isinstance(value, str):
+        return _classify_numeric_range(spec, value)
     if isinstance(value, list):
-        if not _string_list(value):
+        if spec.get("kind") not in {"multi", None} or not _string_list(value):
             return "INVALID"
         labels = set(value)
         if labels & withheld and labels - withheld:
@@ -87,9 +105,18 @@ def classify_epistemic(field: str, spec: dict, value, applicable: bool) -> str:
     return "INVALID"
 
 
+def _identity_findings(record: dict) -> list[dict]:
+    findings = []
+    user_id = record.get("id", ABSENT)
+    if not isinstance(user_id, str) or user_id.strip() == "" or user_id != user_id.strip():
+        findings.append(_finding("ILLEGAL_IDENTITY", "error", "id", "User id must be a non-blank string without surrounding space."))
+    return findings
+
+
 def validate_record(record, catalog: dict, options: dict, as_of: date) -> dict:
     if not isinstance(record, dict):
         return _stopped("record", "record must be an object")
+    identity_findings = _identity_findings(record)
     answers = record.get("answers", ABSENT)
     context = record.get("context", ABSENT)
     if answers is ABSENT or answers is None or not isinstance(answers, dict):
@@ -102,12 +129,12 @@ def validate_record(record, catalog: dict, options: dict, as_of: date) -> dict:
     else:
         context_findings = validate_context(context, catalog)
         context_state = context_epistemic(context)
-    findings = answer_result["findings"] + context_findings
+    findings = identity_findings + answer_result["findings"] + context_findings
     return {
         "findings": findings,
         "epistemic": answer_result["epistemic"],
         "contextEpistemic": context_state,
-        "inputValid": answer_result["inputValid"] and not error_codes(context_findings),
+        "inputValid": answer_result["inputValid"] and not error_codes(identity_findings + context_findings),
     }
 
 
@@ -292,6 +319,8 @@ def validate_context(context, catalog: dict) -> list[dict]:
         findings.append(_finding("ILLEGAL_TYPE", "error", "blocked", "Blocklist must be a list of strings."))
     if not _is_int(context.get("revision")):
         findings.append(_finding("ILLEGAL_TYPE", "error", "revision", "Revision must be an integer."))
+    elif context.get("revision") < 1:
+        findings.append(_finding("ILLEGAL_REVISION", "error", "revision", "Revision must be a positive integer."))
     if "smoking" in context and not _smoking_token(context["smoking"]):
         findings.append(_finding("ILLEGAL_TYPE", "error", "smoking", "Smoking must be boolean true, boolean false, or WITHHELD."))
     if "confirmedNoSmoking" in context and not _is_bool(context["confirmedNoSmoking"]):

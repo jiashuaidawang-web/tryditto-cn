@@ -30,9 +30,10 @@ class B011Tests(unittest.TestCase):
         supplement = _load(REPO / "research/product-first/r08-b/datasets/fixtures-b01.1.json")
         catalog = _load(CONFIGS / "field-catalog.json")
         options = _load(OPTIONS)["cards"]
-        matrix = load_matrix(_load(CONFIGS / "intent-compatibility-matrix.json"))
+        raw_matrix = _load(CONFIGS / "intent-compatibility-matrix.json")
+        matrix = load_matrix(raw_matrix)
         constraints = _load(CONFIGS / "constraint-modes.json")
-        result = run_b011_checks(v2, supplement, catalog, options, matrix, constraints, date(2026, 11, 29))
+        result = run_b011_checks(v2, supplement, catalog, options, matrix, constraints, date(2026, 11, 29), matrix_document=raw_matrix)
         self.assertEqual(result["failures"], [])
         self.assertGreaterEqual(result["malformedCases"], 18)
         self.assertGreaterEqual(result["purposeCases"], 12)

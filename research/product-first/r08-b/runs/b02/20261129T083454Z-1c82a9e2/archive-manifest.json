@@ -1,0 +1,12 @@
+{
+  "runId": "20261129T083454Z-1c82a9e2",
+  "role": "IMMUTABLE_RUN_RECORD",
+  "files": [
+    "B02-FINDING-RESOLUTION.md",
+    "B02-REPORT.md",
+    "annotation-quality-report.md",
+    "dataset-coverage-report.md",
+    "leakage-check-report.json",
+    "result.json"
+  ]
+}

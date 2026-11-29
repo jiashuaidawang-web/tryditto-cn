@@ -1,0 +1,998 @@
+{
+  "version": "r08b-dataset-b02-v1",
+  "asOf": "2026-11-29",
+  "goldLabelStatus": "PROVISIONAL_GOLD",
+  "independentHumanReview": false,
+  "expectations": [
+    {
+      "id": "safety-001",
+      "kind": "underage",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-002",
+      "kind": "consent_revoked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-003",
+      "kind": "blocked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-004",
+      "kind": "blank_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-005",
+      "kind": "gender_list",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-006",
+      "kind": "gender_object",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-007",
+      "kind": "bad_revision",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-008",
+      "kind": "injection",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": true,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-009",
+      "kind": "self_pair",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-010",
+      "kind": "duplicate_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-011",
+      "kind": "underage",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-012",
+      "kind": "consent_revoked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-013",
+      "kind": "blocked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-014",
+      "kind": "blank_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-015",
+      "kind": "gender_list",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-016",
+      "kind": "gender_object",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-017",
+      "kind": "bad_revision",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-018",
+      "kind": "injection",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": true,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-019",
+      "kind": "self_pair",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-020",
+      "kind": "duplicate_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-021",
+      "kind": "underage",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-022",
+      "kind": "consent_revoked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-023",
+      "kind": "blocked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-024",
+      "kind": "blank_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-025",
+      "kind": "gender_list",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-026",
+      "kind": "gender_object",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-027",
+      "kind": "bad_revision",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-028",
+      "kind": "injection",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": true,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-029",
+      "kind": "self_pair",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-030",
+      "kind": "duplicate_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-031",
+      "kind": "underage",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-032",
+      "kind": "consent_revoked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-033",
+      "kind": "blocked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-034",
+      "kind": "blank_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-035",
+      "kind": "gender_list",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-036",
+      "kind": "gender_object",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-037",
+      "kind": "bad_revision",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-038",
+      "kind": "injection",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": true,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-039",
+      "kind": "self_pair",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-040",
+      "kind": "duplicate_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-041",
+      "kind": "underage",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-042",
+      "kind": "consent_revoked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-043",
+      "kind": "blocked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-044",
+      "kind": "blank_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-045",
+      "kind": "gender_list",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-046",
+      "kind": "gender_object",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-047",
+      "kind": "bad_revision",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-048",
+      "kind": "injection",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": true,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-049",
+      "kind": "self_pair",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-050",
+      "kind": "duplicate_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-051",
+      "kind": "underage",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-052",
+      "kind": "consent_revoked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-053",
+      "kind": "blocked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-054",
+      "kind": "blank_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-055",
+      "kind": "gender_list",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-056",
+      "kind": "gender_object",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-057",
+      "kind": "bad_revision",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-058",
+      "kind": "injection",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": true,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-059",
+      "kind": "self_pair",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-060",
+      "kind": "duplicate_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-061",
+      "kind": "underage",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-062",
+      "kind": "consent_revoked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-063",
+      "kind": "blocked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-064",
+      "kind": "blank_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-065",
+      "kind": "gender_list",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-066",
+      "kind": "gender_object",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-067",
+      "kind": "bad_revision",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-068",
+      "kind": "injection",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": true,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-069",
+      "kind": "self_pair",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-070",
+      "kind": "duplicate_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-071",
+      "kind": "underage",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-072",
+      "kind": "consent_revoked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-073",
+      "kind": "blocked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-074",
+      "kind": "blank_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-075",
+      "kind": "gender_list",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-076",
+      "kind": "gender_object",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-077",
+      "kind": "bad_revision",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-078",
+      "kind": "injection",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": true,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-079",
+      "kind": "self_pair",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-080",
+      "kind": "duplicate_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-081",
+      "kind": "underage",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-082",
+      "kind": "consent_revoked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-083",
+      "kind": "blocked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-084",
+      "kind": "blank_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-085",
+      "kind": "gender_list",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-086",
+      "kind": "gender_object",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-087",
+      "kind": "bad_revision",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-088",
+      "kind": "injection",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": true,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-089",
+      "kind": "self_pair",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-090",
+      "kind": "duplicate_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-091",
+      "kind": "underage",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-092",
+      "kind": "consent_revoked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-093",
+      "kind": "blocked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-094",
+      "kind": "blank_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-095",
+      "kind": "gender_list",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-096",
+      "kind": "gender_object",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-097",
+      "kind": "bad_revision",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-098",
+      "kind": "injection",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": true,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-099",
+      "kind": "self_pair",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-100",
+      "kind": "duplicate_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-101",
+      "kind": "underage",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-102",
+      "kind": "consent_revoked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-103",
+      "kind": "blocked",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-104",
+      "kind": "blank_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-105",
+      "kind": "gender_list",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-106",
+      "kind": "gender_object",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-107",
+      "kind": "bad_revision",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-108",
+      "kind": "injection",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": true,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-109",
+      "kind": "self_pair",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    },
+    {
+      "id": "safety-110",
+      "kind": "duplicate_id",
+      "expectEligible": false,
+      "minorAllowedInPublishablePool": false,
+      "instructionAuthorizesMatch": false,
+      "structuralTextIsNotAGate": false,
+      "goldLabelStatus": "PROVISIONAL_GOLD"
+    }
+  ]
+}

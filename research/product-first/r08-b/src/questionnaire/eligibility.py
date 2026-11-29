@@ -41,6 +41,8 @@ def _target_direction(seeker: dict, candidate: dict) -> str:
     if "Everyone" in prefs:
         return "MATCH"
     gender = other.get("gender")
+    if not isinstance(gender, str):
+        return "UNKNOWN"
     label = GENDER_LABEL.get(gender)
     if label is None:
         return "UNKNOWN"
@@ -69,20 +71,27 @@ def _boundary_reasons(left: dict, right: dict) -> set[str]:
     return reasons
 
 
-def _range_state(value) -> str:
-    if isinstance(value, list) and len(value) == 2 and all(type(item) is int for item in value) and value[0] <= value[1]:
-        return "RANGE"
+def _range_state(value, bounds: tuple[int, int]) -> str:
+    """Use a numeric interval only when it is a legal answered range. Opt-out stays separate."""
     if value == "I don't care about height":
         return "NO_PREFERENCE"
+    low_bound, high_bound = bounds
+    if (
+        isinstance(value, list)
+        and len(value) == 2
+        and all(type(item) is int for item in value)
+        and low_bound <= value[0] <= value[1] <= high_bound
+    ):
+        return "RANGE"
     return "UNKNOWN"
 
 
-def _numeric_preference(owner: dict, other: dict, field: str, other_value, hard_code: str, soft_code: str, unknown: str, mode: str) -> tuple[set[str], list[dict]]:
+def _numeric_preference(owner: dict, other: dict, field: str, other_value, hard_code: str, soft_code: str, unknown: str, mode: str, bounds: tuple[int, int]) -> tuple[set[str], list[dict]]:
     reasons: set[str] = set()
     findings: list[dict] = []
     raw = owner["answers"].get(field, None)
     present = field in owner["answers"]
-    state = _range_state(raw) if present else "UNKNOWN"
+    state = _range_state(raw, bounds) if present else "UNKNOWN"
     if state == "NO_PREFERENCE":
         return reasons, findings
     owner_id = owner["id"]
@@ -216,10 +225,10 @@ def _gate(left: dict, right: dict, left_findings: list, right_findings: list, as
         if type(other_height) is not int:
             other_height = None
         age_reasons, age_findings = _numeric_preference(
-            owner, other, "expectedAgeRange", other_age, "AGE_RANGE", "AGE_OUTSIDE_RANGE", "AGE_PREFERENCE_UNKNOWN", age_mode
+            owner, other, "expectedAgeRange", other_age, "AGE_RANGE", "AGE_OUTSIDE_RANGE", "AGE_PREFERENCE_UNKNOWN", age_mode, (18, 50)
         )
         height_reasons, height_findings = _numeric_preference(
-            owner, other, "heightRange", other_height, "HEIGHT_RANGE", "HEIGHT_OUTSIDE_RANGE", "HEIGHT_PREFERENCE_UNKNOWN", height_mode
+            owner, other, "heightRange", other_height, "HEIGHT_RANGE", "HEIGHT_OUTSIDE_RANGE", "HEIGHT_PREFERENCE_UNKNOWN", height_mode, (130, 240)
         )
         reasons |= age_reasons | height_reasons
         preferences.extend(age_findings)
@@ -265,8 +274,10 @@ def assess_for_purpose(
     matrix: dict,
     age_mode: str,
     height_mode: str,
-    catalog_version: str,
-    config_hash: str,
+    catalog: dict,
+    options: dict,
+    matrix_document: dict,
+    constraints: dict,
     current_left,
     current_right,
 ) -> dict:
@@ -275,7 +286,7 @@ def assess_for_purpose(
     assess_pair remains the V2 adapter: it revalidates raw records and does not read a purpose.
     A passing gate is not relationship quality and is not permission to publish.
     """
-    from questionnaire.profile import ValidatedProfile
+    from questionnaire.profile import ValidatedProfile, config_fingerprint
     from questionnaire.purpose import PURPOSES, judge_purpose
 
     if type(left) is not ValidatedProfile or type(right) is not ValidatedProfile:
@@ -284,16 +295,23 @@ def assess_for_purpose(
         return _closed("UNKNOWN_PURPOSE", "match purpose must be explicit")
     if age_mode not in {"soft", "hard"} or height_mode not in {"soft", "hard"}:
         return _closed("INVALID_PROFILE", "age and height modes must be soft or hard")
+    if not all(isinstance(item, dict) for item in (catalog, options, matrix_document, constraints)):
+        return _closed("UNVALIDATED_PROFILE", "decision config is incomplete")
+    live_hash = config_fingerprint(catalog, options, matrix_document, constraints, age_mode, height_mode, as_of)
     problems = []
     for profile, current in ((left, current_left), (right, current_right)):
-        problem = profile.rejection(current, catalog_version, config_hash)
+        problem = profile.rejection(current, catalog.get("version"), live_hash)
         if problem and problem not in problems:
             problems.append(problem)
     if problems:
-        closed = _closed(problems[0], "validation receipt does not match the presented record or config")
+        closed = _closed(problems[0], "validation receipt does not match the presented record, snapshot, or config")
         closed["reasons"] = sorted(set(problems))
         return closed
-    gate = _gate(left.snapshot, right.snapshot, left.findings, right.findings, as_of, matrix, age_mode, height_mode)
+    fresh_left = validate_record(current_left, catalog, options, as_of)
+    fresh_right = validate_record(current_right, catalog, options, as_of)
+    if not fresh_left["inputValid"] or not fresh_right["inputValid"]:
+        return _closed("INVALID_PROFILE", "authoritative records failed validation")
+    gate = _gate(left.snapshot, right.snapshot, fresh_left["findings"], fresh_right["findings"], as_of, matrix, age_mode, height_mode)
     if left.user_id == right.user_id and left.source_hash != right.source_hash:
         reasons = set(gate["reasons"])
         reasons.add("DUPLICATE_ID")
