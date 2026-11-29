@@ -56,3 +56,7 @@ GitHub 已核验 feature/v4-shadow-matching 尖端 2b845abc85822cd33fe3df51556ad
 
 ## R06 续接更新
 [R06 匹配决策与约会执行](R06-matching-and-date-execution.md) 草案已提交 900eef5f8b493b99b1370bbc4dc0114385a019b8。四档个人策略独立闸门、方向证据区间、一般图全局协调、允许空匹配、两阶段约会可行性、邀请及约会双状态机。下一步 R07。未运行实验或冻结算法。
+
+
+## R07 续接更新
+[R07 Memory、Feedback & Learning](R07-memory-and-learning.md) 草案已提交 53ad9bdc468b39fd853899d82891677eabb4499a。个人与平台双学习闭环，真实事件与推断分离，偏好提案经本人确认，记忆按用途检索，平台策略离线验证与审批发布。R08 下一步：端到端实验与算法验证。未运行真实实验或训练。
