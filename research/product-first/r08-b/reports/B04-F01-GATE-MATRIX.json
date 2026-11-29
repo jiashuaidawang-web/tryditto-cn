@@ -1,0 +1,77 @@
+{
+  "clarificationReasonCodes": [
+    "AGE_PREFERENCE_UNKNOWN",
+    "AUTHORIZATION_NOT_SATISFIED",
+    "BOUNDARY_UNKNOWN",
+    "CRITICAL_UNKNOWN",
+    "CRITICAL_WITHHELD",
+    "HEIGHT_PREFERENCE_UNKNOWN",
+    "INTENT_HYPOTHESIS_UNCONFIRMED",
+    "INTENT_UNCERTAIN",
+    "INTENT_UNKNOWN",
+    "RECEIPT_EXPIRED",
+    "RECEIPT_INVALID",
+    "RECEIPT_VERSION_MISMATCH",
+    "RELATIONSHIP_INTENT_UNCONFIRMED",
+    "SNAPSHOT_MISMATCH",
+    "SNAPSHOT_NOT_USABLE_FOR_RECOMMENDATION",
+    "SNAPSHOT_OWNER_MISMATCH",
+    "SNAPSHOT_PURPOSE_MISMATCH",
+    "TARGET_UNKNOWN",
+    "UNVERIFIED_MODEL_OUTPUT"
+  ],
+  "hardBlockReasonCodes": [
+    "AGE_RANGE",
+    "BANNED",
+    "BIDIRECTIONAL_OBJECT_INCOMPATIBLE",
+    "BLOCKED",
+    "BOUNDARY",
+    "CONSENT_REVOKED",
+    "DUPLICATE_ID",
+    "HARD_BOUNDARY",
+    "HEIGHT_RANGE",
+    "INVALID_PROFILE",
+    "SELF_PAIR",
+    "SYNTHETIC_CANNOT_MINT_REAL_AUTHORIZATION",
+    "TARGET",
+    "UNDERAGE"
+  ],
+  "invariants": [
+    "semanticRelationshipAssessment copies the frozen provisionalRecommendation",
+    "eligibility and purpose can block or defer an effective recommendation without replacing the semantic label",
+    "EXPLORE never sets mayEnterCandidatePool",
+    "one RECOMMEND direction never sets mayEnterCandidatePool",
+    "publishesMatch and publishableCandidate stay false",
+    "a research receipt cannot set realUserAuthorization"
+  ],
+  "observed": {
+    "effectiveRecommendation": {
+      "EXPLORE": 40,
+      "RECOMMEND": 28,
+      "REJECT": 102,
+      "WAIT": 70
+    },
+    "researchPoolPairs": [
+      "HP-055",
+      "HP-084",
+      "HP-101"
+    ]
+  },
+  "precedence": [
+    "HARD_BLOCK",
+    "PURPOSE_INCOMPATIBLE",
+    "SEMANTIC_REJECT",
+    "CLARIFICATION_OR_WAIT",
+    "EXPLORE_NOT_PUBLISHABLE",
+    "BILATERAL_RESEARCH_RECOMMEND"
+  ],
+  "projectionVersion": "r08b-relationship-eligibility-b04-f01",
+  "purposeBlockReasonCodes": [
+    "FRIENDSHIP_ONLY_NOT_ROMANTIC",
+    "INTENT_HYPOTHESIS_INCOMPATIBLE",
+    "NO_SHARED_FRIENDSHIP_GOAL",
+    "NO_SHARED_ROMANTIC_GOAL",
+    "PURPOSE_INCOMPATIBLE",
+    "ROMANTIC_ONLY_NOT_FRIENDSHIP"
+  ]
+}

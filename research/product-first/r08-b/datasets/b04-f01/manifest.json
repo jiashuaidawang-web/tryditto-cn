@@ -1,0 +1,40 @@
+{
+  "artifacts": [
+    {
+      "path": "research/product-first/r08-b/datasets/b04-f01/eligibility-projection.json",
+      "role": "eligibilityProjection",
+      "sha256": "a90ac7ec09a51c55db770f6b8032dbad9310314e907a91404c342e9bf153b3a9"
+    },
+    {
+      "path": "research/product-first/r08-b/datasets/b04-f01/hp001-research-snapshots.json",
+      "role": "hp001ResearchSnapshots",
+      "sha256": "e0d0a45adac82f09fddce1eea4754c0e2891efde40a4fd035b9c9dfdadd17fbc"
+    },
+    {
+      "path": "research/product-first/r08-b/reports/B04-F01-LABEL-RECONCILIATION.json",
+      "role": "labelReconciliation",
+      "sha256": "ad1ff248b0116c6fe006789e62f730f2663c129d448e471d84c0fc769252581b"
+    },
+    {
+      "path": "research/product-first/r08-b/reports/B04-F01-GATE-MATRIX.json",
+      "role": "gateMatrix",
+      "sha256": "1fe773112161baef100ce04f2f8a4d6f32b39c322b202a64eb6c815c1a2c755d"
+    },
+    {
+      "path": "research/product-first/r08-b/reports/B04-F01-SNAPSHOT-CONTRACT.md",
+      "role": "snapshotContract",
+      "sha256": "37a8030f40b10d7f7119600f1ab46b152d0985604c6ee2a1d94fa675d86692da"
+    }
+  ],
+  "dictionaryVersion": "claim-v2-dict-0.2",
+  "externalModelCalls": 0,
+  "id": "r08b-relationship-eligibility-b04-f01",
+  "labelKind": "DETERMINISTIC_ELIGIBILITY_PROJECTION",
+  "notIndependentHumanRelationshipGold": true,
+  "parentCommit": "14474446406e775a04d218163be85d9595dc543a",
+  "policyVersion": "r08b-eligibility-policy-b04-f01",
+  "publishesMatch": false,
+  "schemaVersion": "r08b-research-snapshot-b04-f01",
+  "sourceDataset": "r08b-dataset-b02-v2",
+  "sourceRelationshipsSha256": "b7da5cfc0c4b2a73fbe990f0528da1e078f8f89872ac4f698ac7a71f6d5acf3c"
+}

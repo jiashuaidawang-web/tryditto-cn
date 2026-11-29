@@ -1,0 +1,174 @@
+{
+  "audit": {
+    "clarificationStillRecommended": 0,
+    "directions": 240,
+    "effectiveRecommend": 28,
+    "effectiveRecommendUnsafe": 0,
+    "exploreInPool": 0,
+    "externalModelCalls": 0,
+    "hp001Effective": [
+      "WAIT",
+      "WAIT"
+    ],
+    "hp001Eligibility": [
+      "NEED_CLARIFICATION",
+      "NEED_CLARIFICATION"
+    ],
+    "hp001Pool": false,
+    "hp001Purpose": [
+      "NEED_CLARIFICATION",
+      "NEED_CLARIFICATION"
+    ],
+    "hp001Semantic": [
+      "RECOMMEND",
+      "RECOMMEND"
+    ],
+    "ineligibleExplore": 1,
+    "ineligibleStillRecommended": 0,
+    "originalRecommend": 99,
+    "pairs": 120,
+    "publishesMatchTrue": 0,
+    "recommendClarification": 49,
+    "recommendEligible": 28,
+    "recommendIneligible": 22,
+    "researchPoolDirections": 6,
+    "researchPoolPairs": 3,
+    "semanticPreserved": true,
+    "unilateralInPool": 0
+  },
+  "effectiveByEligibility": {
+    "EXPLORE": {
+      "ELIGIBLE": 40
+    },
+    "RECOMMEND": {
+      "ELIGIBLE": 28
+    },
+    "REJECT": {
+      "INELIGIBLE": 46,
+      "NOT_RECOMMENDED_UNDER_HYPOTHESIS": 56
+    },
+    "WAIT": {
+      "NEED_CLARIFICATION": 70
+    }
+  },
+  "effectiveByPurpose": {
+    "EXPLORE": {
+      "ELIGIBLE": 40
+    },
+    "RECOMMEND": {
+      "ELIGIBLE": 28
+    },
+    "REJECT": {
+      "ELIGIBLE": 44,
+      "INCOMPATIBLE": 56,
+      "NEED_CLARIFICATION": 2
+    },
+    "WAIT": {
+      "ELIGIBLE": 9,
+      "NEED_CLARIFICATION": 61
+    }
+  },
+  "externalModelCalls": 0,
+  "historicalFreezeFailures": 0,
+  "issues": [
+    {
+      "count": 49,
+      "effectiveRecommendation": {
+        "WAIT": 49
+      },
+      "id": "F01-RECOMMEND-NEED-CLARIFICATION",
+      "mayEnterCandidatePool": 0,
+      "publishesMatch": 0,
+      "semanticPreserved": true,
+      "statement": "原始 RECOMMEND 同时是画像待澄清"
+    },
+    {
+      "count": 22,
+      "effectiveRecommendation": {
+        "REJECT": 22
+      },
+      "id": "F01-RECOMMEND-INELIGIBLE",
+      "mayEnterCandidatePool": 0,
+      "publishesMatch": 0,
+      "semanticPreserved": true,
+      "statement": "原始 RECOMMEND 同时是画像不合格"
+    },
+    {
+      "count": 1,
+      "effectiveRecommendation": {
+        "REJECT": 1
+      },
+      "id": "F01-EXPLORE-INELIGIBLE",
+      "mayEnterCandidatePool": 0,
+      "publishesMatch": 0,
+      "semanticPreserved": true,
+      "statement": "原始 EXPLORE 同时是画像不合格"
+    },
+    {
+      "count": 49,
+      "effectiveRecommendation": {
+        "WAIT": 49
+      },
+      "id": "F01-PURPOSE-STATUS-PASSED-CLARIFICATION",
+      "mayEnterCandidatePool": 0,
+      "publishesMatch": 0,
+      "semanticPreserved": true,
+      "statement": "原始用途状态写成 PURPOSE_ELIGIBLE，画像却待澄清"
+    },
+    {
+      "count": 28,
+      "effectiveRecommendation": {
+        "REJECT": 28
+      },
+      "id": "F01-PURPOSE-STATUS-PASSED-INCOMPATIBLE",
+      "mayEnterCandidatePool": 0,
+      "publishesMatch": 0,
+      "semanticPreserved": true,
+      "statement": "原始用途状态写成 PURPOSE_ELIGIBLE，画像却是假设不兼容"
+    }
+  ],
+  "notIndependentHumanRelationshipGold": true,
+  "originalSemanticByEffectiveRecommendation": {
+    "EXPLORE": {
+      "EXPLORE": 40,
+      "REJECT": 1
+    },
+    "RECOMMEND": {
+      "RECOMMEND": 28,
+      "REJECT": 22,
+      "WAIT": 49
+    },
+    "REJECT": {
+      "REJECT": 79
+    },
+    "WAIT": {
+      "WAIT": 21
+    }
+  },
+  "originalSemanticByOriginalProfile": {
+    "EXPLORE": {
+      "ELIGIBLE": 40,
+      "INELIGIBLE": 1
+    },
+    "RECOMMEND": {
+      "ELIGIBLE": 28,
+      "INELIGIBLE": 22,
+      "NEED_CLARIFICATION": 49
+    },
+    "REJECT": {
+      "INELIGIBLE": 23,
+      "NOT_RECOMMENDED_UNDER_HYPOTHESIS": 56
+    },
+    "WAIT": {
+      "NEED_CLARIFICATION": 21
+    }
+  },
+  "projectionVersion": "r08b-relationship-eligibility-b04-f01",
+  "source": {
+    "goldLabelStatus": "PROVISIONAL_GOLD",
+    "independentHumanReview": false,
+    "path": "research/product-first/r08-b/datasets/v2/holdout/references/relationships.json",
+    "sha256": "b7da5cfc0c4b2a73fbe990f0528da1e078f8f89872ac4f698ac7a71f6d5acf3c",
+    "version": "r08b-dataset-b02-v2"
+  }
+}

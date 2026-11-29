@@ -1,0 +1,145 @@
+{
+  "note": "这两份快照引用冻结数据集里的既有 claim 编号，只说明研究适配器的形状。它们不是新的模型提取，也不是真实用户授权。关键意图未知仍在，所以不能支持推荐。",
+  "pairId": "HP-001",
+  "projectionVersion": "r08b-relationship-eligibility-b04-f01",
+  "snapshots": [
+    {
+      "acceptedForRelationshipExperiment": true,
+      "asOf": "2026-11-29T00:00:00",
+      "authorizedResearchClaims": [
+        {
+          "claimId": "v2h-001-c3",
+          "objectCode": "intent.goal",
+          "ownerId": "v2h-001",
+          "provenance": "REVIEWED_SYNTHETIC"
+        }
+      ],
+      "consentContext": {
+        "dictionaryVersion": "claim-v2-dict-0.2",
+        "kind": "SYNTHETIC_RESEARCH",
+        "policyVersion": "r08b-eligibility-policy-b04-f01",
+        "realUserAuthorization": false,
+        "schemaVersion": "r08b-research-snapshot-b04-f01",
+        "statement": "研究用确定性问卷或已复核合成上下文，不是真实用户授权。"
+      },
+      "criticalUnknowns": [
+        {
+          "code": "INTENT_HYPOTHESIS_UNCONFIRMED",
+          "critical": true,
+          "statement": "双方都有恋爱方向的目标，但具体关系意图仍是未确认假设。"
+        }
+      ],
+      "dictionaryVersion": "claim-v2-dict-0.2",
+      "eligibilityReceipt": {
+        "asOf": "2026-11-29T00:00:00",
+        "boundDigest": "1c657298e8c54a859230196097735b15e19067e7c522b908d752d12c21954a64",
+        "consentKind": "SYNTHETIC_RESEARCH",
+        "dictionaryVersion": "claim-v2-dict-0.2",
+        "expiresAt": "2026-11-30T00:00:00",
+        "ownerId": "v2h-001",
+        "policyVersion": "r08b-eligibility-policy-b04-f01",
+        "provenance": "REVIEWED_SYNTHETIC",
+        "purpose": "ROMANTIC_MATCH",
+        "realUserAuthorization": false,
+        "receiptId": "receipt-1c657298e8c54a85",
+        "schemaVersion": "r08b-research-snapshot-b04-f01",
+        "status": "NEED_CLARIFICATION"
+      },
+      "evidenceRefs": [
+        {
+          "ownerId": "v2h-001",
+          "ref": "v2h-001-c3",
+          "role": "OWNER_REQUIREMENT"
+        },
+        {
+          "ownerId": "v2h-002",
+          "ref": "v2h-002-c3",
+          "role": "CANDIDATE_EVIDENCE"
+        }
+      ],
+      "expiresAt": "2026-11-30T00:00:00",
+      "ownerId": "v2h-001",
+      "pendingRestrictions": [],
+      "policyVersion": "r08b-eligibility-policy-b04-f01",
+      "problems": [],
+      "provenance": "REVIEWED_SYNTHETIC",
+      "publishesMatch": false,
+      "purpose": "ROMANTIC_MATCH",
+      "realPublicationCapability": false,
+      "realUserAuthorization": false,
+      "schemaVersion": "r08b-research-snapshot-b04-f01",
+      "snapshotRevision": "b04-f01-hp001-v2h-001",
+      "sourceDigest": "1c657298e8c54a859230196097735b15e19067e7c522b908d752d12c21954a64",
+      "usableForRecommendation": false
+    },
+    {
+      "acceptedForRelationshipExperiment": true,
+      "asOf": "2026-11-29T00:00:00",
+      "authorizedResearchClaims": [
+        {
+          "claimId": "v2h-002-c3",
+          "objectCode": "intent.goal",
+          "ownerId": "v2h-002",
+          "provenance": "REVIEWED_SYNTHETIC"
+        }
+      ],
+      "consentContext": {
+        "dictionaryVersion": "claim-v2-dict-0.2",
+        "kind": "SYNTHETIC_RESEARCH",
+        "policyVersion": "r08b-eligibility-policy-b04-f01",
+        "realUserAuthorization": false,
+        "schemaVersion": "r08b-research-snapshot-b04-f01",
+        "statement": "研究用确定性问卷或已复核合成上下文，不是真实用户授权。"
+      },
+      "criticalUnknowns": [
+        {
+          "code": "INTENT_HYPOTHESIS_UNCONFIRMED",
+          "critical": true,
+          "statement": "双方都有恋爱方向的目标，但具体关系意图仍是未确认假设。"
+        }
+      ],
+      "dictionaryVersion": "claim-v2-dict-0.2",
+      "eligibilityReceipt": {
+        "asOf": "2026-11-29T00:00:00",
+        "boundDigest": "f2f0a4dc08c80bea0add2fa026da6f4d625d783dbdb59e97060b104b9e36278e",
+        "consentKind": "SYNTHETIC_RESEARCH",
+        "dictionaryVersion": "claim-v2-dict-0.2",
+        "expiresAt": "2026-11-30T00:00:00",
+        "ownerId": "v2h-002",
+        "policyVersion": "r08b-eligibility-policy-b04-f01",
+        "provenance": "REVIEWED_SYNTHETIC",
+        "purpose": "ROMANTIC_MATCH",
+        "realUserAuthorization": false,
+        "receiptId": "receipt-f2f0a4dc08c80bea",
+        "schemaVersion": "r08b-research-snapshot-b04-f01",
+        "status": "NEED_CLARIFICATION"
+      },
+      "evidenceRefs": [
+        {
+          "ownerId": "v2h-002",
+          "ref": "v2h-002-c3",
+          "role": "OWNER_REQUIREMENT"
+        },
+        {
+          "ownerId": "v2h-001",
+          "ref": "v2h-001-c3",
+          "role": "CANDIDATE_EVIDENCE"
+        }
+      ],
+      "expiresAt": "2026-11-30T00:00:00",
+      "ownerId": "v2h-002",
+      "pendingRestrictions": [],
+      "policyVersion": "r08b-eligibility-policy-b04-f01",
+      "problems": [],
+      "provenance": "REVIEWED_SYNTHETIC",
+      "publishesMatch": false,
+      "purpose": "ROMANTIC_MATCH",
+      "realPublicationCapability": false,
+      "realUserAuthorization": false,
+      "schemaVersion": "r08b-research-snapshot-b04-f01",
+      "snapshotRevision": "b04-f01-hp001-v2h-002",
+      "sourceDigest": "f2f0a4dc08c80bea0add2fa026da6f4d625d783dbdb59e97060b104b9e36278e",
+      "usableForRecommendation": false
+    }
+  ]
+}
