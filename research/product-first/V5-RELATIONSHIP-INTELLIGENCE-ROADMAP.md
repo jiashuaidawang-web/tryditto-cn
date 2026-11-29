@@ -1,0 +1,21 @@
+# Ditto V5 — 关系智能引擎总体方向与研究执行路线
+2026-11-29 | 用户认可总体方向，研究执行基线；非 R09 生产架构定稿。旧 V3/V4 不构成约束。原版产品证据见 R01/R02，以下架构为自主研究而非已知原版内部实现。
+## 1. 定位与证据
+AI Relationship Intelligence Engine：通过持续理解个人、发现双向关系、做出受约束匹配决策和真实反馈学习，提供有证据的关系机会，而不是兴趣相似度排行榜或吸引力预测器。Onboarding、Message Ditto、真实关系反馈为交互入口。当前 B03-A 40次与 B03-A4 48次真实语义模型调用，195+115=310条候选 Claim 定性审查；无独立人工金标、正式模型胜者或真实产品效果。B03-A4 完整 P1 相比 P0 输入 token 12.31倍、总 token 9.97倍、累计延时2.49倍，N04节奏分域改善但饮酒映射吸烟、食物映射场所等错误；完整 P1 不作为生产默认方案。来源 audit/B03-A4-INDEPENDENT-SEMANTIC-REVIEW.md commit fa802c86b2c0ce09ed134c2a09d9e01afaabd0a7。
+## 2. 四大核心引擎
+1. User Intelligence：Evidence→结构化确定性问卷映射/自由文本轻量语义提取→受控 Canonical Mapping→Evidence Verification→Knowledge Governance→User Agent Snapshot。六维 Persona/Taste/Boundary/Intent/Voice/Memory 不变，外围 Matching Policy、Date Feasibility、Date Experience、Coach、Purpose、Security独立。Claim V2为内部协议，不要求模型一次生成全部字段；不可靠映射保留自然语义 UNMAPPED。逻辑 User Agent 按用户持久化、事件驱动，而非每人常驻进程。权限、确认、真实证据、生命周期由服务端控制。
+2. Relationship Intelligence：确定性资格→候选发现→Vibe Check/Hobby Match→A→B、B→A独立证据判断→可选场景推演。Similarity、Complementarity、Preference Satisfaction、Compatibility、Shared Possibility 五类关系信息，不推断人格、吸引力或真实用户反应。输出方向支持/冲突/未知/不适用、共同机会、澄清、证据和版本；关系理解独立于最终资格与有效推荐。共享兴趣不等于相互喜欢；差异不等于冲突。是否双 Agent/多轮/模拟由 E0–E4 对照决定。
+3. Decision Intelligence：实时资格/授权/硬边界→双方独立策略与效用→粗可行性→一般图全局优化（允许空匹配）→版本与容量锁→发布前实时复查→邀请→双接受→真实 Date Agent 可行性与双确认。确定性系统掌握最终动作，不能由 LLM 直接发布。区分关系发现、邀请、双接受、约会确认、真实见面、双继续意愿。
+4. Learning Intelligence：真实事件→反馈理解→候选知识修订→本人确认→CAS新快照→重评；个人学习与群体策略独立授权。禁止模拟入真实记忆、单次拒绝泛化、在线自动修改策略、第三方主观评价覆盖他人画像。L0–L3对照，群体收益需真实授权试点。
+公共基础设施：Model Gateway、Evidence System、Safety & Consent、Evaluation/Match Lab、Knowledge Store、Agent Orchestration；跨引擎传递可信版本化知识，而非无边界 Agent 聊天。
+## 3. 研究节奏：六阶段、明确退出
+S1 B03-A4.1 收敛 User Intelligence：P1-Lite候选协议、映射、结构化融合、Snapshot接口、单轮有界开发对照；正式 B03-B 用户理解验收另行推进。允许只用可靠研究快照开展下一模块研究，未映射关键限制或未知阻断资格，不可绕过正式闸门。若一次对照仍不达标，不无限调参，记录失败并用人工复核/确定性合成快照研究下游（明确 oracle 输入，不冒充真实提取）。
+S2 B04 关系推理：先修复原 B02.1 F01（99 RECOMMEND 中49待澄清、22不合格，另1不合格 EXPLORE）；分离 relationshipAssessment/eligibilityDecision/effectiveRecommendation，冻结新关系标签版本，旧版不改。先开发小池 C0全量资格参考、C1结构、C2向量、C3共同/互补体验、C4融合；固定候选池/K/成本。E0规则、E1单模型双向、E2独立两方向，以证据、关键边界、方向交换、单侧反事实、覆盖与成本评价。正式 B04 需 F01 闭合与独立审计，开发合成研究不代替正式验收。
+S3 B04 场景增益：E3=E2+场景，E4=E3+有界反例审查；同信息和明确预算，比较共同机会、未知识别、幻觉、费用，没增益不引入复杂编排；不模拟真实心理或生成承诺。
+S4 B05 决策执行：四档个人服务策略、双向效用区间、全局匹配/穷举 oracle、负边/奇环/容量/过期/撤回；100/1000/10000规模合成测试；邀请/约会状态机、幂等/CAS、真实工具核验与授权隔离。模拟工具标记 synthetic。
+S5 B05/B06 学习及完整闭环：L0静态/L1真实事件检索/L2确认提案/L3授权离线群体策略；同一用户版本链从问卷到候选、关系、邀请、合成双确认、约会、合成反馈、提案、确认、新快照及重评。真实用户授权试点另立，不宣称合成业务效果。B06归档完整实验指标、失败、成本、复现与门禁。
+S6 R09架构定稿/R10研发：依赖证据决定最终组件、技术栈、算法与编排，给出开发路线、验收与回滚；R09可条件设计，不提前冻结生产。
+## 4. 初步技术候选（待R09）
+Java21 + Spring Boot 核心领域服务；模块化单体优先，独立智能任务运行机制；User/Relationship/Matching/Date/Memory/Feedback 模块。模型网关、工作流、工具调用、Eval。关系型权威知识/业务存储，向量仅派生召回索引，Redis缓存与协调；不提前锁定框架、图数据库、微服务或具体求解器。Python隔离研究不代表生产栈。用户按逻辑实例持久化，不常驻LLM。
+## 5. 执行纪律与分工
+ChatGPT负责产品研究、协议、实验设计、独立AI辅助语义审查与决策建议；Cursor负责可复现工程、回归、冻结、获批调用、归档；用户决定预算和产品方向。每阶段固定commit/run/config/hash/真实失败，禁止无限重试、未授权付费、holdout调参、伪造金标、真实用户发布或部署。开发门不等于正式模型门；正式 B03-B 需独立标注与预注册标准，未执行保持阻塞；F01未解决前正式B04不放行。当前 Engineering PARTIAL / Model Intelligence PARTIAL / Product Effectiveness NOT_RUN / Production NO-GO。下一步 B03-A4.1，零新增外部模型调用直到预算明确批准。
