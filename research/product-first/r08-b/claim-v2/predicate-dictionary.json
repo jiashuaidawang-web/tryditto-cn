@@ -1,5 +1,5 @@
 {
-  "version": "claim-v2-dict-0.1",
+  "version": "claim-v2-dict-0.2",
   "status": "RESEARCH_PROPOSAL",
   "notes": [
     "Predicate domain/actor lists are allowed candidates, not auto classification; choose one primary claim and views.",
@@ -11,11 +11,13 @@
     {
       "code": "HOBBY",
       "domains": [
-        "PERSONA"
+        "PERSONA",
+        "TASTE"
       ],
       "valueType": "activity",
       "actors": [
-        "SELF"
+        "SELF",
+        "POTENTIAL_PARTNER"
       ]
     },
     {
@@ -436,11 +438,13 @@
     {
       "code": "DISCLOSURE_REQUEST",
       "domains": [
-        "PURPOSE_RESTRICTION"
+        "PURPOSE_RESTRICTION",
+        "SECURITY_EVENT"
       ],
-      "valueType": "purpose_enum",
+      "valueType": "purpose_or_reported_text",
       "actors": [
-        "SERVICE"
+        "SERVICE",
+        "THIRD_PARTY"
       ]
     },
     {
@@ -544,10 +548,20 @@
       "operators": [
         "IS",
         "REPORTS",
+        "DENIES",
         "DEFER",
-        "PREFERS"
+        "PREFERS",
+        "DESIRES",
+        "NOT_REQUIRED",
+        "NOT_DISQUALIFYING",
+        "MUST_NOT",
+        "REQUIRES",
+        "NEGOTIABLE",
+        "OPEN_TO",
+        "DISFAVORS",
+        "DECIDES_NOT"
       ],
-      "note": "Preserve natural text; cannot drive hard filter or release."
+      "note": "Preserve natural text and normative meaning as candidate; no automatic hard filter or release; explicit critical refusal triggers protective hold until clarification/verification."
     }
   ]
 }
