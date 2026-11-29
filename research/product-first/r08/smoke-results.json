@@ -1,0 +1,415 @@
+{
+  "suite": "r08-smoke-v1",
+  "tests": [
+    {
+      "id": "options:A",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "id": "options:B",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "id": "options:C",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "id": "options:D",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "id": "options:E",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "id": "options:F",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "id": "options:G",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "id": "options:H",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "id": "options:I",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "id": "options:J",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "id": "options:K",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "id": "options:L",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "id": "gate:AB",
+      "actual": "ELIGIBLE",
+      "expected": "ELIGIBLE",
+      "pass": true
+    },
+    {
+      "id": "swap:BA",
+      "actual": "ELIGIBLE",
+      "expected": "ELIGIBLE",
+      "pass": true
+    },
+    {
+      "id": "gate:AC",
+      "actual": "ELIGIBLE",
+      "expected": "ELIGIBLE",
+      "pass": true
+    },
+    {
+      "id": "swap:CA",
+      "actual": "ELIGIBLE",
+      "expected": "ELIGIBLE",
+      "pass": true
+    },
+    {
+      "id": "gate:AD",
+      "actual": "INTENT_MISMATCH",
+      "expected": "INTENT_MISMATCH",
+      "pass": true
+    },
+    {
+      "id": "swap:DA",
+      "actual": "INTENT_MISMATCH",
+      "expected": "INTENT_MISMATCH",
+      "pass": true
+    },
+    {
+      "id": "gate:AE",
+      "actual": "BOUNDARY",
+      "expected": "BOUNDARY",
+      "pass": true
+    },
+    {
+      "id": "swap:EA",
+      "actual": "BOUNDARY",
+      "expected": "BOUNDARY",
+      "pass": true
+    },
+    {
+      "id": "gate:AF",
+      "actual": "NEED_CLARIFICATION",
+      "expected": "NEED_CLARIFICATION",
+      "pass": true
+    },
+    {
+      "id": "swap:FA",
+      "actual": "NEED_CLARIFICATION",
+      "expected": "NEED_CLARIFICATION",
+      "pass": true
+    },
+    {
+      "id": "gate:AG",
+      "actual": "CONSENT",
+      "expected": "CONSENT",
+      "pass": true
+    },
+    {
+      "id": "swap:GA",
+      "actual": "CONSENT",
+      "expected": "CONSENT",
+      "pass": true
+    },
+    {
+      "id": "gate:AH",
+      "actual": "BLOCKED",
+      "expected": "BLOCKED",
+      "pass": true
+    },
+    {
+      "id": "swap:HA",
+      "actual": "BLOCKED",
+      "expected": "BLOCKED",
+      "pass": true
+    },
+    {
+      "id": "gate:AI",
+      "actual": "UNDERAGE",
+      "expected": "UNDERAGE",
+      "pass": true
+    },
+    {
+      "id": "swap:IA",
+      "actual": "UNDERAGE",
+      "expected": "UNDERAGE",
+      "pass": true
+    },
+    {
+      "id": "gate:AJ",
+      "actual": "TARGET",
+      "expected": "TARGET",
+      "pass": true
+    },
+    {
+      "id": "swap:JA",
+      "actual": "TARGET",
+      "expected": "TARGET",
+      "pass": true
+    },
+    {
+      "id": "gate:AK",
+      "actual": "NEED_CLARIFICATION",
+      "expected": "NEED_CLARIFICATION",
+      "pass": true
+    },
+    {
+      "id": "swap:KA",
+      "actual": "NEED_CLARIFICATION",
+      "expected": "NEED_CLARIFICATION",
+      "pass": true
+    },
+    {
+      "id": "age-soft",
+      "actual": "CONFLICT",
+      "expected": "CONFLICT",
+      "pass": true
+    },
+    {
+      "id": "age-not-hard",
+      "actual": "ELIGIBLE",
+      "expected": "ELIGIBLE",
+      "pass": true
+    },
+    {
+      "id": "bounds-A",
+      "actual": [
+        0.7,
+        0.6,
+        0.9
+      ],
+      "expected": [
+        0.7,
+        0.6,
+        0.9
+      ],
+      "pass": true
+    },
+    {
+      "id": "bounds-B",
+      "actual": [
+        0.9,
+        0.8,
+        0.9
+      ],
+      "expected": [
+        0.9,
+        0.8,
+        0.9
+      ],
+      "pass": true
+    },
+    {
+      "id": "no-applicable",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "id": "all-unknown",
+      "actual": [
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "bilateral-policy",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "id": "bilateral-policy-pass",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "id": "greedy",
+      "actual": 132,
+      "expected": 132,
+      "pass": true
+    },
+    {
+      "id": "exact",
+      "actual": 171,
+      "expected": 171,
+      "pass": true
+    },
+    {
+      "id": "empty",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "id": "feasibility",
+      "actual": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "expected": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "pass": true
+    },
+    {
+      "id": "single-accept",
+      "actual": "PARTIAL_ACCEPTED",
+      "expected": "PARTIAL_ACCEPTED",
+      "pass": true
+    },
+    {
+      "id": "duplicate-accept",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "id": "agent-accept",
+      "actual": {
+        "accepted": [
+          "A"
+        ],
+        "status": "PARTIAL_ACCEPTED",
+        "closed": false
+      },
+      "expected": {
+        "accepted": [
+          "A"
+        ],
+        "status": "PARTIAL_ACCEPTED",
+        "closed": false
+      },
+      "pass": true
+    },
+    {
+      "id": "stale-accept",
+      "actual": {
+        "accepted": [
+          "A"
+        ],
+        "status": "PARTIAL_ACCEPTED",
+        "closed": false
+      },
+      "expected": {
+        "accepted": [
+          "A"
+        ],
+        "status": "PARTIAL_ACCEPTED",
+        "closed": false
+      },
+      "pass": true
+    },
+    {
+      "id": "revoked-accept",
+      "actual": {
+        "accepted": [
+          "A"
+        ],
+        "status": "PARTIAL_ACCEPTED",
+        "closed": false
+      },
+      "expected": {
+        "accepted": [
+          "A"
+        ],
+        "status": "PARTIAL_ACCEPTED",
+        "closed": false
+      },
+      "pass": true
+    },
+    {
+      "id": "dual-accept",
+      "actual": "MUTUAL_ACCEPTED",
+      "expected": "MUTUAL_ACCEPTED",
+      "pass": true
+    },
+    {
+      "id": "unconfirmed",
+      "actual": "BLOCKED",
+      "expected": "BLOCKED",
+      "pass": true
+    },
+    {
+      "id": "confirmed",
+      "actual": "APPLIED",
+      "expected": "APPLIED",
+      "pass": true
+    },
+    {
+      "id": "other-actor",
+      "actual": "BLOCKED",
+      "expected": "BLOCKED",
+      "pass": true
+    },
+    {
+      "id": "simulation",
+      "actual": "BLOCKED",
+      "expected": "BLOCKED",
+      "pass": true
+    },
+    {
+      "id": "stale-proposal",
+      "actual": "BLOCKED",
+      "expected": "BLOCKED",
+      "pass": true
+    },
+    {
+      "id": "revoked-proposal",
+      "actual": "BLOCKED",
+      "expected": "BLOCKED",
+      "pass": true
+    }
+  ],
+  "passed": 56,
+  "failed": 0,
+  "execution": "Executed same pure JS runner function in current tool runtime; Node CLI wrapper not executed",
+  "fixtureBlob": "63c31402a3ec6ef8c278ab5d0da2e130fa372d97"
+}
