@@ -1,0 +1,252 @@
+{
+  "studyId": "R01",
+  "observedDate": "2026-11-29",
+  "coverageClaim": "These are the combinations actually clicked. They are not the full Cartesian product.",
+  "experiments": [
+    {
+      "id": "MS-expectedGender",
+      "card": "expectedGender",
+      "results": [
+        {
+          "action": "Next with nothing selected",
+          "result": "stayed on the card"
+        },
+        {
+          "action": "Select Men",
+          "result": "only Men selected"
+        },
+        {
+          "action": "Add Women, then Nonbinary",
+          "result": "Men, Women, and Nonbinary selected together"
+        },
+        {
+          "action": "Select Everyone",
+          "result": "the other three cleared; only Everyone selected"
+        },
+        {
+          "action": "Select Men while Everyone is selected",
+          "result": "only Men selected"
+        },
+        {
+          "action": "Click selected Men again",
+          "result": "nothing selected"
+        },
+        {
+          "action": "Select Women, then Men",
+          "result": "both showed selected. A same-moment React value read returned only Women, so stored order was not confirmed."
+        },
+        {
+          "action": "Click Men again after that",
+          "result": "only Women remained"
+        },
+        {
+          "action": "Select Men again beside Women, then Next",
+          "result": "card advanced and the step total rose from 29 to 31"
+        }
+      ]
+    },
+    {
+      "id": "MS-ethnicity",
+      "card": "ethnicity",
+      "results": [
+        {
+          "action": "Leave the card and press Back",
+          "result": "White was selected on return"
+        },
+        {
+          "action": "Add East Asian beside White",
+          "result": "both selected"
+        },
+        {
+          "action": "Click White again",
+          "result": "only East Asian selected"
+        },
+        {
+          "action": "Custom field",
+          "result": "none visible"
+        }
+      ]
+    },
+    {
+      "id": "MS-expectedEthnicity",
+      "card": "expectedEthnicity",
+      "results": [
+        {
+          "action": "Select East Asian, then White",
+          "result": "both selected"
+        },
+        {
+          "action": "Select No Preference",
+          "result": "only No Preference selected"
+        },
+        {
+          "action": "Select East Asian",
+          "result": "only East Asian selected"
+        }
+      ]
+    },
+    {
+      "id": "MS-expectedPosition",
+      "card": "expectedPosition",
+      "results": [
+        {
+          "action": "Select They're more of a top, then They're more masc",
+          "result": "both selected"
+        },
+        {
+          "action": "Select Prefer not to say",
+          "result": "only Prefer not to say selected"
+        },
+        {
+          "action": "Select They're flexible",
+          "result": "only They're flexible selected"
+        }
+      ]
+    },
+    {
+      "id": "MS-hobbies",
+      "card": "hobbies",
+      "results": [
+        {
+          "action": "Next with nothing selected",
+          "result": "stayed on the card"
+        },
+        {
+          "action": "Select Cooking, Music, Travel, Reading",
+          "result": "all four selected"
+        },
+        {
+          "action": "Add custom Birdwatching while four are selected",
+          "result": "Birdwatching became selected and the message 'max 5. deselect one to swap' appeared"
+        },
+        {
+          "action": "Click Gym at five selections",
+          "result": "Gym did not become selected"
+        },
+        {
+          "action": "Deselect Travel",
+          "result": "Travel left the selection and the max message disappeared"
+        },
+        {
+          "action": "Click the Birdwatching chip",
+          "result": "reopened the custom sheet instead of simply toggling it off"
+        },
+        {
+          "action": "Continue with Cooking, Music, and Birdwatching",
+          "result": "only Cooking and Music produced follow-up cards"
+        }
+      ]
+    },
+    {
+      "id": "MS-cookingVibe",
+      "card": "cookingVibe",
+      "results": [
+        {
+          "action": "Select Quick meals and Down to do this on a date",
+          "result": "both selected"
+        }
+      ]
+    },
+    {
+      "id": "MS-musicTime",
+      "card": "musicTime",
+      "results": [
+        {
+          "action": "Select only Listening solo",
+          "result": "advanced after Next"
+        }
+      ]
+    },
+    {
+      "id": "MS-relationshipLooking",
+      "card": "relationshipLooking",
+      "results": [
+        {
+          "action": "Next with nothing selected",
+          "result": "stayed on the card"
+        },
+        {
+          "action": "Select all five, including Not sure yet",
+          "result": "all five selected. The fifth showed 'max 5. deselect one to swap'. Not sure yet did not clear the others."
+        }
+      ]
+    },
+    {
+      "id": "MS-datingHelp",
+      "card": "datingHelp",
+      "results": [
+        {
+          "action": "Select approaching people and keeping a convo going",
+          "result": "both stayed highlighted"
+        },
+        {
+          "action": "Select three more, reaching five",
+          "result": "five stayed highlighted and 'max 5. deselect one to swap' appeared"
+        },
+        {
+          "action": "Click the date itself while five were selected",
+          "result": "it did not become highlighted"
+        },
+        {
+          "action": "Deselect figuring out what i want",
+          "result": "four remained and the max message disappeared"
+        }
+      ]
+    },
+    {
+      "id": "MS-religion",
+      "card": "religion",
+      "results": [
+        {
+          "action": "Done on custom research",
+          "result": "research chip pressed; card stayed"
+        },
+        {
+          "action": "Click No religion",
+          "result": "only No religion highlighted; research was not pressed"
+        },
+        {
+          "action": "Click Atheist",
+          "result": "only Atheist highlighted"
+        },
+        {
+          "action": "Click Atheist again",
+          "result": "nothing highlighted; Next aria-disabled"
+        }
+      ]
+    },
+    {
+      "id": "MS-politics",
+      "card": "politics",
+      "results": [
+        {
+          "action": "Click Very left",
+          "result": "left the card before a second option could be clicked"
+        },
+        {
+          "action": "Back, then Done on custom research",
+          "result": "research pressed and the card stayed"
+        },
+        {
+          "action": "Click Center",
+          "result": "research showed released and the card became politicsImportance. Simultaneous selection was not observed."
+        }
+      ]
+    }
+  ],
+  "notCovered": [
+    "Every pair and triple among expected-gender options",
+    "Every ethnicity pair and the all-nine selection",
+    "Every expected-ethnicity pair",
+    "Every ideal-match pair",
+    "Hobby selections above the tested set, and the follow-up cap if more than three known hobbies are selected",
+    "Custom values on cooking and music Other",
+    "Selection order as a stored array",
+    "Whether deselect-and-reselect restores the same follow-up cards after Back",
+    "Whether education levels can combine, and whether prefer not to say is exclusive",
+    "Whether two politics presets can be selected before the card advances",
+    "Whether two referral sources can be selected before the card advances",
+    "Whether two matching-style or budget options can be selected before the card advances",
+    "The importance cards were continued with doesn't matter only"
+  ]
+}

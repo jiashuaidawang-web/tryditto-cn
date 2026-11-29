@@ -1,0 +1,55 @@
+card_id,opened,step_seen,screenshot,options_recorded,required_tested,branch_note
+login,yes,,00-login-gate.png,yes,no,redirect from /onboarding
+signup,yes,,none-email-screenshot-deleted,yes,no,school email field
+text-ditto-modal,yes,,01-signup-text-ditto-modal.png,yes,no,not clicked
+name,yes,1/29,02-card-name.png,yes,yes,empty send stays
+privacy-lock,yes,,c01b-name-privacy-lock.png,yes,no,opened from name
+gender,yes,2/29,c02-gender.png,yes,yes,only Man followed
+expectedGender,yes,3/29,c03-expected-gender.png,yes,yes,exclusive Everyone tested
+birthday,yes,4/31,c04-birthday.png,yes,yes,underage confirm not accepted
+expectedAgeRange,yes,5/31,c05-age-range.png,yes,no,always has a value
+location,yes,6/31,c06-location-sf.png,yes,no,street address not stored
+ethnicity,yes,7/31,c07-ethnicity.png,yes,partial,back restored White
+expectedEthnicity,yes,8/31,c08-expected-ethnicity.png,yes,partial,No Preference exclusive
+expectedPosition,yes,9/31,c09-expected-position.png,yes,partial,mixed wording only
+position,yes,10/31,c10-self-position.png,yes,yes,male wording only
+height,yes,11/31,c11-height.png,yes,yes,Next locked until ruler touch
+heightRange,yes,12/31,c12-height-range.png,yes,no,dont-care advanced
+hobbies,yes,13/31,c13-hobbies.png,yes,yes,max 5 observed
+cookingVibe,yes,14/35,c14-cooking-vibe.png,yes,partial,Cooking branch
+cookingFavoritePart,yes,15/35,c15-cooking-favorite.png,yes,no,text
+musicTime,yes,16/35,c16-music-time.png,yes,partial,Music branch
+musicExperience,yes,17/35,c17-music-experience.png,yes,no,text
+photos,partial,18/35,not-saved,partial,no,agent did not upload or click Next; user later passed it
+student-path,no,,,,,already answered No before card 1
+gender-woman,no,,,,,not selected
+gender-nonbinary,no,,,,,not selected
+gender-other,no,,,,,not selected
+expected-gender-women-only,no,,,,,not used as the continuing answer
+expected-gender-men-only,no,,,,,not used as the continuing answer
+position-wording-top-bottom-only,no,,,,,not opened
+position-wording-masc-femme-only,no,,,,,not opened
+hobby-travel,no,,,,,category visible but follow-up not opened
+hobby-reading,no,,,,,category visible but follow-up not opened
+hobby-gym,no,,,,,category visible but follow-up not opened
+hobby-gaming,no,,,,,category visible but follow-up not opened
+hobby-movies,no,,,,,category visible but follow-up not opened
+hobby-art,no,,,,,category visible but follow-up not opened
+preferencesIntro,yes,19/34,c19-preferences-intro.png,yes,no,opened after the user passed photos
+relationshipLooking,yes,20/34,c20-relationship.png,yes,yes,all five selected; max 5
+matchingStyle,yes,21/34,c21-matching-style.png,yes,yes,More dates faster advanced
+occupation,yes,22/34,c22-occupation.png,yes,no,non-student text; 140 chars accepted
+firstDateBudget,yes,23/34,c23-first-date-budget.png,yes,yes,$20-50 advanced
+hearAbout,yes,24/34,c24-hear-about.png,yes,no,Friend advanced; Other sheet closed empty
+dealbreakers,yes,25/34,c25-dealbreakers.png,yes,yes,empty Next advanced
+educationLevel,yes,26/34,c26-education.png,yes,partial,high school advanced; exclusivity not tested
+educationImportance,yes,27/34,c27-education-importance.png,yes,yes,doesn't matter advanced
+politics,yes,28/34,c28-politics.png,yes,partial,custom research then Center
+politicsImportance,yes,29/34,c29-politics-importance.png,yes,no,doesn't matter advanced
+religion,yes,30/34,c30-religion.png,yes,yes,single select; deselect disables Next
+religionImportance,yes,31/34,c31-religion-importance.png,yes,no,doesn't matter advanced
+firstMessage,yes,32/34,c32-first-message.png,yes,yes,visible to match; 800 chars accepted
+datingHelp,yes,33/34,c33-dating-help.png,yes,yes,max 5; Next left onboarding
+card-34,no,,,,,counter said 34 and this card was never shown
+post-onboarding-age-gate,yes,,c35-age-gate.png,yes,no,Verify with iMessage not clicked
+cards-after-photos,yes,, , , ,opened through datingHelp; card 34 was not shown

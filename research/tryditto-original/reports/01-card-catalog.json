@@ -1,0 +1,832 @@
+{
+  "studyId": "R01",
+  "observedDate": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "source": "https://app.tryditto.com/onboarding",
+  "method": "Visible browser. Each card below was opened in the logged-in session unless evidence is auth-gate.",
+  "stoppedAt": "age-gate",
+  "stopReason": "Next on datingHelp at step 33/34 left /onboarding and opened the home screen. No 34th card was shown. Verify with iMessage was not clicked. The age line is text, not a control, and was not used to start identity verification.",
+  "sessionContext": {
+    "evidence": "ui-state",
+    "beforeFirstCard": {
+      "isStudent": "No",
+      "emailVerify": "verified",
+      "email": "present, value not recorded"
+    },
+    "note": "Student vs non-student was already answered before the first onboarding card. This walk is the non-student continuation, not a fresh student signup."
+  },
+  "cards": [
+    {
+      "id": "login",
+      "step": null,
+      "url": "https://app.tryditto.com/login?redirect=%2Fonboarding",
+      "prompt": "Login",
+      "inputType": "email or phone text, plus OAuth buttons",
+      "required": "not tested",
+      "skippable": false,
+      "screenshot": "screenshots/00-login-gate.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "signup",
+      "step": null,
+      "url": "https://app.tryditto.com/signup?redirect=%2Fonboarding",
+      "prompt": "Sign up",
+      "placeholder": "school email",
+      "inputType": "email",
+      "primaryAction": "Continue with School Email",
+      "otherActions": [
+        "Continue with Google",
+        "Continue with Microsoft",
+        "Log in"
+      ],
+      "requiredAttribute": false,
+      "screenshot": null,
+      "evidence": "ui-observation",
+      "note": "A later screenshot contained an email address and was deleted."
+    },
+    {
+      "id": "text-ditto-modal",
+      "step": null,
+      "prompt": "text ditto to continue",
+      "body": "messages should open with your code. if it didn't, tap below.",
+      "actions": [
+        "open messages",
+        "i'm a student, use my school email",
+        "close"
+      ],
+      "clicked": false,
+      "screenshot": "screenshots/01-signup-text-ditto-modal.png",
+      "evidence": "ui-observation",
+      "note": "The modal was visible, then a later read showed the school-email form again. It was not driven by a controlled click."
+    },
+    {
+      "id": "name",
+      "stepAtOpen": "1/29",
+      "prompt": "what's your name?",
+      "opener": "Hi, I'm Ditto",
+      "inputType": "text",
+      "placeholder": "your name",
+      "requiredObserved": true,
+      "emptySubmit": "stays on the card, no visible error string",
+      "skipControl": false,
+      "defaultValue": "empty",
+      "answerUsed": "R01",
+      "screenshot": "screenshots/02-card-name.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "privacy-lock",
+      "prompt": "Ditto Privacy",
+      "body": "Preferences marked with a lock icon are private, they're not included in ur profile shown to other users, and are only used to match u with the best person.",
+      "actions": [
+        "Got it",
+        "Close"
+      ],
+      "screenshot": "screenshots/c01b-name-privacy-lock.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "gender",
+      "stepAtOpen": "2/29",
+      "prompt": "what's your gender?",
+      "inputType": "singleSelect",
+      "options": [
+        "Man",
+        "Woman",
+        "Nonbinary",
+        "Other"
+      ],
+      "requiredObserved": true,
+      "nextWithoutSelection": "stays on the card",
+      "optionClick": "Man advanced to the next card without a separate Next click",
+      "privateLabel": false,
+      "screenshot": "screenshots/c02-gender.png",
+      "pathAnswer": "Man",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "expectedGender",
+      "stepAtOpen": "3/29",
+      "stepAfterAnswer": "4/31",
+      "prompt": "Who are you looking to date?",
+      "inputType": "multiSelect",
+      "options": [
+        "Men",
+        "Women",
+        "Nonbinary",
+        "Everyone"
+      ],
+      "exclusiveObserved": "Everyone clears the other three. Choosing Men while Everyone is selected leaves only Men.",
+      "requiredObserved": true,
+      "privateLabel": "Private. Only used to match you",
+      "counterChange": "Total steps increased by 2 after leaving this card. The next newly appeared cards were the two position cards.",
+      "screenshot": "screenshots/c03-expected-gender.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "birthday",
+      "stepAtOpen": "4/31",
+      "prompt": "when's your birthday?",
+      "subtitle": "Only your age is shown to others.",
+      "inputType": "masked date",
+      "placeholder": "MM / DD / YYYY",
+      "inputMode": "numeric",
+      "maskObserved": "Digits 01152000 became 01 / 15 / 2000",
+      "requiredObserved": true,
+      "invalidDate": "02 / 31 / 2000 stayed on the card with no visible error string",
+      "confirmDialog": {
+        "seenFor": "01 / 15 / 2010",
+        "heading": "You're 16 years old",
+        "body": "Your birthday is January 15, 2010. You can't change it later, so make sure it's right.",
+        "actions": [
+          "Yes, that's right",
+          "Edit birthday"
+        ],
+        "accepted": false,
+        "screenshot": "screenshots/c04b-birthday-confirm.png"
+      },
+      "adultAdvance": "01 / 15 / 2000 advanced to age range. A confirmation dialog was not observed for that date.",
+      "screenshot": "screenshots/c04-birthday.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "expectedAgeRange",
+      "stepAtOpen": "5/31",
+      "prompt": "What's your preferred age range?",
+      "inputType": "dual slider",
+      "defaultObserved": {
+        "min": 22,
+        "max": 30
+      },
+      "ariaMin": 17,
+      "ariaMax": 51,
+      "reachableObserved": {
+        "floor": 18,
+        "ceiling": 50
+      },
+      "privateLabel": "Private. Only used to match you",
+      "pathAnswer": {
+        "min": 18,
+        "max": 50
+      },
+      "crossingMinAboveMax": "not established",
+      "screenshot": "screenshots/c05-age-range.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "location",
+      "stepAtOpen": "6/31",
+      "prompt": "Where do you want to date?",
+      "inputType": "map search, travel-mode radios, travel-time slider",
+      "modes": [
+        "Walk",
+        "Transit",
+        "Drive"
+      ],
+      "modeExclusive": true,
+      "defaultMode": "Drive",
+      "timeSlider": {
+        "default": 120,
+        "min": 10,
+        "max": 120,
+        "minLabel": "10 mins",
+        "maxLabel": "2h"
+      },
+      "modeLabels": [
+        "max driving",
+        "max walking",
+        "max transit"
+      ],
+      "searchPlaceholder": "Search a location",
+      "suggestionsObserved": [
+        "San Francisco, CA",
+        "San Francisco International Airport (SFO), San Francisco, CA",
+        "San Francisco Premium Outlets, Livermore Outlets Drive, Livermore, CA",
+        "San Francisco State University, Holloway Avenue, San Francisco, CA",
+        "San Francisco Zoo, Upper Great Highway, San Francisco, CA"
+      ],
+      "why": {
+        "heading": "Your dating area",
+        "body": "Set your area so we match you with people and spots near you.",
+        "screenshot": "screenshots/c06b-location-why.png"
+      },
+      "pathAnswer": "San Francisco, CA; Drive; 120 minutes",
+      "screenshot": "screenshots/c06-location-sf.png",
+      "evidence": "ui-observation",
+      "note": "The map first showed a street address. That address was cleared and is not recorded. Current-location was not used."
+    },
+    {
+      "id": "ethnicity",
+      "stepAtOpen": "7/31",
+      "prompt": "What's your ethnicity?",
+      "inputType": "multiSelect",
+      "options": [
+        "American Indian",
+        "Black/African Descent",
+        "East Asian",
+        "Hispanic/Latino",
+        "Middle Eastern",
+        "Pacific Islander",
+        "South Asian",
+        "South East Asian",
+        "White"
+      ],
+      "customOption": false,
+      "exclusiveOption": false,
+      "privateLabel": "Private. Only used to match you",
+      "backRestoresAnswer": "After leaving and pressing Back, White was still selected.",
+      "pathAnswer": [
+        "East Asian"
+      ],
+      "screenshot": "screenshots/c07-ethnicity.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "expectedEthnicity",
+      "stepAtOpen": "8/31",
+      "prompt": "Any ethnicity preferences?",
+      "inputType": "multiSelect",
+      "options": [
+        "No Preference",
+        "American Indian",
+        "Black/African Descent",
+        "East Asian",
+        "Hispanic/Latino",
+        "Middle Eastern",
+        "Pacific Islander",
+        "South Asian",
+        "South East Asian",
+        "White"
+      ],
+      "exclusiveObserved": "No Preference clears East Asian and White. Selecting East Asian then clears No Preference.",
+      "privateLabel": "Private. Only used to match you",
+      "pathAnswer": [
+        "East Asian"
+      ],
+      "screenshot": "screenshots/c08-expected-ethnicity.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "expectedPosition",
+      "stepAtOpen": "9/31",
+      "prompt": "your ideal match?",
+      "inputType": "multiSelect",
+      "options": [
+        "They're more of a top",
+        "They're more of a bottom",
+        "They're more masc",
+        "They're more femme",
+        "They're flexible",
+        "Prefer not to say"
+      ],
+      "exclusiveObserved": "Prefer not to say clears the other selected options. They're flexible then clears Prefer not to say.",
+      "privateLabel": "Private. Only used to match you",
+      "pathAnswer": [
+        "They're flexible"
+      ],
+      "screenshot": "screenshots/c09-expected-position.png",
+      "evidence": "ui-observation",
+      "branchNote": "This mixed wording appeared on the Man path. It means the saved dating-target selection was not a single-gender Men-only or Women-only set. Those other wordings were not opened."
+    },
+    {
+      "id": "position",
+      "stepAtOpen": "10/31",
+      "prompt": "how would u describe yourself?",
+      "inputType": "singleSelect",
+      "options": [
+        "I'm more of a top",
+        "I'm more of a bottom",
+        "I'm flexible",
+        "Prefer not to say"
+      ],
+      "requiredObserved": true,
+      "optionClick": "I'm flexible advanced to height",
+      "privateLabel": "Private. Only used to match you",
+      "pathAnswer": "I'm flexible",
+      "screenshot": "screenshots/c10-self-position.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "height",
+      "stepAtOpen": "11/31",
+      "prompt": "How tall are you?",
+      "inputType": "ruler",
+      "units": [
+        "ft / in",
+        "cm"
+      ],
+      "default": "5'8\"",
+      "cmEquivalentObserved": "173 cm",
+      "cmScaleLabels": [
+        130,
+        140,
+        150,
+        160,
+        170,
+        180,
+        190,
+        200,
+        210,
+        220,
+        230,
+        240
+      ],
+      "ftScaleLabels": [
+        "4'",
+        "5'",
+        "6'",
+        "7'",
+        "8'"
+      ],
+      "nextBeforeTouch": "aria-disabled true",
+      "nextAfterRulerTouch": "aria-disabled false; displayed value stayed 173 cm",
+      "privateLabel": false,
+      "pathAnswer": "173 cm",
+      "screenshot": "screenshots/c11-height.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "heightRange",
+      "stepAtOpen": "12/31",
+      "prompt": "how tall should your match be?",
+      "inputType": "dual slider plus opt-out",
+      "displayedDefault": "168cm–188cm",
+      "sliderNow": {
+        "min": "66",
+        "max": "74"
+      },
+      "sliderAria": {
+        "min": "58",
+        "max": "84"
+      },
+      "units": [
+        "ft / in",
+        "cm"
+      ],
+      "optOut": "I don't care about height",
+      "optOutObserved": "Pressing it removed the sliders from the accessibility tree and the card then advanced.",
+      "privateLabel": "Private. Only used to match you",
+      "pathAnswer": "I don't care about height",
+      "screenshot": "screenshots/c12-height-range.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "hobbies",
+      "stepAtOpen": "13/31",
+      "prompt": "what are your hobbies & interests?",
+      "inputType": "multiSelect plus custom sheet",
+      "options": [
+        "Cooking",
+        "Music",
+        "Travel",
+        "Reading",
+        "Gym",
+        "Gaming",
+        "Movies/TV",
+        "Art"
+      ],
+      "custom": {
+        "entry": "Type your hobby",
+        "sheetTitle": "what are ur hobbies?",
+        "placeholder": "Type your hobby",
+        "actions": [
+          "Done",
+          "Close"
+        ]
+      },
+      "maxObserved": "5. At 5 selections the message is 'max 5. deselect one to swap'. A sixth preset did not become selected.",
+      "requiredObserved": true,
+      "pathAnswer": [
+        "Cooking",
+        "Music",
+        "Birdwatching"
+      ],
+      "screenshot": "screenshots/c13-hobbies.png",
+      "customScreenshot": "screenshots/c13b-hobby-custom.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "cookingVibe",
+      "stepAtOpen": "14/35",
+      "prompt": "what's ur cooking vibe?",
+      "inputType": "multiSelect plus Other",
+      "options": [
+        "Quick meals",
+        "Following recipes",
+        "Making my own recipes",
+        "Baking",
+        "Cooking for friends",
+        "Just getting into it",
+        "Down to do this on a date",
+        "Other"
+      ],
+      "appearedBecause": "Cooking was selected on hobbies",
+      "counterChange": "Total became 35, four more than 31. Cooking and Music each added a chip card and a text card. Birdwatching added no follow-up.",
+      "pathAnswer": [
+        "Quick meals",
+        "Down to do this on a date"
+      ],
+      "screenshot": "screenshots/c14-cooking-vibe.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "cookingFavoritePart",
+      "stepAtOpen": "15/35",
+      "prompt": "what's ur favorite part of cooking?",
+      "inputType": "text",
+      "placeholder": "feeding people. i love watching friends go back for seconds",
+      "maxLengthAttribute": null,
+      "pathAnswer": "second helpings",
+      "screenshot": "screenshots/c15-cooking-favorite.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "musicTime",
+      "stepAtOpen": "16/35",
+      "prompt": "how do u spend time with music?",
+      "inputType": "multiSelect plus Other",
+      "options": [
+        "Listening solo",
+        "Small shows",
+        "Concerts",
+        "Karaoke",
+        "Record stores",
+        "Playing an instrument",
+        "Making music",
+        "Dancing",
+        "Just getting into it",
+        "Down to do this on a date",
+        "Other"
+      ],
+      "pathAnswer": [
+        "Listening solo"
+      ],
+      "screenshot": "screenshots/c16-music-time.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "musicExperience",
+      "stepAtOpen": "17/35",
+      "prompt": "what's a music experience u'd make time for again?",
+      "inputType": "text",
+      "placeholder": "small live shows where we can still talk between songs",
+      "pathAnswer": "a small show",
+      "screenshot": "screenshots/c17-music-experience.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "photos",
+      "stepAtOpen": "18/35",
+      "prompt": "Let's add at least 2 photos",
+      "secondary": "Choose photos that show your vibe",
+      "body": "Photos from different moments help us find better matches. You can swap them anytime.",
+      "reorderHint": "Hold and drag a photo to reorder.",
+      "statusObserved": "8% uploaded; Measuring your photos…",
+      "inputType": "file",
+      "accept": "image/jpeg, image/png, image/webp, image/bmp, image/heic, image/heif",
+      "slotsObserved": "Remove and photo buttons labeled Photo 1 of 4 through Photo 4 of 4, plus Add photos",
+      "screenshot": null,
+      "advancedByAgent": false,
+      "evidence": "ui-observation",
+      "note": "An identity-document image was already in a slot. It was not saved, described, or uploaded further by the agent. The user later moved past this card. The next opened card was preferencesIntro at 19/34. The step total had been 35 and was 34; the reason for the drop was not identified."
+    },
+    {
+      "id": "preferencesIntro",
+      "stepAtOpen": "19/34",
+      "prompt": "now let's talk about your preferences",
+      "inputType": "intro",
+      "controls": [
+        "Next",
+        "Back",
+        "lock"
+      ],
+      "privateLine": false,
+      "screenshot": "screenshots/c19-preferences-intro.png",
+      "evidence": "ui-observation",
+      "note": "Opened after the user passed the photo card. A dove-with-notebook image was on the card."
+    },
+    {
+      "id": "relationshipLooking",
+      "stepAtOpen": "20/34",
+      "prompt": "What are you looking for?",
+      "inputType": "multi-select",
+      "privateLine": true,
+      "options": [
+        "Life partner",
+        "Serious relationship",
+        "Casual dates",
+        "New friends",
+        "Not sure yet"
+      ],
+      "requiredObserved": true,
+      "emptySubmit": "stays on the card",
+      "selectionLimit": "all five can be selected; selecting the fifth shows 'max 5. deselect one to swap'",
+      "exclusive": "Not sure yet is not exclusive",
+      "answerUsed": "all five",
+      "screenshot": "screenshots/c20-relationship.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "matchingStyle",
+      "stepAtOpen": "21/34",
+      "prompt": "how do u want ditto to match u rn?",
+      "inputType": "single-select",
+      "privateLine": true,
+      "options": [
+        "More dates, faster",
+        "A steady mix",
+        "Fewer, better matches",
+        "Wait for the one"
+      ],
+      "emptySubmit": "stays on the card",
+      "advance": "clicking More dates, faster left the card",
+      "answerUsed": "More dates, faster",
+      "screenshot": "screenshots/c21-matching-style.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "occupation",
+      "stepAtOpen": "22/34",
+      "prompt": "what do you do for work?",
+      "inputType": "textarea",
+      "placeholder": "e.g. software engineer at a tech company",
+      "maxLengthAttribute": -1,
+      "lengthProbe": "140 repeated characters were accepted in the field. A 120-character cap was not enforced there.",
+      "pathAnswer": "research notes",
+      "privateLine": false,
+      "pathNote": "This card appeared on the non-student continuation.",
+      "screenshot": "screenshots/c22-occupation.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "firstDateBudget",
+      "stepAtOpen": "23/34",
+      "prompt": "what's ur budget for a first date?",
+      "secondary": "per person, roughly",
+      "inputType": "single-select",
+      "privateLine": true,
+      "options": [
+        "under $20",
+        "$20-50",
+        "$50-100",
+        "$100+",
+        "no preference"
+      ],
+      "emptySubmit": "stays on the card",
+      "advance": "clicking $20-50 left the card",
+      "answerUsed": "$20-50",
+      "screenshot": "screenshots/c23-first-date-budget.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "hearAbout",
+      "stepAtOpen": "24/34",
+      "prompt": "how did u hear about us?",
+      "inputType": "single-select with custom sheet",
+      "privateLine": false,
+      "options": [
+        "Friend",
+        "Instagram",
+        "Facebook",
+        "TikTok",
+        "X (Twitter)",
+        "LinkedIn",
+        "Google",
+        "RedNote (Xiaohongshu)",
+        "Fizz",
+        "Email",
+        "Yik Yak",
+        "Other"
+      ],
+      "customSheet": {
+        "title": "how did u hear about us?",
+        "placeholder": "Other",
+        "actions": [
+          "Close",
+          "Done"
+        ]
+      },
+      "customUsed": false,
+      "advance": "Close left the sheet without a custom value. Clicking Friend left the card.",
+      "answerUsed": "Friend",
+      "emptySubmit": "not tested",
+      "screenshot": "screenshots/c24-hear-about.png",
+      "customScreenshot": "screenshots/c24b-hear-about-other.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "dealbreakers",
+      "stepAtOpen": "25/34",
+      "prompt": "dealbreakers: what should Ditto avoid?",
+      "secondary": "include anything you care about: physical traits, behavior, personality, etc.",
+      "inputType": "textarea",
+      "placeholder": "anything that's a hard no…",
+      "privateLine": true,
+      "emptySubmit": "Next with an empty field left the card",
+      "answerUsed": "empty",
+      "screenshot": "screenshots/c25-dealbreakers.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "educationLevel",
+      "stepAtOpen": "26/34",
+      "prompt": "what's the highest level of education you've completed?",
+      "inputType": "single-select",
+      "privateLine": true,
+      "options": [
+        "high school",
+        "college degree",
+        "graduate degree",
+        "prefer not to say"
+      ],
+      "emptySubmit": "Next was disabled before a selection",
+      "advance": "clicking high school left the card. A second option was not reached on the same visit.",
+      "answerUsed": "high school",
+      "notTested": [
+        "prefer not to say exclusivity",
+        "whether two levels can stay selected"
+      ],
+      "screenshot": "screenshots/c26-education.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "educationImportance",
+      "stepAtOpen": "27/34",
+      "prompt": "does your match's education have to be at least yours?",
+      "inputType": "single-select",
+      "privateLine": true,
+      "options": [
+        "doesn't matter",
+        "kinda matters",
+        "super important"
+      ],
+      "emptySubmit": "Next stayed on the card",
+      "advance": "clicking doesn't matter left the card",
+      "answerUsed": "doesn't matter",
+      "screenshot": "screenshots/c27-education-importance.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "politics",
+      "stepAtOpen": "28/34",
+      "prompt": "what's your political vibe?",
+      "inputType": "single-select with custom sheet",
+      "privateLine": true,
+      "options": [
+        "Very left",
+        "Left-leaning",
+        "Center",
+        "Right-leaning",
+        "Very right",
+        "Not political",
+        "Other"
+      ],
+      "advance": "The first click, Very left, left the card. Back returned to this card.",
+      "customSheet": {
+        "title": "what's your political vibe?",
+        "placeholder": "Other",
+        "actions": [
+          "Close",
+          "Done"
+        ]
+      },
+      "customProbe": "Typing research renamed the Other chip to research before Done. After Done the chip aria-pressed was true and the card stayed. Clicking Center then showed research as released and the card became politicsImportance.",
+      "answerUsed": "Center",
+      "screenshot": "screenshots/c28-politics.png",
+      "customScreenshot": "screenshots/c28b-politics-other.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "politicsImportance",
+      "stepAtOpen": "29/34",
+      "prompt": "does your match have to share your politics?",
+      "inputType": "single-select",
+      "privateLine": true,
+      "options": [
+        "doesn't matter",
+        "kinda matters",
+        "super important"
+      ],
+      "advance": "clicking doesn't matter left the card",
+      "answerUsed": "doesn't matter",
+      "emptySubmit": "not retested on this copy of the importance card",
+      "screenshot": "screenshots/c29-politics-importance.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "religion",
+      "stepAtOpen": "30/34",
+      "prompt": "what's your religion?",
+      "inputType": "single-select with custom sheet",
+      "privateLine": true,
+      "options": [
+        "Atheist",
+        "Agnostic",
+        "Christian",
+        "Catholic",
+        "Jewish",
+        "Muslim",
+        "Hindu",
+        "Buddhist",
+        "Spiritual",
+        "No religion",
+        "Other"
+      ],
+      "customSheet": {
+        "title": "what's your religion?",
+        "placeholder": "Other"
+      },
+      "customProbe": "Done with research left a pressed research chip and stayed on the card.",
+      "selection": "No religion replaced research. Atheist then replaced No religion. Clicking Atheist again cleared the highlight and Next was aria-disabled.",
+      "advance": "A preset click did not leave the card. Next did.",
+      "answerUsed": "No religion",
+      "screenshot": "screenshots/c30-religion.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "religionImportance",
+      "stepAtOpen": "31/34",
+      "prompt": "does your match have to share your religion?",
+      "inputType": "single-select",
+      "privateLine": true,
+      "options": [
+        "doesn't matter",
+        "kinda matters",
+        "super important"
+      ],
+      "advance": "clicking doesn't matter left the card",
+      "answerUsed": "doesn't matter",
+      "screenshot": "screenshots/c31-religion-importance.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "firstMessage",
+      "stepAtOpen": "32/34",
+      "prompt": "first thing your match should know?",
+      "secondary": "this helps your match get to know you better",
+      "visibilityLine": "your match will see this",
+      "privateLine": false,
+      "inputType": "textarea",
+      "placeholder": "could be a fun fact, a vibe check…",
+      "maxLengthAttribute": -1,
+      "lengthProbe": "800 characters were accepted and Next became enabled. No n/n counter was visible.",
+      "emptySubmit": "Next was aria-disabled while empty",
+      "pathAnswer": "research notes",
+      "screenshot": "screenshots/c32-first-message.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "datingHelp",
+      "stepAtOpen": "33/34",
+      "prompt": "if you had a dating coach, what would you want help with?",
+      "inputType": "multi-select",
+      "privateLine": false,
+      "options": [
+        "approaching people",
+        "keeping a convo going",
+        "telling if they're into me",
+        "being more confident",
+        "figuring out what i want",
+        "the date itself",
+        "just get me a date"
+      ],
+      "emptySubmit": "Next was disabled before a selection",
+      "selectionLimit": "Five options stayed selected and the message 'max 5. deselect one to swap' appeared. A sixth click did not add that option. Deselecting one removed the message.",
+      "answerUsed": "approaching people, keeping a convo going, telling if they're into me, being more confident",
+      "advance": "Next left /onboarding. No 34th card was shown.",
+      "screenshot": "screenshots/c33-dating-help.png",
+      "evidence": "ui-observation"
+    },
+    {
+      "id": "postOnboarding",
+      "stepAtOpen": null,
+      "url": "https://app.tryditto.com/",
+      "prompt": "Be first to know when you match",
+      "body": "Just send a pre-filled text to verify your number. We'll let you know when your next match is ready.",
+      "actions": [
+        "Verify with iMessage",
+        "Close"
+      ],
+      "clicked": "Close only. Verify with iMessage was not clicked.",
+      "ageGate": {
+        "heading": "Ditto is for 18+ users only",
+        "body": "Please verify your age to continue",
+        "bodyIsControl": false
+      },
+      "navigation": [
+        "Ditto",
+        "Where",
+        "You",
+        "Invite",
+        "Contact us"
+      ],
+      "navigationClicked": false,
+      "revisit": "Opening /onboarding again returned to /.",
+      "screenshot": "screenshots/c34-after-onboarding.png",
+      "ageGateScreenshot": "screenshots/c35-age-gate.png",
+      "evidence": "ui-observation",
+      "note": "A contact-card download link was present. Its number was not recorded."
+    }
+  ]
+}

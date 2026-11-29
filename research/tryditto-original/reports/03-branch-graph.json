@@ -1,0 +1,249 @@
+{
+  "studyId": "R01",
+  "observedDate": "2026-11-29",
+  "rule": "Edges below were seen by changing screens. A counter change is evidence that cards were inserted. It does not name cards that were never opened.",
+  "walkedPath": [
+    "login",
+    "signup",
+    "name",
+    "gender:Man",
+    "expectedGender",
+    "birthday:2000-01-15",
+    "expectedAgeRange:18-50",
+    "location:San Francisco, CA / Drive / 120",
+    "ethnicity:East Asian",
+    "expectedEthnicity:East Asian",
+    "expectedPosition:They're flexible",
+    "position:I'm flexible",
+    "height:173cm",
+    "heightRange:dont-care",
+    "hobbies:Cooking+Music+Birdwatching",
+    "cookingVibe",
+    "cookingFavoritePart",
+    "musicTime",
+    "musicExperience",
+    "photos:passed-by-user",
+    "preferencesIntro",
+    "relationshipLooking:all-five",
+    "matchingStyle:More dates, faster",
+    "occupation:research notes",
+    "firstDateBudget:$20-50",
+    "hearAbout:Friend",
+    "dealbreakers:empty",
+    "educationLevel:high school",
+    "educationImportance:doesn't matter",
+    "politics:Center",
+    "politicsImportance:doesn't matter",
+    "religion:No religion",
+    "religionImportance:doesn't matter",
+    "firstMessage:research notes",
+    "datingHelp:four-of-seven",
+    "home:age-gate"
+  ],
+  "edges": [
+    {
+      "from": "name",
+      "to": "gender",
+      "when": "non-empty name sent"
+    },
+    {
+      "from": "gender",
+      "to": "expectedGender",
+      "when": "Man clicked"
+    },
+    {
+      "from": "expectedGender",
+      "to": "birthday",
+      "when": "Next after a selection"
+    },
+    {
+      "from": "expectedGender",
+      "effect": "step total 29 became 31",
+      "observedNewCards": [
+        "expectedPosition",
+        "position"
+      ]
+    },
+    {
+      "from": "birthday",
+      "to": "expectedAgeRange",
+      "when": "01/15/2000 sent"
+    },
+    {
+      "from": "birthday",
+      "to": "birthday-confirm",
+      "when": "01/15/2010 sent; Edit birthday returned without accepting"
+    },
+    {
+      "from": "expectedAgeRange",
+      "to": "location",
+      "when": "Next"
+    },
+    {
+      "from": "location",
+      "to": "ethnicity",
+      "when": "Next after San Francisco, CA"
+    },
+    {
+      "from": "ethnicity",
+      "to": "expectedEthnicity",
+      "when": "Next"
+    },
+    {
+      "from": "expectedEthnicity",
+      "to": "expectedPosition",
+      "when": "Next on this Man path"
+    },
+    {
+      "from": "expectedPosition",
+      "to": "position",
+      "when": "Next"
+    },
+    {
+      "from": "position",
+      "to": "height",
+      "when": "I'm flexible clicked"
+    },
+    {
+      "from": "height",
+      "to": "heightRange",
+      "when": "Next after the ruler was touched"
+    },
+    {
+      "from": "heightRange",
+      "to": "hobbies",
+      "when": "I don't care about height pressed"
+    },
+    {
+      "from": "hobbies",
+      "to": "cookingVibe",
+      "when": "Cooking was among the selected hobbies"
+    },
+    {
+      "from": "cookingVibe",
+      "to": "cookingFavoritePart",
+      "when": "Next"
+    },
+    {
+      "from": "cookingFavoritePart",
+      "to": "musicTime",
+      "when": "text sent"
+    },
+    {
+      "from": "musicTime",
+      "to": "musicExperience",
+      "when": "Next"
+    },
+    {
+      "from": "musicExperience",
+      "to": "photos",
+      "when": "text sent"
+    },
+    {
+      "from": "hobbies:Birdwatching",
+      "effect": "no extra follow-up card",
+      "evidence": "step total rose by 4, matching Cooking and Music only"
+    },
+    {
+      "from": "photos",
+      "to": "preferencesIntro",
+      "when": "the user passed the photo card; the agent did not click Next",
+      "counterAfter": "19/34",
+      "note": "The previous total was 35. Why it became 34 was not identified."
+    },
+    {
+      "from": "preferencesIntro",
+      "to": "relationshipLooking",
+      "when": "Next"
+    },
+    {
+      "from": "relationshipLooking",
+      "to": "matchingStyle",
+      "when": "Next with all five selected"
+    },
+    {
+      "from": "matchingStyle",
+      "to": "occupation",
+      "when": "More dates, faster clicked"
+    },
+    {
+      "from": "occupation",
+      "to": "firstDateBudget",
+      "when": "research notes sent",
+      "pathNote": "occupation appeared on this non-student continuation"
+    },
+    {
+      "from": "firstDateBudget",
+      "to": "hearAbout",
+      "when": "$20-50 clicked"
+    },
+    {
+      "from": "hearAbout",
+      "to": "dealbreakers",
+      "when": "Friend clicked"
+    },
+    {
+      "from": "dealbreakers",
+      "to": "educationLevel",
+      "when": "Next with an empty field"
+    },
+    {
+      "from": "educationLevel",
+      "to": "educationImportance",
+      "when": "high school clicked"
+    },
+    {
+      "from": "educationImportance",
+      "to": "politics",
+      "when": "doesn't matter clicked"
+    },
+    {
+      "from": "politics",
+      "to": "politicsImportance",
+      "when": "a preset click; the continuing click was Center"
+    },
+    {
+      "from": "politicsImportance",
+      "to": "religion",
+      "when": "doesn't matter clicked"
+    },
+    {
+      "from": "religion",
+      "to": "religionImportance",
+      "when": "Next after No religion"
+    },
+    {
+      "from": "religionImportance",
+      "to": "firstMessage",
+      "when": "doesn't matter clicked"
+    },
+    {
+      "from": "firstMessage",
+      "to": "datingHelp",
+      "when": "research notes sent"
+    },
+    {
+      "from": "datingHelp",
+      "to": "home",
+      "when": "Next at step 33/34",
+      "observed": "URL became https://app.tryditto.com/. No 34th onboarding card was shown."
+    },
+    {
+      "from": "onboarding-revisit",
+      "to": "home",
+      "when": "/onboarding was opened again after that Next"
+    }
+  ],
+  "backEdges": [
+    {
+      "from": "expectedEthnicity",
+      "to": "ethnicity",
+      "restored": "White"
+    },
+    {
+      "from": "politicsImportance",
+      "to": "politics",
+      "restored": "the politics options, then a custom research chip was added"
+    }
+  ]
+}

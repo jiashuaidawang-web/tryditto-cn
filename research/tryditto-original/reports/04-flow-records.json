@@ -1,0 +1,240 @@
+{
+  "studyId": "R01",
+  "observedDate": "2026-11-29",
+  "finalSubmit": "Next on datingHelp at 33/34 left onboarding. Verify with iMessage was not clicked. No payment and no message to a user.",
+  "records": [
+    {
+      "n": 1,
+      "card": "name",
+      "step": "1/29",
+      "action": "empty Send, then R01",
+      "next": "gender"
+    },
+    {
+      "n": 2,
+      "card": "gender",
+      "step": "2/29",
+      "action": "Next with no selection stayed; Man clicked",
+      "next": "expectedGender"
+    },
+    {
+      "n": 3,
+      "card": "expectedGender",
+      "step": "3/29",
+      "action": "exclusivity and toggle tests, then Next",
+      "next": "birthday",
+      "counterAfter": "4/31"
+    },
+    {
+      "n": 4,
+      "card": "birthday",
+      "step": "4/31",
+      "action": "2010-01-15 opened confirm and was edited away; 2000-02-31 stayed; 2000-01-15 advanced",
+      "next": "expectedAgeRange"
+    },
+    {
+      "n": 5,
+      "card": "expectedAgeRange",
+      "step": "5/31",
+      "action": "default 22-30; floor 18 and ceiling 50 checked; continued at 18-50",
+      "next": "location"
+    },
+    {
+      "n": 6,
+      "card": "location",
+      "step": "6/31",
+      "action": "cleared the prefilled street, chose San Francisco, CA, tried Walk, Transit, and Drive, time 10 and 120",
+      "next": "ethnicity"
+    },
+    {
+      "n": 7,
+      "card": "ethnicity",
+      "step": "7/31",
+      "action": "Back restored White; East Asian plus White; deselected White",
+      "next": "expectedEthnicity"
+    },
+    {
+      "n": 8,
+      "card": "expectedEthnicity",
+      "step": "8/31",
+      "action": "pair, No Preference exclusive, then East Asian",
+      "next": "expectedPosition"
+    },
+    {
+      "n": 9,
+      "card": "expectedPosition",
+      "step": "9/31",
+      "action": "pair, Prefer not to say exclusive, then They're flexible",
+      "next": "position"
+    },
+    {
+      "n": 10,
+      "card": "position",
+      "step": "10/31",
+      "action": "Next with no selection stayed; I'm flexible advanced",
+      "next": "height"
+    },
+    {
+      "n": 11,
+      "card": "height",
+      "step": "11/31",
+      "action": "switched to cm, 173 cm; Next stayed disabled until the ruler was touched",
+      "next": "heightRange"
+    },
+    {
+      "n": 12,
+      "card": "heightRange",
+      "step": "12/31",
+      "action": "I don't care about height hid the sliders and advanced",
+      "next": "hobbies"
+    },
+    {
+      "n": 13,
+      "card": "hobbies",
+      "step": "13/31",
+      "action": "four presets, custom Birdwatching, max 5, continued with Cooking, Music, Birdwatching",
+      "next": "cookingVibe",
+      "counterAfter": "14/35"
+    },
+    {
+      "n": 14,
+      "card": "cookingVibe",
+      "step": "14/35",
+      "action": "Quick meals and Down to do this on a date",
+      "next": "cookingFavoritePart"
+    },
+    {
+      "n": 15,
+      "card": "cookingFavoritePart",
+      "step": "15/35",
+      "action": "second helpings",
+      "next": "musicTime"
+    },
+    {
+      "n": 16,
+      "card": "musicTime",
+      "step": "16/35",
+      "action": "Listening solo",
+      "next": "musicExperience"
+    },
+    {
+      "n": 17,
+      "card": "musicExperience",
+      "step": "17/35",
+      "action": "a small show",
+      "next": "photos"
+    },
+    {
+      "n": 18,
+      "card": "photos",
+      "step": "18/35",
+      "action": "agent stopped. No upload and no screenshot kept. The user later passed the card.",
+      "next": "preferencesIntro"
+    },
+    {
+      "n": 19,
+      "card": "preferencesIntro",
+      "step": "19/34",
+      "action": "Next",
+      "next": "relationshipLooking"
+    },
+    {
+      "n": 20,
+      "card": "relationshipLooking",
+      "step": "20/34",
+      "action": "empty Next stayed; all five selected, including Not sure yet; max 5 message on the fifth",
+      "next": "matchingStyle"
+    },
+    {
+      "n": 21,
+      "card": "matchingStyle",
+      "step": "21/34",
+      "action": "empty Next stayed; More dates, faster advanced",
+      "next": "occupation"
+    },
+    {
+      "n": 22,
+      "card": "occupation",
+      "step": "22/34",
+      "action": "140 characters accepted; replaced with research notes",
+      "next": "firstDateBudget"
+    },
+    {
+      "n": 23,
+      "card": "firstDateBudget",
+      "step": "23/34",
+      "action": "empty Next stayed; $20-50 advanced",
+      "next": "hearAbout"
+    },
+    {
+      "n": 24,
+      "card": "hearAbout",
+      "step": "24/34",
+      "action": "Other sheet opened and closed without a custom value; Friend advanced",
+      "next": "dealbreakers"
+    },
+    {
+      "n": 25,
+      "card": "dealbreakers",
+      "step": "25/34",
+      "action": "empty Next advanced",
+      "next": "educationLevel"
+    },
+    {
+      "n": 26,
+      "card": "educationLevel",
+      "step": "26/34",
+      "action": "Next disabled with nothing selected; high school advanced. Second option not tested on that visit.",
+      "next": "educationImportance"
+    },
+    {
+      "n": 27,
+      "card": "educationImportance",
+      "step": "27/34",
+      "action": "empty Next stayed; doesn't matter advanced",
+      "next": "politics"
+    },
+    {
+      "n": 28,
+      "card": "politics",
+      "step": "28/34",
+      "action": "Very left advanced; Back; Other saved as research and stayed pressed; Center then advanced",
+      "next": "politicsImportance"
+    },
+    {
+      "n": 29,
+      "card": "politicsImportance",
+      "step": "29/34",
+      "action": "doesn't matter advanced",
+      "next": "religion"
+    },
+    {
+      "n": 30,
+      "card": "religion",
+      "step": "30/34",
+      "action": "custom research pressed; No religion replaced it; Atheist replaced No religion; Atheist toggled off and Next disabled; continued with No religion",
+      "next": "religionImportance"
+    },
+    {
+      "n": 31,
+      "card": "religionImportance",
+      "step": "31/34",
+      "action": "doesn't matter advanced",
+      "next": "firstMessage"
+    },
+    {
+      "n": 32,
+      "card": "firstMessage",
+      "step": "32/34",
+      "action": "empty Next disabled; 800 characters accepted; sent research notes",
+      "next": "datingHelp"
+    },
+    {
+      "n": 33,
+      "card": "datingHelp",
+      "step": "33/34",
+      "action": "five selected, sixth did not stick, one deselected, Next",
+      "next": "home age gate. Card 34 was not shown."
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "studyId": "R01",
+  "observedDate": "2026-11-29",
+  "rule": "Labels below were visible in the UI. Options not opened are omitted here and listed in 07-unverified-branches.md.",
+  "cards": {
+    "login": [
+      "Continue",
+      "Continue with Google",
+      "Continue with Microsoft",
+      "Sign up"
+    ],
+    "signup": [
+      "Continue with School Email",
+      "Continue with Google",
+      "Continue with Microsoft",
+      "Log in"
+    ],
+    "textDittoModal": [
+      "open messages",
+      "i'm a student, use my school email"
+    ],
+    "gender": [
+      "Man",
+      "Woman",
+      "Nonbinary",
+      "Other"
+    ],
+    "expectedGender": [
+      "Men",
+      "Women",
+      "Nonbinary",
+      "Everyone"
+    ],
+    "expectedAgeRange": {
+      "default": [
+        22,
+        30
+      ],
+      "reachable": [
+        18,
+        50
+      ],
+      "aria": [
+        17,
+        51
+      ]
+    },
+    "locationModes": [
+      "Walk",
+      "Transit",
+      "Drive"
+    ],
+    "locationTimeMinutes": {
+      "min": 10,
+      "max": 120,
+      "default": 120
+    },
+    "ethnicity": [
+      "American Indian",
+      "Black/African Descent",
+      "East Asian",
+      "Hispanic/Latino",
+      "Middle Eastern",
+      "Pacific Islander",
+      "South Asian",
+      "South East Asian",
+      "White"
+    ],
+    "expectedEthnicity": [
+      "No Preference",
+      "American Indian",
+      "Black/African Descent",
+      "East Asian",
+      "Hispanic/Latino",
+      "Middle Eastern",
+      "Pacific Islander",
+      "South Asian",
+      "South East Asian",
+      "White"
+    ],
+    "expectedPosition": [
+      "They're more of a top",
+      "They're more of a bottom",
+      "They're more masc",
+      "They're more femme",
+      "They're flexible",
+      "Prefer not to say"
+    ],
+    "position": [
+      "I'm more of a top",
+      "I'm more of a bottom",
+      "I'm flexible",
+      "Prefer not to say"
+    ],
+    "height": {
+      "default": "5'8\" / 173 cm",
+      "cmTicks": [
+        130,
+        140,
+        150,
+        160,
+        170,
+        180,
+        190,
+        200,
+        210,
+        220,
+        230,
+        240
+      ],
+      "ftTicks": [
+        "4'",
+        "5'",
+        "6'",
+        "7'",
+        "8'"
+      ]
+    },
+    "heightRange": {
+      "displayed": [
+        "168cm",
+        "188cm"
+      ],
+      "optOut": "I don't care about height"
+    },
+    "hobbies": [
+      "Cooking",
+      "Music",
+      "Travel",
+      "Reading",
+      "Gym",
+      "Gaming",
+      "Movies/TV",
+      "Art",
+      "custom"
+    ],
+    "cookingVibe": [
+      "Quick meals",
+      "Following recipes",
+      "Making my own recipes",
+      "Baking",
+      "Cooking for friends",
+      "Just getting into it",
+      "Down to do this on a date",
+      "Other"
+    ],
+    "musicTime": [
+      "Listening solo",
+      "Small shows",
+      "Concerts",
+      "Karaoke",
+      "Record stores",
+      "Playing an instrument",
+      "Making music",
+      "Dancing",
+      "Just getting into it",
+      "Down to do this on a date",
+      "Other"
+    ],
+    "relationshipLooking": [
+      "Life partner",
+      "Serious relationship",
+      "Casual dates",
+      "New friends",
+      "Not sure yet"
+    ],
+    "matchingStyle": [
+      "More dates, faster",
+      "A steady mix",
+      "Fewer, better matches",
+      "Wait for the one"
+    ],
+    "firstDateBudget": [
+      "under $20",
+      "$20–50",
+      "$50–100",
+      "$100+",
+      "no preference"
+    ],
+    "hearAbout": [
+      "Friend",
+      "Instagram",
+      "Facebook",
+      "TikTok",
+      "X (Twitter)",
+      "LinkedIn",
+      "Google",
+      "RedNote (Xiaohongshu)",
+      "Fizz",
+      "Email",
+      "Yik Yak",
+      "Other"
+    ],
+    "educationLevel": [
+      "high school",
+      "college degree",
+      "graduate degree",
+      "prefer not to say"
+    ],
+    "importance": [
+      "doesn't matter",
+      "kinda matters",
+      "super important"
+    ],
+    "politics": [
+      "Very left",
+      "Left-leaning",
+      "Center",
+      "Right-leaning",
+      "Very right",
+      "Not political",
+      "Other"
+    ],
+    "religion": [
+      "Atheist",
+      "Agnostic",
+      "Christian",
+      "Catholic",
+      "Jewish",
+      "Muslim",
+      "Hindu",
+      "Buddhist",
+      "Spiritual",
+      "No religion",
+      "Other"
+    ],
+    "datingHelp": [
+      "approaching people",
+      "keeping a convo going",
+      "telling if they're into me",
+      "being more confident",
+      "figuring out what i want",
+      "the date itself",
+      "just get me a date"
+    ]
+  }
+}
