@@ -9,14 +9,24 @@
     "INTENT_HYPOTHESIS_UNCONFIRMED",
     "INTENT_UNCERTAIN",
     "INTENT_UNKNOWN",
+    "RECEIPT_CONSENT_UNKNOWN",
     "RECEIPT_EXPIRED",
     "RECEIPT_INVALID",
+    "RECEIPT_MISSING",
+    "RECEIPT_NOT_YET_EFFECTIVE",
+    "RECEIPT_TIME_INVALID",
     "RECEIPT_VERSION_MISMATCH",
     "RELATIONSHIP_INTENT_UNCONFIRMED",
+    "SNAPSHOT_DIGEST_MISMATCH",
+    "SNAPSHOT_EXPIRED",
     "SNAPSHOT_MISMATCH",
     "SNAPSHOT_NOT_USABLE_FOR_RECOMMENDATION",
+    "SNAPSHOT_NOT_YET_EFFECTIVE",
     "SNAPSHOT_OWNER_MISMATCH",
+    "SNAPSHOT_PENDING_RESTRICTION",
     "SNAPSHOT_PURPOSE_MISMATCH",
+    "SNAPSHOT_TIME_INVALID",
+    "SNAPSHOT_VERSION_MISMATCH",
     "TARGET_UNKNOWN",
     "UNVERIFIED_MODEL_OUTPUT"
   ],
@@ -42,7 +52,10 @@
     "EXPLORE never sets mayEnterCandidatePool",
     "one RECOMMEND direction never sets mayEnterCandidatePool",
     "publishesMatch and publishableCandidate stay false",
-    "a research receipt cannot set realUserAuthorization"
+    "a research receipt cannot set realUserAuthorization",
+    "the general entry blocks when a direction receipt is missing",
+    "snapshot consumption revalidates the digest, versions, and time window",
+    "research pool entry requires exactly two reciprocal directions of one purpose"
   ],
   "observed": {
     "effectiveRecommendation": {

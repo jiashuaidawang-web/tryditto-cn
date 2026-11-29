@@ -20,7 +20,7 @@ from relationship_b04 import (
     PROJECTION_VERSION,
     SCHEMA_VERSION,
 )
-from relationship_b04.eligibility import HARD_BLOCK, PURPOSE_BLOCK, CLARIFY, project_dataset
+from relationship_b04.eligibility import HARD_BLOCK, PURPOSE_BLOCK, CLARIFY, project_dataset, research_receipt
 from relationship_b04.snapshot import REQUIRED_FIELDS, build_research_snapshot
 
 SOURCE_RELATIONSHIPS = "research/product-first/r08-b/datasets/v2/holdout/references/relationships.json"
@@ -36,6 +36,7 @@ FILE_MAP_MANIFESTS = (
     "research/product-first/r08-b/claim-v2/experiment/frozen/frozen-manifest.json",
 )
 PARENT_COMMIT = "14474446406e775a04d218163be85d9595dc543a"
+GATE_FIX_BASELINE = "d599e95ceef1fccea8e0ff90143e653477c5af3d"
 
 
 def _sha256(path: Path) -> str:
@@ -265,7 +266,7 @@ def _report(audit: dict, projection: dict, reconciliation: dict, manifest_sha: s
     ]
     return f"""# B04-F01 报告：关系资格修复与研究快照
 
-日期：2026-11-29。阶段：R08-B / B04-F01。基线：`{PARENT_COMMIT}`。
+日期：2026-11-29。阶段：R08-B / B04-F01。数据集基线：`{PARENT_COMMIT}`。闸门修复起点：`{GATE_FIX_BASELINE}`。
 
 ## 门禁
 
@@ -317,6 +318,16 @@ HP-001 的场景名是 `mutual_fit`。场景名没有绕过闸门。两个方向
 
 单方向 RECOMMEND 不能代替双方都 RECOMMEND。授权撤回、未成年、Blocklist、封禁、对象不兼容、用途不兼容和已确认硬边界都会挡住有效推荐。关键未知、未确认意图、不满足的授权、过期回执和版本不一致的回执不能自动通过。非关键拒答单独出现时不触发这些闸门。
 
+## 回执、快照消费和双向入池
+
+冻结回放的方向回执由 `relationship_b04.build_f01.render_artifacts` 创建。它使用固定实验时间 `{AS_OF}`，对每个方向调用 `research_receipt`，再把该回执显式传入 `project_dataset`。合成回执的 `realUserAuthorization` 和 `publishesMatch` 都是 false。回放不附带快照。
+
+`project_direction`、`project_directions` 和 `project_dataset` 不会补造回执。下游漏传回执、传入 `None` 或空回执时，其他条件合格的 `RECOMMEND` 或 `EXPLORE` 进入 `WAIT`，原因是 `RECEIPT_MISSING`。同意缺失、`UNKNOWN` 或无法识别时原因是 `RECEIPT_CONSENT_UNKNOWN`。明确撤回仍优先返回 `REJECT`。
+
+传入快照时，消费入口按本次 `as_of` 重新调用 `validate_research_snapshot`。校验所有者、用途、来源、协议版本、绑定摘要、内嵌回执和解析后的生效时间。尚未生效、恰好到期、已过期和无效时间都会阻断。快照上已有的 `usableForRecommendation=true` 或空 `problems` 不能覆盖当次失败。方向回执和快照内嵌回执分开校验。
+
+研究候选池要求同一 pair 恰好两个方向，主体不同且严格互反，用途一致，并与入口提供的 pair 元数据一致。两个方向都得到有效 `RECOMMEND` 才入池。重复方向、缺反向、自配、非互反、用途不一致或单向 `EXPLORE` 时，方向和 pair 都不入池。
+
 ## 研究快照
 
 `AI_CANDIDATE` 仍没有可安全投影的标准知识。关系实验只接受 `REVIEWED_SYNTHETIC` 或 `DETERMINISTIC_QUESTIONNAIRE`。两类来源的 `realUserAuthorization` 都固定为 false。摘要绑定 schema、dictionary、policy 和授权上下文。HP-001 的示例快照保留关键未知，因此 `usableForRecommendation=false`。
@@ -367,7 +378,7 @@ def _contract() -> str:
 
 ## 推荐边界
 
-关键未知、隔离失败、模型候选和试图写成真实授权的上下文都使 `usableForRecommendation=false`。快照即使可用于研究投影，也不能把方向资格从失败或待澄清改成通过。`publishesMatch` 和 `realPublicationCapability` 都是 false。
+关键未知、隔离失败、模型候选和试图写成真实授权的上下文都使 `usableForRecommendation=false`。消费投影时不信任这份标志，也不信任当时写下的空 `problems`。投影按自己的 `as_of` 重新验证摘要、版本、内嵌回执和有效时间。尚未生效、恰好到期、已过期或时间无法解析时不能推荐。快照即使可用于研究投影，也不能把方向资格从失败或待澄清改成通过，也不能代替缺失的方向回执。`publishesMatch` 和 `realPublicationCapability` 都是 false。
 """
 
 
@@ -377,7 +388,9 @@ def render_artifacts() -> dict[str, str]:
         raise RuntimeError("historical freeze mismatch: " + ", ".join(failures))
     source_path = ROOT / SOURCE_RELATIONSHIPS
     source = _load(source_path)
-    projection = project_dataset(source)
+    receipts = [research_receipt(direction, as_of=AS_OF, expires_at=EXPIRES_AT) for direction in source["directions"]]
+    projection = project_dataset(source, receipts=receipts, as_of=AS_OF)
+    projection["receiptsCreatedBy"] = "relationship_b04.build_f01.render_artifacts"
     projection["source"] = {
         "version": source["version"],
         "path": SOURCE_RELATIONSHIPS,
@@ -424,6 +437,9 @@ def render_artifacts() -> dict[str, str]:
             "one RECOMMEND direction never sets mayEnterCandidatePool",
             "publishesMatch and publishableCandidate stay false",
             "a research receipt cannot set realUserAuthorization",
+            "the general entry blocks when a direction receipt is missing",
+            "snapshot consumption revalidates the digest, versions, and time window",
+            "research pool entry requires exactly two reciprocal directions of one purpose",
         ],
         "observed": {
             "effectiveRecommendation": dict(sorted(Counter(row["effectiveRecommendation"] for row in projection["directions"]).items())),
@@ -438,6 +454,8 @@ def render_artifacts() -> dict[str, str]:
     manifest = {
         "id": PROJECTION_VERSION,
         "parentCommit": PARENT_COMMIT,
+        "gateFixBaseline": GATE_FIX_BASELINE,
+        "receiptsCreatedBy": "relationship_b04.build_f01.render_artifacts",
         "sourceDataset": source["version"],
         "sourceRelationshipsSha256": projection["source"]["sha256"],
         "labelKind": "DETERMINISTIC_ELIGIBILITY_PROJECTION",

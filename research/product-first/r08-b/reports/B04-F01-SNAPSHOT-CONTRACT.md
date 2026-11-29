@@ -24,4 +24,4 @@
 
 ## 推荐边界
 
-关键未知、隔离失败、模型候选和试图写成真实授权的上下文都使 `usableForRecommendation=false`。快照即使可用于研究投影，也不能把方向资格从失败或待澄清改成通过。`publishesMatch` 和 `realPublicationCapability` 都是 false。
+关键未知、隔离失败、模型候选和试图写成真实授权的上下文都使 `usableForRecommendation=false`。消费投影时不信任这份标志，也不信任当时写下的空 `problems`。投影按自己的 `as_of` 重新验证摘要、版本、内嵌回执和有效时间。尚未生效、恰好到期、已过期或时间无法解析时不能推荐。快照即使可用于研究投影，也不能把方向资格从失败或待澄清改成通过，也不能代替缺失的方向回执。`publishesMatch` 和 `realPublicationCapability` 都是 false。

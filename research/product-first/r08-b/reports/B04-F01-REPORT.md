@@ -1,6 +1,6 @@
 # B04-F01 报告：关系资格修复与研究快照
 
-日期：2026-11-29。阶段：R08-B / B04-F01。基线：`14474446406e775a04d218163be85d9595dc543a`。
+日期：2026-11-29。阶段：R08-B / B04-F01。数据集基线：`14474446406e775a04d218163be85d9595dc543a`。闸门修复起点：`d599e95ceef1fccea8e0ff90143e653477c5af3d`。
 
 ## 门禁
 
@@ -18,7 +18,7 @@ F01 的资格投影已经可以复现。正式 B04 仍等待独立审计。本�
 - 新投影：`r08b-relationship-eligibility-b04-f01`。
 - 标签性质：确定性资格投影。它不替换 `provisionalRecommendation`，也不是独立人工关系语义金标。
 - 协议：schema `r08b-research-snapshot-b04-f01`，dictionary `claim-v2-dict-0.2`，policy `r08b-eligibility-policy-b04-f01`。
-- 投影清单 SHA-256：`85ce4fe2bbc1439ae22296b04606e47d461fd5bf82101871481f702ea180b7ed`。
+- 投影清单 SHA-256：`6eba47c4aff4dd577b57e9bffe58bb4257a036a6e5abf36493670262c5cc7ae9`。
 
 原始 holdout inputs、references、relationship labels、历史 manifest 和历史 SHA-256 都没有改写。Holdout 没有用来调整 Prompt 或训练关系模型。
 
@@ -77,6 +77,16 @@ HP-001 的场景名是 `mutual_fit`。场景名没有绕过闸门。两个方向
 另有 28 条画像为 `NOT_RECOMMENDED_UNDER_HYPOTHESIS`，原始用途状态却写成 `PURPOSE_ELIGIBLE`。新的用途判断改为 INCOMPATIBLE，有效推荐为 REJECT。原始用途状态保留在 `originalEligibilityStatus`。
 
 单方向 RECOMMEND 不能代替双方都 RECOMMEND。授权撤回、未成年、Blocklist、封禁、对象不兼容、用途不兼容和已确认硬边界都会挡住有效推荐。关键未知、未确认意图、不满足的授权、过期回执和版本不一致的回执不能自动通过。非关键拒答单独出现时不触发这些闸门。
+
+## 回执、快照消费和双向入池
+
+冻结回放的方向回执由 `relationship_b04.build_f01.render_artifacts` 创建。它使用固定实验时间 `2026-11-29T00:00:00`，对每个方向调用 `research_receipt`，再把该回执显式传入 `project_dataset`。合成回执的 `realUserAuthorization` 和 `publishesMatch` 都是 false。回放不附带快照。
+
+`project_direction`、`project_directions` 和 `project_dataset` 不会补造回执。下游漏传回执、传入 `None` 或空回执时，其他条件合格的 `RECOMMEND` 或 `EXPLORE` 进入 `WAIT`，原因是 `RECEIPT_MISSING`。同意缺失、`UNKNOWN` 或无法识别时原因是 `RECEIPT_CONSENT_UNKNOWN`。明确撤回仍优先返回 `REJECT`。
+
+传入快照时，消费入口按本次 `as_of` 重新调用 `validate_research_snapshot`。校验所有者、用途、来源、协议版本、绑定摘要、内嵌回执和解析后的生效时间。尚未生效、恰好到期、已过期和无效时间都会阻断。快照上已有的 `usableForRecommendation=true` 或空 `problems` 不能覆盖当次失败。方向回执和快照内嵌回执分开校验。
+
+研究候选池要求同一 pair 恰好两个方向，主体不同且严格互反，用途一致，并与入口提供的 pair 元数据一致。两个方向都得到有效 `RECOMMEND` 才入池。重复方向、缺反向、自配、非互反、用途不一致或单向 `EXPLORE` 时，方向和 pair 都不入池。
 
 ## 研究快照
 

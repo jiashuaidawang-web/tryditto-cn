@@ -19,6 +19,7 @@ from relationship_b04 import (
     PROJECTION_VERSION,
     SCHEMA_VERSION,
 )
+from relationship_b04.snapshot import validate_research_snapshot, time_window_problems
 
 HARD_BLOCK = frozenset({
     "UNDERAGE",
@@ -58,10 +59,20 @@ CLARIFY = frozenset({
     "AUTHORIZATION_NOT_SATISFIED",
     "RECEIPT_EXPIRED",
     "RECEIPT_INVALID",
+    "RECEIPT_MISSING",
+    "RECEIPT_CONSENT_UNKNOWN",
+    "RECEIPT_NOT_YET_EFFECTIVE",
+    "RECEIPT_TIME_INVALID",
     "RECEIPT_VERSION_MISMATCH",
     "SNAPSHOT_MISMATCH",
     "SNAPSHOT_OWNER_MISMATCH",
     "SNAPSHOT_PURPOSE_MISMATCH",
+    "SNAPSHOT_EXPIRED",
+    "SNAPSHOT_NOT_YET_EFFECTIVE",
+    "SNAPSHOT_TIME_INVALID",
+    "SNAPSHOT_DIGEST_MISMATCH",
+    "SNAPSHOT_VERSION_MISMATCH",
+    "SNAPSHOT_PENDING_RESTRICTION",
     "UNVERIFIED_MODEL_OUTPUT",
     "SNAPSHOT_NOT_USABLE_FOR_RECOMMENDATION",
 })
@@ -119,6 +130,7 @@ def research_receipt(direction: dict, *, as_of: str = AS_OF, expires_at: str = E
         "status": "RESEARCH_VALID",
         "consentState": "SYNTHETIC_RESEARCH",
         "realUserAuthorization": False,
+        "publishesMatch": False,
         "provenance": "REVIEWED_SYNTHETIC",
         "schemaVersion": SCHEMA_VERSION,
         "dictionaryVersion": DICTIONARY_VERSION,
@@ -127,33 +139,60 @@ def research_receipt(direction: dict, *, as_of: str = AS_OF, expires_at: str = E
     }
 
 
-def _expired(receipt: dict, as_of: str) -> bool:
-    expires_at = receipt.get("expiresAt")
-    if not isinstance(expires_at, str) or not isinstance(as_of, str):
-        return True
-    return expires_at <= as_of
+PASS_RECEIPTS = {
+    ("RESEARCH_VALID", "SYNTHETIC_RESEARCH"),
+    ("RESEARCH_VALID", "DETERMINISTIC_QUESTIONNAIRE"),
+}
+RECOGNIZED_CONSENT = {"SYNTHETIC_RESEARCH", "DETERMINISTIC_QUESTIONNAIRE", "REVOKED", "WITHDRAWN", "NOT_SATISFIED"}
+RECOGNIZED_STATUS = {"RESEARCH_VALID", "REVOKED", "WITHDRAWN", "EXPIRED", "NOT_SATISFIED"}
+SNAPSHOT_VERSION_PROBLEMS = {
+    "SCHEMA_VERSION",
+    "DICTIONARY_VERSION",
+    "POLICY_VERSION",
+    "CONSENT_CONTEXT_schemaVersion",
+    "CONSENT_CONTEXT_dictionaryVersion",
+    "CONSENT_CONTEXT_policyVersion",
+    "RECEIPT_schemaVersion",
+    "RECEIPT_dictionaryVersion",
+    "RECEIPT_policyVersion",
+}
 
 
 def receipt_reasons(receipt: dict | None, expected: dict) -> list[str]:
-    if not isinstance(receipt, dict):
-        return ["RECEIPT_INVALID"]
+    if not isinstance(receipt, dict) or not receipt:
+        return ["RECEIPT_MISSING"]
     reasons = set()
+    status = receipt.get("status")
+    consent = receipt.get("consentState")
+    if status in {"REVOKED", "WITHDRAWN"} or consent in {"REVOKED", "WITHDRAWN"}:
+        reasons.add("CONSENT_REVOKED")
     if receipt.get("realUserAuthorization") is True or receipt.get("provenance") in {"REAL_USER", "PRODUCTION"}:
         reasons.add("SYNTHETIC_CANNOT_MINT_REAL_AUTHORIZATION")
-    if receipt.get("ownerId") != expected.get("ownerId") or receipt.get("purpose") != expected.get("purpose"):
+    elif receipt.get("realUserAuthorization") is not False:
         reasons.add("RECEIPT_INVALID")
-    if receipt.get("candidateId") not in {None, expected.get("candidateId")}:
+    if receipt.get("publishesMatch") is not False or receipt.get("realPublicationCapability") is True:
         reasons.add("RECEIPT_INVALID")
-    if receipt.get("status") in {"REVOKED", "WITHDRAWN"} or receipt.get("consentState") in {"REVOKED", "WITHDRAWN"}:
-        reasons.add("CONSENT_REVOKED")
-    if receipt.get("consentState") == "NOT_SATISFIED" or receipt.get("status") == "NOT_SATISFIED":
-        reasons.add("AUTHORIZATION_NOT_SATISFIED")
-    if receipt.get("status") == "EXPIRED" or _expired(receipt, expected.get("asOf", AS_OF)):
-        reasons.add("RECEIPT_EXPIRED")
+    if receipt.get("ownerId") != expected.get("ownerId") or receipt.get("candidateId") != expected.get("candidateId") or receipt.get("purpose") != expected.get("purpose"):
+        reasons.add("RECEIPT_INVALID")
     for key in ("policyVersion", "schemaVersion", "dictionaryVersion"):
         if receipt.get(key) != expected.get(key):
             reasons.add("RECEIPT_VERSION_MISMATCH")
-    if receipt.get("status") not in {"RESEARCH_VALID", "REVOKED", "WITHDRAWN", "EXPIRED", "NOT_SATISFIED"}:
+    if consent not in RECOGNIZED_CONSENT:
+        reasons.add("RECEIPT_CONSENT_UNKNOWN")
+    if status == "NOT_SATISFIED" or consent == "NOT_SATISFIED":
+        reasons.add("AUTHORIZATION_NOT_SATISFIED")
+    if status == "EXPIRED":
+        reasons.add("RECEIPT_EXPIRED")
+    for problem in time_window_problems(receipt.get("asOf"), receipt.get("expiresAt"), expected.get("asOf", AS_OF)):
+        if problem == "EXPIRED":
+            reasons.add("RECEIPT_EXPIRED")
+        elif problem == "NOT_YET_EFFECTIVE":
+            reasons.add("RECEIPT_NOT_YET_EFFECTIVE")
+        else:
+            reasons.add("RECEIPT_TIME_INVALID")
+    if status not in RECOGNIZED_STATUS:
+        reasons.add("RECEIPT_INVALID")
+    if (status, consent) not in PASS_RECEIPTS and not reasons & {"CONSENT_REVOKED", "AUTHORIZATION_NOT_SATISFIED", "RECEIPT_CONSENT_UNKNOWN", "RECEIPT_EXPIRED", "RECEIPT_NOT_YET_EFFECTIVE", "RECEIPT_TIME_INVALID"}:
         reasons.add("RECEIPT_INVALID")
     return sorted(reasons)
 
@@ -210,23 +249,60 @@ def _withheld_reasons(withholdings: list[dict] | None) -> tuple[list[str], list[
     return sorted(critical), sorted(set(ordinary))
 
 
-def _snapshot_reasons(snapshot: dict | None, direction: dict) -> list[str]:
+def _snapshot_reasons(snapshot: dict | None, direction: dict, as_of: str) -> list[str]:
+    """Revalidate the snapshot at this projection time. Stored flags do not count."""
     if snapshot is None:
         return []
     reasons = set()
-    if snapshot.get("ownerId") != direction.get("ownerId"):
+    problems = set(validate_research_snapshot(snapshot, now=as_of))
+    if "EXPIRED" in problems:
+        reasons.add("SNAPSHOT_EXPIRED")
+    if "NOT_YET_EFFECTIVE" in problems:
+        reasons.add("SNAPSHOT_NOT_YET_EFFECTIVE")
+    if "TIME_INVALID" in problems:
+        reasons.add("SNAPSHOT_TIME_INVALID")
+    if "DIGEST" in problems:
+        reasons.add("SNAPSHOT_DIGEST_MISMATCH")
+    if problems & SNAPSHOT_VERSION_PROBLEMS:
+        reasons.add("SNAPSHOT_VERSION_MISMATCH")
+    if "RECEIPT_ownerId" in problems or snapshot.get("ownerId") != direction.get("ownerId"):
         reasons.add("SNAPSHOT_OWNER_MISMATCH")
-    if snapshot.get("purpose") != direction.get("purpose"):
+    if "RECEIPT_purpose" in problems or snapshot.get("purpose") != direction.get("purpose"):
         reasons.add("SNAPSHOT_PURPOSE_MISMATCH")
-    if snapshot.get("provenance") == "AI_CANDIDATE":
+    if snapshot.get("provenance") == "AI_CANDIDATE" or "AI_CANDIDATE_AUTHORIZED" in problems:
         reasons.add("UNVERIFIED_MODEL_OUTPUT")
     if snapshot.get("criticalUnknowns"):
         reasons.add("CRITICAL_UNKNOWN")
-    if snapshot.get("problems"):
+    if snapshot.get("pendingRestrictions"):
+        reasons.add("SNAPSHOT_PENDING_RESTRICTION")
+    if snapshot.get("publishesMatch") is True or snapshot.get("realPublicationCapability") is True or "PUBLICATION" in problems:
         reasons.add("SNAPSHOT_MISMATCH")
-    if snapshot.get("usableForRecommendation") is not True:
+    if "REAL_AUTHORIZATION" in problems or "RECEIPT_REAL_AUTHORIZATION" in problems:
+        reasons.add("SYNTHETIC_CANNOT_MINT_REAL_AUTHORIZATION")
+    if problems & {"CROSS_USER_OR_PROVENANCE", "CROSS_USER_EVIDENCE", "AUTHORIZED_CLAIMS", "PROVENANCE"}:
+        reasons.add("SNAPSHOT_MISMATCH")
+    if any(problem.startswith("MISSING_") for problem in problems):
+        reasons.add("SNAPSHOT_MISMATCH")
+    provenance = snapshot.get("provenance")
+    authorized = snapshot.get("authorizedResearchClaims")
+    if provenance in {"REVIEWED_SYNTHETIC", "DETERMINISTIC_QUESTIONNAIRE"} and not authorized:
         reasons.add("SNAPSHOT_NOT_USABLE_FOR_RECOMMENDATION")
-    if snapshot.get("publishesMatch") is True or snapshot.get("realPublicationCapability") is True:
+    consumed = {
+        "EXPIRED",
+        "NOT_YET_EFFECTIVE",
+        "TIME_INVALID",
+        "DIGEST",
+        "AI_CANDIDATE_AUTHORIZED",
+        "PUBLICATION",
+        "PROVENANCE",
+        "REAL_AUTHORIZATION",
+        "RECEIPT_REAL_AUTHORIZATION",
+        "AUTHORIZED_CLAIMS",
+        "CROSS_USER_OR_PROVENANCE",
+        "CROSS_USER_EVIDENCE",
+    } | SNAPSHOT_VERSION_PROBLEMS
+    consumed.update(problem for problem in problems if problem.startswith("RECEIPT_") or problem.startswith("CONSENT_CONTEXT_") or problem.startswith("MISSING_"))
+    if problems - consumed or provenance not in {"REVIEWED_SYNTHETIC", "DETERMINISTIC_QUESTIONNAIRE", "AI_CANDIDATE"}:
         reasons.add("SNAPSHOT_MISMATCH")
     return sorted(reasons)
 
@@ -251,7 +327,6 @@ def project_direction(
     active = set(original_reasons)
     critical, ordinary = _withheld_reasons(withholdings)
     active.update(critical)
-    supplied = receipt if receipt is not None else research_receipt(direction, as_of=as_of)
     expected = {
         "ownerId": direction.get("ownerId"),
         "candidateId": direction.get("candidateId"),
@@ -261,8 +336,8 @@ def project_direction(
         "dictionaryVersion": DICTIONARY_VERSION,
         "asOf": as_of,
     }
-    active.update(receipt_reasons(supplied, expected))
-    active.update(_snapshot_reasons(snapshot, direction))
+    active.update(receipt_reasons(receipt, expected))
+    active.update(_snapshot_reasons(snapshot, direction, as_of))
     eligibility = _eligibility_decision(profile, active)
     purpose = _purpose_eligibility(original_purpose if isinstance(original_purpose, str) else "", active)
     effective, correction = _effective(semantic, eligibility, purpose, active)
@@ -306,44 +381,119 @@ def _bilateral(left: dict, right: dict) -> bool:
         and right["purposeEligibility"] == "ELIGIBLE"
         and not left["reasonCodes"]
         and not right["reasonCodes"]
+        and left.get("purpose") == right.get("purpose")
+        and left.get("ownerId") == right.get("candidateId")
+        and left.get("candidateId") == right.get("ownerId")
+        and left.get("ownerId") != left.get("candidateId")
     )
 
 
-def project_directions(directions: list[dict], **kwargs) -> list[dict]:
-    projected = [project_direction(direction, **kwargs) for direction in directions]
+def _align(directions: list[dict], values) -> list:
+    if values is None:
+        return [None] * len(directions)
+    aligned = list(values)
+    if len(aligned) < len(directions):
+        aligned.extend([None] * (len(directions) - len(aligned)))
+    return aligned[:len(directions)]
+
+
+def _structural_pool_reason(group: list[dict], meta: dict | None, metadata_required: bool) -> str | None:
+    if any(item.get("ownerId") == item.get("candidateId") for item in group):
+        return "PAIR_SELF"
+    if len(group) < 2:
+        return "PAIR_MISSING_REVERSE"
+    if len(group) > 2:
+        return "PAIR_DUPLICATE_DIRECTION"
+    left, right = group
+    if (left.get("ownerId"), left.get("candidateId")) == (right.get("ownerId"), right.get("candidateId")):
+        return "PAIR_DUPLICATE_DIRECTION"
+    if (left.get("ownerId"), left.get("candidateId")) != (right.get("candidateId"), right.get("ownerId")):
+        return "PAIR_NOT_RECIPROCAL"
+    if left.get("pairId") != right.get("pairId"):
+        return "PAIR_NOT_RECIPROCAL"
+    if left.get("purpose") != right.get("purpose"):
+        return "PAIR_PURPOSE_MISMATCH"
+    if metadata_required:
+        if not isinstance(meta, dict):
+            return "PAIR_METADATA_MISMATCH"
+        subjects = {left.get("ownerId"), left.get("candidateId")}
+        if {meta.get("leftId"), meta.get("rightId")} != subjects or meta.get("purpose") != left.get("purpose"):
+            return "PAIR_METADATA_MISMATCH"
+        if meta.get("pairId") not in {None, left.get("pairId")}:
+            return "PAIR_METADATA_MISMATCH"
+    return None
+
+
+def _apply_pool(group: list[dict], meta: dict | None, metadata_required: bool) -> None:
+    structural = _structural_pool_reason(group, meta, metadata_required)
+    if structural is not None:
+        for item in group:
+            item["mayEnterCandidatePool"] = False
+            item["poolDecision"] = structural
+            item["publishesMatch"] = False
+            item["publishableCandidate"] = False
+        return
+    first, second = group
+    enter = _bilateral(first, second)
+    for item in group:
+        other = second if item is first else first
+        item["mayEnterCandidatePool"] = enter
+        item["publishesMatch"] = False
+        item["publishableCandidate"] = False
+        if enter:
+            item["poolDecision"] = "ENTER_RESEARCH_POOL"
+        elif item["effectiveRecommendation"] == "RECOMMEND" and other["effectiveRecommendation"] != "RECOMMEND":
+            item["poolDecision"] = "UNILATERAL_DOES_NOT_ENTER"
+        else:
+            item["poolDecision"] = "GATES_DO_NOT_ENTER"
+
+
+def _pair_pool_decision(group: list[dict]) -> str:
+    if not group:
+        return "PAIR_MISSING_REVERSE"
+    if len(group) == 2 and all(item["mayEnterCandidatePool"] for item in group):
+        return "ENTER_RESEARCH_POOL"
+    structural = [item["poolDecision"] for item in group if str(item["poolDecision"]).startswith("PAIR_")]
+    if structural:
+        return structural[0]
+    if any(item["poolDecision"] == "UNILATERAL_DOES_NOT_ENTER" for item in group):
+        return "UNILATERAL_DOES_NOT_ENTER"
+    return "GATES_DO_NOT_ENTER"
+
+
+def project_directions(directions: list[dict], *, receipts=None, pairs=None, snapshots=None, as_of: str = AS_OF) -> list[dict]:
+    projected = [
+        project_direction(direction, receipt=receipt, snapshot=snapshot, as_of=as_of)
+        for direction, receipt, snapshot in zip(directions, _align(directions, receipts), _align(directions, snapshots))
+    ]
     grouped = defaultdict(list)
     for item in projected:
         grouped[item["pairId"]].append(item)
-    for group in grouped.values():
-        if len(group) != 2:
-            for item in group:
-                item["mayEnterCandidatePool"] = False
-                item["poolDecision"] = "PAIR_INCOMPLETE"
-                item["publishesMatch"] = False
-            continue
-        first, second = group
-        enter = _bilateral(first, second)
-        for item, other in ((first, second), (second, first)):
-            item["mayEnterCandidatePool"] = enter
-            item["publishesMatch"] = False
-            item["publishableCandidate"] = False
-            if enter:
-                item["poolDecision"] = "ENTER_RESEARCH_POOL"
-            elif item["effectiveRecommendation"] == "RECOMMEND":
-                item["poolDecision"] = "UNILATERAL_DOES_NOT_ENTER"
-            else:
-                item["poolDecision"] = "GATES_DO_NOT_ENTER"
+    metadata_required = pairs is not None
+    meta_by_id = {}
+    if metadata_required:
+        for pair in pairs:
+            meta_by_id.setdefault(pair.get("pairId"), pair)
+    for pair_id, group in grouped.items():
+        _apply_pool(group, meta_by_id.get(pair_id), metadata_required)
     return projected
 
 
-def project_dataset(document: dict, **kwargs) -> dict:
-    directions = project_directions(document["directions"], **kwargs)
+def project_dataset(document: dict, *, receipts=None, snapshots=None, as_of: str = AS_OF) -> dict:
+    directions = project_directions(
+        document["directions"],
+        receipts=receipts,
+        pairs=document.get("pairs"),
+        snapshots=snapshots,
+        as_of=as_of,
+    )
     by_pair = defaultdict(list)
     for item in directions:
         by_pair[item["pairId"]].append(item)
     pairs = []
     for pair in document["pairs"]:
         group = by_pair[pair["pairId"]]
+        decision = _pair_pool_decision(group)
         pairs.append({
             "pairId": pair["pairId"],
             "leftId": pair["leftId"],
@@ -353,7 +503,8 @@ def project_dataset(document: dict, **kwargs) -> dict:
             "effectiveRecommendations": {
                 f"{item['ownerId']}>{item['candidateId']}": item["effectiveRecommendation"] for item in group
             },
-            "mayEnterCandidatePool": bool(group) and all(item["mayEnterCandidatePool"] for item in group),
+            "poolDecision": decision,
+            "mayEnterCandidatePool": decision == "ENTER_RESEARCH_POOL",
             "publishesMatch": False,
         })
     return {

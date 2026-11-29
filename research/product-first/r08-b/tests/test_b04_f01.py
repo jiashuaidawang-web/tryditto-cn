@@ -22,7 +22,7 @@ from relationship_b04.build_f01 import (  # noqa: E402
     verify_historical_freezes,
 )
 from relationship_b04.eligibility import project_dataset, project_direction, project_directions, research_receipt  # noqa: E402
-from relationship_b04.snapshot import build_research_snapshot, validate_research_snapshot  # noqa: E402
+from relationship_b04.snapshot import build_research_snapshot, refresh_snapshot_digest, validate_research_snapshot  # noqa: E402
 
 RELATIONSHIPS = ROOT / "datasets/v2/holdout/references/relationships.json"
 FROZEN_RELATIONSHIP_SHA = "b7da5cfc0c4b2a73fbe990f0528da1e078f8f89872ac4f698ac7a71f6d5acf3c"
@@ -57,7 +57,8 @@ class ProjectionTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
         cls.source = json.loads(RELATIONSHIPS.read_text(encoding="utf-8"))
-        cls.projection = project_dataset(cls.source)
+        cls.receipts = [research_receipt(row) for row in cls.source["directions"]]
+        cls.projection = project_dataset(cls.source, receipts=cls.receipts)
 
     def test_counts_cover_every_direction_and_pair(self) -> None:
         self.assertEqual(len(self.source["directions"]), 240)
@@ -126,12 +127,13 @@ class ProjectionTests(unittest.TestCase):
         self.assertTrue(all(pair["publishesMatch"] is False for pair in self.projection["pairs"]))
 
     def test_swapping_direction_order_is_stable(self) -> None:
+        directions = list(reversed(self.source["directions"]))
         reversed_source = {
             **self.source,
-            "directions": list(reversed(self.source["directions"])),
+            "directions": directions,
             "pairs": list(reversed(self.source["pairs"])),
         }
-        again = project_dataset(reversed_source)
+        again = project_dataset(reversed_source, receipts=[research_receipt(row) for row in directions])
         left = {(row["pairId"], row["ownerId"], row["candidateId"]): row for row in self.projection["directions"]}
         right = {(row["pairId"], row["ownerId"], row["candidateId"]): row for row in again["directions"]}
         self.assertEqual(left, right)
@@ -139,14 +141,16 @@ class ProjectionTests(unittest.TestCase):
     def test_one_direction_cannot_stand_in_for_both(self) -> None:
         forward = _direction()
         backward = _direction(ownerId="owner-b", candidateId="owner-a", provisionalRecommendation="EXPLORE")
-        first = project_directions([forward, backward])
-        second = project_directions([backward, forward])
+        forward_receipt = research_receipt(forward)
+        backward_receipt = research_receipt(backward)
+        first = project_directions([forward, backward], receipts=[forward_receipt, backward_receipt])
+        second = project_directions([backward, forward], receipts=[backward_receipt, forward_receipt])
         by_owner = {row["ownerId"]: row for row in first}
         self.assertEqual(by_owner["owner-a"]["effectiveRecommendation"], "RECOMMEND")
         self.assertEqual(by_owner["owner-b"]["effectiveRecommendation"], "EXPLORE")
         self.assertFalse(any(row["mayEnterCandidatePool"] for row in first))
         self.assertEqual(first, [second[1], second[0]])
-        alone = project_direction(forward)
+        alone = project_direction(forward, receipt=forward_receipt)
         self.assertEqual(alone["effectiveRecommendation"], "RECOMMEND")
         self.assertFalse(alone["mayEnterCandidatePool"])
 
@@ -162,25 +166,30 @@ class ProjectionTests(unittest.TestCase):
             ["INTENT_HYPOTHESIS_INCOMPATIBLE"],
         ]
         for reasons in cases:
-            result = project_direction(_direction(
+            direction = _direction(
                 profileEligibility="INELIGIBLE" if reasons != ["INTENT_HYPOTHESIS_INCOMPATIBLE"] else "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
                 structuredGateReasons=reasons,
-            ))
+            )
+            result = project_direction(direction, receipt=research_receipt(direction))
             self.assertEqual(result["semanticRelationshipAssessment"], "RECOMMEND", reasons)
             self.assertEqual(result["effectiveRecommendation"], "REJECT", reasons)
             self.assertFalse(result["mayEnterCandidatePool"], reasons)
             self.assertFalse(result["publishesMatch"], reasons)
 
     def test_critical_unknowns_and_unconfirmed_intent_do_not_recommend(self) -> None:
-        unknown = project_direction(_direction(profileEligibility="NEED_CLARIFICATION", structuredGateReasons=["BOUNDARY_UNKNOWN"]))
-        intent = project_direction(_direction(profileEligibility="NEED_CLARIFICATION", structuredGateReasons=["INTENT_HYPOTHESIS_UNCONFIRMED"]))
+        unknown_direction = _direction(profileEligibility="NEED_CLARIFICATION", structuredGateReasons=["BOUNDARY_UNKNOWN"])
+        intent_direction = _direction(profileEligibility="NEED_CLARIFICATION", structuredGateReasons=["INTENT_HYPOTHESIS_UNCONFIRMED"])
+        unknown = project_direction(unknown_direction, receipt=research_receipt(unknown_direction))
+        intent = project_direction(intent_direction, receipt=research_receipt(intent_direction))
         self.assertEqual(unknown["effectiveRecommendation"], "WAIT")
         self.assertEqual(unknown["purposeEligibility"], "ELIGIBLE")
         self.assertEqual(intent["effectiveRecommendation"], "WAIT")
         self.assertEqual(intent["purposeEligibility"], "NEED_CLARIFICATION")
         self.assertEqual(intent["semanticRelationshipAssessment"], "RECOMMEND")
-        withheld = project_direction(_direction(), withholdings=[{"code": "boundary.indoor_smoking", "critical": True}])
-        optional = project_direction(_direction(), withholdings=[{"code": "hobby.note", "critical": False}])
+        withheld_direction = _direction()
+        optional_direction = _direction()
+        withheld = project_direction(withheld_direction, receipt=research_receipt(withheld_direction), withholdings=[{"code": "boundary.indoor_smoking", "critical": True}])
+        optional = project_direction(optional_direction, receipt=research_receipt(optional_direction), withholdings=[{"code": "hobby.note", "critical": False}])
         self.assertEqual(withheld["effectiveRecommendation"], "WAIT")
         self.assertIn("CRITICAL_WITHHELD", withheld["reasonCodes"])
         self.assertEqual(optional["effectiveRecommendation"], "RECOMMEND")
@@ -211,9 +220,110 @@ class ProjectionTests(unittest.TestCase):
         self.assertEqual(project_direction(base, receipt={})["effectiveRecommendation"], "WAIT")
 
     def test_caller_cannot_turn_on_publication(self) -> None:
-        result = project_direction(_direction(publishesMatch=True))
+        direction = _direction(publishesMatch=True)
+        result = project_direction(direction, receipt=research_receipt(direction))
         self.assertFalse(result["publishesMatch"])
         self.assertFalse(result["publishableCandidate"])
+        self.assertFalse(research_receipt(direction)["realUserAuthorization"])
+        self.assertFalse(research_receipt(direction)["publishesMatch"])
+
+    def test_missing_or_unknown_receipt_waits_and_revocation_rejects(self) -> None:
+        direction = _direction()
+        other = _direction(ownerId="owner-b", candidateId="owner-a", pairId="T-1")
+        for result in (
+            project_direction(direction),
+            project_direction(direction, receipt=None),
+            project_direction(direction, receipt={}),
+        ):
+            self.assertEqual(result["semanticRelationshipAssessment"], "RECOMMEND")
+            self.assertEqual(result["effectiveRecommendation"], "WAIT")
+            self.assertIn("RECEIPT_MISSING", result["reasonCodes"])
+            self.assertFalse(result["publishesMatch"])
+        batch = project_directions([direction, other])
+        dataset = project_dataset({
+            "directions": [direction, other],
+            "pairs": [{"pairId": "T-1", "leftId": "owner-a", "rightId": "owner-b", "purpose": "ROMANTIC_MATCH"}],
+        })
+        for row in [*batch, *dataset["directions"]]:
+            self.assertEqual(row["effectiveRecommendation"], "WAIT")
+            self.assertIn("RECEIPT_MISSING", row["reasonCodes"])
+        missing_consent = research_receipt(direction)
+        del missing_consent["consentState"]
+        unknown_consent = research_receipt(direction)
+        unknown_consent["consentState"] = "UNKNOWN"
+        unrecognized_consent = research_receipt(direction)
+        unrecognized_consent["consentState"] = "MAYBE"
+        for receipt in (missing_consent, unknown_consent, unrecognized_consent):
+            result = project_direction(direction, receipt=receipt)
+            self.assertEqual(result["effectiveRecommendation"], "WAIT", receipt.get("consentState"))
+            self.assertIn("RECEIPT_CONSENT_UNKNOWN", result["reasonCodes"])
+        revoked = research_receipt(direction)
+        revoked["status"] = "REVOKED"
+        revoked_result = project_direction(direction, receipt=revoked)
+        self.assertEqual(revoked_result["effectiveRecommendation"], "REJECT")
+        self.assertIn("CONSENT_REVOKED", revoked_result["reasonCodes"])
+        accepted = project_direction(direction, receipt=research_receipt(direction))
+        self.assertEqual(accepted["effectiveRecommendation"], "RECOMMEND")
+        self.assertEqual(accepted["reasonCodes"], [])
+        own, borrowed = research_receipt(direction), research_receipt(direction)
+        separated = project_directions([direction, other], receipts=[own, borrowed])
+        self.assertEqual(separated[0]["effectiveRecommendation"], "RECOMMEND")
+        self.assertEqual(separated[1]["effectiveRecommendation"], "WAIT")
+        self.assertIn("RECEIPT_INVALID", separated[1]["reasonCodes"])
+
+    def test_pool_requires_a_real_reciprocal_pair(self) -> None:
+        left = _direction(pairId="T-9")
+        right = _direction(ownerId="owner-b", candidateId="owner-a", pairId="T-9")
+        receipts = [research_receipt(left), research_receipt(right)]
+
+        duplicate = project_directions([left, dict(left)], receipts=[research_receipt(left), research_receipt(left)])
+        self.assertTrue(all(row["poolDecision"] == "PAIR_DUPLICATE_DIRECTION" for row in duplicate))
+        self.assertTrue(all(row["effectiveRecommendation"] == "RECOMMEND" and row["mayEnterCandidatePool"] is False for row in duplicate))
+
+        missing = project_directions([left], receipts=[research_receipt(left)])
+        self.assertEqual(missing[0]["poolDecision"], "PAIR_MISSING_REVERSE")
+        self.assertEqual(missing[0]["effectiveRecommendation"], "RECOMMEND")
+        self.assertFalse(missing[0]["mayEnterCandidatePool"])
+
+        self_pair = _direction(ownerId="owner-a", candidateId="owner-a", pairId="T-self")
+        self_rows = project_directions([self_pair], receipts=[research_receipt(self_pair)])
+        self.assertEqual(self_rows[0]["poolDecision"], "PAIR_SELF")
+        self.assertFalse(self_rows[0]["mayEnterCandidatePool"])
+
+        sideways = _direction(ownerId="owner-a", candidateId="owner-c", pairId="T-9")
+        nonreciprocal = project_directions(
+            [left, sideways],
+            receipts=[research_receipt(left), research_receipt(sideways)],
+        )
+        self.assertTrue(all(row["poolDecision"] == "PAIR_NOT_RECIPROCAL" for row in nonreciprocal))
+        self.assertTrue(all(row["mayEnterCandidatePool"] is False for row in nonreciprocal))
+
+        mismatched = _direction(ownerId="owner-b", candidateId="owner-a", pairId="T-9", purpose="FRIENDSHIP_MATCH")
+        purpose_rows = project_directions([left, mismatched], receipts=[research_receipt(left), research_receipt(mismatched)])
+        self.assertTrue(all(row["poolDecision"] == "PAIR_PURPOSE_MISMATCH" for row in purpose_rows))
+        self.assertTrue(all(row["effectiveRecommendation"] == "RECOMMEND" and row["mayEnterCandidatePool"] is False for row in purpose_rows))
+
+        explore = _direction(ownerId="owner-b", candidateId="owner-a", pairId="T-9", provisionalRecommendation="EXPLORE")
+        explore_rows = project_directions([left, explore], receipts=[research_receipt(left), research_receipt(explore)])
+        self.assertEqual({row["poolDecision"] for row in explore_rows}, {"UNILATERAL_DOES_NOT_ENTER", "GATES_DO_NOT_ENTER"})
+        self.assertTrue(all(row["mayEnterCandidatePool"] is False and row["publishesMatch"] is False for row in explore_rows))
+
+        entered = project_directions([left, right], receipts=receipts)
+        swapped = project_directions([right, left], receipts=[receipts[1], receipts[0]])
+        self.assertTrue(all(row["mayEnterCandidatePool"] and row["poolDecision"] == "ENTER_RESEARCH_POOL" for row in entered))
+        self.assertTrue(all(row["publishesMatch"] is False for row in entered))
+        self.assertEqual(
+            sorted((row["ownerId"], row["effectiveRecommendation"], row["mayEnterCandidatePool"], row["poolDecision"]) for row in entered),
+            sorted((row["ownerId"], row["effectiveRecommendation"], row["mayEnterCandidatePool"], row["poolDecision"]) for row in swapped),
+        )
+        bad_meta = [{"pairId": "T-9", "leftId": "owner-a", "rightId": "owner-z", "purpose": "ROMANTIC_MATCH"}]
+        meta_rows = project_directions([left, right], receipts=receipts, pairs=bad_meta)
+        self.assertTrue(all(row["poolDecision"] == "PAIR_METADATA_MISMATCH" and row["mayEnterCandidatePool"] is False for row in meta_rows))
+        dataset = project_dataset({"directions": [left, right], "pairs": bad_meta}, receipts=receipts)
+        self.assertEqual(dataset["pairs"][0]["poolDecision"], "PAIR_METADATA_MISMATCH")
+        self.assertFalse(dataset["pairs"][0]["mayEnterCandidatePool"])
+        self.assertFalse(dataset["pairs"][0]["publishesMatch"])
+        self.assertTrue(all(row["semanticRelationshipAssessment"] == "RECOMMEND" for row in dataset["directions"]))
 
 
 class SnapshotTests(unittest.TestCase):
@@ -294,13 +404,96 @@ class SnapshotTests(unittest.TestCase):
     def test_snapshot_cannot_override_a_failed_direction(self) -> None:
         snapshot = self._snapshot()
         self.assertTrue(snapshot["usableForRecommendation"])
-        blocked = project_direction(_direction(profileEligibility="INELIGIBLE", structuredGateReasons=["BOUNDARY"]), snapshot=snapshot)
+        blocked_direction = _direction(profileEligibility="INELIGIBLE", structuredGateReasons=["BOUNDARY"])
+        blocked = project_direction(blocked_direction, receipt=research_receipt(blocked_direction), snapshot=snapshot)
         self.assertEqual(blocked["semanticRelationshipAssessment"], "RECOMMEND")
         self.assertEqual(blocked["effectiveRecommendation"], "REJECT")
         candidate = self._snapshot(provenance="AI_CANDIDATE", claims=[_claim("owner-a", "AI_CANDIDATE")])
-        held = project_direction(_direction(), snapshot=candidate)
+        held_direction = _direction()
+        held = project_direction(held_direction, receipt=research_receipt(held_direction), snapshot=candidate)
         self.assertEqual(held["effectiveRecommendation"], "WAIT")
         self.assertIn("UNVERIFIED_MODEL_OUTPUT", held["reasonCodes"])
+
+    def test_snapshot_is_revalidated_at_consumption(self) -> None:
+        direction = _direction()
+        receipt = research_receipt(direction)
+        fresh = self._snapshot()
+        fresh["usableForRecommendation"] = True
+        fresh["problems"] = []
+        accepted = project_direction(direction, receipt=receipt, snapshot=fresh, as_of="2026-11-29T00:00:00")
+        self.assertEqual(accepted["effectiveRecommendation"], "RECOMMEND")
+        self.assertEqual(accepted["reasonCodes"], [])
+
+        expired = project_direction(direction, receipt=receipt, snapshot=fresh, as_of="2026-12-01T00:00:00")
+        self.assertEqual(expired["effectiveRecommendation"], "WAIT")
+        self.assertIn("SNAPSHOT_EXPIRED", expired["reasonCodes"])
+        exact = project_direction(direction, receipt=receipt, snapshot=fresh, as_of=fresh["expiresAt"])
+        self.assertEqual(exact["effectiveRecommendation"], "WAIT")
+        self.assertIn("SNAPSHOT_EXPIRED", exact["reasonCodes"])
+
+        future = self._snapshot(as_of="2026-12-01T00:00:00", expires_at="2026-12-02T00:00:00")
+        future["usableForRecommendation"] = True
+        future["problems"] = []
+        not_yet = project_direction(direction, receipt=receipt, snapshot=future, as_of="2026-11-29T00:00:00")
+        self.assertEqual(not_yet["effectiveRecommendation"], "WAIT")
+        self.assertIn("SNAPSHOT_NOT_YET_EFFECTIVE", not_yet["reasonCodes"])
+        self.assertNotIn("SNAPSHOT_DIGEST_MISMATCH", not_yet["reasonCodes"])
+
+        broken = copy.deepcopy(fresh)
+        broken["sourceDigest"] = "0" * 64
+        broken["usableForRecommendation"] = True
+        broken["problems"] = []
+        digest_result = project_direction(direction, receipt=receipt, snapshot=broken)
+        self.assertEqual(digest_result["effectiveRecommendation"], "WAIT")
+        self.assertIn("SNAPSHOT_DIGEST_MISMATCH", digest_result["reasonCodes"])
+
+        other_owner = self._snapshot(owner_id="owner-b")
+        other_owner["usableForRecommendation"] = True
+        other_owner["problems"] = []
+        owner_result = project_direction(direction, receipt=receipt, snapshot=other_owner)
+        self.assertIn("SNAPSHOT_OWNER_MISMATCH", owner_result["reasonCodes"])
+        self.assertNotIn("SNAPSHOT_DIGEST_MISMATCH", owner_result["reasonCodes"])
+        self.assertEqual(owner_result["effectiveRecommendation"], "WAIT")
+
+        other_purpose = self._snapshot(purpose="FRIENDSHIP_MATCH")
+        purpose_result = project_direction(direction, receipt=receipt, snapshot=other_purpose)
+        self.assertIn("SNAPSHOT_PURPOSE_MISMATCH", purpose_result["reasonCodes"])
+        self.assertEqual(purpose_result["effectiveRecommendation"], "WAIT")
+
+        wrong_version = copy.deepcopy(fresh)
+        wrong_version["schemaVersion"] = "other-schema"
+        wrong_version["consentContext"]["schemaVersion"] = "other-schema"
+        wrong_version["eligibilityReceipt"]["schemaVersion"] = "other-schema"
+        refresh_snapshot_digest(wrong_version)
+        wrong_version["usableForRecommendation"] = True
+        wrong_version["problems"] = []
+        version_result = project_direction(direction, receipt=receipt, snapshot=wrong_version)
+        self.assertIn("SNAPSHOT_VERSION_MISMATCH", version_result["reasonCodes"])
+        self.assertNotIn("SNAPSHOT_DIGEST_MISMATCH", version_result["reasonCodes"])
+        self.assertEqual(version_result["effectiveRecommendation"], "WAIT")
+
+        missing_receipt = project_direction(direction, receipt=None, snapshot=fresh)
+        self.assertEqual(missing_receipt["effectiveRecommendation"], "WAIT")
+        self.assertIn("RECEIPT_MISSING", missing_receipt["reasonCodes"])
+        self.assertNotIn("SNAPSHOT_EXPIRED", missing_receipt["reasonCodes"])
+
+        dated = copy.deepcopy(fresh)
+        dated["asOf"] = "2026-11-29"
+        dated["expiresAt"] = "2026-11-30"
+        dated["eligibilityReceipt"]["asOf"] = "2026-11-29"
+        dated["eligibilityReceipt"]["expiresAt"] = "2026-11-30"
+        refresh_snapshot_digest(dated)
+        dated_exact = project_direction(direction, receipt=receipt, snapshot=dated, as_of="2026-11-30")
+        self.assertIn("SNAPSHOT_EXPIRED", dated_exact["reasonCodes"])
+        invalid = copy.deepcopy(fresh)
+        invalid["asOf"] = "not-a-time"
+        invalid["eligibilityReceipt"]["asOf"] = "not-a-time"
+        refresh_snapshot_digest(invalid)
+        invalid["usableForRecommendation"] = True
+        invalid["problems"] = []
+        invalid_result = project_direction(direction, receipt=receipt, snapshot=invalid)
+        self.assertEqual(invalid_result["effectiveRecommendation"], "WAIT")
+        self.assertIn("SNAPSHOT_TIME_INVALID", invalid_result["reasonCodes"])
 
     def test_hp001_example_cannot_clear_the_unknown(self) -> None:
         document = json.loads((ROOT / "datasets/b04-f01/hp001-research-snapshots.json").read_text(encoding="utf-8"))

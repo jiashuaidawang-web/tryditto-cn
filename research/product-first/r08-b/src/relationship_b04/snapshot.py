@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import hashlib
 import json
-from datetime import datetime
+from datetime import datetime, timezone
 
 from relationship_b04 import DICTIONARY_VERSION, POLICY_VERSION, SCHEMA_VERSION
 
@@ -40,8 +40,43 @@ def _digest(payload: dict) -> str:
     return hashlib.sha256(raw).hexdigest()
 
 
+def parse_research_time(value: object) -> datetime | None:
+    """Parse the ISO forms used by the frozen research fixtures."""
+    if not isinstance(value, str):
+        return None
+    text = value.strip()
+    if not text:
+        return None
+    if text.endswith("Z"):
+        text = text[:-1] + "+00:00"
+    try:
+        parsed = datetime.fromisoformat(text)
+    except ValueError:
+        return None
+    if parsed.tzinfo is not None:
+        return parsed.astimezone(timezone.utc).replace(tzinfo=None)
+    return parsed
+
+
+def time_window_problems(as_of: object, expires_at: object, now: object) -> list[str]:
+    start = parse_research_time(as_of)
+    end = parse_research_time(expires_at)
+    current = parse_research_time(now)
+    if start is None or end is None or current is None:
+        return ["TIME_INVALID"]
+    found = []
+    if start > current:
+        found.append("NOT_YET_EFFECTIVE")
+    if end <= current:
+        found.append("EXPIRED")
+    return found
+
+
 def _parse(value: str) -> datetime:
-    return datetime.fromisoformat(value)
+    parsed = parse_research_time(value)
+    if parsed is None:
+        raise ValueError("invalid research time")
+    return parsed
 
 
 def build_research_snapshot(
@@ -280,7 +315,40 @@ def validate_research_snapshot(snapshot: dict, *, now: str | None = None) -> lis
     if snapshot.get("sourceDigest") != digest or receipt.get("boundDigest") != digest:
         problems.append("DIGEST")
     if now is not None:
-        expires_at = snapshot.get("expiresAt")
-        if not isinstance(expires_at, str) or expires_at <= now:
-            problems.append("EXPIRED")
+        problems.extend(time_window_problems(snapshot.get("asOf"), snapshot.get("expiresAt"), now))
+        problems.extend(time_window_problems(receipt.get("asOf"), receipt.get("expiresAt"), now))
     return sorted(set(problems))
+
+
+def refresh_snapshot_digest(snapshot: dict) -> dict:
+    """Rebind the digest after a test edits an otherwise complete snapshot."""
+    receipt = dict(snapshot.get("eligibilityReceipt") or {})
+    receipt_body = {key: value for key, value in receipt.items() if key not in {"boundDigest", "receiptId"}}
+    body = {
+        key: snapshot.get(key)
+        for key in (
+            "ownerId",
+            "snapshotRevision",
+            "purpose",
+            "authorizedResearchClaims",
+            "evidenceRefs",
+            "criticalUnknowns",
+            "pendingRestrictions",
+            "schemaVersion",
+            "dictionaryVersion",
+            "policyVersion",
+            "consentContext",
+            "asOf",
+            "expiresAt",
+            "provenance",
+        )
+    }
+    body["eligibilityReceipt"] = receipt_body
+    digest = _digest(body)
+    snapshot["sourceDigest"] = digest
+    snapshot["eligibilityReceipt"] = {
+        **receipt_body,
+        "receiptId": "receipt-" + digest[:16],
+        "boundDigest": digest,
+    }
+    return snapshot
