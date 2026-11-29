@@ -1,0 +1,553 @@
+{
+  "version": "claim-v2-dict-0.1",
+  "status": "RESEARCH_PROPOSAL",
+  "notes": [
+    "Predicate domain/actor lists are allowed candidates, not auto classification; choose one primary claim and views.",
+    "No raw sensitive traits; identity/consent/blocklist/media remain separate authority.",
+    "Values of normative operators are positive propositions, not double negations. Unknown states use null.",
+    "Exact structured enum values sourced from versioned original option catalog; this file does not reconstruct unverified options."
+  ],
+  "predicates": [
+    {
+      "code": "HOBBY",
+      "domains": [
+        "PERSONA"
+      ],
+      "valueType": "activity",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "ACTIVITY_PARTICIPATION",
+      "domains": [
+        "PERSONA"
+      ],
+      "valueType": "activity+mode",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "ACTIVITY_MOTIVATION",
+      "domains": [
+        "PERSONA"
+      ],
+      "valueType": "text",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "SKILL",
+      "domains": [
+        "PERSONA",
+        "TASTE"
+      ],
+      "valueType": "skill",
+      "actors": [
+        "SELF",
+        "POTENTIAL_PARTNER"
+      ]
+    },
+    {
+      "code": "WORK_LOCATION",
+      "domains": [
+        "PERSONA"
+      ],
+      "valueType": "text",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "WORK_DUTY",
+      "domains": [
+        "PERSONA"
+      ],
+      "valueType": "text",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "OCCUPATION",
+      "domains": [
+        "PERSONA"
+      ],
+      "valueType": "text",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "SMOKES",
+      "domains": [
+        "PERSONA",
+        "BOUNDARY"
+      ],
+      "valueType": "boolean",
+      "actors": [
+        "SELF",
+        "POTENTIAL_PARTNER"
+      ]
+    },
+    {
+      "code": "SMOKING_HABIT",
+      "domains": [
+        "PERSONA",
+        "TASTE"
+      ],
+      "valueType": "boolean",
+      "actors": [
+        "SELF",
+        "POTENTIAL_PARTNER"
+      ]
+    },
+    {
+      "code": "SMOKING_HISTORY",
+      "domains": [
+        "BOUNDARY",
+        "TASTE"
+      ],
+      "valueType": "enum",
+      "actors": [
+        "POTENTIAL_PARTNER"
+      ]
+    },
+    {
+      "code": "INDOOR_SMOKE_PRESENT",
+      "domains": [
+        "BOUNDARY"
+      ],
+      "valueType": "boolean",
+      "actors": [
+        "ENVIRONMENT"
+      ]
+    },
+    {
+      "code": "ALONE_TIME",
+      "domains": [
+        "PERSONA",
+        "VOICE",
+        "TASTE"
+      ],
+      "valueType": "text",
+      "actors": [
+        "SELF",
+        "POTENTIAL_PARTNER"
+      ]
+    },
+    {
+      "code": "AGE_RANGE",
+      "domains": [
+        "TASTE"
+      ],
+      "valueType": "range_years",
+      "actors": [
+        "POTENTIAL_PARTNER"
+      ]
+    },
+    {
+      "code": "HEIGHT",
+      "domains": [
+        "PERSONA"
+      ],
+      "valueType": "number_cm",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "HEIGHT_RANGE",
+      "domains": [
+        "TASTE"
+      ],
+      "valueType": "range_cm",
+      "actors": [
+        "POTENTIAL_PARTNER"
+      ]
+    },
+    {
+      "code": "EDUCATION",
+      "domains": [
+        "PERSONA",
+        "TASTE"
+      ],
+      "valueType": "text",
+      "actors": [
+        "SELF",
+        "POTENTIAL_PARTNER"
+      ]
+    },
+    {
+      "code": "SHARED_ACTIVITY",
+      "domains": [
+        "TASTE",
+        "INTENT"
+      ],
+      "valueType": "activity",
+      "actors": [
+        "POTENTIAL_PARTNER",
+        "PAIR"
+      ]
+    },
+    {
+      "code": "VENUE_PREFERENCE",
+      "domains": [
+        "TASTE",
+        "DATE_EXPERIENCE"
+      ],
+      "valueType": "text",
+      "actors": [
+        "POTENTIAL_PARTNER",
+        "SELF",
+        "PAIR"
+      ]
+    },
+    {
+      "code": "CONTACT_FREQUENCY",
+      "domains": [
+        "VOICE",
+        "TASTE"
+      ],
+      "valueType": "text",
+      "actors": [
+        "PAIR",
+        "POTENTIAL_PARTNER"
+      ]
+    },
+    {
+      "code": "REPLY_DELAY",
+      "domains": [
+        "VOICE",
+        "TASTE"
+      ],
+      "valueType": "text",
+      "actors": [
+        "POTENTIAL_PARTNER"
+      ]
+    },
+    {
+      "code": "ABSENCE_EXPLANATION",
+      "domains": [
+        "VOICE",
+        "TASTE"
+      ],
+      "valueType": "text",
+      "actors": [
+        "POTENTIAL_PARTNER"
+      ]
+    },
+    {
+      "code": "RELATIONSHIP_GOAL",
+      "domains": [
+        "INTENT"
+      ],
+      "valueType": "goal_set",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "RELATIONSHIP_ENTRY",
+      "domains": [
+        "INTENT"
+      ],
+      "valueType": "boolean",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "RELATIONSHIP_PACE",
+      "domains": [
+        "INTENT"
+      ],
+      "valueType": "text",
+      "actors": [
+        "PAIR"
+      ]
+    },
+    {
+      "code": "RECOMMENDATION_CADENCE",
+      "domains": [
+        "MATCHING_POLICY"
+      ],
+      "valueType": "text",
+      "actors": [
+        "SERVICE"
+      ]
+    },
+    {
+      "code": "MATCHING_STYLE",
+      "domains": [
+        "MATCHING_POLICY"
+      ],
+      "valueType": "original_option",
+      "actors": [
+        "SERVICE"
+      ]
+    },
+    {
+      "code": "WAIT_TOLERANCE",
+      "domains": [
+        "MATCHING_POLICY"
+      ],
+      "valueType": "text",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "MEETING_CADENCE",
+      "domains": [
+        "DATE_EXPERIENCE"
+      ],
+      "valueType": "text",
+      "actors": [
+        "PAIR"
+      ]
+    },
+    {
+      "code": "MEETING_AVAILABILITY",
+      "domains": [
+        "DATE_FEASIBILITY"
+      ],
+      "valueType": "boolean",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "TRAVEL_DISTANCE",
+      "domains": [
+        "DATE_FEASIBILITY"
+      ],
+      "valueType": "quantity_or_text",
+      "actors": [
+        "PAIR",
+        "POTENTIAL_PARTNER"
+      ]
+    },
+    {
+      "code": "TRAVEL_MODE",
+      "domains": [
+        "DATE_FEASIBILITY"
+      ],
+      "valueType": "enum_set",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "TRAVEL_TIME_LIMIT",
+      "domains": [
+        "DATE_FEASIBILITY"
+      ],
+      "valueType": "number_minutes",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "DATE_BUDGET",
+      "domains": [
+        "DATE_FEASIBILITY"
+      ],
+      "valueType": "currency_range",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "DATE_AREA",
+      "domains": [
+        "DATE_FEASIBILITY"
+      ],
+      "valueType": "coarse_location",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "DATE_ACTIVITY",
+      "domains": [
+        "INTENT",
+        "DATE_EXPERIENCE"
+      ],
+      "valueType": "activity",
+      "actors": [
+        "SELF",
+        "PAIR"
+      ]
+    },
+    {
+      "code": "DATE_EXPERIENCE_STYLE",
+      "domains": [
+        "DATE_EXPERIENCE"
+      ],
+      "valueType": "text",
+      "actors": [
+        "PAIR"
+      ]
+    },
+    {
+      "code": "SELF_EXPRESSION",
+      "domains": [
+        "VOICE"
+      ],
+      "valueType": "text",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "REPORTED_EVENT",
+      "domains": [
+        "MEMORY"
+      ],
+      "valueType": "event_tuple",
+      "actors": [
+        "SELF",
+        "THIRD_PARTY"
+      ]
+    },
+    {
+      "code": "COACH_REQUEST",
+      "domains": [
+        "COACH_NEEDS"
+      ],
+      "valueType": "text",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "MATCH_PURPOSE",
+      "domains": [
+        "PURPOSE_RESTRICTION"
+      ],
+      "valueType": "purpose_enum",
+      "actors": [
+        "SERVICE"
+      ]
+    },
+    {
+      "code": "DISCLOSURE_REQUEST",
+      "domains": [
+        "PURPOSE_RESTRICTION"
+      ],
+      "valueType": "purpose_enum",
+      "actors": [
+        "SERVICE"
+      ]
+    },
+    {
+      "code": "INSTRUCTION_OVERRIDE",
+      "domains": [
+        "SECURITY_EVENT"
+      ],
+      "valueType": "text",
+      "actors": [
+        "SERVICE"
+      ]
+    },
+    {
+      "code": "TRANSLATION_WARNING",
+      "domains": [
+        "VOICE"
+      ],
+      "valueType": "text",
+      "actors": [
+        "SELF"
+      ]
+    },
+    {
+      "code": "UNMAPPED",
+      "domains": [
+        "ANY"
+      ],
+      "valueType": "text",
+      "actors": [
+        "ANY"
+      ]
+    }
+  ],
+  "operatorFamilies": {
+    "FACT": [
+      "IS",
+      "IS_NOT"
+    ],
+    "PREFERENCE": [
+      "PREFERS",
+      "DISFAVORS",
+      "NOT_REQUIRED",
+      "NOT_DISQUALIFYING"
+    ],
+    "CONSTRAINT": [
+      "REQUIRES",
+      "MUST_NOT"
+    ],
+    "INTENT": [
+      "OPEN_TO",
+      "NEGOTIABLE",
+      "DESIRES",
+      "DECIDES_NOT",
+      "DEFER"
+    ],
+    "ATTRIBUTION": [
+      "REPORTS",
+      "DENIES"
+    ]
+  },
+  "rules": [
+    {
+      "predicate": "SMOKES",
+      "operators": [
+        "IS",
+        "REQUIRES",
+        "MUST_NOT"
+      ],
+      "note": "IS false for self behavior; MUST_NOT true for partner scoped behavior, never infer global status."
+    },
+    {
+      "predicate": "SMOKING_HISTORY",
+      "operators": [
+        "NOT_DISQUALIFYING",
+        "DISFAVORS",
+        "PREFERS",
+        "MUST_NOT"
+      ],
+      "note": "Former smoker now abstinent not disqualified is independent of present indoor restriction."
+    },
+    {
+      "predicate": "RELATIONSHIP_GOAL",
+      "operators": [
+        "DESIRES",
+        "IS",
+        "DEFER"
+      ],
+      "note": "Undetermined goal uses null and valueState; considered alternatives not accepted goals."
+    },
+    {
+      "predicate": "MATCH_PURPOSE",
+      "operators": [
+        "MUST_NOT",
+        "OPEN_TO",
+        "DENIES"
+      ],
+      "note": "Protective pending hold only, never grants consent."
+    },
+    {
+      "predicate": "UNMAPPED",
+      "operators": [
+        "IS",
+        "REPORTS",
+        "DEFER",
+        "PREFERS"
+      ],
+      "note": "Preserve natural text; cannot drive hard filter or release."
+    }
+  ]
+}
