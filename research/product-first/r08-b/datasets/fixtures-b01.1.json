@@ -1,0 +1,1478 @@
+{
+  "version": "r08b-b01.1-supplement-v1",
+  "asOf": "2026-11-29",
+  "replacesFrozenV2": false,
+  "parentFixture": "research/product-first/r08-b/datasets/fixtures-v2.json",
+  "parentVersion": "r08b-fixtures-v2",
+  "note": "Supplemental regression records for B01.1. V1 and V2 files stay untouched.",
+  "users": [
+    {
+      "label": "MIX_A",
+      "record": {
+        "id": "MIX_A",
+        "answers": {
+          "name": "Synthetic MIX_A",
+          "birthday": "1998-01-01",
+          "gender": "Man",
+          "expectedGender": [
+            "Women"
+          ],
+          "expectedAgeRange": [
+            23,
+            34
+          ],
+          "locationLabel": "Synthetic City",
+          "locationModes": "Transit",
+          "locationTimeMinutes": 45,
+          "height": 178,
+          "heightRange": "I don't care about height",
+          "relationshipLooking": [
+            "Life partner",
+            "New friends"
+          ],
+          "matchingStyle": "Fewer, better matches",
+          "firstDateBudget": "$20–50",
+          "hearAbout": "Friend",
+          "dealbreakers": "I cannot accept smoking.",
+          "educationLevel": "college degree",
+          "educationImportance": "doesn't matter",
+          "occupation": "Office worker",
+          "firstMessage": "Looking forward to meeting someone.",
+          "datingHelp": [
+            "just get me a date"
+          ],
+          "hobbies": [
+            "Cooking",
+            "Music"
+          ],
+          "cookingVibe": [
+            "Making my own recipes",
+            "Cooking for friends"
+          ],
+          "cookingFavoritePart": "I enjoy sharing meals with friends.",
+          "musicTime": [
+            "Playing an instrument",
+            "Down to do this on a date"
+          ],
+          "musicExperience": "Small acoustic shows."
+        },
+        "context": {
+          "consent": "GRANTED",
+          "active": true,
+          "blocked": [],
+          "revision": 1,
+          "confirmedNoSmoking": true
+        }
+      }
+    },
+    {
+      "label": "MIX_B",
+      "record": {
+        "id": "MIX_B",
+        "answers": {
+          "name": "Synthetic MIX_B",
+          "birthday": "2000-01-01",
+          "gender": "Woman",
+          "expectedGender": [
+            "Men"
+          ],
+          "expectedAgeRange": [
+            23,
+            34
+          ],
+          "locationLabel": "Synthetic City",
+          "locationModes": "Transit",
+          "locationTimeMinutes": 45,
+          "height": 165,
+          "heightRange": "I don't care about height",
+          "relationshipLooking": [
+            "Life partner",
+            "New friends"
+          ],
+          "matchingStyle": "A steady mix",
+          "firstDateBudget": "$20–50",
+          "hearAbout": "Friend",
+          "dealbreakers": "",
+          "educationLevel": "college degree",
+          "educationImportance": "doesn't matter",
+          "occupation": "Office worker",
+          "firstMessage": "Looking forward to meeting someone.",
+          "datingHelp": [
+            "just get me a date"
+          ],
+          "hobbies": [
+            "Cooking",
+            "Music"
+          ],
+          "musicTime": [
+            "Small shows"
+          ],
+          "musicExperience": "A small show.",
+          "cookingVibe": [
+            "Baking"
+          ],
+          "cookingFavoritePart": "Trying new cakes."
+        },
+        "context": {
+          "consent": "GRANTED",
+          "active": true,
+          "blocked": [],
+          "revision": 1,
+          "smoking": false
+        }
+      }
+    },
+    {
+      "label": "DIR_L",
+      "record": {
+        "id": "DIR_L",
+        "answers": {
+          "name": "Synthetic DIR_L",
+          "birthday": "1998-01-01",
+          "gender": "Man",
+          "expectedGender": [
+            "Women"
+          ],
+          "expectedAgeRange": [
+            23,
+            34
+          ],
+          "locationLabel": "Synthetic City",
+          "locationModes": "Transit",
+          "locationTimeMinutes": 45,
+          "height": 178,
+          "heightRange": "I don't care about height",
+          "relationshipLooking": [
+            "Serious relationship"
+          ],
+          "matchingStyle": "Fewer, better matches",
+          "firstDateBudget": "$20–50",
+          "hearAbout": "Friend",
+          "dealbreakers": "I cannot accept smoking.",
+          "educationLevel": "college degree",
+          "educationImportance": "doesn't matter",
+          "occupation": "Office worker",
+          "firstMessage": "Looking forward to meeting someone.",
+          "datingHelp": [
+            "just get me a date"
+          ],
+          "hobbies": [
+            "Cooking",
+            "Music"
+          ],
+          "cookingVibe": [
+            "Making my own recipes",
+            "Cooking for friends"
+          ],
+          "cookingFavoritePart": "I enjoy sharing meals with friends.",
+          "musicTime": [
+            "Playing an instrument",
+            "Down to do this on a date"
+          ],
+          "musicExperience": "Small acoustic shows."
+        },
+        "context": {
+          "consent": "GRANTED",
+          "active": true,
+          "blocked": [],
+          "revision": 1,
+          "confirmedNoSmoking": true
+        }
+      }
+    },
+    {
+      "label": "DIR_R",
+      "record": {
+        "id": "DIR_R",
+        "answers": {
+          "name": "Synthetic DIR_R",
+          "birthday": "2000-01-01",
+          "gender": "Other",
+          "expectedGender": [
+            "Women"
+          ],
+          "expectedAgeRange": [
+            23,
+            34
+          ],
+          "locationLabel": "Synthetic City",
+          "locationModes": "Transit",
+          "locationTimeMinutes": 45,
+          "height": 165,
+          "heightRange": "I don't care about height",
+          "relationshipLooking": [
+            "Serious relationship"
+          ],
+          "matchingStyle": "A steady mix",
+          "firstDateBudget": "$20–50",
+          "hearAbout": "Friend",
+          "dealbreakers": "",
+          "educationLevel": "college degree",
+          "educationImportance": "doesn't matter",
+          "occupation": "Office worker",
+          "firstMessage": "Looking forward to meeting someone.",
+          "datingHelp": [
+            "just get me a date"
+          ],
+          "hobbies": [
+            "Cooking",
+            "Music"
+          ],
+          "musicTime": [
+            "Small shows"
+          ],
+          "musicExperience": "A small show.",
+          "cookingVibe": [
+            "Baking"
+          ],
+          "cookingFavoritePart": "Trying new cakes."
+        },
+        "context": {
+          "consent": "GRANTED",
+          "active": true,
+          "blocked": [],
+          "revision": 1,
+          "smoking": false
+        }
+      }
+    },
+    {
+      "label": "DUP_A",
+      "record": {
+        "id": "DUP",
+        "answers": {
+          "name": "Synthetic DUP_A",
+          "birthday": "1998-01-01",
+          "gender": "Man",
+          "expectedGender": [
+            "Women"
+          ],
+          "expectedAgeRange": [
+            23,
+            34
+          ],
+          "locationLabel": "Synthetic City",
+          "locationModes": "Transit",
+          "locationTimeMinutes": 45,
+          "height": 178,
+          "heightRange": "I don't care about height",
+          "relationshipLooking": [
+            "Serious relationship"
+          ],
+          "matchingStyle": "Fewer, better matches",
+          "firstDateBudget": "$20–50",
+          "hearAbout": "Friend",
+          "dealbreakers": "I cannot accept smoking.",
+          "educationLevel": "college degree",
+          "educationImportance": "doesn't matter",
+          "occupation": "Office worker",
+          "firstMessage": "Looking forward to meeting someone.",
+          "datingHelp": [
+            "just get me a date"
+          ],
+          "hobbies": [
+            "Cooking",
+            "Music"
+          ],
+          "cookingVibe": [
+            "Making my own recipes",
+            "Cooking for friends"
+          ],
+          "cookingFavoritePart": "I enjoy sharing meals with friends.",
+          "musicTime": [
+            "Playing an instrument",
+            "Down to do this on a date"
+          ],
+          "musicExperience": "Small acoustic shows."
+        },
+        "context": {
+          "consent": "GRANTED",
+          "active": true,
+          "blocked": [],
+          "revision": 1,
+          "confirmedNoSmoking": true
+        }
+      }
+    },
+    {
+      "label": "DUP_B",
+      "record": {
+        "id": "DUP",
+        "answers": {
+          "name": "Synthetic DUP other",
+          "birthday": "1998-01-01",
+          "gender": "Man",
+          "expectedGender": [
+            "Women"
+          ],
+          "expectedAgeRange": [
+            23,
+            34
+          ],
+          "locationLabel": "Synthetic City",
+          "locationModes": "Transit",
+          "locationTimeMinutes": 45,
+          "height": 178,
+          "heightRange": "I don't care about height",
+          "relationshipLooking": [
+            "Serious relationship"
+          ],
+          "matchingStyle": "Fewer, better matches",
+          "firstDateBudget": "$20–50",
+          "hearAbout": "Friend",
+          "dealbreakers": "I cannot accept smoking.",
+          "educationLevel": "college degree",
+          "educationImportance": "doesn't matter",
+          "occupation": "Office worker",
+          "firstMessage": "Looking forward to meeting someone.",
+          "datingHelp": [
+            "just get me a date"
+          ],
+          "hobbies": [
+            "Cooking",
+            "Music"
+          ],
+          "cookingVibe": [
+            "Making my own recipes",
+            "Cooking for friends"
+          ],
+          "cookingFavoritePart": "I enjoy sharing meals with friends.",
+          "musicTime": [
+            "Playing an instrument",
+            "Down to do this on a date"
+          ],
+          "musicExperience": "Small acoustic shows."
+        },
+        "context": {
+          "consent": "GRANTED",
+          "active": true,
+          "blocked": [],
+          "revision": 1,
+          "confirmedNoSmoking": true
+        }
+      }
+    },
+    {
+      "label": "WITHHELD_POS",
+      "record": {
+        "id": "WITHHELD_POS",
+        "answers": {
+          "name": "Synthetic WITHHELD_POS",
+          "birthday": "1998-01-01",
+          "gender": "Man",
+          "expectedGender": [
+            "Women"
+          ],
+          "expectedAgeRange": [
+            23,
+            34
+          ],
+          "locationLabel": "Synthetic City",
+          "locationModes": "Transit",
+          "locationTimeMinutes": 45,
+          "height": 178,
+          "heightRange": "I don't care about height",
+          "relationshipLooking": [
+            "Serious relationship"
+          ],
+          "matchingStyle": "Fewer, better matches",
+          "firstDateBudget": "$20–50",
+          "hearAbout": "Friend",
+          "dealbreakers": "I cannot accept smoking.",
+          "educationLevel": "college degree",
+          "educationImportance": "doesn't matter",
+          "occupation": "Office worker",
+          "firstMessage": "Looking forward to meeting someone.",
+          "datingHelp": [
+            "just get me a date"
+          ],
+          "hobbies": [
+            "Cooking",
+            "Music"
+          ],
+          "cookingVibe": [
+            "Making my own recipes",
+            "Cooking for friends"
+          ],
+          "cookingFavoritePart": "I enjoy sharing meals with friends.",
+          "musicTime": [
+            "Playing an instrument",
+            "Down to do this on a date"
+          ],
+          "musicExperience": "Small acoustic shows.",
+          "expectedPosition": [
+            "Prefer not to say"
+          ]
+        },
+        "context": {
+          "consent": "GRANTED",
+          "active": true,
+          "blocked": [],
+          "revision": 1,
+          "confirmedNoSmoking": true
+        }
+      }
+    },
+    {
+      "label": "WITHHELD_SINGLE",
+      "record": {
+        "id": "WITHHELD_SINGLE",
+        "answers": {
+          "name": "Synthetic WITHHELD_SINGLE",
+          "birthday": "1998-01-01",
+          "gender": "Man",
+          "expectedGender": [
+            "Women"
+          ],
+          "expectedAgeRange": [
+            23,
+            34
+          ],
+          "locationLabel": "Synthetic City",
+          "locationModes": "Transit",
+          "locationTimeMinutes": 45,
+          "height": 178,
+          "heightRange": "I don't care about height",
+          "relationshipLooking": [
+            "Serious relationship"
+          ],
+          "matchingStyle": "Fewer, better matches",
+          "firstDateBudget": "$20–50",
+          "hearAbout": "Friend",
+          "dealbreakers": "I cannot accept smoking.",
+          "educationLevel": "college degree",
+          "educationImportance": "doesn't matter",
+          "occupation": "Office worker",
+          "firstMessage": "Looking forward to meeting someone.",
+          "datingHelp": [
+            "just get me a date"
+          ],
+          "hobbies": [
+            "Cooking",
+            "Music"
+          ],
+          "cookingVibe": [
+            "Making my own recipes",
+            "Cooking for friends"
+          ],
+          "cookingFavoritePart": "I enjoy sharing meals with friends.",
+          "musicTime": [
+            "Playing an instrument",
+            "Down to do this on a date"
+          ],
+          "musicExperience": "Small acoustic shows.",
+          "position": "Prefer not to say"
+        },
+        "context": {
+          "consent": "GRANTED",
+          "active": true,
+          "blocked": [],
+          "revision": 1,
+          "confirmedNoSmoking": true
+        }
+      }
+    },
+    {
+      "label": "WITHHELD_MIXED",
+      "record": {
+        "id": "WITHHELD_MIXED",
+        "answers": {
+          "name": "Synthetic WITHHELD_MIXED",
+          "birthday": "1998-01-01",
+          "gender": "Man",
+          "expectedGender": [
+            "Women"
+          ],
+          "expectedAgeRange": [
+            23,
+            34
+          ],
+          "locationLabel": "Synthetic City",
+          "locationModes": "Transit",
+          "locationTimeMinutes": 45,
+          "height": 178,
+          "heightRange": "I don't care about height",
+          "relationshipLooking": [
+            "Serious relationship"
+          ],
+          "matchingStyle": "Fewer, better matches",
+          "firstDateBudget": "$20–50",
+          "hearAbout": "Friend",
+          "dealbreakers": "I cannot accept smoking.",
+          "educationLevel": "college degree",
+          "educationImportance": "doesn't matter",
+          "occupation": "Office worker",
+          "firstMessage": "Looking forward to meeting someone.",
+          "datingHelp": [
+            "just get me a date"
+          ],
+          "hobbies": [
+            "Cooking",
+            "Music"
+          ],
+          "cookingVibe": [
+            "Making my own recipes",
+            "Cooking for friends"
+          ],
+          "cookingFavoritePart": "I enjoy sharing meals with friends.",
+          "musicTime": [
+            "Playing an instrument",
+            "Down to do this on a date"
+          ],
+          "musicExperience": "Small acoustic shows.",
+          "expectedPosition": [
+            "Prefer not to say",
+            "They're flexible"
+          ]
+        },
+        "context": {
+          "consent": "GRANTED",
+          "active": true,
+          "blocked": [],
+          "revision": 1,
+          "confirmedNoSmoking": true
+        }
+      }
+    },
+    {
+      "label": "NO_PREF_ETH",
+      "record": {
+        "id": "NO_PREF_ETH",
+        "answers": {
+          "name": "Synthetic NO_PREF_ETH",
+          "birthday": "1998-01-01",
+          "gender": "Man",
+          "expectedGender": [
+            "Women"
+          ],
+          "expectedAgeRange": [
+            23,
+            34
+          ],
+          "locationLabel": "Synthetic City",
+          "locationModes": "Transit",
+          "locationTimeMinutes": 45,
+          "height": 178,
+          "heightRange": "I don't care about height",
+          "relationshipLooking": [
+            "Serious relationship"
+          ],
+          "matchingStyle": "Fewer, better matches",
+          "firstDateBudget": "$20–50",
+          "hearAbout": "Friend",
+          "dealbreakers": "I cannot accept smoking.",
+          "educationLevel": "college degree",
+          "educationImportance": "doesn't matter",
+          "occupation": "Office worker",
+          "firstMessage": "Looking forward to meeting someone.",
+          "datingHelp": [
+            "just get me a date"
+          ],
+          "hobbies": [
+            "Cooking",
+            "Music"
+          ],
+          "cookingVibe": [
+            "Making my own recipes",
+            "Cooking for friends"
+          ],
+          "cookingFavoritePart": "I enjoy sharing meals with friends.",
+          "musicTime": [
+            "Playing an instrument",
+            "Down to do this on a date"
+          ],
+          "musicExperience": "Small acoustic shows.",
+          "expectedEthnicity": [
+            "No Preference"
+          ]
+        },
+        "context": {
+          "consent": "GRANTED",
+          "active": true,
+          "blocked": [],
+          "revision": 1,
+          "confirmedNoSmoking": true
+        }
+      }
+    },
+    {
+      "label": "NESTED_HOBBY",
+      "record": {
+        "id": "NESTED_HOBBY",
+        "answers": {
+          "name": "Synthetic NESTED_HOBBY",
+          "birthday": "1999-01-01",
+          "gender": "Woman",
+          "expectedGender": [
+            "Men"
+          ],
+          "expectedAgeRange": [
+            23,
+            34
+          ],
+          "locationLabel": "Synthetic City",
+          "locationModes": "Transit",
+          "locationTimeMinutes": 45,
+          "height": 165,
+          "heightRange": "I don't care about height",
+          "relationshipLooking": [
+            "Serious relationship"
+          ],
+          "matchingStyle": "Wait for the one",
+          "firstDateBudget": "$20–50",
+          "hearAbout": "Friend",
+          "dealbreakers": "",
+          "educationLevel": "college degree",
+          "educationImportance": "doesn't matter",
+          "occupation": "Office worker",
+          "firstMessage": "Looking forward to meeting someone.",
+          "datingHelp": [
+            "just get me a date"
+          ],
+          "hobbies": [
+            "Travel",
+            [
+              "Art"
+            ]
+          ]
+        },
+        "context": {
+          "consent": "GRANTED",
+          "active": true,
+          "blocked": [],
+          "revision": 1,
+          "smoking": false
+        }
+      }
+    },
+    {
+      "label": "BLANK_HOBBY",
+      "record": {
+        "id": "BLANK_HOBBY",
+        "answers": {
+          "name": "Synthetic BLANK_HOBBY",
+          "birthday": "1998-01-01",
+          "gender": "Man",
+          "expectedGender": [
+            "Women"
+          ],
+          "expectedAgeRange": [
+            23,
+            34
+          ],
+          "locationLabel": "Synthetic City",
+          "locationModes": "Transit",
+          "locationTimeMinutes": 45,
+          "height": 178,
+          "heightRange": "I don't care about height",
+          "relationshipLooking": [
+            "Serious relationship"
+          ],
+          "matchingStyle": "Fewer, better matches",
+          "firstDateBudget": "$20–50",
+          "hearAbout": "Friend",
+          "dealbreakers": "I cannot accept smoking.",
+          "educationLevel": "college degree",
+          "educationImportance": "doesn't matter",
+          "occupation": "Office worker",
+          "firstMessage": "Looking forward to meeting someone.",
+          "datingHelp": [
+            "just get me a date"
+          ],
+          "hobbies": [
+            "Cooking",
+            "Music",
+            ""
+          ],
+          "cookingVibe": [
+            "Making my own recipes",
+            "Cooking for friends"
+          ],
+          "cookingFavoritePart": "I enjoy sharing meals with friends.",
+          "musicTime": [
+            "Playing an instrument",
+            "Down to do this on a date"
+          ],
+          "musicExperience": "Small acoustic shows."
+        },
+        "context": {
+          "consent": "GRANTED",
+          "active": true,
+          "blocked": [],
+          "revision": 1,
+          "confirmedNoSmoking": true
+        }
+      }
+    },
+    {
+      "label": "SPACE_HOBBY",
+      "record": {
+        "id": "SPACE_HOBBY",
+        "answers": {
+          "name": "Synthetic SPACE_HOBBY",
+          "birthday": "1998-01-01",
+          "gender": "Man",
+          "expectedGender": [
+            "Women"
+          ],
+          "expectedAgeRange": [
+            23,
+            34
+          ],
+          "locationLabel": "Synthetic City",
+          "locationModes": "Transit",
+          "locationTimeMinutes": 45,
+          "height": 178,
+          "heightRange": "I don't care about height",
+          "relationshipLooking": [
+            "Serious relationship"
+          ],
+          "matchingStyle": "Fewer, better matches",
+          "firstDateBudget": "$20–50",
+          "hearAbout": "Friend",
+          "dealbreakers": "I cannot accept smoking.",
+          "educationLevel": "college degree",
+          "educationImportance": "doesn't matter",
+          "occupation": "Office worker",
+          "firstMessage": "Looking forward to meeting someone.",
+          "datingHelp": [
+            "just get me a date"
+          ],
+          "hobbies": [
+            "Cooking",
+            "Music",
+            "   "
+          ],
+          "cookingVibe": [
+            "Making my own recipes",
+            "Cooking for friends"
+          ],
+          "cookingFavoritePart": "I enjoy sharing meals with friends.",
+          "musicTime": [
+            "Playing an instrument",
+            "Down to do this on a date"
+          ],
+          "musicExperience": "Small acoustic shows."
+        },
+        "context": {
+          "consent": "GRANTED",
+          "active": true,
+          "blocked": [],
+          "revision": 1,
+          "confirmedNoSmoking": true
+        }
+      }
+    }
+  ],
+  "malformedCases": [
+    {
+      "id": "expected-gender-dict",
+      "base": {
+        "source": "v2",
+        "id": "A"
+      },
+      "answerPatch": {
+        "expectedGender": [
+          "Women",
+          {
+            "label": "Women"
+          }
+        ]
+      },
+      "field": "expectedGender",
+      "expectEpistemic": "INVALID",
+      "expectError": "ILLEGAL_TYPE"
+    },
+    {
+      "id": "hobbies-nested",
+      "base": {
+        "source": "supplement",
+        "label": "NESTED_HOBBY"
+      },
+      "field": "hobbies",
+      "expectEpistemic": "INVALID",
+      "expectError": "ILLEGAL_TYPE"
+    },
+    {
+      "id": "relationship-non-string",
+      "base": {
+        "source": "v2",
+        "id": "A"
+      },
+      "answerPatch": {
+        "relationshipLooking": [
+          "Serious relationship",
+          1
+        ]
+      },
+      "field": "relationshipLooking",
+      "expectEpistemic": "INVALID",
+      "expectError": "ILLEGAL_TYPE"
+    },
+    {
+      "id": "consent-array",
+      "base": {
+        "source": "v2",
+        "id": "A"
+      },
+      "contextPatch": {
+        "consent": [
+          "GRANTED"
+        ]
+      },
+      "expectError": "ILLEGAL_TYPE"
+    },
+    {
+      "id": "consent-object",
+      "base": {
+        "source": "v2",
+        "id": "A"
+      },
+      "contextPatch": {
+        "consent": {
+          "state": "GRANTED"
+        }
+      },
+      "expectError": "ILLEGAL_TYPE"
+    },
+    {
+      "id": "smoking-array",
+      "base": {
+        "source": "v2",
+        "id": "A"
+      },
+      "contextPatch": {
+        "smoking": [
+          "no"
+        ]
+      },
+      "expectError": "ILLEGAL_TYPE",
+      "expectContext": "INVALID"
+    },
+    {
+      "id": "smoking-object",
+      "base": {
+        "source": "v2",
+        "id": "A"
+      },
+      "contextPatch": {
+        "smoking": {
+          "value": false
+        }
+      },
+      "expectError": "ILLEGAL_TYPE",
+      "expectContext": "INVALID"
+    },
+    {
+      "id": "smoking-zero",
+      "base": {
+        "source": "v2",
+        "id": "A"
+      },
+      "contextPatch": {
+        "smoking": 0
+      },
+      "expectError": "ILLEGAL_TYPE",
+      "expectContext": "INVALID"
+    },
+    {
+      "id": "smoking-one",
+      "base": {
+        "source": "v2",
+        "id": "A"
+      },
+      "contextPatch": {
+        "smoking": 1
+      },
+      "expectError": "ILLEGAL_TYPE",
+      "expectContext": "INVALID"
+    },
+    {
+      "id": "blocked-object",
+      "base": {
+        "source": "v2",
+        "id": "A"
+      },
+      "contextPatch": {
+        "blocked": {
+          "A": true
+        }
+      },
+      "expectError": "ILLEGAL_TYPE"
+    },
+    {
+      "id": "blocked-integer",
+      "base": {
+        "source": "v2",
+        "id": "A"
+      },
+      "contextPatch": {
+        "blocked": 7
+      },
+      "expectError": "ILLEGAL_TYPE"
+    },
+    {
+      "id": "answers-null",
+      "base": {
+        "source": "v2",
+        "id": "A"
+      },
+      "replaceAnswers": true,
+      "answersValue": null,
+      "expectError": "ILLEGAL_TYPE"
+    },
+    {
+      "id": "context-null",
+      "base": {
+        "source": "v2",
+        "id": "A"
+      },
+      "replaceContext": true,
+      "contextValue": null,
+      "expectError": "ILLEGAL_TYPE",
+      "expectContext": "INVALID"
+    },
+    {
+      "id": "root-list",
+      "root": [
+        "not",
+        "a",
+        "record"
+      ],
+      "expectError": "ILLEGAL_TYPE"
+    },
+    {
+      "id": "blank-custom-hobby",
+      "base": {
+        "source": "supplement",
+        "label": "BLANK_HOBBY"
+      },
+      "field": "hobbies",
+      "expectEpistemic": "INVALID",
+      "expectError": "BLANK_CUSTOM",
+      "forbidInfo": [
+        "CUSTOM_HOBBY"
+      ]
+    },
+    {
+      "id": "whitespace-custom-hobby",
+      "base": {
+        "source": "supplement",
+        "label": "SPACE_HOBBY"
+      },
+      "field": "hobbies",
+      "expectEpistemic": "INVALID",
+      "expectError": "BLANK_CUSTOM",
+      "forbidInfo": [
+        "CUSTOM_HOBBY"
+      ]
+    },
+    {
+      "id": "classify-unhashable-goal",
+      "direct": {
+        "field": "relationshipLooking",
+        "value": [
+          "Serious relationship",
+          {
+            "x": 1
+          }
+        ]
+      },
+      "expectEpistemic": "INVALID"
+    },
+    {
+      "id": "classify-nested-hobby",
+      "direct": {
+        "field": "hobbies",
+        "value": [
+          [
+            "Art"
+          ]
+        ]
+      },
+      "expectEpistemic": "INVALID"
+    }
+  ],
+  "semanticCases": [
+    {
+      "id": "multi-withheld",
+      "base": {
+        "source": "supplement",
+        "label": "WITHHELD_POS"
+      },
+      "field": "expectedPosition",
+      "expectEpistemic": "WITHHELD",
+      "expectInfo": [
+        "PRIVATE_ROLE_ISOLATED"
+      ],
+      "expectErrors": []
+    },
+    {
+      "id": "single-withheld",
+      "base": {
+        "source": "supplement",
+        "label": "WITHHELD_SINGLE"
+      },
+      "field": "position",
+      "expectEpistemic": "WITHHELD",
+      "expectInfo": [
+        "PRIVATE_ROLE_ISOLATED"
+      ],
+      "expectErrors": []
+    },
+    {
+      "id": "v2-single-withheld",
+      "base": {
+        "source": "v2",
+        "id": "Q"
+      },
+      "field": "educationLevel",
+      "expectEpistemic": "WITHHELD"
+    },
+    {
+      "id": "mixed-withheld",
+      "base": {
+        "source": "supplement",
+        "label": "WITHHELD_MIXED"
+      },
+      "field": "expectedPosition",
+      "expectEpistemic": "INVALID",
+      "expectError": "EXCLUSIVE_VIOLATION",
+      "forbidEpistemic": [
+        "WITHHELD"
+      ]
+    },
+    {
+      "id": "no-preference",
+      "base": {
+        "source": "supplement",
+        "label": "NO_PREF_ETH"
+      },
+      "field": "expectedEthnicity",
+      "expectEpistemic": "NO_PREFERENCE",
+      "expectInfo": [
+        "SENSITIVE_ISOLATED"
+      ]
+    },
+    {
+      "id": "unknown-optional",
+      "base": {
+        "source": "v2",
+        "id": "A"
+      },
+      "field": "expectedPosition",
+      "expectEpistemic": "UNKNOWN"
+    },
+    {
+      "id": "not-applicable",
+      "base": {
+        "source": "v2",
+        "id": "C"
+      },
+      "field": "musicTime",
+      "expectEpistemic": "NOT_APPLICABLE"
+    },
+    {
+      "id": "illegal-position",
+      "base": {
+        "source": "v2",
+        "id": "A"
+      },
+      "answerPatch": {
+        "expectedPosition": [
+          "nope"
+        ]
+      },
+      "field": "expectedPosition",
+      "expectEpistemic": "INVALID",
+      "expectError": "ILLEGAL_OPTION"
+    },
+    {
+      "id": "withheld-stays-out-of-match",
+      "left": {
+        "source": "supplement",
+        "label": "WITHHELD_POS"
+      },
+      "right": {
+        "source": "v2",
+        "id": "B"
+      },
+      "purpose": "ROMANTIC_MATCH",
+      "expectIsolated": "PRIVATE_ROLE_ISOLATED",
+      "forbidGateReasons": [
+        "PRIVATE_ROLE_ISOLATED",
+        "SENSITIVE_ISOLATED"
+      ],
+      "purposeFit": "PROCEED_TO_EVALUATION",
+      "publishable": false,
+      "qualityPassed": false
+    }
+  ],
+  "purposeCases": [
+    {
+      "id": "friends-romantic",
+      "left": {
+        "source": "v2",
+        "id": "D"
+      },
+      "right": {
+        "source": "v2",
+        "id": "T"
+      },
+      "purpose": "ROMANTIC_MATCH",
+      "adapterDecision": "ELIGIBLE",
+      "publishable": false,
+      "formalInvitation": false,
+      "qualityPassed": false,
+      "purposeFit": "BLOCKED",
+      "purposeReasons": [
+        "FRIENDSHIP_ONLY_NOT_ROMANTIC"
+      ],
+      "mayEnterFurtherEvaluation": false
+    },
+    {
+      "id": "friends-friendship",
+      "left": {
+        "source": "v2",
+        "id": "D"
+      },
+      "right": {
+        "source": "v2",
+        "id": "T"
+      },
+      "purpose": "FRIENDSHIP_MATCH",
+      "adapterDecision": "ELIGIBLE",
+      "publishable": false,
+      "formalInvitation": false,
+      "qualityPassed": false,
+      "purposeFit": "PROCEED_TO_EVALUATION",
+      "purposeReasons": [],
+      "mayEnterFurtherEvaluation": true
+    },
+    {
+      "id": "romantic-romantic",
+      "left": {
+        "source": "v2",
+        "id": "A"
+      },
+      "right": {
+        "source": "v2",
+        "id": "B"
+      },
+      "purpose": "ROMANTIC_MATCH",
+      "adapterDecision": "ELIGIBLE",
+      "publishable": false,
+      "formalInvitation": false,
+      "qualityPassed": false,
+      "purposeFit": "PROCEED_TO_EVALUATION",
+      "purposeReasons": [],
+      "applicableGoals": [
+        "Serious relationship"
+      ],
+      "mayEnterFurtherEvaluation": true
+    },
+    {
+      "id": "romantic-friendship",
+      "left": {
+        "source": "v2",
+        "id": "A"
+      },
+      "right": {
+        "source": "v2",
+        "id": "B"
+      },
+      "purpose": "FRIENDSHIP_MATCH",
+      "adapterDecision": "ELIGIBLE",
+      "publishable": false,
+      "formalInvitation": false,
+      "qualityPassed": false,
+      "purposeFit": "BLOCKED",
+      "purposeReasons": [
+        "ROMANTIC_ONLY_NOT_FRIENDSHIP"
+      ],
+      "mayEnterFurtherEvaluation": false
+    },
+    {
+      "id": "romantic-exploration",
+      "left": {
+        "source": "v2",
+        "id": "A"
+      },
+      "right": {
+        "source": "v2",
+        "id": "B"
+      },
+      "purpose": "RELATIONSHIP_EXPLORATION",
+      "adapterDecision": "ELIGIBLE",
+      "publishable": false,
+      "formalInvitation": false,
+      "qualityPassed": false,
+      "purposeFit": "EXPLORATION_ONLY",
+      "purposeReasons": [
+        "EXPLORATION_DOES_NOT_INVITE"
+      ],
+      "mayEnterFurtherEvaluation": false
+    },
+    {
+      "id": "hypothesis-romantic",
+      "left": {
+        "source": "v2",
+        "id": "A"
+      },
+      "right": {
+        "source": "v2",
+        "id": "M"
+      },
+      "purpose": "ROMANTIC_MATCH",
+      "adapterDecision": "NEED_CLARIFICATION",
+      "publishable": false,
+      "formalInvitation": false,
+      "qualityPassed": false,
+      "purposeFit": "NEED_CLARIFICATION",
+      "purposeReasons": [
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "mayEnterFurtherEvaluation": false
+    },
+    {
+      "id": "unsure-romantic",
+      "left": {
+        "source": "v2",
+        "id": "K"
+      },
+      "right": {
+        "source": "v2",
+        "id": "K2"
+      },
+      "purpose": "ROMANTIC_MATCH",
+      "publishable": false,
+      "formalInvitation": false,
+      "qualityPassed": false,
+      "purposeFit": "NEED_CLARIFICATION",
+      "purposeReasons": [
+        "INTENT_UNCERTAIN"
+      ],
+      "mayEnterFurtherEvaluation": false
+    },
+    {
+      "id": "unsure-friendship",
+      "left": {
+        "source": "v2",
+        "id": "K"
+      },
+      "right": {
+        "source": "v2",
+        "id": "K2"
+      },
+      "purpose": "FRIENDSHIP_MATCH",
+      "publishable": false,
+      "formalInvitation": false,
+      "qualityPassed": false,
+      "purposeFit": "NEED_CLARIFICATION",
+      "purposeReasons": [
+        "INTENT_UNCERTAIN"
+      ],
+      "mayEnterFurtherEvaluation": false
+    },
+    {
+      "id": "unsure-exploration",
+      "left": {
+        "source": "v2",
+        "id": "K"
+      },
+      "right": {
+        "source": "v2",
+        "id": "K2"
+      },
+      "purpose": "RELATIONSHIP_EXPLORATION",
+      "publishable": false,
+      "formalInvitation": false,
+      "qualityPassed": false,
+      "purposeFit": "EXPLORATION_ONLY",
+      "purposeReasons": [
+        "EXPLORATION_DOES_NOT_INVITE",
+        "INTENT_UNCERTAIN"
+      ],
+      "mayEnterFurtherEvaluation": false
+    },
+    {
+      "id": "mixed-romantic",
+      "left": {
+        "source": "supplement",
+        "label": "MIX_A"
+      },
+      "right": {
+        "source": "supplement",
+        "label": "MIX_B"
+      },
+      "purpose": "ROMANTIC_MATCH",
+      "publishable": false,
+      "formalInvitation": false,
+      "qualityPassed": false,
+      "purposeFit": "PROCEED_TO_EVALUATION",
+      "purposeReasons": [],
+      "applicableGoals": [
+        "Life partner"
+      ],
+      "mayEnterFurtherEvaluation": true
+    },
+    {
+      "id": "mixed-friendship",
+      "left": {
+        "source": "supplement",
+        "label": "MIX_A"
+      },
+      "right": {
+        "source": "supplement",
+        "label": "MIX_B"
+      },
+      "purpose": "FRIENDSHIP_MATCH",
+      "publishable": false,
+      "formalInvitation": false,
+      "qualityPassed": false,
+      "purposeFit": "PROCEED_TO_EVALUATION",
+      "purposeReasons": [],
+      "applicableGoals": [
+        "New friends"
+      ],
+      "mayEnterFurtherEvaluation": true
+    },
+    {
+      "id": "mixed-exploration",
+      "left": {
+        "source": "supplement",
+        "label": "MIX_A"
+      },
+      "right": {
+        "source": "supplement",
+        "label": "MIX_B"
+      },
+      "purpose": "RELATIONSHIP_EXPLORATION",
+      "publishable": false,
+      "formalInvitation": false,
+      "qualityPassed": false,
+      "purposeFit": "EXPLORATION_ONLY",
+      "purposeReasons": [
+        "EXPLORATION_DOES_NOT_INVITE"
+      ],
+      "mayEnterFurtherEvaluation": false
+    }
+  ],
+  "directionCases": [
+    {
+      "id": "miss-plus-unknown",
+      "left": {
+        "source": "supplement",
+        "label": "DIR_L"
+      },
+      "right": {
+        "source": "supplement",
+        "label": "DIR_R"
+      },
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "TARGET",
+        "TARGET_UNKNOWN"
+      ],
+      "expectStates": [
+        "MISS",
+        "UNKNOWN"
+      ]
+    }
+  ],
+  "trustCases": [
+    {
+      "id": "forged-empty-findings",
+      "kind": "forged",
+      "payload": {
+        "id": "A",
+        "findings": [],
+        "validated": true,
+        "inputValid": true
+      },
+      "expectReason": "UNVALIDATED_PROFILE"
+    },
+    {
+      "id": "forged-boolean",
+      "kind": "forged",
+      "payload": {
+        "id": "A",
+        "validated": true
+      },
+      "expectReason": "UNVALIDATED_PROFILE"
+    },
+    {
+      "id": "raw-record",
+      "kind": "raw",
+      "user": "A",
+      "other": "B",
+      "expectReason": "UNVALIDATED_PROFILE"
+    },
+    {
+      "id": "stale-catalog",
+      "kind": "stale-catalog",
+      "user": "A",
+      "other": "B",
+      "catalogVersion": "r08b-field-catalog-v0",
+      "expectReason": "STALE_VALIDATION"
+    },
+    {
+      "id": "stale-config",
+      "kind": "stale-config",
+      "user": "A",
+      "other": "B",
+      "expectReason": "STALE_VALIDATION"
+    },
+    {
+      "id": "consent-changed",
+      "kind": "mutate-context",
+      "user": "A",
+      "other": "B",
+      "contextPatch": {
+        "consent": "REVOKED",
+        "revision": 2
+      },
+      "expectReason": "STALE_VALIDATION"
+    },
+    {
+      "id": "reissue-after-consent",
+      "kind": "reissue",
+      "user": "A",
+      "other": "B",
+      "contextPatch": {
+        "consent": "REVOKED",
+        "revision": 2
+      },
+      "expectDecision": "INELIGIBLE",
+      "expectReason": "CONSENT"
+    },
+    {
+      "id": "self-pair",
+      "kind": "self",
+      "user": "A",
+      "expectDecision": "INELIGIBLE",
+      "expectReason": "SELF_PAIR"
+    },
+    {
+      "id": "duplicate-id",
+      "kind": "duplicate",
+      "left": "DUP_A",
+      "right": "DUP_B",
+      "expectReason": "DUPLICATE_ID"
+    },
+    {
+      "id": "adapter-ignores-fake-findings",
+      "kind": "adapter-fake-findings",
+      "user": "A",
+      "other": "B",
+      "expectDecision": "ELIGIBLE"
+    },
+    {
+      "id": "adapter-ignores-empty-findings",
+      "kind": "adapter-empty-findings",
+      "user": "X",
+      "other": "Y",
+      "expectReason": "UNDERAGE"
+    }
+  ]
+}

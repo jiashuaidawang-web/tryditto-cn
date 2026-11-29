@@ -21,16 +21,10 @@ B02 及以后的模型、召回、推理、决策和学习还没有运行。
 node research/product-first/r08/smoke.mjs
 cd research/product-first/r08-b
 PYTHONPATH=src python3 -m questionnaire.run_b01
+PYTHONPATH=src python3 -m questionnaire.run_b011
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
 
-第二条命令会重写：
-
-- `datasets/fixtures-v2.json`
-- `datasets/manifests/fixtures-v2.sha256.json`
-- `reports/questionnaire-validation-report.json`
-- `reports/regression-results.json`
-- `reports/B01-REPORT.md`
-- `runs/b01-run.json`
+普通运行只读取已经冻结的 V1、V2 和 B01.1 文件，并在单独的运行目录里写本次结果。它不会重写 fixture，也不会覆盖冻结 manifest。生成新数据和重新冻结要显式执行，不在上面的命令里。
 
 阅读结论在 `BASELINE-UNDERSTANDING.md`。

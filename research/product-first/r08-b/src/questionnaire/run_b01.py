@@ -1,17 +1,20 @@
-"""Run the frozen V1 smoke and the V2 questionnaire baseline."""
+"""Read-only V1 smoke and V2 questionnaire baseline. Does not rewrite frozen files."""
 
 from __future__ import annotations
 
 import hashlib
 import json
 import subprocess
-from datetime import date
+import uuid
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 from questionnaire.eligibility import assess_pair
 from questionnaire.fixture_spec import build_document
+from questionnaire.freeze import FreezeError, verify_frozen
+from questionnaire.generate_b011 import build_supplement, reference_projection
 from questionnaire.intent import load_matrix
-from questionnaire.paths import CONFIGS, DATASETS, OPTIONS, REPORTS, ROOT, RUNS, V1_FIXTURE, V1_RESULTS, V1_SMOKE
+from questionnaire.paths import CONFIGS, DATASETS, OPTIONS, ROOT, V1_FIXTURE, V1_RESULTS, V1_SMOKE
 from questionnaire.validate import (
     context_epistemic,
     error_codes,
@@ -128,13 +131,13 @@ def _check_invalid(document, catalog, options, as_of, failures: list[str]) -> li
     return checked
 
 
-def _check_eligibility(document, prepared, as_of, matrix, failures: list[str]) -> list[dict]:
+def _check_eligibility(document, prepared, as_of, matrix, catalog, options, failures: list[str]) -> list[dict]:
     checked = []
     for case in document["eligibilityCases"]:
         left = prepared[case["a"]]
         right = prepared[case["b"]]
-        forward = assess_pair(left, right, as_of, matrix, case["ageMode"], case["heightMode"])
-        backward = assess_pair(right, left, as_of, matrix, case["ageMode"], case["heightMode"])
+        forward = assess_pair(left, right, as_of, matrix, case["ageMode"], case["heightMode"], catalog=catalog, options=options)
+        backward = assess_pair(right, left, as_of, matrix, case["ageMode"], case["heightMode"], catalog=catalog, options=options)
         problems = []
         if forward["decision"] != case["expectDecision"]:
             problems.append(f"decision {forward['decision']}")
@@ -176,19 +179,32 @@ def _v1_music_defects(v1_document: dict) -> list[str]:
     return defects
 
 
-def execute() -> dict:
+def _run_id() -> str:
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    return f"{stamp}-{uuid.uuid4().hex[:8]}"
+
+
+def execute(output_dir: Path | None = None) -> dict:
+    """Read-only V1 and V2 run. It does not regenerate fixtures or rewrite frozen manifests."""
+    verify_frozen(ROOT)
     failures: list[str] = []
+    run_id = _run_id()
     options = _load(OPTIONS)["cards"]
     catalog = _load(CONFIGS / "field-catalog.json")
-    matrix = load_matrix(_load(CONFIGS / "intent-compatibility-matrix.json"))
+    matrix_document = _load(CONFIGS / "intent-compatibility-matrix.json")
+    matrix = load_matrix(matrix_document)
     as_of = date(2026, 11, 29)
-    document = build_document(options)
+    document = _load(FIXTURE_PATH)
+    if document != build_document(options):
+        raise FreezeError("frozen fixtures-v2.json does not match the V2 generator")
+    supplement_path = DATASETS / "fixtures-b01.1.json"
+    reference_path = DATASETS / "reference-answers-v2.json"
+    if _load(reference_path) != reference_projection(document):
+        raise FreezeError("frozen reference answers do not match fixtures-v2.json")
+    if _load(supplement_path) != build_supplement(document):
+        raise FreezeError("frozen B01.1 supplement does not match its generator")
     if document["asOf"] != "2026-11-29":
         _fail(failures, "fixture asOf drifted")
-    _dump(FIXTURE_PATH, document)
-    reloaded = _load(FIXTURE_PATH)
-    if reloaded != document:
-        _fail(failures, "fixtures-v2.json round trip changed the document")
 
     v1_smoke = run_v1_smoke()
     stored = _load(V1_RESULTS)
@@ -200,7 +216,7 @@ def execute() -> dict:
     prepared = _prepare_users(document, catalog, options, as_of)
     _check_users(prepared, failures)
     invalid_checked = _check_invalid(document, catalog, options, as_of, failures)
-    eligibility_checked = _check_eligibility(document, prepared, as_of, matrix, failures)
+    eligibility_checked = _check_eligibility(document, prepared, as_of, matrix, catalog, options, failures)
 
     v1_document = _load(V1_FIXTURE)
     by_id = {user["id"]: user for user in v1_document["users"]}
@@ -343,19 +359,10 @@ def execute() -> dict:
             "failures": failures,
         },
     }
-    _dump(REPORTS / "questionnaire-validation-report.json", validation_report)
-    _dump(REPORTS / "regression-results.json", regression)
-    _dump(DATASETS / "manifests" / "fixtures-v2.sha256.json", {
-        "path": "research/product-first/r08-b/datasets/fixtures-v2.json",
-        "version": document["version"],
-        "sha256": fixture_hash,
-    })
-    from questionnaire.b01_report import render_report
-
-    report_text = render_report(document, validation_report, regression, failures)
-    (REPORTS / "B01-REPORT.md").write_text(report_text, encoding="utf-8")
-    _dump(RUNS / "b01-run.json", {"ok": not failures, "failureCount": len(failures), "failures": failures, "fixtureSha256": fixture_hash})
-    return {"ok": not failures, "failures": failures, "validation": validation_report, "regression": regression}
+    result = {"ok": not failures, "failures": failures, "validation": validation_report, "regression": regression, "runId": run_id, "wroteFrozenArtifacts": False}
+    if output_dir is not None:
+        _dump(output_dir / "v2-run.json", {"runId": run_id, "ok": result["ok"], "failureCount": len(failures), "failures": failures, "fixtureSha256": fixture_hash})
+    return result
 
 
 def main() -> None:

@@ -1,0 +1,836 @@
+{
+  "version": "r08b-fixtures-v2-references",
+  "datasetVersion": "r08b-fixtures-v2",
+  "note": "Reference answers extracted from the frozen V2 fixture. This file does not replace that fixture.",
+  "users": [
+    {
+      "id": "A",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "B",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "C",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "D",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "E",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "F",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "G",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "H",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "I",
+      "expectFlags": [
+        "UNDERAGE_AT_ASOF"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "J",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "K",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "K2",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "L",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "M",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "LP_MAN",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "N",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "O",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "P",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "Q",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "R",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "S",
+      "expectFlags": [],
+      "expectInfo": [
+        "CUSTOM_HOBBY"
+      ]
+    },
+    {
+      "id": "T",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "U",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "V",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "X",
+      "expectFlags": [
+        "UNDERAGE_AT_ASOF"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "Y",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "BB",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "ADULT18",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "MINOR17",
+      "expectFlags": [
+        "UNDERAGE_AT_ASOF"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "WIDE",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "TEXTONLY",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "Z",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "ALL5",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "EVERYONE",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "OTHERG",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "OTHER_ALL",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "MAN_EVERYONE",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "FIVE",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "DH5",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "RANGE1850",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "INACTIVE",
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "WS",
+      "expectFlags": [],
+      "expectInfo": []
+    }
+  ],
+  "invalidCases": [
+    {
+      "id": "music-without-parent",
+      "expectErrors": [
+        "BRANCH_FOLLOWUP_WITHOUT_PARENT"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "cooking-without-parent",
+      "expectErrors": [
+        "BRANCH_FOLLOWUP_WITHOUT_PARENT"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "missing-music-followup",
+      "expectErrors": [
+        "BRANCH_FOLLOWUP_MISSING"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "empty-cooking-text",
+      "expectErrors": [
+        "REQUIRED_EMPTY"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "historical-music-genre",
+      "expectErrors": [
+        "ILLEGAL_OPTION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "unverified-travel-followup",
+      "expectErrors": [
+        "UNVERIFIED_BRANCH"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "everyone-plus-specific",
+      "expectErrors": [
+        "EXCLUSIVE_VIOLATION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "ethnicity-exclusive",
+      "expectErrors": [
+        "EXCLUSIVE_VIOLATION"
+      ],
+      "expectInfo": [
+        "SENSITIVE_ISOLATED"
+      ]
+    },
+    {
+      "id": "position-exclusive",
+      "expectErrors": [
+        "EXCLUSIVE_VIOLATION"
+      ],
+      "expectInfo": [
+        "PRIVATE_ROLE_ISOLATED"
+      ]
+    },
+    {
+      "id": "hobbies-six",
+      "expectErrors": [
+        "CARDINALITY_VIOLATION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "dating-help-six",
+      "expectErrors": [
+        "CARDINALITY_VIOLATION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "dating-help-empty",
+      "expectErrors": [
+        "CARDINALITY_VIOLATION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "duplicate-hobby",
+      "expectErrors": [
+        "DUPLICATE_OPTION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "relationship-extra",
+      "expectErrors": [
+        "CARDINALITY_VIOLATION",
+        "ILLEGAL_OPTION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "illegal-goal",
+      "expectErrors": [
+        "ILLEGAL_OPTION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "importance-illegal",
+      "expectErrors": [
+        "ILLEGAL_OPTION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "importance-missing",
+      "expectErrors": [
+        "REQUIRED_MISSING"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "budget-hyphen",
+      "expectErrors": [
+        "ILLEGAL_OPTION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "matching-style-multi",
+      "expectErrors": [
+        "ILLEGAL_TYPE"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "unknown-field",
+      "expectErrors": [
+        "UNKNOWN_FIELD"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "empty-name",
+      "expectErrors": [
+        "REQUIRED_EMPTY"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "missing-hobbies",
+      "expectErrors": [
+        "REQUIRED_MISSING"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "illegal-date-feb31",
+      "expectErrors": [
+        "ILLEGAL_DATE"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "illegal-date-month",
+      "expectErrors": [
+        "ILLEGAL_DATE"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "illegal-date-leap",
+      "expectErrors": [
+        "ILLEGAL_DATE"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "future-birthday",
+      "expectErrors": [
+        "ILLEGAL_DATE"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "age-range-crossed",
+      "expectErrors": [
+        "ILLEGAL_INTERVAL"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "age-range-low",
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "age-range-aria-not-reachable",
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "age-range-high",
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "time-low",
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "time-high",
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "height-low",
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "height-high",
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "height-range-crossed",
+      "expectErrors": [
+        "ILLEGAL_INTERVAL"
+      ],
+      "expectInfo": []
+    }
+  ],
+  "eligibilityCases": [
+    {
+      "id": "A-B-soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-B-hard",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-C",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-D",
+      "expectDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "expectReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "HYPOTHESIS_INCOMPATIBLE",
+      "expectDomain": "NONE"
+    },
+    {
+      "id": "A-E",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "BOUNDARY"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-F",
+      "expectDecision": "NEED_CLARIFICATION",
+      "expectReasons": [
+        "BOUNDARY_UNKNOWN"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-G",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "CONSENT"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-H",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "BLOCKED"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-I",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "UNDERAGE"
+      ],
+      "expectPreferences": [
+        "AGE_OUTSIDE_RANGE"
+      ],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-J",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "TARGET"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-K",
+      "expectDecision": "NEED_CLARIFICATION",
+      "expectReasons": [
+        "INTENT_UNCERTAIN"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "UNCERTAIN",
+      "expectDomain": "UNCERTAIN"
+    },
+    {
+      "id": "K-K2",
+      "expectDecision": "NEED_CLARIFICATION",
+      "expectReasons": [
+        "INTENT_UNCERTAIN"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "UNCERTAIN",
+      "expectDomain": "UNCERTAIN"
+    },
+    {
+      "id": "A-L-soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [
+        "AGE_OUTSIDE_RANGE"
+      ],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-L-hard",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "AGE_RANGE"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "N-O-soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [
+        "HEIGHT_OUTSIDE_RANGE"
+      ],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "N-O-hard",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "HEIGHT_RANGE"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-M",
+      "expectDecision": "NEED_CLARIFICATION",
+      "expectReasons": [
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "HYPOTHESIS_ADJACENT",
+      "expectDomain": "ROMANTIC_HYPOTHESIS"
+    },
+    {
+      "id": "A-P",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "P-V",
+      "expectDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "expectReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "HYPOTHESIS_INCOMPATIBLE",
+      "expectDomain": "NONE"
+    },
+    {
+      "id": "D-T",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "FRIENDSHIP"
+    },
+    {
+      "id": "U-A",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "U-LP",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-BB",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "BOUNDARY",
+        "BOUNDARY_UNKNOWN"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "X-Y",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "BLOCKED",
+        "BOUNDARY",
+        "CONSENT",
+        "INTENT_HYPOTHESIS_INCOMPATIBLE",
+        "TARGET",
+        "UNDERAGE"
+      ],
+      "expectPreferences": [
+        "AGE_OUTSIDE_RANGE"
+      ],
+      "expectIntent": "HYPOTHESIS_INCOMPATIBLE",
+      "expectDomain": "NONE"
+    },
+    {
+      "id": "ADULT18-WIDE",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "MINOR17-WIDE-soft",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "UNDERAGE"
+      ],
+      "expectPreferences": [
+        "AGE_OUTSIDE_RANGE"
+      ],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "MINOR17-WIDE-hard",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "AGE_RANGE",
+        "UNDERAGE"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "TEXT-E",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "Z-O-soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [
+        "HEIGHT_PREFERENCE_UNKNOWN"
+      ],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "Z-O-hard",
+      "expectDecision": "NEED_CLARIFICATION",
+      "expectReasons": [
+        "HEIGHT_PREFERENCE_UNKNOWN"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-Q",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-INACTIVE",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "CONSENT"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-WS",
+      "expectDecision": "NEED_CLARIFICATION",
+      "expectReasons": [
+        "BOUNDARY_UNKNOWN"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-ALL5",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-EVERYONE",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "OTHER-MAN",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "OTHER-B",
+      "expectDecision": "NEED_CLARIFICATION",
+      "expectReasons": [
+        "TARGET_UNKNOWN"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    }
+  ]
+}

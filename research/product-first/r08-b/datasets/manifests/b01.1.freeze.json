@@ -1,0 +1,103 @@
+{
+  "id": "r08b-b01.1-freeze-v1",
+  "lifecycle": "FROZEN",
+  "note": "Verify and run are read-only. Generate and freeze are explicit and are not part of an ordinary experiment run.",
+  "artifacts": [
+    {
+      "role": "dataset",
+      "version": "r08-smoke-v1",
+      "path": "research/product-first/r08/fixtures.json",
+      "sha256": "a5bcca8ecec9c8412146fa4ec82589577b3ad00c268ecf49f88504d55ed8506e"
+    },
+    {
+      "role": "v1Results",
+      "version": "r08-smoke-v1",
+      "path": "research/product-first/r08/smoke-results.json",
+      "sha256": "2973ace6455549277e7d04854cd68288dee7e144b708e0fe96b4fba44c10f608"
+    },
+    {
+      "role": "dataset",
+      "version": "r08b-fixtures-v2",
+      "path": "research/product-first/r08-b/datasets/fixtures-v2.json",
+      "sha256": "048a41c248828ca827476ad85d3104ec5417fcbf513f1874b3a5cddae26cfa47"
+    },
+    {
+      "role": "referenceAnswers",
+      "version": "r08b-fixtures-v2-references",
+      "path": "research/product-first/r08-b/datasets/reference-answers-v2.json",
+      "sha256": "481a0fc00c137ed2bc44870fbf1f27ffd85d8ce2135240035c5d4da2d6412137"
+    },
+    {
+      "role": "supplementDataset",
+      "version": "r08b-b01.1-supplement-v1",
+      "path": "research/product-first/r08-b/datasets/fixtures-b01.1.json",
+      "sha256": "0920a732ad03bc9f8b7e733da40eef493c34465239706f4be7932ff35c297f77"
+    },
+    {
+      "role": "fieldCatalog",
+      "version": "r08b-field-catalog-v1",
+      "path": "research/product-first/r08-b/configs/field-catalog.json",
+      "sha256": "433fe9c8bf418cfe022b186dd7a146423345041a1259579ce90c465f9e88b798"
+    },
+    {
+      "role": "originalOptions",
+      "version": "R01-2026-11-29",
+      "path": "research/tryditto-original/reports/02-all-options.json",
+      "sha256": "07559c87155ccfde471d5bfae047215432be2ab158830d8f81966906b4e54631"
+    },
+    {
+      "role": "intentMatrix",
+      "version": "r08b-intent-v1",
+      "path": "research/product-first/r08-b/configs/intent-compatibility-matrix.json",
+      "sha256": "e22f104ee94d7750801020e30924a5288a1397ab958d751347ff69bf4fb3c5f9"
+    },
+    {
+      "role": "constraintConfig",
+      "version": "r08b-constraint-modes-v1",
+      "path": "research/product-first/r08-b/configs/constraint-modes.json",
+      "sha256": "3d2a4958f1532c041292de2fb636e38c0b52ae340aef7cde0f72b78afa41a083"
+    },
+    {
+      "role": "generator",
+      "version": "r08b-fixtures-v2-generator",
+      "path": "research/product-first/r08-b/src/questionnaire/fixture_spec.py",
+      "sha256": "bafd20cb2e55290b6d7cd3204fc0c0f0d50e83b9c80f2d5736815845e918e744"
+    },
+    {
+      "role": "historicalV2Manifest",
+      "version": "r08b-fixtures-v2",
+      "path": "research/product-first/r08-b/datasets/manifests/fixtures-v2.sha256.json",
+      "sha256": "81cdfcb72574450646a2f68236068c69dc87818577c0ccb2b5578d3fd5094c7d"
+    },
+    {
+      "role": "historicalReport",
+      "version": "b01",
+      "path": "research/product-first/r08-b/reports/B01-REPORT.md",
+      "sha256": "0efc1e88eb9d5d576fbdb603392cab200c5cb8432b4882f54620b714a409f1f2"
+    },
+    {
+      "role": "historicalRegression",
+      "version": "b01",
+      "path": "research/product-first/r08-b/reports/regression-results.json",
+      "sha256": "601af087a45ec4aa91aa8739b38710f8559ede79ad2a5982d51352d970c22b92"
+    },
+    {
+      "role": "historicalValidation",
+      "version": "b01",
+      "path": "research/product-first/r08-b/reports/questionnaire-validation-report.json",
+      "sha256": "37c66fc50a40de18afed14f52c5db246e82aa25bbbfbd98e7c57e3328634303f"
+    },
+    {
+      "role": "historicalRun",
+      "version": "b01",
+      "path": "research/product-first/r08-b/runs/b01-run.json",
+      "sha256": "f911433c1555752a674d8a2ece5fb85518a60f1cc0b00c993011c67a7e8e8745"
+    },
+    {
+      "role": "holdoutPlaceholder",
+      "version": "holdout-placeholder",
+      "path": "research/product-first/r08-b/datasets/holdout/README.md",
+      "sha256": "5287a33ec70c22895f03c970dfba91733336fdd4de623977ffa640e006d6f4f7"
+    }
+  ]
+}

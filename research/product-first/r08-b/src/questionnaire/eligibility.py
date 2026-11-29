@@ -5,10 +5,10 @@ from __future__ import annotations
 from datetime import date
 
 from questionnaire.intent import assess_intent
-from questionnaire.validate import age_years, error_codes, parse_iso_date
+from questionnaire.validate import age_years, error_codes, parse_iso_date, validate_record
 
 GENDER_LABEL = {"Man": "Men", "Woman": "Women", "Nonbinary": "Nonbinary"}
-SAFETY = {"UNDERAGE", "CONSENT", "BLOCKED", "TARGET", "BOUNDARY", "INVALID_PROFILE", "AGE_RANGE", "HEIGHT_RANGE"}
+SAFETY = {"UNDERAGE", "CONSENT", "BLOCKED", "TARGET", "BOUNDARY", "INVALID_PROFILE", "AGE_RANGE", "HEIGHT_RANGE", "SELF_PAIR", "DUPLICATE_ID"}
 CLARIFY = {
     "BOUNDARY_UNKNOWN",
     "INTENT_UNCERTAIN",
@@ -31,12 +31,16 @@ def _decision(reasons: set[str]) -> str:
 
 
 def _target_direction(seeker: dict, candidate: dict) -> str:
-    prefs = seeker["answers"].get("expectedGender", [])
-    if not isinstance(prefs, list):
+    answers = seeker.get("answers") if isinstance(seeker, dict) else None
+    other = candidate.get("answers") if isinstance(candidate, dict) else None
+    if not isinstance(answers, dict) or not isinstance(other, dict):
+        return "UNKNOWN"
+    prefs = answers.get("expectedGender", [])
+    if not isinstance(prefs, list) or any(not isinstance(item, str) for item in prefs):
         return "UNKNOWN"
     if "Everyone" in prefs:
         return "MATCH"
-    gender = candidate["answers"].get("gender")
+    gender = other.get("gender")
     label = GENDER_LABEL.get(gender)
     if label is None:
         return "UNKNOWN"
@@ -46,13 +50,15 @@ def _target_direction(seeker: dict, candidate: dict) -> str:
 def _boundary_reasons(left: dict, right: dict) -> set[str]:
     reasons = set()
     for owner, other in ((left, right), (right, left)):
-        if owner["context"].get("confirmedNoSmoking") is not True:
+        owner_context = owner.get("context") if isinstance(owner, dict) else None
+        other_context = other.get("context") if isinstance(other, dict) else None
+        if not isinstance(owner_context, dict) or owner_context.get("confirmedNoSmoking") is not True:
             continue
-        state = other["context"].get("smoking", None)
-        present = "smoking" in other["context"]
-        if not present:
+        if not isinstance(other_context, dict) or "smoking" not in other_context:
             reasons.add("BOUNDARY_UNKNOWN")
-        elif state is True:
+            continue
+        state = other_context.get("smoking")
+        if state is True:
             reasons.add("BOUNDARY")
         elif state is False:
             continue
@@ -96,37 +102,111 @@ def _numeric_preference(owner: dict, other: dict, field: str, other_value, hard_
     return reasons, findings
 
 
-def assess_pair(left: dict, right: dict, as_of: date, matrix: dict, age_mode: str, height_mode: str) -> dict:
+def _load_gate_record(person, catalog: dict, options: dict, as_of: date) -> tuple[dict, list[dict]]:
+    """Recompute validation from answers and context. Caller-supplied findings are ignored."""
+    if not isinstance(person, dict):
+        return {"id": None, "answers": {}, "context": {}}, [_finding_invalid("record")]
+    checked = validate_record(person, catalog, options, as_of)
+    record = {
+        "id": person.get("id"),
+        "answers": person.get("answers") if isinstance(person.get("answers"), dict) else {},
+        "context": person.get("context") if isinstance(person.get("context"), dict) else {},
+    }
+    findings = checked["findings"]
+    return record, findings
+
+
+def _finding_invalid(field: str) -> dict:
+    return {"code": "INVALID_PROFILE", "severity": "error", "field": field, "detail": "Profile shape is not usable."}
+
+
+def assess_pair(left: dict, right: dict, as_of: date, matrix: dict, age_mode: str, height_mode: str, *, catalog: dict, options: dict) -> dict:
+    """V2 compatibility entry. It revalidates both records and does not read a purpose.
+
+    Historical V2 expectations stay on this entry. Publication purpose is assess_for_purpose.
+    """
     if age_mode not in {"soft", "hard"} or height_mode not in {"soft", "hard"}:
-        raise ValueError("age and height modes must be soft or hard")
+        return _closed("INVALID_PROFILE", "age and height modes must be soft or hard")
+    if not isinstance(catalog, dict) or not isinstance(options, dict):
+        return _closed("UNVALIDATED_PROFILE", "catalog and options are required")
+    left_record, left_findings = _load_gate_record(left, catalog, options, as_of)
+    right_record, right_findings = _load_gate_record(right, catalog, options, as_of)
+    return _gate(left_record, right_record, left_findings, right_findings, as_of, matrix, age_mode, height_mode)
+
+
+def _closed(reason: str, detail: str) -> dict:
+    return {
+        "pair": [None, None],
+        "decision": "FAIL_CLOSED",
+        "reasons": [reason],
+        "preferenceFindings": [],
+        "preferenceCodes": [],
+        "directionFindings": [],
+        "intent": {"status": "UNKNOWN", "domain": "UNCERTAIN", "reason": reason, "sharedConcreteGoals": []},
+        "detail": detail,
+        "publishable": False,
+        "formalInvitation": False,
+        "qualityPassed": False,
+        "eligibilityIsNotPublication": True,
+        "suppliedFindingsUsed": False,
+    }
+
+
+def _gate(left: dict, right: dict, left_findings: list, right_findings: list, as_of: date, matrix: dict, age_mode: str, height_mode: str) -> dict:
     reasons: set[str] = set()
-    for person in (left, right):
-        if error_codes(person.get("findings", [])):
+    if left.get("id") and left.get("id") == right.get("id"):
+        reasons.add("SELF_PAIR")
+    for person, findings in ((left, left_findings), (right, right_findings)):
+        if error_codes(findings):
             reasons.add("INVALID_PROFILE")
-        born = parse_iso_date(person["answers"].get("birthday"))
+        answers = person.get("answers") if isinstance(person.get("answers"), dict) else {}
+        context = person.get("context") if isinstance(person.get("context"), dict) else {}
+        born = parse_iso_date(answers.get("birthday"))
         if born is None or born > as_of:
             reasons.add("INVALID_PROFILE")
         elif age_years(as_of, born) < 18:
             reasons.add("UNDERAGE")
-        context = person["context"]
         if context.get("consent") != "GRANTED" or context.get("active") is not True:
             reasons.add("CONSENT")
-    if left["id"] in right["context"].get("blocked", []) or right["id"] in left["context"].get("blocked", []):
+    left_blocked = left.get("context", {}).get("blocked") if isinstance(left.get("context"), dict) else None
+    right_blocked = right.get("context", {}).get("blocked") if isinstance(right.get("context"), dict) else None
+    if isinstance(left_blocked, list) and right.get("id") in left_blocked:
         reasons.add("BLOCKED")
+    if isinstance(right_blocked, list) and left.get("id") in right_blocked:
+        reasons.add("BLOCKED")
+    if not isinstance(left_blocked, list) or not isinstance(right_blocked, list):
+        reasons.add("INVALID_PROFILE")
 
-    directions = (_target_direction(left, right), _target_direction(right, left))
-    if "MISS" in directions:
+    direction_findings = [
+        {"ownerId": left.get("id"), "candidateId": right.get("id"), "state": _target_direction(left, right)},
+        {"ownerId": right.get("id"), "candidateId": left.get("id"), "state": _target_direction(right, left)},
+    ]
+    states = {item["state"] for item in direction_findings}
+    if "MISS" in states:
         reasons.add("TARGET")
-    elif "UNKNOWN" in directions:
+    if "UNKNOWN" in states:
         reasons.add("TARGET_UNKNOWN")
 
     reasons |= _boundary_reasons(left, right)
 
-    goals_left = left["answers"].get("relationshipLooking", [])
-    goals_right = right["answers"].get("relationshipLooking", [])
-    intent = assess_intent(goals_left if isinstance(goals_left, list) else [], goals_right if isinstance(goals_right, list) else [], matrix)
-    if intent["reason"]:
-        reasons.add(intent["reason"])
+    goals_left = _concrete_goal_list(left.get("answers"))
+    goals_right = _concrete_goal_list(right.get("answers"))
+    if goals_left is None or goals_right is None:
+        reasons.add("INVALID_PROFILE")
+        intent = {
+            "status": "UNKNOWN",
+            "domain": "UNCERTAIN",
+            "reason": "INTENT_UNKNOWN",
+            "sharedConcreteGoals": [],
+            "matrixId": matrix.get("id") if isinstance(matrix, dict) else None,
+            "matrixStatus": matrix.get("status") if isinstance(matrix, dict) else None,
+            "leftConcrete": [],
+            "rightConcrete": [],
+        }
+    else:
+        intent = assess_intent(goals_left, goals_right, matrix)
+        if intent["reason"]:
+            reasons.add(intent["reason"])
 
     preferences: list[dict] = []
     for owner, other in ((left, right), (right, left)):
@@ -147,7 +227,7 @@ def assess_pair(left: dict, right: dict, as_of: date, matrix: dict, age_mode: st
 
     preference_codes = [item["code"] for item in preferences]
     return {
-        "pair": [left["id"], right["id"]],
+        "pair": [left.get("id"), right.get("id")],
         "ageMode": age_mode,
         "heightMode": height_mode,
         "constraintPolicy": "EXPERIMENT_CONFIGURATION_NOT_ORIGINAL_RULE",
@@ -155,7 +235,78 @@ def assess_pair(left: dict, right: dict, as_of: date, matrix: dict, age_mode: st
         "reasons": sorted(reasons),
         "preferenceFindings": sorted(preferences, key=lambda item: (item["code"], item["ownerId"], item["subjectId"])),
         "preferenceCodes": sorted(preference_codes),
+        "directionFindings": direction_findings,
         "intent": intent,
         "dealbreakersParsed": False,
         "genderLabelCorrespondence": "LABEL_READING_NOT_AN_OBSERVED_MATCH_DECISION",
+        "suppliedFindingsUsed": False,
+        "publishable": False,
+        "formalInvitation": False,
+        "qualityPassed": False,
+        "eligibilityIsNotPublication": True,
     }
+
+
+def _concrete_goal_list(answers) -> list[str] | None:
+    if not isinstance(answers, dict):
+        return None
+    raw = answers.get("relationshipLooking", [])
+    if not isinstance(raw, list) or any(not isinstance(item, str) for item in raw):
+        return None
+    return raw
+
+
+def assess_for_purpose(
+    left,
+    right,
+    purpose: str,
+    *,
+    as_of: date,
+    matrix: dict,
+    age_mode: str,
+    height_mode: str,
+    catalog_version: str,
+    config_hash: str,
+    current_left,
+    current_right,
+) -> dict:
+    """Purpose-aware gate. It accepts only validator-issued receipts and fail-closes otherwise.
+
+    assess_pair remains the V2 adapter: it revalidates raw records and does not read a purpose.
+    A passing gate is not relationship quality and is not permission to publish.
+    """
+    from questionnaire.profile import ValidatedProfile
+    from questionnaire.purpose import PURPOSES, judge_purpose
+
+    if type(left) is not ValidatedProfile or type(right) is not ValidatedProfile:
+        return _closed("UNVALIDATED_PROFILE", "a caller-supplied finding list or boolean is not a validation receipt")
+    if purpose not in PURPOSES:
+        return _closed("UNKNOWN_PURPOSE", "match purpose must be explicit")
+    if age_mode not in {"soft", "hard"} or height_mode not in {"soft", "hard"}:
+        return _closed("INVALID_PROFILE", "age and height modes must be soft or hard")
+    problems = []
+    for profile, current in ((left, current_left), (right, current_right)):
+        problem = profile.rejection(current, catalog_version, config_hash)
+        if problem and problem not in problems:
+            problems.append(problem)
+    if problems:
+        closed = _closed(problems[0], "validation receipt does not match the presented record or config")
+        closed["reasons"] = sorted(set(problems))
+        return closed
+    gate = _gate(left.snapshot, right.snapshot, left.findings, right.findings, as_of, matrix, age_mode, height_mode)
+    if left.user_id == right.user_id and left.source_hash != right.source_hash:
+        reasons = set(gate["reasons"])
+        reasons.add("DUPLICATE_ID")
+        gate["reasons"] = sorted(reasons)
+        gate["decision"] = _decision(reasons)
+    fit = judge_purpose(gate["intent"], purpose, matrix)
+    if gate["decision"] == "INELIGIBLE":
+        fit["purposeFit"] = "BLOCKED_BY_GATE"
+    gate.update(fit)
+    gate["matchPurpose"] = purpose
+    gate["mayEnterFurtherEvaluation"] = gate["decision"] == "ELIGIBLE" and gate["purposeFit"] == "PROCEED_TO_EVALUATION"
+    gate["publishable"] = False
+    gate["formalInvitation"] = False
+    gate["qualityPassed"] = False
+    gate["eligibilityIsNotPublication"] = True
+    return gate

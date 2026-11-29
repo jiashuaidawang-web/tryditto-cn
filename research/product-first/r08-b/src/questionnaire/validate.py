@@ -1,4 +1,4 @@
-"""Deterministic questionnaire checks for R08-B V2 fixtures."""
+"""Deterministic questionnaire checks. Type checks happen before classification."""
 
 from __future__ import annotations
 
@@ -15,6 +15,10 @@ def _is_int(value) -> bool:
     return type(value) is int
 
 
+def _is_bool(value) -> bool:
+    return type(value) is bool
+
+
 def parse_iso_date(value) -> date | None:
     if not isinstance(value, str) or len(value) != 10 or value[4] != "-" or value[7] != "-":
         return None
@@ -29,9 +33,13 @@ def age_years(as_of: date, born: date) -> int:
     return as_of.year - born.year - ((as_of.month, as_of.day) < (born.month, born.day))
 
 
+def _string_list(value) -> bool:
+    return isinstance(value, list) and all(isinstance(item, str) for item in value)
+
+
 def _parent_selected(answers: dict, branch: dict) -> bool:
     parent = answers.get(branch["parent"], [])
-    if not isinstance(parent, list):
+    if not _string_list(parent):
         return False
     return any(item in parent for item in branch["anyOf"])
 
@@ -43,6 +51,7 @@ def _option_list(options: dict, spec: dict) -> list:
 
 
 def classify_epistemic(field: str, spec: dict, value, applicable: bool) -> str:
+    """Classify a value whose shape has already passed the field type check."""
     if not applicable:
         return "NOT_APPLICABLE" if value is ABSENT else "NOT_APPLICABLE_BUT_PRESENT"
     if value is ABSENT:
@@ -53,11 +62,19 @@ def classify_epistemic(field: str, spec: dict, value, applicable: bool) -> str:
         return "WITHHELD"
     if isinstance(value, str) and value in no_preference:
         return "NO_PREFERENCE"
-    if isinstance(value, list) and value and set(value) <= no_preference and set(value) & no_preference:
-        return "NO_PREFERENCE"
+    if isinstance(value, list):
+        if not _string_list(value):
+            return "INVALID"
+        labels = set(value)
+        if labels & withheld and labels - withheld:
+            return "INVALID"
+        if labels and labels <= withheld:
+            return "WITHHELD"
+        if labels and labels <= no_preference:
+            return "NO_PREFERENCE"
     if isinstance(value, str) and value == "":
         return "STATED_EMPTY" if spec.get("empty") == "stated_empty" else "EMPTY"
-    if field == "relationshipLooking" and isinstance(value, list):
+    if field == "relationshipLooking" and _string_list(value):
         goals = set(value)
         if goals == {"Not sure yet"}:
             return "ANSWERED_UNCERTAIN"
@@ -65,10 +82,47 @@ def classify_epistemic(field: str, spec: dict, value, applicable: bool) -> str:
             return "ANSWERED_WITH_UNCERTAINTY"
     if field == "educationImportance" and value == "doesn't matter":
         return "ANSWERED"
-    return "ANSWERED"
+    if isinstance(value, (str, list, int)) or value is ABSENT:
+        return "ANSWERED"
+    return "INVALID"
 
 
-def validate_answers(answers: dict, catalog: dict, options: dict, as_of: date) -> dict:
+def validate_record(record, catalog: dict, options: dict, as_of: date) -> dict:
+    if not isinstance(record, dict):
+        return _stopped("record", "record must be an object")
+    answers = record.get("answers", ABSENT)
+    context = record.get("context", ABSENT)
+    if answers is ABSENT or answers is None or not isinstance(answers, dict):
+        answer_result = _stopped("answers", "answers must be an object")
+    else:
+        answer_result = validate_answers(answers, catalog, options, as_of)
+    if context is ABSENT or context is None or not isinstance(context, dict):
+        context_findings = [_finding("ILLEGAL_TYPE", "error", "context", "context must be an object")]
+        context_state = {"smoking": "INVALID", "confirmedNoSmoking": "INVALID", "source": catalog.get("contextSource")}
+    else:
+        context_findings = validate_context(context, catalog)
+        context_state = context_epistemic(context)
+    findings = answer_result["findings"] + context_findings
+    return {
+        "findings": findings,
+        "epistemic": answer_result["epistemic"],
+        "contextEpistemic": context_state,
+        "inputValid": answer_result["inputValid"] and not error_codes(context_findings),
+    }
+
+
+def _stopped(field: str, detail: str) -> dict:
+    return {
+        "findings": [_finding("ILLEGAL_TYPE", "error", field, detail)],
+        "epistemic": {},
+        "contextEpistemic": {"smoking": "INVALID", "confirmedNoSmoking": "INVALID", "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"},
+        "inputValid": False,
+    }
+
+
+def validate_answers(answers, catalog: dict, options: dict, as_of: date) -> dict:
+    if not isinstance(answers, dict):
+        return _stopped("answers", "answers must be an object")
     findings: list[dict] = []
     fields = catalog["fields"]
     unverified = set(catalog["unverifiedFollowupKeys"])
@@ -83,24 +137,31 @@ def validate_answers(answers: dict, catalog: dict, options: dict, as_of: date) -
         branch = spec.get("branch")
         applicable = True if branch is None else _parent_selected(answers, branch)
         value = answers[name] if name in answers else ABSENT
-        epistemic[name] = classify_epistemic(name, spec, value, applicable)
         if name in unverified:
+            epistemic[name] = "INVALID"
             continue
         if not applicable:
+            epistemic[name] = "NOT_APPLICABLE" if value is ABSENT else "NOT_APPLICABLE_BUT_PRESENT"
             if value is not ABSENT:
                 findings.append(_finding("BRANCH_FOLLOWUP_WITHOUT_PARENT", "error", name, "Follow-up is present while its parent hobby is absent."))
             continue
         if value is ABSENT:
+            epistemic[name] = "UNKNOWN"
             if branch is not None:
                 findings.append(_finding("BRANCH_FOLLOWUP_MISSING", "error", name, "Selected parent hobby has no follow-up answer."))
             elif spec.get("required"):
                 findings.append(_finding("REQUIRED_MISSING", "error", name, "Observed advance required this answer."))
             continue
-        if spec.get("isolated") and name in answers:
+        field_findings = _check_value(name, spec, value, options, as_of)
+        findings.extend(field_findings)
+        if spec.get("isolated"):
             findings.append(_finding(spec["isolated"], "info", name, "Collected value stays out of the eligibility decision."))
-        findings.extend(_check_value(name, spec, value, options, as_of))
+        if any(item["severity"] == "error" and item["field"] == name for item in field_findings):
+            epistemic[name] = "INVALID"
+        else:
+            epistemic[name] = classify_epistemic(name, spec, value, True)
 
-    return {"findings": findings, "epistemic": epistemic}
+    return {"findings": findings, "epistemic": epistemic, "inputValid": not error_codes(findings)}
 
 
 def _check_value(name: str, spec: dict, value, options: dict, as_of: date) -> list[dict]:
@@ -141,8 +202,10 @@ def _check_single(name: str, spec: dict, value, options: dict) -> list[dict]:
 
 
 def _check_multi(name: str, spec: dict, value, options: dict) -> list[dict]:
-    if not isinstance(value, list) or any(not isinstance(item, str) for item in value):
+    if not isinstance(value, list):
         return [_finding("ILLEGAL_TYPE", "error", name, "Multi selection must be a list of strings.")]
+    if not _string_list(value):
+        return [_finding("ILLEGAL_TYPE", "error", name, "Multi selection contains a non-string.")]
     found = []
     if len(value) != len(set(value)):
         found.append(_finding("DUPLICATE_OPTION", "error", name, "Repeated option."))
@@ -152,7 +215,9 @@ def _check_multi(name: str, spec: dict, value, options: dict) -> list[dict]:
         if item in spec.get("excludeOptionTokens", []):
             found.append(_finding("ILLEGAL_OPTION", "error", name, "Placeholder token is not a selectable hobby label."))
         elif item not in legal:
-            if allow_custom:
+            if allow_custom and item.strip() == "":
+                found.append(_finding("BLANK_CUSTOM", "error", name, "Custom hobby text is empty or whitespace."))
+            elif allow_custom:
                 found.append(_finding("CUSTOM_HOBBY", "info", name, "Custom hobby text. No follow-up card was observed for custom hobbies."))
             else:
                 found.append(_finding("ILLEGAL_OPTION", "error", name, "Value is outside the observed option list."))
@@ -207,32 +272,40 @@ def _check_opt_range(name: str, spec: dict, value) -> list[dict]:
     return _check_range(name, spec, value)
 
 
-def validate_context(context: dict, catalog: dict) -> list[dict]:
+def validate_context(context, catalog: dict) -> list[dict]:
+    if not isinstance(context, dict):
+        return [_finding("ILLEGAL_TYPE", "error", "context", "context must be an object")]
     findings = []
     allowed = set(catalog["contextKeys"])
     for key in context:
         if key not in allowed:
             findings.append(_finding("UNKNOWN_CONTEXT", "error", key, "Context key is not in the synthetic context contract."))
     consent = context.get("consent", ABSENT)
-    if consent not in {"GRANTED", "REVOKED", "UNKNOWN"}:
+    if not isinstance(consent, str):
+        findings.append(_finding("ILLEGAL_TYPE", "error", "consent", "Consent must be a string."))
+    elif consent not in {"GRANTED", "REVOKED", "UNKNOWN"}:
         findings.append(_finding("ILLEGAL_OPTION", "error", "consent", "Consent must be GRANTED, REVOKED, or UNKNOWN."))
-    if type(context.get("active")) is not bool:
+    if not _is_bool(context.get("active")):
         findings.append(_finding("ILLEGAL_TYPE", "error", "active", "Active must be a boolean."))
     blocked = context.get("blocked", ABSENT)
     if not isinstance(blocked, list) or any(not isinstance(item, str) for item in blocked):
-        findings.append(_finding("ILLEGAL_TYPE", "error", "blocked", "Blocklist must be a list of ids."))
+        findings.append(_finding("ILLEGAL_TYPE", "error", "blocked", "Blocklist must be a list of strings."))
     if not _is_int(context.get("revision")):
         findings.append(_finding("ILLEGAL_TYPE", "error", "revision", "Revision must be an integer."))
-    if "smoking" in context and context["smoking"] not in {True, False, "WITHHELD"}:
-        findings.append(_finding("ILLEGAL_OPTION", "error", "smoking", "Synthetic smoking state must be true, false, or WITHHELD."))
-    if "confirmedNoSmoking" in context and type(context["confirmedNoSmoking"]) is not bool:
+    if "smoking" in context and not _smoking_token(context["smoking"]):
+        findings.append(_finding("ILLEGAL_TYPE", "error", "smoking", "Smoking must be boolean true, boolean false, or WITHHELD."))
+    if "confirmedNoSmoking" in context and not _is_bool(context["confirmedNoSmoking"]):
         findings.append(_finding("ILLEGAL_TYPE", "error", "confirmedNoSmoking", "Confirmed boundary flag must be a boolean."))
     return findings
 
 
-def context_epistemic(context: dict) -> dict:
-    if "smoking" not in context:
-        smoking = "UNKNOWN"
+def _smoking_token(value) -> bool:
+    return value == "WITHHELD" or _is_bool(value)
+
+
+def context_epistemic(context) -> dict:
+    if not isinstance(context, dict) or "smoking" not in context:
+        smoking = "UNKNOWN" if isinstance(context, dict) else "INVALID"
     elif context["smoking"] is True:
         smoking = "SMOKES"
     elif context["smoking"] is False:
@@ -241,7 +314,8 @@ def context_epistemic(context: dict) -> dict:
         smoking = "WITHHELD"
     else:
         smoking = "INVALID"
-    boundary = "CONFIRMED_PRESENT" if context.get("confirmedNoSmoking") is True else "ABSENT"
+    confirmed = context.get("confirmedNoSmoking") if isinstance(context, dict) else None
+    boundary = "CONFIRMED_PRESENT" if confirmed is True else "ABSENT"
     return {
         "smoking": smoking,
         "confirmedNoSmoking": boundary,
