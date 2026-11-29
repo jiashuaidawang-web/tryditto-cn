@@ -7,3 +7,6 @@ R05 更新：双向关系推理及 Date Simulation 设计草案已归档 8233553
 
 
 R06 更新：匹配决策与约会执行草案已归档 900eef5f8b493b99b1370bbc4dc0114385a019b8，待产品确认。R01–R06 已有阶段性文档。下一阶段 R07 记忆、反馈与持续成长。先读 README、R01–R06、DECISIONS、OPEN-QUESTIONS、RESEARCH-STATUS。未运行模型/求解器实验、未修改业务代码或部署。
+
+
+R07 更新：Memory、Feedback & Learning 设计草案已归档 53ad9bdc468b39fd853899d82891677eabb4499a，待产品确认。R01–R07 已有阶段性文档，形成四项核心能力业务闭环草案。下一阶段 R08 端到端实验及算法验证。先读 README、R01–R07、DECISIONS、OPEN-QUESTIONS、RESEARCH-STATUS。未运行真实模型、真实用户实验或训练，未修改业务代码或部署。
