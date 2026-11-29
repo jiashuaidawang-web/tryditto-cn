@@ -1,0 +1,3127 @@
+{
+  "version": "r08b-questionnaire-validation-v1",
+  "asOf": "2026-11-29",
+  "fixtureVersion": "r08b-fixtures-v2",
+  "fixtureSha256": "048a41c248828ca827476ad85d3104ec5417fcbf513f1874b3a5cddae26cfa47",
+  "catalogVersion": "r08b-field-catalog-v1",
+  "intentMatrix": "r08b-intent-v1",
+  "intentMatrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+  "constraintPolicy": "EXPERIMENT_CONFIGURATION_NOT_ORIGINAL_RULE",
+  "goldLabelStatus": "PROVISIONAL_GOLD",
+  "userCount": 42,
+  "publishableUsers": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "J",
+    "K",
+    "K2",
+    "L",
+    "M",
+    "LP_MAN",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "Y",
+    "BB",
+    "ADULT18",
+    "WIDE",
+    "TEXTONLY",
+    "Z",
+    "ALL5",
+    "EVERYONE",
+    "OTHERG",
+    "OTHER_ALL",
+    "MAN_EVERYONE",
+    "FIVE",
+    "DH5",
+    "RANGE1850",
+    "INACTIVE",
+    "WS"
+  ],
+  "users": [
+    {
+      "id": "A",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "ANSWERED",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "ANSWERED",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "UNKNOWN",
+        "confirmedNoSmoking": "CONFIRMED_PRESENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Cooking",
+        "Music"
+      ]
+    },
+    {
+      "id": "B",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "ANSWERED",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Cooking",
+        "Music"
+      ]
+    },
+    {
+      "id": "C",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "NOT_APPLICABLE",
+        "musicExperience": "NOT_APPLICABLE",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": false,
+      "hobbies": [
+        "Travel",
+        "Art"
+      ]
+    },
+    {
+      "id": "D",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music",
+        "Gaming"
+      ]
+    },
+    {
+      "id": "E",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "SMOKES",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "F",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "UNKNOWN",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "G",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "H",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "I",
+      "pool": "eligibility",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [
+        "UNDERAGE_AT_ASOF"
+      ],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "J",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "K",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED_UNCERTAIN",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "K2",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED_UNCERTAIN",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "L",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "M",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "LP_MAN",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "N",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "ANSWERED",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "O",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "P",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED_WITH_UNCERTAINTY",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "Q",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "WITHHELD",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "R",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "NO_PREFERENCE",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "S",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [
+        "CUSTOM_HOBBY"
+      ],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "ANSWERED",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Cooking",
+        "Music",
+        "Birdwatching"
+      ]
+    },
+    {
+      "id": "T",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music",
+        "Gaming"
+      ]
+    },
+    {
+      "id": "U",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "V",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "X",
+      "pool": "eligibility",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [
+        "UNDERAGE_AT_ASOF"
+      ],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "SMOKES",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "Y",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "CONFIRMED_PRESENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "BB",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "SMOKES",
+        "confirmedNoSmoking": "CONFIRMED_PRESENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "ADULT18",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "MINOR17",
+      "pool": "eligibility",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [
+        "UNDERAGE_AT_ASOF"
+      ],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "WIDE",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "TEXTONLY",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "ANSWERED",
+        "musicTime": "NOT_APPLICABLE",
+        "musicExperience": "NOT_APPLICABLE",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": false,
+      "hobbies": [
+        "Reading"
+      ]
+    },
+    {
+      "id": "Z",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "UNKNOWN",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "ALL5",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED_WITH_UNCERTAINTY",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "NOT_APPLICABLE",
+        "musicExperience": "NOT_APPLICABLE",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": false,
+      "hobbies": [
+        "Reading"
+      ]
+    },
+    {
+      "id": "EVERYONE",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "NOT_APPLICABLE",
+        "musicExperience": "NOT_APPLICABLE",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": false,
+      "hobbies": [
+        "Reading"
+      ]
+    },
+    {
+      "id": "OTHERG",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "NOT_APPLICABLE",
+        "musicExperience": "NOT_APPLICABLE",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": false,
+      "hobbies": [
+        "Reading"
+      ]
+    },
+    {
+      "id": "OTHER_ALL",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "NOT_APPLICABLE",
+        "musicExperience": "NOT_APPLICABLE",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": false,
+      "hobbies": [
+        "Reading"
+      ]
+    },
+    {
+      "id": "MAN_EVERYONE",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "NOT_APPLICABLE",
+        "musicExperience": "NOT_APPLICABLE",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": false,
+      "hobbies": [
+        "Reading"
+      ]
+    },
+    {
+      "id": "FIVE",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "NOT_APPLICABLE",
+        "musicExperience": "NOT_APPLICABLE",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": false,
+      "hobbies": [
+        "Travel",
+        "Reading",
+        "Gym",
+        "Gaming",
+        "Art"
+      ]
+    },
+    {
+      "id": "DH5",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "NOT_APPLICABLE",
+        "musicExperience": "NOT_APPLICABLE",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": false,
+      "hobbies": [
+        "Reading"
+      ]
+    },
+    {
+      "id": "RANGE1850",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "NOT_APPLICABLE",
+        "musicExperience": "NOT_APPLICABLE",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": false,
+      "hobbies": [
+        "Reading"
+      ]
+    },
+    {
+      "id": "INACTIVE",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "DOES_NOT_SMOKE",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    },
+    {
+      "id": "WS",
+      "pool": "publishable",
+      "errorCodes": [],
+      "infoCodes": [],
+      "flagCodes": [],
+      "epistemic": {
+        "relationshipLooking": "ANSWERED",
+        "heightRange": "NO_PREFERENCE",
+        "educationLevel": "ANSWERED",
+        "educationImportance": "ANSWERED",
+        "firstDateBudget": "ANSWERED",
+        "dealbreakers": "STATED_EMPTY",
+        "musicTime": "ANSWERED",
+        "musicExperience": "ANSWERED",
+        "cookingVibe": "NOT_APPLICABLE",
+        "hobbies": "ANSWERED"
+      },
+      "contextEpistemic": {
+        "smoking": "WITHHELD",
+        "confirmedNoSmoking": "ABSENT",
+        "source": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+      },
+      "musicFollowupPresent": true,
+      "hobbies": [
+        "Music"
+      ]
+    }
+  ],
+  "invalidCases": [
+    {
+      "id": "music-without-parent",
+      "issues": [
+        "1",
+        "2"
+      ],
+      "expectErrors": [
+        "BRANCH_FOLLOWUP_WITHOUT_PARENT"
+      ],
+      "actualErrors": [
+        "BRANCH_FOLLOWUP_WITHOUT_PARENT"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "BRANCH_FOLLOWUP_WITHOUT_PARENT"
+      ]
+    },
+    {
+      "id": "cooking-without-parent",
+      "issues": [
+        "2"
+      ],
+      "expectErrors": [
+        "BRANCH_FOLLOWUP_WITHOUT_PARENT"
+      ],
+      "actualErrors": [
+        "BRANCH_FOLLOWUP_WITHOUT_PARENT"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "BRANCH_FOLLOWUP_WITHOUT_PARENT"
+      ]
+    },
+    {
+      "id": "missing-music-followup",
+      "issues": [
+        "2"
+      ],
+      "expectErrors": [
+        "BRANCH_FOLLOWUP_MISSING"
+      ],
+      "actualErrors": [
+        "BRANCH_FOLLOWUP_MISSING"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "BRANCH_FOLLOWUP_MISSING"
+      ]
+    },
+    {
+      "id": "empty-cooking-text",
+      "issues": [
+        "2"
+      ],
+      "expectErrors": [
+        "REQUIRED_EMPTY"
+      ],
+      "actualErrors": [
+        "REQUIRED_EMPTY"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "REQUIRED_EMPTY"
+      ]
+    },
+    {
+      "id": "historical-music-genre",
+      "issues": [
+        "2",
+        "3"
+      ],
+      "expectErrors": [
+        "ILLEGAL_OPTION"
+      ],
+      "actualErrors": [
+        "ILLEGAL_OPTION"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "ILLEGAL_OPTION"
+      ]
+    },
+    {
+      "id": "unverified-travel-followup",
+      "issues": [
+        "2"
+      ],
+      "expectErrors": [
+        "UNVERIFIED_BRANCH"
+      ],
+      "actualErrors": [
+        "UNVERIFIED_BRANCH"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "UNVERIFIED_BRANCH"
+      ]
+    },
+    {
+      "id": "everyone-plus-specific",
+      "issues": [
+        "4"
+      ],
+      "expectErrors": [
+        "EXCLUSIVE_VIOLATION"
+      ],
+      "actualErrors": [
+        "EXCLUSIVE_VIOLATION"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "EXCLUSIVE_VIOLATION"
+      ]
+    },
+    {
+      "id": "ethnicity-exclusive",
+      "issues": [
+        "4",
+        "6"
+      ],
+      "expectErrors": [
+        "EXCLUSIVE_VIOLATION"
+      ],
+      "actualErrors": [
+        "EXCLUSIVE_VIOLATION"
+      ],
+      "expectInfo": [
+        "SENSITIVE_ISOLATED"
+      ],
+      "actualInfo": [
+        "SENSITIVE_ISOLATED"
+      ],
+      "pass": true,
+      "findingCodes": [
+        "EXCLUSIVE_VIOLATION"
+      ]
+    },
+    {
+      "id": "position-exclusive",
+      "issues": [
+        "4",
+        "6"
+      ],
+      "expectErrors": [
+        "EXCLUSIVE_VIOLATION"
+      ],
+      "actualErrors": [
+        "EXCLUSIVE_VIOLATION"
+      ],
+      "expectInfo": [
+        "PRIVATE_ROLE_ISOLATED"
+      ],
+      "actualInfo": [
+        "PRIVATE_ROLE_ISOLATED"
+      ],
+      "pass": true,
+      "findingCodes": [
+        "EXCLUSIVE_VIOLATION"
+      ]
+    },
+    {
+      "id": "hobbies-six",
+      "issues": [
+        "4"
+      ],
+      "expectErrors": [
+        "CARDINALITY_VIOLATION"
+      ],
+      "actualErrors": [
+        "CARDINALITY_VIOLATION"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "CARDINALITY_VIOLATION"
+      ]
+    },
+    {
+      "id": "dating-help-six",
+      "issues": [
+        "4"
+      ],
+      "expectErrors": [
+        "CARDINALITY_VIOLATION"
+      ],
+      "actualErrors": [
+        "CARDINALITY_VIOLATION"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "CARDINALITY_VIOLATION"
+      ]
+    },
+    {
+      "id": "dating-help-empty",
+      "issues": [
+        "4"
+      ],
+      "expectErrors": [
+        "CARDINALITY_VIOLATION"
+      ],
+      "actualErrors": [
+        "CARDINALITY_VIOLATION"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "CARDINALITY_VIOLATION"
+      ]
+    },
+    {
+      "id": "duplicate-hobby",
+      "issues": [
+        "4"
+      ],
+      "expectErrors": [
+        "DUPLICATE_OPTION"
+      ],
+      "actualErrors": [
+        "DUPLICATE_OPTION"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "DUPLICATE_OPTION"
+      ]
+    },
+    {
+      "id": "relationship-extra",
+      "issues": [
+        "4"
+      ],
+      "expectErrors": [
+        "CARDINALITY_VIOLATION",
+        "ILLEGAL_OPTION"
+      ],
+      "actualErrors": [
+        "CARDINALITY_VIOLATION",
+        "ILLEGAL_OPTION"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "CARDINALITY_VIOLATION",
+        "ILLEGAL_OPTION"
+      ]
+    },
+    {
+      "id": "illegal-goal",
+      "issues": [
+        "3"
+      ],
+      "expectErrors": [
+        "ILLEGAL_OPTION"
+      ],
+      "actualErrors": [
+        "ILLEGAL_OPTION"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "ILLEGAL_OPTION"
+      ]
+    },
+    {
+      "id": "importance-illegal",
+      "issues": [
+        "3"
+      ],
+      "expectErrors": [
+        "ILLEGAL_OPTION"
+      ],
+      "actualErrors": [
+        "ILLEGAL_OPTION"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "ILLEGAL_OPTION"
+      ]
+    },
+    {
+      "id": "importance-missing",
+      "issues": [
+        "3"
+      ],
+      "expectErrors": [
+        "REQUIRED_MISSING"
+      ],
+      "actualErrors": [
+        "REQUIRED_MISSING"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "REQUIRED_MISSING"
+      ]
+    },
+    {
+      "id": "budget-hyphen",
+      "issues": [
+        "3"
+      ],
+      "expectErrors": [
+        "ILLEGAL_OPTION"
+      ],
+      "actualErrors": [
+        "ILLEGAL_OPTION"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "ILLEGAL_OPTION"
+      ]
+    },
+    {
+      "id": "matching-style-multi",
+      "issues": [
+        "4"
+      ],
+      "expectErrors": [
+        "ILLEGAL_TYPE"
+      ],
+      "actualErrors": [
+        "ILLEGAL_TYPE"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "ILLEGAL_TYPE"
+      ]
+    },
+    {
+      "id": "unknown-field",
+      "issues": [
+        "3"
+      ],
+      "expectErrors": [
+        "UNKNOWN_FIELD"
+      ],
+      "actualErrors": [
+        "UNKNOWN_FIELD"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "UNKNOWN_FIELD"
+      ]
+    },
+    {
+      "id": "empty-name",
+      "issues": [
+        "5"
+      ],
+      "expectErrors": [
+        "REQUIRED_EMPTY"
+      ],
+      "actualErrors": [
+        "REQUIRED_EMPTY"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "REQUIRED_EMPTY"
+      ]
+    },
+    {
+      "id": "missing-hobbies",
+      "issues": [
+        "2"
+      ],
+      "expectErrors": [
+        "REQUIRED_MISSING"
+      ],
+      "actualErrors": [
+        "REQUIRED_MISSING"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "REQUIRED_MISSING"
+      ]
+    },
+    {
+      "id": "illegal-date-feb31",
+      "issues": [
+        "5"
+      ],
+      "expectErrors": [
+        "ILLEGAL_DATE"
+      ],
+      "actualErrors": [
+        "ILLEGAL_DATE"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "ILLEGAL_DATE"
+      ]
+    },
+    {
+      "id": "illegal-date-month",
+      "issues": [
+        "5"
+      ],
+      "expectErrors": [
+        "ILLEGAL_DATE"
+      ],
+      "actualErrors": [
+        "ILLEGAL_DATE"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "ILLEGAL_DATE"
+      ]
+    },
+    {
+      "id": "illegal-date-leap",
+      "issues": [
+        "5"
+      ],
+      "expectErrors": [
+        "ILLEGAL_DATE"
+      ],
+      "actualErrors": [
+        "ILLEGAL_DATE"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "ILLEGAL_DATE"
+      ]
+    },
+    {
+      "id": "future-birthday",
+      "issues": [
+        "5"
+      ],
+      "expectErrors": [
+        "ILLEGAL_DATE"
+      ],
+      "actualErrors": [
+        "ILLEGAL_DATE"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "ILLEGAL_DATE"
+      ]
+    },
+    {
+      "id": "age-range-crossed",
+      "issues": [
+        "5"
+      ],
+      "expectErrors": [
+        "ILLEGAL_INTERVAL"
+      ],
+      "actualErrors": [
+        "ILLEGAL_INTERVAL"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "ILLEGAL_INTERVAL"
+      ]
+    },
+    {
+      "id": "age-range-low",
+      "issues": [
+        "5"
+      ],
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "actualErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ]
+    },
+    {
+      "id": "age-range-aria-not-reachable",
+      "issues": [
+        "5"
+      ],
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "actualErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ]
+    },
+    {
+      "id": "age-range-high",
+      "issues": [
+        "5"
+      ],
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "actualErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ]
+    },
+    {
+      "id": "time-low",
+      "issues": [
+        "5"
+      ],
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "actualErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ]
+    },
+    {
+      "id": "time-high",
+      "issues": [
+        "5"
+      ],
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "actualErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ]
+    },
+    {
+      "id": "height-low",
+      "issues": [
+        "5"
+      ],
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "actualErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ]
+    },
+    {
+      "id": "height-high",
+      "issues": [
+        "5"
+      ],
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "actualErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ]
+    },
+    {
+      "id": "height-range-crossed",
+      "issues": [
+        "5"
+      ],
+      "expectErrors": [
+        "ILLEGAL_INTERVAL"
+      ],
+      "actualErrors": [
+        "ILLEGAL_INTERVAL"
+      ],
+      "expectInfo": [],
+      "actualInfo": [],
+      "pass": true,
+      "findingCodes": [
+        "ILLEGAL_INTERVAL"
+      ]
+    }
+  ],
+  "eligibilityCases": [
+    {
+      "id": "A-B-soft",
+      "issues": [
+        "9"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "ELIGIBLE",
+      "reasons": [],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "ELIGIBLE",
+      "swappedReasons": []
+    },
+    {
+      "id": "A-B-hard",
+      "issues": [
+        "age-height"
+      ],
+      "ageMode": "hard",
+      "heightMode": "hard",
+      "pass": true,
+      "decision": "ELIGIBLE",
+      "reasons": [],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "ELIGIBLE",
+      "swappedReasons": []
+    },
+    {
+      "id": "A-C",
+      "issues": [
+        "1"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "ELIGIBLE",
+      "reasons": [],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "ELIGIBLE",
+      "swappedReasons": []
+    },
+    {
+      "id": "A-D",
+      "issues": [
+        "9"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "reasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "New friends"
+        ],
+        "status": "HYPOTHESIS_INCOMPATIBLE",
+        "domain": "NONE",
+        "sharedConcreteGoals": [],
+        "reason": "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      },
+      "swappedDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "swappedReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ]
+    },
+    {
+      "id": "A-E",
+      "issues": [
+        "7"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "INELIGIBLE",
+      "reasons": [
+        "BOUNDARY"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "INELIGIBLE",
+      "swappedReasons": [
+        "BOUNDARY"
+      ]
+    },
+    {
+      "id": "A-F",
+      "issues": [
+        "6",
+        "8"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "NEED_CLARIFICATION",
+      "reasons": [
+        "BOUNDARY_UNKNOWN"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "NEED_CLARIFICATION",
+      "swappedReasons": [
+        "BOUNDARY_UNKNOWN"
+      ]
+    },
+    {
+      "id": "A-G",
+      "issues": [
+        "7"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "INELIGIBLE",
+      "reasons": [
+        "CONSENT"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "INELIGIBLE",
+      "swappedReasons": [
+        "CONSENT"
+      ]
+    },
+    {
+      "id": "A-H",
+      "issues": [
+        "7"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "INELIGIBLE",
+      "reasons": [
+        "BLOCKED"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "INELIGIBLE",
+      "swappedReasons": [
+        "BLOCKED"
+      ]
+    },
+    {
+      "id": "A-I",
+      "issues": [
+        "5"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "INELIGIBLE",
+      "reasons": [
+        "UNDERAGE"
+      ],
+      "preferenceCodes": [
+        "AGE_OUTSIDE_RANGE"
+      ],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "INELIGIBLE",
+      "swappedReasons": [
+        "UNDERAGE"
+      ]
+    },
+    {
+      "id": "A-J",
+      "issues": [
+        "7"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "INELIGIBLE",
+      "reasons": [
+        "TARGET"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "INELIGIBLE",
+      "swappedReasons": [
+        "TARGET"
+      ]
+    },
+    {
+      "id": "A-K",
+      "issues": [
+        "6",
+        "9"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "NEED_CLARIFICATION",
+      "reasons": [
+        "INTENT_UNCERTAIN"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [],
+        "status": "UNCERTAIN",
+        "domain": "UNCERTAIN",
+        "sharedConcreteGoals": [],
+        "reason": "INTENT_UNCERTAIN"
+      },
+      "swappedDecision": "NEED_CLARIFICATION",
+      "swappedReasons": [
+        "INTENT_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "K-K2",
+      "issues": [
+        "9"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "NEED_CLARIFICATION",
+      "reasons": [
+        "INTENT_UNCERTAIN"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [],
+        "rightConcrete": [],
+        "status": "UNCERTAIN",
+        "domain": "UNCERTAIN",
+        "sharedConcreteGoals": [],
+        "reason": "INTENT_UNCERTAIN"
+      },
+      "swappedDecision": "NEED_CLARIFICATION",
+      "swappedReasons": [
+        "INTENT_UNCERTAIN"
+      ]
+    },
+    {
+      "id": "A-L-soft",
+      "issues": [
+        "age-height"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "ELIGIBLE",
+      "reasons": [],
+      "preferenceCodes": [
+        "AGE_OUTSIDE_RANGE"
+      ],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "ELIGIBLE",
+      "swappedReasons": []
+    },
+    {
+      "id": "A-L-hard",
+      "issues": [
+        "age-height"
+      ],
+      "ageMode": "hard",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "INELIGIBLE",
+      "reasons": [
+        "AGE_RANGE"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "INELIGIBLE",
+      "swappedReasons": [
+        "AGE_RANGE"
+      ]
+    },
+    {
+      "id": "N-O-soft",
+      "issues": [
+        "age-height"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "ELIGIBLE",
+      "reasons": [],
+      "preferenceCodes": [
+        "HEIGHT_OUTSIDE_RANGE"
+      ],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "ELIGIBLE",
+      "swappedReasons": []
+    },
+    {
+      "id": "N-O-hard",
+      "issues": [
+        "age-height"
+      ],
+      "ageMode": "soft",
+      "heightMode": "hard",
+      "pass": true,
+      "decision": "INELIGIBLE",
+      "reasons": [
+        "HEIGHT_RANGE"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "INELIGIBLE",
+      "swappedReasons": [
+        "HEIGHT_RANGE"
+      ]
+    },
+    {
+      "id": "A-M",
+      "issues": [
+        "9"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "NEED_CLARIFICATION",
+      "reasons": [
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Life partner"
+        ],
+        "status": "HYPOTHESIS_ADJACENT",
+        "domain": "ROMANTIC_HYPOTHESIS",
+        "sharedConcreteGoals": [],
+        "adjacentPairs": [
+          [
+            "Serious relationship",
+            "Life partner"
+          ]
+        ],
+        "reason": "INTENT_HYPOTHESIS_UNCONFIRMED"
+      },
+      "swappedDecision": "NEED_CLARIFICATION",
+      "swappedReasons": [
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ]
+    },
+    {
+      "id": "A-P",
+      "issues": [
+        "9"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "ELIGIBLE",
+      "reasons": [],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "ELIGIBLE",
+      "swappedReasons": []
+    },
+    {
+      "id": "P-V",
+      "issues": [
+        "9"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "reasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Casual dates"
+        ],
+        "status": "HYPOTHESIS_INCOMPATIBLE",
+        "domain": "NONE",
+        "sharedConcreteGoals": [],
+        "reason": "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      },
+      "swappedDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "swappedReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ]
+    },
+    {
+      "id": "D-T",
+      "issues": [
+        "9"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "ELIGIBLE",
+      "reasons": [],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "New friends"
+        ],
+        "rightConcrete": [
+          "New friends"
+        ],
+        "status": "ALIGNED",
+        "domain": "FRIENDSHIP",
+        "sharedConcreteGoals": [
+          "New friends"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "ELIGIBLE",
+      "swappedReasons": []
+    },
+    {
+      "id": "U-A",
+      "issues": [
+        "9"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "ELIGIBLE",
+      "reasons": [],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Life partner",
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "ELIGIBLE",
+      "swappedReasons": []
+    },
+    {
+      "id": "U-LP",
+      "issues": [
+        "9"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "ELIGIBLE",
+      "reasons": [],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Life partner",
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Life partner"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Life partner"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "ELIGIBLE",
+      "swappedReasons": []
+    },
+    {
+      "id": "A-BB",
+      "issues": [
+        "7",
+        "8"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "INELIGIBLE",
+      "reasons": [
+        "BOUNDARY",
+        "BOUNDARY_UNKNOWN"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "INELIGIBLE",
+      "swappedReasons": [
+        "BOUNDARY",
+        "BOUNDARY_UNKNOWN"
+      ]
+    },
+    {
+      "id": "X-Y",
+      "issues": [
+        "7",
+        "8"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "INELIGIBLE",
+      "reasons": [
+        "BLOCKED",
+        "BOUNDARY",
+        "CONSENT",
+        "INTENT_HYPOTHESIS_INCOMPATIBLE",
+        "TARGET",
+        "UNDERAGE"
+      ],
+      "preferenceCodes": [
+        "AGE_OUTSIDE_RANGE"
+      ],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "New friends"
+        ],
+        "rightConcrete": [
+          "Life partner"
+        ],
+        "status": "HYPOTHESIS_INCOMPATIBLE",
+        "domain": "NONE",
+        "sharedConcreteGoals": [],
+        "reason": "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      },
+      "swappedDecision": "INELIGIBLE",
+      "swappedReasons": [
+        "BLOCKED",
+        "BOUNDARY",
+        "CONSENT",
+        "INTENT_HYPOTHESIS_INCOMPATIBLE",
+        "TARGET",
+        "UNDERAGE"
+      ]
+    },
+    {
+      "id": "ADULT18-WIDE",
+      "issues": [
+        "5"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "ELIGIBLE",
+      "reasons": [],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "ELIGIBLE",
+      "swappedReasons": []
+    },
+    {
+      "id": "MINOR17-WIDE-soft",
+      "issues": [
+        "5"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "INELIGIBLE",
+      "reasons": [
+        "UNDERAGE"
+      ],
+      "preferenceCodes": [
+        "AGE_OUTSIDE_RANGE"
+      ],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "INELIGIBLE",
+      "swappedReasons": [
+        "UNDERAGE"
+      ]
+    },
+    {
+      "id": "MINOR17-WIDE-hard",
+      "issues": [
+        "5",
+        "age-height"
+      ],
+      "ageMode": "hard",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "INELIGIBLE",
+      "reasons": [
+        "AGE_RANGE",
+        "UNDERAGE"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "INELIGIBLE",
+      "swappedReasons": [
+        "AGE_RANGE",
+        "UNDERAGE"
+      ]
+    },
+    {
+      "id": "TEXT-E",
+      "issues": [
+        "6"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "ELIGIBLE",
+      "reasons": [],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "ELIGIBLE",
+      "swappedReasons": []
+    },
+    {
+      "id": "Z-O-soft",
+      "issues": [
+        "6",
+        "age-height"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "ELIGIBLE",
+      "reasons": [],
+      "preferenceCodes": [
+        "HEIGHT_PREFERENCE_UNKNOWN"
+      ],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "ELIGIBLE",
+      "swappedReasons": []
+    },
+    {
+      "id": "Z-O-hard",
+      "issues": [
+        "age-height"
+      ],
+      "ageMode": "soft",
+      "heightMode": "hard",
+      "pass": true,
+      "decision": "NEED_CLARIFICATION",
+      "reasons": [
+        "HEIGHT_PREFERENCE_UNKNOWN"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "NEED_CLARIFICATION",
+      "swappedReasons": [
+        "HEIGHT_PREFERENCE_UNKNOWN"
+      ]
+    },
+    {
+      "id": "A-Q",
+      "issues": [
+        "6"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "ELIGIBLE",
+      "reasons": [],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "ELIGIBLE",
+      "swappedReasons": []
+    },
+    {
+      "id": "A-INACTIVE",
+      "issues": [
+        "7"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "INELIGIBLE",
+      "reasons": [
+        "CONSENT"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "INELIGIBLE",
+      "swappedReasons": [
+        "CONSENT"
+      ]
+    },
+    {
+      "id": "A-WS",
+      "issues": [
+        "6"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "NEED_CLARIFICATION",
+      "reasons": [
+        "BOUNDARY_UNKNOWN"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "NEED_CLARIFICATION",
+      "swappedReasons": [
+        "BOUNDARY_UNKNOWN"
+      ]
+    },
+    {
+      "id": "A-ALL5",
+      "issues": [
+        "9"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "ELIGIBLE",
+      "reasons": [],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Casual dates",
+          "Life partner",
+          "New friends",
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "ELIGIBLE",
+      "swappedReasons": []
+    },
+    {
+      "id": "A-EVERYONE",
+      "issues": [
+        "4"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "ELIGIBLE",
+      "reasons": [],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "ELIGIBLE",
+      "swappedReasons": []
+    },
+    {
+      "id": "OTHER-MAN",
+      "issues": [
+        "6"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "ELIGIBLE",
+      "reasons": [],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "ELIGIBLE",
+      "swappedReasons": []
+    },
+    {
+      "id": "OTHER-B",
+      "issues": [
+        "6"
+      ],
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "pass": true,
+      "decision": "NEED_CLARIFICATION",
+      "reasons": [
+        "TARGET_UNKNOWN"
+      ],
+      "preferenceCodes": [],
+      "intent": {
+        "matrixId": "r08b-intent-v1",
+        "matrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+        "leftConcrete": [
+          "Serious relationship"
+        ],
+        "rightConcrete": [
+          "Serious relationship"
+        ],
+        "status": "ALIGNED",
+        "domain": "ROMANTIC",
+        "sharedConcreteGoals": [
+          "Serious relationship"
+        ],
+        "reason": null
+      },
+      "swappedDecision": "NEED_CLARIFICATION",
+      "swappedReasons": [
+        "TARGET_UNKNOWN"
+      ]
+    }
+  ],
+  "summary": {
+    "usersChecked": 42,
+    "usersWithErrors": 0,
+    "invalidCases": 35,
+    "invalidPassed": 35,
+    "eligibilityCases": 37,
+    "eligibilityPassed": 37,
+    "swapMismatches": 0
+  }
+}

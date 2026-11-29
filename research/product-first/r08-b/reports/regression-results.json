@@ -1,0 +1,50 @@
+{
+  "v1": {
+    "command": "node research/product-first/r08/smoke.mjs",
+    "passed": 56,
+    "failed": 0,
+    "testCount": 56,
+    "matchesStoredResults": true,
+    "fixtureSha256": "a5bcca8ecec9c8412146fa4ec82589577b3ad00c268ecf49f88504d55ed8506e",
+    "resultsSha256": "2973ace6455549277e7d04854cd68288dee7e144b708e0fe96b4fba44c10f608",
+    "filesModified": false,
+    "musicFollowupDefectsStillPresent": [
+      {
+        "id": "C",
+        "fields": [
+          "musicTime",
+          "musicExperience"
+        ],
+        "hobbies": [
+          "Travel",
+          "Art"
+        ]
+      }
+    ],
+    "optionCheckSkipsUnlistedKeys": {
+      "importance-whatever": [],
+      "illegal-gender": [
+        "gender"
+      ]
+    },
+    "firstReasonSwap": {
+      "ab": "BOUNDARY",
+      "ba": "NEED_CLARIFICATION",
+      "v2Reasons": [
+        "BOUNDARY",
+        "BOUNDARY_UNKNOWN"
+      ]
+    }
+  },
+  "v2": {
+    "fixture": "research/product-first/r08-b/datasets/fixtures-v2.json",
+    "fixtureSha256": "048a41c248828ca827476ad85d3104ec5417fcbf513f1874b3a5cddae26cfa47",
+    "fixtureVersion": "r08b-fixtures-v2",
+    "invalidPassed": 35,
+    "invalidCases": 35,
+    "eligibilityPassed": 37,
+    "eligibilityCases": 37,
+    "userChecks": 42,
+    "failures": []
+  }
+}

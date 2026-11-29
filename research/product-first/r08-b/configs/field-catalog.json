@@ -1,0 +1,163 @@
+{
+  "version": "r08b-field-catalog-v1",
+  "evidence": "Observed 2026-11-29 non-student onboarding. Option lists come from research/tryditto-original/reports/02-all-options.json. This catalog does not add product questions.",
+  "fields": {
+    "name": {"kind": "text", "required": true, "empty": "error"},
+    "gender": {"kind": "single", "required": true, "options": "gender", "singleEvidence": "Clicking Man advanced."},
+    "expectedGender": {
+      "kind": "multi",
+      "required": true,
+      "options": "expectedGender",
+      "min": 1,
+      "exclusive": ["Everyone"],
+      "exclusivityEvidence": "Everyone clears specific options and a specific option clears Everyone."
+    },
+    "birthday": {"kind": "date", "required": true},
+    "expectedAgeRange": {
+      "kind": "intRange",
+      "required": true,
+      "minBound": 18,
+      "maxBound": 50,
+      "boundsEvidence": "Reachable floor 18 and ceiling 50 were moved to. Aria 17/51 was visible. Crossing the handles was not established. Hard versus soft use in matching was not observed."
+    },
+    "locationLabel": {
+      "kind": "text",
+      "required": false,
+      "empty": "error",
+      "fieldNameStatus": "EXPERIMENT_KEY_FOR_OBSERVED_LOCATION_CARD",
+      "evidence": "The location card asked for a place plus mode plus time. The key name is an experiment label for the observed place portion."
+    },
+    "locationModes": {"kind": "single", "required": true, "options": "locationModes", "singleEvidence": "Walk, Transit, and Drive were separate choices."},
+    "locationTimeMinutes": {"kind": "int", "required": true, "min": 10, "max": 120},
+    "height": {
+      "kind": "int",
+      "required": true,
+      "min": 130,
+      "max": 240,
+      "boundsEvidence": "130 and 240 were ruler labels. Those endpoints were not selected. Values outside the labeled scale are rejected. Acceptance of every intermediate centimeter was not observed."
+    },
+    "heightRange": {
+      "kind": "optOutOrIntRange",
+      "required": false,
+      "optOut": "I don't care about height",
+      "noPreferenceValues": ["I don't care about height"],
+      "minBound": 130,
+      "maxBound": 240,
+      "encoding": "EXPERIMENT_CM_INTERVAL",
+      "evidence": "Opt-out advanced the card. The displayed range was 168cm–188cm. Slider aria values were 58–84 and were not verified as stored centimeters. A numeric pair is an experiment encoding. Hard versus soft matching use was not observed."
+    },
+    "hobbies": {
+      "kind": "multi",
+      "required": true,
+      "options": "hobbies",
+      "excludeOptionTokens": ["custom"],
+      "allowCustom": true,
+      "min": 1,
+      "max": 5,
+      "customEvidence": "Custom Birdwatching was saved and added no follow-up card."
+    },
+    "cookingVibe": {
+      "kind": "multi",
+      "options": "cookingVibe",
+      "min": 1,
+      "branch": {"parent": "hobbies", "anyOf": ["Cooking"]},
+      "verifiedBranch": true
+    },
+    "cookingFavoritePart": {
+      "kind": "text",
+      "empty": "error",
+      "branch": {"parent": "hobbies", "anyOf": ["Cooking"]},
+      "verifiedBranch": true
+    },
+    "musicTime": {
+      "kind": "multi",
+      "options": "musicTime",
+      "min": 1,
+      "branch": {"parent": "hobbies", "anyOf": ["Music"]},
+      "verifiedBranch": true
+    },
+    "musicExperience": {
+      "kind": "text",
+      "empty": "error",
+      "branch": {"parent": "hobbies", "anyOf": ["Music"]},
+      "verifiedBranch": true
+    },
+    "relationshipLooking": {
+      "kind": "multi",
+      "required": true,
+      "options": "relationshipLooking",
+      "min": 1,
+      "max": 5,
+      "notExclusive": ["Not sure yet"],
+      "exclusivityEvidence": "All five, including Not sure yet, stayed selected together. Not sure yet did not clear the others."
+    },
+    "matchingStyle": {"kind": "single", "required": true, "options": "matchingStyle", "singleEvidence": "More dates, faster advanced on click."},
+    "firstDateBudget": {
+      "kind": "single",
+      "required": true,
+      "options": "firstDateBudget",
+      "noPreferenceValues": ["no preference"],
+      "singleEvidence": "A budget click advanced. The machine-readable options use U+2013. The card-catalog prose uses a hyphen; that transcription is not a second legal option."
+    },
+    "hearAbout": {"kind": "single", "required": false, "options": "hearAbout", "singleEvidence": "Friend advanced. Two sources at once were not tested."},
+    "dealbreakers": {"kind": "text", "required": false, "empty": "stated_empty"},
+    "educationLevel": {
+      "kind": "single",
+      "required": true,
+      "options": "educationLevel",
+      "withheldValues": ["prefer not to say"],
+      "singleEvidence": "high school advanced. prefer not to say exclusivity and a second level were not tested."
+    },
+    "educationImportance": {
+      "kind": "single",
+      "required": true,
+      "options": "importance",
+      "singleEvidence": "doesn't matter advanced. V1 membership skipped this key because 02-all-options.json stores the shared list under importance."
+    },
+    "occupation": {"kind": "text", "required": false, "empty": "error"},
+    "firstMessage": {"kind": "text", "required": true, "empty": "error"},
+    "datingHelp": {
+      "kind": "multi",
+      "required": true,
+      "options": "datingHelp",
+      "min": 1,
+      "max": 5,
+      "evidence": "Empty Next stayed disabled. Five selections held. The sixth did not stick."
+    },
+    "ethnicity": {"kind": "multi", "required": false, "options": "ethnicity", "min": 1, "isolated": "SENSITIVE_ISOLATED"},
+    "expectedEthnicity": {
+      "kind": "multi",
+      "required": false,
+      "options": "expectedEthnicity",
+      "min": 1,
+      "exclusive": ["No Preference"],
+      "noPreferenceValues": ["No Preference"],
+      "isolated": "SENSITIVE_ISOLATED"
+    },
+    "politics": {"kind": "single", "required": false, "options": "politics", "isolated": "SENSITIVE_ISOLATED"},
+    "politicsImportance": {"kind": "single", "required": false, "options": "importance", "isolated": "SENSITIVE_ISOLATED"},
+    "religion": {"kind": "single", "required": false, "options": "religion", "isolated": "SENSITIVE_ISOLATED", "singleEvidence": "A second preset replaced the first. Next advanced."},
+    "religionImportance": {"kind": "single", "required": false, "options": "importance", "isolated": "SENSITIVE_ISOLATED"},
+    "expectedPosition": {
+      "kind": "multi",
+      "required": false,
+      "options": "expectedPosition",
+      "min": 1,
+      "exclusive": ["Prefer not to say"],
+      "withheldValues": ["Prefer not to say"],
+      "isolated": "PRIVATE_ROLE_ISOLATED"
+    },
+    "position": {
+      "kind": "single",
+      "required": false,
+      "options": "position",
+      "withheldValues": ["Prefer not to say"],
+      "isolated": "PRIVATE_ROLE_ISOLATED",
+      "singleEvidence": "I'm flexible advanced. This wording was the observed mixed path only."
+    }
+  },
+  "unverifiedFollowupKeys": ["travelVibe", "readingTaste", "gymStyle", "gamingStyle", "screenTaste", "artPractice"],
+  "unverifiedFollowupEvidence": "Travel, Reading, Gym, Gaming, Movies/TV, and Art were visible hobbies. Their current follow-up cards were not opened. Historical option lists are not current options.",
+  "contextKeys": ["consent", "active", "blocked", "revision", "smoking", "confirmedNoSmoking"],
+  "contextSource": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION"
+}

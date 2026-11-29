@@ -1,0 +1,14 @@
+{
+  "id": "r08b-intent-v1",
+  "status": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+  "statement": "This matrix is an autonomous experiment hypothesis. It is not an observed Ditto rule, not a production policy, and not evidence that the original product scores these pairs this way.",
+  "goals": ["Life partner", "Serious relationship", "Casual dates", "New friends", "Not sure yet"],
+  "uncertainGoal": "Not sure yet",
+  "romanticGoals": ["Life partner", "Serious relationship", "Casual dates"],
+  "friendshipGoals": ["New friends"],
+  "adjacentPairs": [["Life partner", "Serious relationship"]],
+  "adjacentMeaning": "Life partner and Serious relationship stay unconfirmed and adjacent. The hypothesis does not mark them incompatible.",
+  "uncertainMeaning": "Not sure yet is an uncertain stated goal. It matches no concrete goal and does not widen acceptance.",
+  "incompatibleMeaning": "Two different concrete goals with no exact overlap and no adjacent pair are HYPOTHESIS_INCOMPATIBLE. That cell is also a hypothesis, including Casual dates against other concrete goals and New friends against romantic goals.",
+  "alignedMeaning": "The same concrete goal stated by both people is recorded as ALIGNED because both answers say that goal. Alignment is not a prediction of attraction or a romantic quality score."
+}

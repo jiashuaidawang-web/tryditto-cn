@@ -1,0 +1,5 @@
+# R08-B experiment tooling.
+# B01 uses the Python standard library only.
+# No third-party packages are installed or pinned because none are imported.
+# Recorded interpreter: Python 3.14.5
+# Minimum language features used: Python 3.11 (list[str] builtins, datetime.date)

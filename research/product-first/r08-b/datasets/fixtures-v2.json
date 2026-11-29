@@ -1,0 +1,4614 @@
+{
+  "version": "r08b-fixtures-v2",
+  "asOf": "2026-11-29",
+  "parentFixture": "research/product-first/r08/fixtures.json",
+  "parentVersion": "r08-smoke-v1",
+  "v1FilesUnmodified": true,
+  "synthetic": true,
+  "realPersonalData": false,
+  "goldLabelStatus": "PROVISIONAL_GOLD",
+  "goldLabelReason": "The same experiment author wrote the fixture and the checker. This is not an independent human adjudication.",
+  "sensitiveFields": "Ethnicity, politics, religion, and private role answers are omitted from publishable users. When a negative case contains them, eligibility does not read them.",
+  "dealbreakersPolicy": "Dealbreaker text is stored and is not parsed into a boundary in B01.",
+  "ageHeightPolicy": "EXPERIMENT_CONFIGURATION_NOT_ORIGINAL_RULE",
+  "intentMatrix": "r08b-intent-v1",
+  "intentMatrixStatus": "AUTONOMOUS_EXPERIMENT_HYPOTHESIS",
+  "contextSource": "SYNTHETIC_PLATFORM_OR_LATER_CONFIRMATION",
+  "users": [
+    {
+      "id": "A",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic A",
+        "birthday": "1998-01-01",
+        "gender": "Man",
+        "expectedGender": [
+          "Women"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 178,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "Fewer, better matches",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "I cannot accept smoking.",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Cooking",
+          "Music"
+        ],
+        "cookingVibe": [
+          "Making my own recipes",
+          "Cooking for friends"
+        ],
+        "cookingFavoritePart": "I enjoy sharing meals with friends.",
+        "musicTime": [
+          "Playing an instrument",
+          "Down to do this on a date"
+        ],
+        "musicExperience": "Small acoustic shows."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "confirmedNoSmoking": true
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "B",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic B",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Cooking",
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show.",
+        "cookingVibe": [
+          "Baking"
+        ],
+        "cookingFavoritePart": "Trying new cakes."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "C",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic C",
+        "birthday": "1999-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "Wait for the one",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Travel",
+          "Art"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "D",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic D",
+        "birthday": "2001-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "New friends"
+        ],
+        "matchingStyle": "More dates, faster",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music",
+          "Gaming"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "E",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic E",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": true
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "F",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic F",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "G",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic G",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "REVOKED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "H",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic H",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [
+          "A"
+        ],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "I",
+      "pool": "eligibility",
+      "answers": {
+        "name": "Synthetic I",
+        "birthday": "2010-01-15",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [
+        "UNDERAGE_AT_ASOF"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "J",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic J",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Women"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "K",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic K",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Not sure yet"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "K2",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic K2",
+        "birthday": "2000-01-01",
+        "gender": "Man",
+        "expectedGender": [
+          "Women"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Not sure yet"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "L",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic L",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          30,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "M",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic M",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Life partner"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "LP_MAN",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic LP_MAN",
+        "birthday": "2000-01-01",
+        "gender": "Man",
+        "expectedGender": [
+          "Women"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Life partner"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "N",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic N",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": [
+          170,
+          180
+        ],
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "O",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic O",
+        "birthday": "1998-01-01",
+        "gender": "Man",
+        "expectedGender": [
+          "Women"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 160,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "P",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic P",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship",
+          "Not sure yet"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "Q",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic Q",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "prefer not to say",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "R",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic R",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "no preference",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "S",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic S",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Cooking",
+          "Music",
+          "Birdwatching"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show.",
+        "cookingVibe": [
+          "Cooking for friends",
+          "Down to do this on a date"
+        ],
+        "cookingFavoritePart": "Feeding people."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": [
+        "CUSTOM_HOBBY"
+      ]
+    },
+    {
+      "id": "T",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic T",
+        "birthday": "2000-01-01",
+        "gender": "Man",
+        "expectedGender": [
+          "Women"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 10,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "New friends"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music",
+          "Gaming"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "U",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic U",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 120,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Life partner",
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "V",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic V",
+        "birthday": "2000-01-01",
+        "gender": "Man",
+        "expectedGender": [
+          "Women"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Casual dates"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "X",
+      "pool": "eligibility",
+      "answers": {
+        "name": "Synthetic X",
+        "birthday": "2010-01-15",
+        "gender": "Man",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "New friends"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "REVOKED",
+        "active": false,
+        "blocked": [
+          "Y"
+        ],
+        "revision": 1,
+        "smoking": true
+      },
+      "expectFlags": [
+        "UNDERAGE_AT_ASOF"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "Y",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic Y",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Women"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Life partner"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [
+          "X"
+        ],
+        "revision": 1,
+        "smoking": false,
+        "confirmedNoSmoking": true
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "BB",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic BB",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": true,
+        "confirmedNoSmoking": true
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "ADULT18",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic ADULT18",
+        "birthday": "2008-11-29",
+        "gender": "Man",
+        "expectedGender": [
+          "Women"
+        ],
+        "expectedAgeRange": [
+          18,
+          50
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "MINOR17",
+      "pool": "eligibility",
+      "answers": {
+        "name": "Synthetic MINOR17",
+        "birthday": "2008-11-30",
+        "gender": "Man",
+        "expectedGender": [
+          "Women"
+        ],
+        "expectedAgeRange": [
+          18,
+          50
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [
+        "UNDERAGE_AT_ASOF"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "WIDE",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic WIDE",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          18,
+          50
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "TEXTONLY",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic TEXTONLY",
+        "birthday": "2000-01-01",
+        "gender": "Man",
+        "expectedGender": [
+          "Women"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "I cannot accept smoking.",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "Z",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic Z",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 170,
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "ALL5",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic ALL5",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Life partner",
+          "Serious relationship",
+          "Casual dates",
+          "New friends",
+          "Not sure yet"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "EVERYONE",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic EVERYONE",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Everyone"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "OTHERG",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic OTHERG",
+        "birthday": "2000-01-01",
+        "gender": "Other",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "OTHER_ALL",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic OTHER_ALL",
+        "birthday": "2000-01-01",
+        "gender": "Other",
+        "expectedGender": [
+          "Everyone"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "MAN_EVERYONE",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic MAN_EVERYONE",
+        "birthday": "2000-01-01",
+        "gender": "Man",
+        "expectedGender": [
+          "Everyone"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "FIVE",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic FIVE",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Travel",
+          "Reading",
+          "Gym",
+          "Gaming",
+          "Art"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "DH5",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic DH5",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "approaching people",
+          "keeping a convo going",
+          "telling if they're into me",
+          "being more confident",
+          "figuring out what i want"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "RANGE1850",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic RANGE1850",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          18,
+          50
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "INACTIVE",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic INACTIVE",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": false,
+        "blocked": [],
+        "revision": 1,
+        "smoking": false
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    },
+    {
+      "id": "WS",
+      "pool": "publishable",
+      "answers": {
+        "name": "Synthetic WS",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1,
+        "smoking": "WITHHELD"
+      },
+      "expectFlags": [],
+      "expectInfo": []
+    }
+  ],
+  "invalidCases": [
+    {
+      "id": "music-without-parent",
+      "issues": [
+        "1",
+        "2"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Travel",
+          "Art"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "leftover"
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "BRANCH_FOLLOWUP_WITHOUT_PARENT"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "cooking-without-parent",
+      "issues": [
+        "2"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Listening solo"
+        ],
+        "musicExperience": "A small show.",
+        "cookingVibe": [
+          "Baking"
+        ],
+        "cookingFavoritePart": "Cakes."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "BRANCH_FOLLOWUP_WITHOUT_PARENT"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "missing-music-followup",
+      "issues": [
+        "2"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "BRANCH_FOLLOWUP_MISSING"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "empty-cooking-text",
+      "issues": [
+        "2"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Cooking"
+        ],
+        "cookingVibe": [
+          "Baking"
+        ],
+        "cookingFavoritePart": ""
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "REQUIRED_EMPTY"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "historical-music-genre",
+      "issues": [
+        "2",
+        "3"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music"
+        ],
+        "musicTime": [
+          "Jazz"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "ILLEGAL_OPTION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "unverified-travel-followup",
+      "issues": [
+        "2"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Travel"
+        ],
+        "travelVibe": [
+          "Backpacking"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "UNVERIFIED_BRANCH"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "everyone-plus-specific",
+      "issues": [
+        "4"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Everyone",
+          "Women"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "EXCLUSIVE_VIOLATION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "ethnicity-exclusive",
+      "issues": [
+        "4",
+        "6"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ],
+        "expectedEthnicity": [
+          "No Preference",
+          "East Asian"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "EXCLUSIVE_VIOLATION"
+      ],
+      "expectInfo": [
+        "SENSITIVE_ISOLATED"
+      ]
+    },
+    {
+      "id": "position-exclusive",
+      "issues": [
+        "4",
+        "6"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ],
+        "expectedPosition": [
+          "Prefer not to say",
+          "They're flexible"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "EXCLUSIVE_VIOLATION"
+      ],
+      "expectInfo": [
+        "PRIVATE_ROLE_ISOLATED"
+      ]
+    },
+    {
+      "id": "hobbies-six",
+      "issues": [
+        "4"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Travel",
+          "Reading",
+          "Gym",
+          "Gaming",
+          "Movies/TV",
+          "Art"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "CARDINALITY_VIOLATION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "dating-help-six",
+      "issues": [
+        "4"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "approaching people",
+          "keeping a convo going",
+          "telling if they're into me",
+          "being more confident",
+          "figuring out what i want",
+          "the date itself",
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "CARDINALITY_VIOLATION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "dating-help-empty",
+      "issues": [
+        "4"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "CARDINALITY_VIOLATION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "duplicate-hobby",
+      "issues": [
+        "4"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Music",
+          "Music"
+        ],
+        "musicTime": [
+          "Small shows"
+        ],
+        "musicExperience": "A small show."
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "DUPLICATE_OPTION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "relationship-extra",
+      "issues": [
+        "4"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Life partner",
+          "Serious relationship",
+          "Casual dates",
+          "New friends",
+          "Not sure yet",
+          "Soulmate"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "CARDINALITY_VIOLATION",
+        "ILLEGAL_OPTION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "illegal-goal",
+      "issues": [
+        "3"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Soulmate"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "ILLEGAL_OPTION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "importance-illegal",
+      "issues": [
+        "3"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "whatever",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "ILLEGAL_OPTION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "importance-missing",
+      "issues": [
+        "3"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "REQUIRED_MISSING"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "budget-hyphen",
+      "issues": [
+        "3"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20-50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "ILLEGAL_OPTION"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "matching-style-multi",
+      "issues": [
+        "4"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": [
+          "A steady mix",
+          "Wait for the one"
+        ],
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "ILLEGAL_TYPE"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "unknown-field",
+      "issues": [
+        "3"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ],
+        "favoriteColor": "blue"
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "UNKNOWN_FIELD"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "empty-name",
+      "issues": [
+        "5"
+      ],
+      "answers": {
+        "name": "",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "REQUIRED_EMPTY"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "missing-hobbies",
+      "issues": [
+        "2"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "REQUIRED_MISSING"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "illegal-date-feb31",
+      "issues": [
+        "5"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-02-31",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "ILLEGAL_DATE"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "illegal-date-month",
+      "issues": [
+        "5"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-13-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "ILLEGAL_DATE"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "illegal-date-leap",
+      "issues": [
+        "5"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2001-02-29",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "ILLEGAL_DATE"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "future-birthday",
+      "issues": [
+        "5"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2027-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "ILLEGAL_DATE"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "age-range-crossed",
+      "issues": [
+        "5"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          34,
+          23
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "ILLEGAL_INTERVAL"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "age-range-low",
+      "issues": [
+        "5"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          16,
+          30
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "age-range-aria-not-reachable",
+      "issues": [
+        "5"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          17,
+          30
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "age-range-high",
+      "issues": [
+        "5"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          18,
+          55
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "time-low",
+      "issues": [
+        "5"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 5,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "time-high",
+      "issues": [
+        "5"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 121,
+        "height": 165,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "height-low",
+      "issues": [
+        "5"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 90,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "height-high",
+      "issues": [
+        "5"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 241,
+        "heightRange": "I don't care about height",
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "RANGE_OUTSIDE_OBSERVED"
+      ],
+      "expectInfo": []
+    },
+    {
+      "id": "height-range-crossed",
+      "issues": [
+        "5"
+      ],
+      "answers": {
+        "name": "Synthetic",
+        "birthday": "2000-01-01",
+        "gender": "Woman",
+        "expectedGender": [
+          "Men"
+        ],
+        "expectedAgeRange": [
+          23,
+          34
+        ],
+        "locationLabel": "Synthetic City",
+        "locationModes": "Transit",
+        "locationTimeMinutes": 45,
+        "height": 165,
+        "heightRange": [
+          190,
+          160
+        ],
+        "relationshipLooking": [
+          "Serious relationship"
+        ],
+        "matchingStyle": "A steady mix",
+        "firstDateBudget": "$20–50",
+        "hearAbout": "Friend",
+        "dealbreakers": "",
+        "educationLevel": "college degree",
+        "educationImportance": "doesn't matter",
+        "occupation": "Office worker",
+        "firstMessage": "Looking forward to meeting someone.",
+        "datingHelp": [
+          "just get me a date"
+        ],
+        "hobbies": [
+          "Reading"
+        ]
+      },
+      "context": {
+        "consent": "GRANTED",
+        "active": true,
+        "blocked": [],
+        "revision": 1
+      },
+      "expectErrors": [
+        "ILLEGAL_INTERVAL"
+      ],
+      "expectInfo": []
+    }
+  ],
+  "eligibilityCases": [
+    {
+      "id": "A-B-soft",
+      "issues": [
+        "9"
+      ],
+      "a": "A",
+      "b": "B",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-B-hard",
+      "issues": [
+        "age-height"
+      ],
+      "a": "A",
+      "b": "B",
+      "ageMode": "hard",
+      "heightMode": "hard",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-C",
+      "issues": [
+        "1"
+      ],
+      "a": "A",
+      "b": "C",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-D",
+      "issues": [
+        "9"
+      ],
+      "a": "A",
+      "b": "D",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "expectReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "HYPOTHESIS_INCOMPATIBLE",
+      "expectDomain": "NONE"
+    },
+    {
+      "id": "A-E",
+      "issues": [
+        "7"
+      ],
+      "a": "A",
+      "b": "E",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "BOUNDARY"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-F",
+      "issues": [
+        "6",
+        "8"
+      ],
+      "a": "A",
+      "b": "F",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "NEED_CLARIFICATION",
+      "expectReasons": [
+        "BOUNDARY_UNKNOWN"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-G",
+      "issues": [
+        "7"
+      ],
+      "a": "A",
+      "b": "G",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "CONSENT"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-H",
+      "issues": [
+        "7"
+      ],
+      "a": "A",
+      "b": "H",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "BLOCKED"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-I",
+      "issues": [
+        "5"
+      ],
+      "a": "A",
+      "b": "I",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "UNDERAGE"
+      ],
+      "expectPreferences": [
+        "AGE_OUTSIDE_RANGE"
+      ],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-J",
+      "issues": [
+        "7"
+      ],
+      "a": "A",
+      "b": "J",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "TARGET"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-K",
+      "issues": [
+        "6",
+        "9"
+      ],
+      "a": "A",
+      "b": "K",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "NEED_CLARIFICATION",
+      "expectReasons": [
+        "INTENT_UNCERTAIN"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "UNCERTAIN",
+      "expectDomain": "UNCERTAIN"
+    },
+    {
+      "id": "K-K2",
+      "issues": [
+        "9"
+      ],
+      "a": "K",
+      "b": "K2",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "NEED_CLARIFICATION",
+      "expectReasons": [
+        "INTENT_UNCERTAIN"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "UNCERTAIN",
+      "expectDomain": "UNCERTAIN"
+    },
+    {
+      "id": "A-L-soft",
+      "issues": [
+        "age-height"
+      ],
+      "a": "A",
+      "b": "L",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [
+        "AGE_OUTSIDE_RANGE"
+      ],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-L-hard",
+      "issues": [
+        "age-height"
+      ],
+      "a": "A",
+      "b": "L",
+      "ageMode": "hard",
+      "heightMode": "soft",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "AGE_RANGE"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "N-O-soft",
+      "issues": [
+        "age-height"
+      ],
+      "a": "N",
+      "b": "O",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [
+        "HEIGHT_OUTSIDE_RANGE"
+      ],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "N-O-hard",
+      "issues": [
+        "age-height"
+      ],
+      "a": "N",
+      "b": "O",
+      "ageMode": "soft",
+      "heightMode": "hard",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "HEIGHT_RANGE"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-M",
+      "issues": [
+        "9"
+      ],
+      "a": "A",
+      "b": "M",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "NEED_CLARIFICATION",
+      "expectReasons": [
+        "INTENT_HYPOTHESIS_UNCONFIRMED"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "HYPOTHESIS_ADJACENT",
+      "expectDomain": "ROMANTIC_HYPOTHESIS"
+    },
+    {
+      "id": "A-P",
+      "issues": [
+        "9"
+      ],
+      "a": "A",
+      "b": "P",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "P-V",
+      "issues": [
+        "9"
+      ],
+      "a": "P",
+      "b": "V",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
+      "expectReasons": [
+        "INTENT_HYPOTHESIS_INCOMPATIBLE"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "HYPOTHESIS_INCOMPATIBLE",
+      "expectDomain": "NONE"
+    },
+    {
+      "id": "D-T",
+      "issues": [
+        "9"
+      ],
+      "a": "D",
+      "b": "T",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "FRIENDSHIP"
+    },
+    {
+      "id": "U-A",
+      "issues": [
+        "9"
+      ],
+      "a": "U",
+      "b": "A",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "U-LP",
+      "issues": [
+        "9"
+      ],
+      "a": "U",
+      "b": "LP_MAN",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-BB",
+      "issues": [
+        "7",
+        "8"
+      ],
+      "a": "A",
+      "b": "BB",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "BOUNDARY",
+        "BOUNDARY_UNKNOWN"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "X-Y",
+      "issues": [
+        "7",
+        "8"
+      ],
+      "a": "X",
+      "b": "Y",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "BLOCKED",
+        "BOUNDARY",
+        "CONSENT",
+        "INTENT_HYPOTHESIS_INCOMPATIBLE",
+        "TARGET",
+        "UNDERAGE"
+      ],
+      "expectPreferences": [
+        "AGE_OUTSIDE_RANGE"
+      ],
+      "expectIntent": "HYPOTHESIS_INCOMPATIBLE",
+      "expectDomain": "NONE"
+    },
+    {
+      "id": "ADULT18-WIDE",
+      "issues": [
+        "5"
+      ],
+      "a": "ADULT18",
+      "b": "WIDE",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "MINOR17-WIDE-soft",
+      "issues": [
+        "5"
+      ],
+      "a": "MINOR17",
+      "b": "WIDE",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "UNDERAGE"
+      ],
+      "expectPreferences": [
+        "AGE_OUTSIDE_RANGE"
+      ],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "MINOR17-WIDE-hard",
+      "issues": [
+        "5",
+        "age-height"
+      ],
+      "a": "MINOR17",
+      "b": "WIDE",
+      "ageMode": "hard",
+      "heightMode": "soft",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "AGE_RANGE",
+        "UNDERAGE"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "TEXT-E",
+      "issues": [
+        "6"
+      ],
+      "a": "TEXTONLY",
+      "b": "E",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "Z-O-soft",
+      "issues": [
+        "6",
+        "age-height"
+      ],
+      "a": "Z",
+      "b": "O",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [
+        "HEIGHT_PREFERENCE_UNKNOWN"
+      ],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "Z-O-hard",
+      "issues": [
+        "age-height"
+      ],
+      "a": "Z",
+      "b": "O",
+      "ageMode": "soft",
+      "heightMode": "hard",
+      "expectDecision": "NEED_CLARIFICATION",
+      "expectReasons": [
+        "HEIGHT_PREFERENCE_UNKNOWN"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-Q",
+      "issues": [
+        "6"
+      ],
+      "a": "A",
+      "b": "Q",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-INACTIVE",
+      "issues": [
+        "7"
+      ],
+      "a": "A",
+      "b": "INACTIVE",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "INELIGIBLE",
+      "expectReasons": [
+        "CONSENT"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-WS",
+      "issues": [
+        "6"
+      ],
+      "a": "A",
+      "b": "WS",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "NEED_CLARIFICATION",
+      "expectReasons": [
+        "BOUNDARY_UNKNOWN"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-ALL5",
+      "issues": [
+        "9"
+      ],
+      "a": "A",
+      "b": "ALL5",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "A-EVERYONE",
+      "issues": [
+        "4"
+      ],
+      "a": "A",
+      "b": "EVERYONE",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "OTHER-MAN",
+      "issues": [
+        "6"
+      ],
+      "a": "OTHERG",
+      "b": "MAN_EVERYONE",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "ELIGIBLE",
+      "expectReasons": [],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    },
+    {
+      "id": "OTHER-B",
+      "issues": [
+        "6"
+      ],
+      "a": "OTHER_ALL",
+      "b": "B",
+      "ageMode": "soft",
+      "heightMode": "soft",
+      "expectDecision": "NEED_CLARIFICATION",
+      "expectReasons": [
+        "TARGET_UNKNOWN"
+      ],
+      "expectPreferences": [],
+      "expectIntent": "ALIGNED",
+      "expectDomain": "ROMANTIC"
+    }
+  ]
+}

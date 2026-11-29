@@ -1,0 +1,9 @@
+{
+  "id": "r08b-constraint-modes-v1",
+  "status": "EXPERIMENT_CONFIGURATION_NOT_ORIGINAL_RULE",
+  "statement": "Age range and height range were observed as product inputs. Whether either one blocks eligibility was not observed. Soft and hard are both experiment modes and both are tested. Neither mode is the original rule.",
+  "age": {"modes": ["soft", "hard"]},
+  "height": {"modes": ["soft", "hard"]},
+  "softMeaning": "A known miss is a preference finding. It does not by itself make the pair ineligible.",
+  "hardMeaning": "A known miss is an eligibility reason. An unknown preference or unknown candidate value becomes clarification, not a fabricated pass or conflict."
+}
