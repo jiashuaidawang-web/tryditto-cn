@@ -52,3 +52,7 @@ GitHub 已核验 feature/v4-shadow-matching 尖端 2b845abc85822cd33fe3df51556ad
 
 ## R05 续接更新
 [R05 双向关系推理与 Date Simulation](R05-relationship-reasoning.md) 草案已提交 823355390d4c1e6203cced7669d2c8b1f8a009a3。关系知识独立于个人知识；双向独立评估后汇总，模拟仅生成证据约束下的假设；E0–E4 对照决定深度推理和模拟的真实增益。下一步 R06，尚未运行实验或冻结生产算法。
+
+
+## R06 续接更新
+[R06 匹配决策与约会执行](R06-matching-and-date-execution.md) 草案已提交 900eef5f8b493b99b1370bbc4dc0114385a019b8。四档个人策略独立闸门、方向证据区间、一般图全局协调、允许空匹配、两阶段约会可行性、邀请及约会双状态机。下一步 R07。未运行实验或冻结算法。
