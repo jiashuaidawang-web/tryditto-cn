@@ -48,3 +48,7 @@ GitHub 已核验 feature/v4-shadow-matching 尖端 2b845abc85822cd33fe3df51556ad
 
 ## 2026-11-29 R04 续接更新
 历史研究独立报告：[R01](R01-original-product-evidence.md)、[R02](R02-question-intelligence-mapping.md)、[R03](R03-matching-mechanism.md)。[R04 User Agent 设计](R04-user-agent-design.md) 已提交草案，待产品确认。Voice 统一此前 Expression 命名；Claim/Evidence 为新提案。参见 [决策](DECISIONS.md)、[开放问题](OPEN-QUESTIONS.md)、[进度](RESEARCH-STATUS.md)。下一步 R05。此前关于未修改 GitHub 的表述仅指归档前，本研究分支已有文档提交；业务代码与生产未修改。
+
+
+## R05 续接更新
+[R05 双向关系推理与 Date Simulation](R05-relationship-reasoning.md) 草案已提交 823355390d4c1e6203cced7669d2c8b1f8a009a3。关系知识独立于个人知识；双向独立评估后汇总，模拟仅生成证据约束下的假设；E0–E4 对照决定深度推理和模拟的真实增益。下一步 R06，尚未运行实验或冻结生产算法。
