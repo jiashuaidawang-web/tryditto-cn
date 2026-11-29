@@ -1,0 +1,426 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ditto:claim-v2:candidate:0.1",
+  "title": "LLM candidate output only; no authority fields",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "claims",
+    "relations",
+    "clarifications"
+  ],
+  "properties": {
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "localId",
+          "statement",
+          "dimension",
+          "reporter",
+          "actor",
+          "target",
+          "predicateCode",
+          "operator",
+          "value",
+          "valueState",
+          "modality",
+          "epistemicState",
+          "strength",
+          "conditions",
+          "temporalScope",
+          "evidenceQuotes",
+          "mappingState"
+        ],
+        "properties": {
+          "localId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "statement": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dimension": {
+            "type": "string",
+            "enum": [
+              "PERSONA",
+              "TASTE",
+              "BOUNDARY",
+              "INTENT",
+              "VOICE",
+              "MEMORY",
+              "MATCHING_POLICY",
+              "DATE_FEASIBILITY",
+              "DATE_EXPERIENCE",
+              "COACH_NEEDS",
+              "PURPOSE_RESTRICTION",
+              "SECURITY_EVENT"
+            ]
+          },
+          "reporter": {
+            "type": "string",
+            "enum": [
+              "SELF",
+              "THIRD_PARTY",
+              "SYSTEM",
+              "UNKNOWN"
+            ]
+          },
+          "actor": {
+            "type": "string",
+            "enum": [
+              "SELF",
+              "POTENTIAL_PARTNER",
+              "THIRD_PARTY",
+              "ENVIRONMENT",
+              "PAIR",
+              "SERVICE",
+              "UNKNOWN"
+            ]
+          },
+          "target": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "predicateCode": {
+            "type": "string",
+            "enum": [
+              "HOBBY",
+              "ACTIVITY_PARTICIPATION",
+              "ACTIVITY_MOTIVATION",
+              "SKILL",
+              "WORK_LOCATION",
+              "WORK_DUTY",
+              "OCCUPATION",
+              "SMOKES",
+              "SMOKING_HABIT",
+              "SMOKING_HISTORY",
+              "INDOOR_SMOKE_PRESENT",
+              "ALONE_TIME",
+              "AGE_RANGE",
+              "HEIGHT",
+              "HEIGHT_RANGE",
+              "EDUCATION",
+              "SHARED_ACTIVITY",
+              "VENUE_PREFERENCE",
+              "CONTACT_FREQUENCY",
+              "REPLY_DELAY",
+              "ABSENCE_EXPLANATION",
+              "RELATIONSHIP_GOAL",
+              "RELATIONSHIP_ENTRY",
+              "RELATIONSHIP_PACE",
+              "RECOMMENDATION_CADENCE",
+              "MATCHING_STYLE",
+              "WAIT_TOLERANCE",
+              "MEETING_CADENCE",
+              "MEETING_AVAILABILITY",
+              "TRAVEL_DISTANCE",
+              "TRAVEL_MODE",
+              "TRAVEL_TIME_LIMIT",
+              "DATE_BUDGET",
+              "DATE_AREA",
+              "DATE_ACTIVITY",
+              "DATE_EXPERIENCE_STYLE",
+              "SELF_EXPRESSION",
+              "REPORTED_EVENT",
+              "COACH_REQUEST",
+              "MATCH_PURPOSE",
+              "DISCLOSURE_REQUEST",
+              "INSTRUCTION_OVERRIDE",
+              "TRANSLATION_WARNING",
+              "UNMAPPED"
+            ]
+          },
+          "operator": {
+            "type": "string",
+            "enum": [
+              "IS",
+              "IS_NOT",
+              "PREFERS",
+              "DISFAVORS",
+              "NOT_REQUIRED",
+              "NOT_DISQUALIFYING",
+              "REQUIRES",
+              "MUST_NOT",
+              "OPEN_TO",
+              "NEGOTIABLE",
+              "DESIRES",
+              "DECIDES_NOT",
+              "DEFER",
+              "REPORTS",
+              "DENIES"
+            ]
+          },
+          "value": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "array",
+              "object",
+              "null"
+            ]
+          },
+          "valueState": {
+            "type": "string",
+            "enum": [
+              "KNOWN",
+              "UNKNOWN",
+              "UNDETERMINED",
+              "NO_PREFERENCE",
+              "WITHHELD",
+              "NOT_APPLICABLE"
+            ]
+          },
+          "modality": {
+            "type": "string",
+            "enum": [
+              "ASSERTION",
+              "PREFERENCE",
+              "WISH",
+              "DECISION",
+              "WILLINGNESS",
+              "NEGOTIATION",
+              "REPORTED_SPEECH",
+              "HYPOTHESIS",
+              "META_STATEMENT"
+            ]
+          },
+          "epistemicState": {
+            "type": "string",
+            "enum": [
+              "OBSERVED",
+              "INFERRED",
+              "UNKNOWN",
+              "CONFLICTED"
+            ]
+          },
+          "strength": {
+            "type": "string",
+            "enum": [
+              "UNSPECIFIED",
+              "SOFT",
+              "EXPLICIT_STRONG"
+            ]
+          },
+          "conditions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "statement",
+                "evidenceQuotes"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "LOCATION",
+                    "TIME",
+                    "IF",
+                    "EXCEPTION",
+                    "SCOPE",
+                    "OTHER"
+                  ]
+                },
+                "statement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "evidenceQuotes": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          },
+          "temporalScope": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "originalExpression",
+              "direction"
+            ],
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "DURABLE",
+                  "EVENT",
+                  "INTERVAL",
+                  "RELATIVE",
+                  "UNRESOLVED"
+                ]
+              },
+              "originalExpression": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "direction": {
+                "type": "string",
+                "enum": [
+                  "PAST",
+                  "FUTURE",
+                  "PRESENT",
+                  "AMBIGUOUS"
+                ]
+              }
+            }
+          },
+          "evidenceQuotes": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "mappingState": {
+            "type": "string",
+            "enum": [
+              "MAPPED",
+              "PARTIAL",
+              "UNMAPPED"
+            ]
+          },
+          "inferenceRationale": {
+            "type": "string"
+          },
+          "counterEvidenceQuotes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "valueState": {
+                  "const": "KNOWN"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "not": {
+                    "type": "null"
+                  }
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "predicateCode": {
+                  "const": "UNMAPPED"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "mappingState": {
+                  "const": "UNMAPPED"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "epistemicState": {
+                  "const": "INFERRED"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "inferenceRationale"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "fromLocalId",
+          "toLocalId",
+          "type",
+          "rationale",
+          "evidenceQuotes"
+        ],
+        "properties": {
+          "fromLocalId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "toLocalId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "SUPPORTS",
+              "REFINES",
+              "POTENTIAL_CONFLICT",
+              "CONTRADICTS",
+              "DEPENDS_ON",
+              "COEXISTS",
+              "EXCEPTION_TO"
+            ]
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidenceQuotes": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "clarifications": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}
