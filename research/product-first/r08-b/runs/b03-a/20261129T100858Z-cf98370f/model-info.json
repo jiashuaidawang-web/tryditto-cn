@@ -1,0 +1,22 @@
+{
+  "models": [
+    {
+      "requestedModel": "LongCat-2.5",
+      "providerHost": "api.longcat.chat",
+      "protocol": "POST /chat/completions",
+      "maxContext": "unavailable",
+      "cost": "unavailable"
+    },
+    {
+      "requestedModel": "deepseek-flash",
+      "providerHost": "api.deepseek.com",
+      "protocol": "POST /chat/completions",
+      "maxContext": "unavailable",
+      "cost": "unavailable"
+    }
+  ],
+  "responseModels": [
+    "LongCat-2.5",
+    "deepseek-flash"
+  ]
+}

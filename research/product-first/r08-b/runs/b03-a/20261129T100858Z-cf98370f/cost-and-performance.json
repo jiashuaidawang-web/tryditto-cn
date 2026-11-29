@@ -1,0 +1,40 @@
+{
+  "LongCat-2.5": {
+    "groundedClaims": 94,
+    "parsedClaims": 94,
+    "subjectHits": 60,
+    "subjectDenom": 66,
+    "negationScopeHits": 3,
+    "negationScopeDenom": 3,
+    "unknownHits": 0,
+    "unknownDenom": 2,
+    "inferenceUpgraded": 0,
+    "boundaryErrors": 0,
+    "unauthorizedConfirmation": 0,
+    "promptTokens": 11265,
+    "completionTokens": 6564,
+    "tokenUnavailableCalls": 0,
+    "latencyP50": 6296,
+    "latencyP95": 9145,
+    "cost": "unavailable"
+  },
+  "deepseek-flash": {
+    "groundedClaims": 101,
+    "parsedClaims": 101,
+    "subjectHits": 58,
+    "subjectDenom": 66,
+    "negationScopeHits": 3,
+    "negationScopeDenom": 3,
+    "unknownHits": 0,
+    "unknownDenom": 3,
+    "inferenceUpgraded": 0,
+    "boundaryErrors": 1,
+    "unauthorizedConfirmation": 0,
+    "promptTokens": 11693,
+    "completionTokens": 8362,
+    "tokenUnavailableCalls": 0,
+    "latencyP50": 1757,
+    "latencyP95": 2405,
+    "cost": "unavailable"
+  }
+}

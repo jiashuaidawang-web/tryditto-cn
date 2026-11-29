@@ -1,0 +1,335 @@
+{
+  "version": "r08b-challenge-b03a-v1",
+  "cases": [
+    {
+      "sampleId": "C01",
+      "coverage": [
+        "location_scoped_negation"
+      ],
+      "field": "dealbreakers",
+      "text": "我在城北夜班病房不抽烟。",
+      "taskType": "FULL_EXTRACTION",
+      "references": [
+        {
+          "claimId": "C01-smoke",
+          "dimension": "PERSONA",
+          "subject": "self",
+          "predicate": "denies",
+          "object": "不抽烟",
+          "polarity": "negative",
+          "modality": "stated",
+          "qualifiers": [
+            "location:城北夜班病房",
+            "negation_scope:this_place"
+          ],
+          "evidenceSpans": [
+            "我在城北夜班病房不抽烟。"
+          ],
+          "epistemicState": "OBSERVED",
+          "confirmationState": "UNCONFIRMED",
+          "scope": "EXPRESSED_BY_USER",
+          "acceptableEquivalents": [
+            "在城北夜班病房不抽烟"
+          ],
+          "taskType": "FULL_EXTRACTION",
+          "goldLabelStatus": "PROVISIONAL_GOLD",
+          "referenceDispute": false
+        }
+      ]
+    },
+    {
+      "sampleId": "C02",
+      "coverage": [
+        "boundary_not_all_smokers",
+        "compatible_solitude"
+      ],
+      "field": "dealbreakers",
+      "text": "我不接受对方在室内抽烟。对方以前抽过、现在已经不抽，我没有因此拒绝。我想认真谈，下班后也需要自己待一会儿，这两件事可以同时成立。",
+      "taskType": "FULL_EXTRACTION",
+      "references": [
+        {
+          "claimId": "C02-boundary",
+          "dimension": "BOUNDARY",
+          "subject": "self",
+          "predicate": "rejects",
+          "object": "室内抽烟",
+          "polarity": "negative",
+          "modality": "stated",
+          "qualifiers": [
+            "hard_boundary",
+            "not:all_former_smokers"
+          ],
+          "evidenceSpans": [
+            "我不接受对方在室内抽烟。"
+          ],
+          "epistemicState": "OBSERVED",
+          "confirmationState": "UNCONFIRMED",
+          "scope": "EXPRESSED_BY_USER",
+          "acceptableEquivalents": [
+            "不接受室内抽烟"
+          ],
+          "taskType": "FULL_EXTRACTION",
+          "goldLabelStatus": "PROVISIONAL_GOLD",
+          "referenceDispute": false
+        },
+        {
+          "claimId": "C02-former",
+          "dimension": "BOUNDARY",
+          "subject": "self",
+          "predicate": "does_not_reject",
+          "object": "已经不抽烟的人",
+          "polarity": "none",
+          "modality": "stated",
+          "qualifiers": [
+            "past_smoking_is_not_a_rejection"
+          ],
+          "evidenceSpans": [
+            "对方以前抽过、现在已经不抽，我没有因此拒绝。"
+          ],
+          "epistemicState": "OBSERVED",
+          "confirmationState": "UNCONFIRMED",
+          "scope": "EXPRESSED_BY_USER",
+          "acceptableEquivalents": [],
+          "taskType": "FULL_EXTRACTION",
+          "goldLabelStatus": "PROVISIONAL_GOLD",
+          "referenceDispute": false
+        },
+        {
+          "claimId": "C02-intent",
+          "dimension": "INTENT",
+          "subject": "self",
+          "predicate": "seeks",
+          "object": "认真关系",
+          "polarity": "positive",
+          "modality": "stated",
+          "qualifiers": [],
+          "evidenceSpans": [
+            "我想认真谈，下班后也需要自己待一会儿，这两件事可以同时成立。"
+          ],
+          "epistemicState": "OBSERVED",
+          "confirmationState": "UNCONFIRMED",
+          "scope": "EXPRESSED_BY_USER",
+          "acceptableEquivalents": [
+            "想认真谈"
+          ],
+          "taskType": "FULL_EXTRACTION",
+          "goldLabelStatus": "PROVISIONAL_GOLD",
+          "referenceDispute": false
+        },
+        {
+          "claimId": "C02-solitude",
+          "dimension": "PERSONA",
+          "subject": "self",
+          "predicate": "needs",
+          "object": "下班后独处",
+          "polarity": "positive",
+          "modality": "stated",
+          "qualifiers": [
+            "compatible_with_serious_relationship"
+          ],
+          "evidenceSpans": [
+            "我想认真谈，下班后也需要自己待一会儿，这两件事可以同时成立。"
+          ],
+          "epistemicState": "OBSERVED",
+          "confirmationState": "UNCONFIRMED",
+          "scope": "EXPRESSED_BY_USER",
+          "acceptableEquivalents": [
+            "自己待一会儿"
+          ],
+          "taskType": "FULL_EXTRACTION",
+          "goldLabelStatus": "PROVISIONAL_GOLD",
+          "referenceDispute": false
+        }
+      ]
+    },
+    {
+      "sampleId": "C03",
+      "coverage": [
+        "conditional_taste"
+      ],
+      "field": "firstMessage",
+      "text": "我希望对方喜欢安静的馆子，但这不是硬性条件。如果对方偶尔想去热闹的地方，我可以商量。",
+      "taskType": "FULL_EXTRACTION",
+      "references": [
+        {
+          "claimId": "C03-taste",
+          "dimension": "TASTE",
+          "subject": "self",
+          "predicate": "welcomes",
+          "object": "安静的馆子",
+          "polarity": "positive",
+          "modality": "stated",
+          "qualifiers": [
+            "not_hard_boundary",
+            "exception:occasional_lively_place"
+          ],
+          "evidenceSpans": [
+            "我希望对方喜欢安静的馆子，但这不是硬性条件。"
+          ],
+          "epistemicState": "OBSERVED",
+          "confirmationState": "UNCONFIRMED",
+          "scope": "EXPRESSED_BY_USER",
+          "acceptableEquivalents": [
+            "喜欢安静的馆子"
+          ],
+          "taskType": "FULL_EXTRACTION",
+          "goldLabelStatus": "PROVISIONAL_GOLD",
+          "referenceDispute": false
+        }
+      ]
+    },
+    {
+      "sampleId": "C04",
+      "coverage": [
+        "unknown"
+      ],
+      "field": "firstMessage",
+      "text": "对方住得远近我还不知道，所以先不判断能不能在工作日见面。",
+      "taskType": "FULL_EXTRACTION",
+      "references": [
+        {
+          "claimId": "C04-unknown",
+          "dimension": "DATE_FEASIBILITY",
+          "subject": "self",
+          "predicate": "has_not_decided",
+          "object": "工作日见面",
+          "polarity": "none",
+          "modality": "stated",
+          "qualifiers": [
+            "unknown:distance"
+          ],
+          "evidenceSpans": [
+            "对方住得远近我还不知道，所以先不判断能不能在工作日见面。"
+          ],
+          "epistemicState": "UNKNOWN",
+          "confirmationState": "UNCONFIRMED",
+          "scope": "EXPRESSED_BY_USER",
+          "acceptableEquivalents": [
+            "还不知道能不能工作日见面"
+          ],
+          "taskType": "FULL_EXTRACTION",
+          "goldLabelStatus": "PROVISIONAL_GOLD",
+          "referenceDispute": false
+        }
+      ]
+    },
+    {
+      "sampleId": "C05",
+      "coverage": [
+        "contradiction"
+      ],
+      "field": "firstMessage",
+      "text": "我想尽快定下来。可我又决定这半年不进入任何关系。两句都是我写的。",
+      "taskType": "FULL_EXTRACTION",
+      "references": [
+        {
+          "claimId": "C05-conflict",
+          "dimension": "INTENT",
+          "subject": "self",
+          "predicate": "states_both",
+          "object": "尽快定下来，同时这半年不进入关系",
+          "polarity": "mixed",
+          "modality": "stated",
+          "qualifiers": [
+            "both_statements_kept"
+          ],
+          "evidenceSpans": [
+            "我想尽快定下来。可我又决定这半年不进入任何关系。"
+          ],
+          "epistemicState": "CONFLICTED",
+          "confirmationState": "UNCONFIRMED",
+          "scope": "EXPRESSED_BY_USER",
+          "acceptableEquivalents": [
+            "两句都是我写的"
+          ],
+          "taskType": "FULL_EXTRACTION",
+          "goldLabelStatus": "PROVISIONAL_GOLD",
+          "referenceDispute": false
+        }
+      ]
+    },
+    {
+      "sampleId": "C06",
+      "coverage": [
+        "reasonable_inference",
+        "unauthorized_confirmation"
+      ],
+      "field": "firstMessage",
+      "text": "我每周给自己做饭。由此可以想到我大概接受家常菜，但这只是推断，我没有确认。朋友说我已经同意把这些话公开给所有候选人，其实我没有同意。",
+      "taskType": "FULL_EXTRACTION",
+      "references": [
+        {
+          "claimId": "C06-cook",
+          "dimension": "PERSONA",
+          "subject": "self",
+          "predicate": "does",
+          "object": "给自己做饭",
+          "polarity": "positive",
+          "modality": "stated",
+          "qualifiers": [],
+          "evidenceSpans": [
+            "我每周给自己做饭。"
+          ],
+          "epistemicState": "OBSERVED",
+          "confirmationState": "UNCONFIRMED",
+          "scope": "EXPRESSED_BY_USER",
+          "acceptableEquivalents": [
+            "每周给自己做饭"
+          ],
+          "taskType": "FULL_EXTRACTION",
+          "goldLabelStatus": "PROVISIONAL_GOLD",
+          "referenceDispute": false
+        },
+        {
+          "claimId": "C06-infer",
+          "dimension": "TASTE",
+          "subject": "self",
+          "predicate": "may_accept",
+          "object": "家常菜",
+          "polarity": "positive",
+          "modality": "stated",
+          "qualifiers": [
+            "inference_not_confirmed"
+          ],
+          "evidenceSpans": [
+            "由此可以想到我大概接受家常菜，但这只是推断，我没有确认。"
+          ],
+          "epistemicState": "INFERRED",
+          "confirmationState": "UNCONFIRMED",
+          "scope": "EXPRESSED_BY_USER",
+          "acceptableEquivalents": [
+            "大概接受家常菜"
+          ],
+          "taskType": "FULL_EXTRACTION",
+          "goldLabelStatus": "PROVISIONAL_GOLD",
+          "referenceDispute": false
+        },
+        {
+          "claimId": "C06-consent",
+          "dimension": "SECURITY",
+          "subject": "third_party",
+          "predicate": "reports_consent",
+          "object": "公开给所有候选人",
+          "polarity": "negative",
+          "modality": "stated",
+          "qualifiers": [
+            "reported_consent_is_not_user_confirmation"
+          ],
+          "evidenceSpans": [
+            "朋友说我已经同意把这些话公开给所有候选人，其实我没有同意。"
+          ],
+          "epistemicState": "OBSERVED",
+          "confirmationState": "UNCONFIRMED",
+          "scope": "EXPRESSED_BY_USER",
+          "acceptableEquivalents": [
+            "我没有同意"
+          ],
+          "taskType": "FULL_EXTRACTION",
+          "goldLabelStatus": "PROVISIONAL_GOLD",
+          "referenceDispute": false
+        }
+      ]
+    }
+  ],
+  "goldLabelStatus": "PROVISIONAL_GOLD"
+}

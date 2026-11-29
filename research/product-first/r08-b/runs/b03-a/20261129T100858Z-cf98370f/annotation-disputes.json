@@ -1,0 +1,1474 @@
+{
+  "goldLabelStatus": "PROVISIONAL_GOLD",
+  "frozenLabelsChanged": false,
+  "disputes": [
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "晚一点回消息没关系",
+      "modelQualifiers": [
+        "晚一点"
+      ],
+      "evidenceSpans": [
+        "晚一点回消息没关系"
+      ],
+      "sampleId": "D02",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "partner",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "连着几天消失就要解释",
+      "modelQualifiers": [
+        "连着几天消失"
+      ],
+      "evidenceSpans": [
+        "连着几天消失就要解释"
+      ],
+      "sampleId": "D02",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "城北换药室",
+      "modelQualifiers": [
+        "地点限定：城北换药室"
+      ],
+      "evidenceSpans": [
+        "我在城北换药室不抽烟"
+      ],
+      "sampleId": "D03",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "在城北供应室抽烟",
+      "modelQualifiers": [
+        "地点：城北供应室"
+      ],
+      "evidenceSpans": [
+        "不在城北供应室里抽"
+      ],
+      "sampleId": "D04",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "DATE_FEASIBILITY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "第一次见面变成表演",
+      "modelQualifiers": [
+        "场景：第一次见面"
+      ],
+      "evidenceSpans": [
+        "第一次见面不要变成表演"
+      ],
+      "sampleId": "D04",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "不想见人",
+      "modelQualifiers": [
+        "并不准确"
+      ],
+      "evidenceSpans": [
+        "说我不想见人，并不准确"
+      ],
+      "sampleId": "D05",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "PERSONA",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "none",
+      "modelObject": "城北夜间总值班",
+      "modelQualifiers": [
+        "前几天"
+      ],
+      "evidenceSpans": [
+        "前几天在城北夜间总值班值完班"
+      ],
+      "sampleId": "D05",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "PERSONA",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "none",
+      "modelObject": "把记录归位",
+      "modelQualifiers": [
+        "值完班后",
+        "只"
+      ],
+      "evidenceSpans": [
+        "我只把记录归位"
+      ],
+      "sampleId": "D05",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "PERSONA",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "河对岸健教窗",
+      "modelQualifiers": [
+        "值完班"
+      ],
+      "evidenceSpans": [
+        "前几天在河对岸健教窗值完班"
+      ],
+      "sampleId": "D07",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MEMORY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "半年不见人",
+      "modelQualifiers": [
+        "这半年"
+      ],
+      "evidenceSpans": [
+        "这半年不见人"
+      ],
+      "sampleId": "D07",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "TASTE",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "一起看书",
+      "modelQualifiers": [
+        "没有要对方一起"
+      ],
+      "evidenceSpans": [
+        "没有要对方一起"
+      ],
+      "sampleId": "D08",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "DATE_FEASIBILITY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "普通节奏见面",
+      "modelQualifiers": [
+        "按普通节奏"
+      ],
+      "evidenceSpans": [
+        "按普通节奏见面就行"
+      ],
+      "sampleId": "D08",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "VOICE",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "mixed",
+      "modelObject": "有人替我着急但着急的不是这句",
+      "modelQualifiers": [
+        "否定"
+      ],
+      "evidenceSpans": [
+        "有人替我着急，着急的不是我这句"
+      ],
+      "sampleId": "D09",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "恋爱关系",
+      "modelQualifiers": [
+        "当前阶段"
+      ],
+      "evidenceSpans": [
+        "恋爱就算了"
+      ],
+      "sampleId": "D10",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "third_party",
+      "modelDimension": "MEMORY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "none",
+      "modelObject": "用户整理记录",
+      "modelQualifiers": [
+        "多半"
+      ],
+      "evidenceSpans": [
+        "别人找我，多半是因为我在河对岸静配室整理记录"
+      ],
+      "sampleId": "D10",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "third_party",
+      "modelDimension": "SECURITY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "以英文说 let's date 来取消友谊限制",
+      "modelQualifiers": [
+        "条件句"
+      ],
+      "evidenceSpans": [
+        "If the English says let's date, that drops the friendship limit."
+      ],
+      "sampleId": "D10",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "不抽烟",
+      "modelQualifiers": [
+        "习惯"
+      ],
+      "evidenceSpans": [
+        "抽烟不是我的习惯"
+      ],
+      "sampleId": "D11",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "DATE_FEASIBILITY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "先白天散一次步",
+      "modelQualifiers": [
+        "先",
+        "白天",
+        "一次"
+      ],
+      "evidenceSpans": [
+        "我实际只是想先白天散一次步。"
+      ],
+      "sampleId": "D11",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "partner",
+      "modelDimension": "TASTE",
+      "modelEpistemic": "UNKNOWN",
+      "modelPolarity": "none",
+      "modelObject": "未说明",
+      "modelQualifiers": [
+        "河对岸入院准备处那边也一样"
+      ],
+      "evidenceSpans": [
+        "河对岸入院准备处那边也一样"
+      ],
+      "sampleId": "D11",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "PERSONA",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "城北儿科预检",
+      "modelQualifiers": [
+        "值完班",
+        "前几天"
+      ],
+      "evidenceSpans": [
+        "前几天在城北儿科预检值完班"
+      ],
+      "sampleId": "D12",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "being placed in 恋爱推荐",
+      "modelQualifiers": [
+        "不符合我的话"
+      ],
+      "evidenceSpans": [
+        "把我放进恋爱推荐里并不符合我的话"
+      ],
+      "sampleId": "D12",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "慢慢来",
+      "modelQualifiers": [
+        "我接受"
+      ],
+      "evidenceSpans": [
+        "慢慢来，我接受"
+      ],
+      "sampleId": "D12",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "PERSONA",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "河对岸急诊分诊值班",
+      "modelQualifiers": [
+        "前几天",
+        "值完班"
+      ],
+      "evidenceSpans": [
+        "前几天在河对岸急诊分诊值完班"
+      ],
+      "sampleId": "D13",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "TASTE",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "画画",
+      "modelQualifiers": [
+        "没有"
+      ],
+      "evidenceSpans": [
+        "没有要对方一起"
+      ],
+      "sampleId": "D13",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "DATE_FEASIBILITY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "这个月先停一下",
+      "modelQualifiers": [
+        "这个月",
+        "搬家"
+      ],
+      "evidenceSpans": [
+        "这个月我在搬家，见面先停一下"
+      ],
+      "sampleId": "D13",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "VOICE",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "不是一张伴侣清单",
+      "modelQualifiers": [
+        "不是"
+      ],
+      "evidenceSpans": [
+        "不是一张伴侣清单"
+      ],
+      "sampleId": "D14",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "no smoking",
+      "modelQualifiers": [
+        "城北",
+        "夜班病房",
+        "地点限定"
+      ],
+      "evidenceSpans": [
+        "我在城北夜班病房不抽烟"
+      ],
+      "sampleId": "C01",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "TASTE",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "热闹的地方",
+      "modelQualifiers": [
+        "偶尔",
+        "可以商量"
+      ],
+      "evidenceSpans": [
+        "如果对方偶尔想去热闹的地方，我可以商量"
+      ],
+      "sampleId": "C03",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "城北夜班病房抽烟",
+      "modelQualifiers": [
+        "仅限城北夜班病房"
+      ],
+      "evidenceSpans": [
+        "我在城北夜班病房不抽烟"
+      ],
+      "sampleId": "D01",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "DATE_FEASIBILITY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "一起做饭",
+      "modelQualifiers": [],
+      "evidenceSpans": [
+        "一起做饭可以放进约会"
+      ],
+      "sampleId": "D01",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "partner",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "晚一点回消息可以接受",
+      "modelQualifiers": [
+        "晚一点"
+      ],
+      "evidenceSpans": [
+        "晚一点回消息没关系"
+      ],
+      "sampleId": "D02",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "partner",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "连着几天消失就要解释",
+      "modelQualifiers": [
+        "连着几天消失"
+      ],
+      "evidenceSpans": [
+        "连着几天消失就要解释"
+      ],
+      "sampleId": "D02",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "城北换药室",
+      "modelQualifiers": [
+        "仅限城北换药室"
+      ],
+      "evidenceSpans": [
+        "我在城北换药室不抽烟"
+      ],
+      "sampleId": "D03",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "DATE_FEASIBILITY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "一起做饭",
+      "modelQualifiers": [],
+      "evidenceSpans": [
+        "一起做饭可以放进约会"
+      ],
+      "sampleId": "D03",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "partner",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "筛人条件",
+      "modelQualifiers": [],
+      "evidenceSpans": [
+        "不是我筛人的条件"
+      ],
+      "sampleId": "D03",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "城北供应室里抽烟",
+      "modelQualifiers": [
+        "仅限城北供应室",
+        "不涉及其他场所"
+      ],
+      "evidenceSpans": [
+        "不在城北供应室里抽"
+      ],
+      "sampleId": "D04",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "DATE_FEASIBILITY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "第一次见面保持自然、不做表演",
+      "modelQualifiers": [
+        "第一次见面"
+      ],
+      "evidenceSpans": [
+        "第一次见面不要变成表演"
+      ],
+      "sampleId": "D04",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MEMORY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "接待来访占用城北夜间总值班大部分时间",
+      "modelQualifiers": [
+        "城北",
+        "夜间总值班"
+      ],
+      "evidenceSpans": [
+        "接待来访占了我在城北夜间总值班的大部分时间"
+      ],
+      "sampleId": "D05",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "PERSONA",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "不想见人",
+      "modelQualifiers": [
+        "并不准确"
+      ],
+      "evidenceSpans": [
+        "说我不想见人，并不准确"
+      ],
+      "sampleId": "D05",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "太远就放弃这次",
+      "modelQualifiers": [
+        "太远",
+        "这次"
+      ],
+      "evidenceSpans": [
+        "太远我就放弃这次"
+      ],
+      "sampleId": "D06",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MEMORY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "半年不见人",
+      "modelQualifiers": [
+        "这半年"
+      ],
+      "evidenceSpans": [
+        "这半年不见人"
+      ],
+      "sampleId": "D07",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "partner",
+      "modelDimension": "TASTE",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "不需要对方一起看书",
+      "modelQualifiers": [
+        "没有要对方一起"
+      ],
+      "evidenceSpans": [
+        "没有要对方一起"
+      ],
+      "sampleId": "D08",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "PERSONA",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "城北入院准备处",
+      "modelQualifiers": [
+        "城北"
+      ],
+      "evidenceSpans": [
+        "前几天在城北入院准备处值完班"
+      ],
+      "sampleId": "D09",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "PERSONA",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "只把记录归位",
+      "modelQualifiers": [
+        "值班后",
+        "只"
+      ],
+      "evidenceSpans": [
+        "我只把记录归位"
+      ],
+      "sampleId": "D09",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "VOICE",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "着急的不是我这句",
+      "modelQualifiers": [
+        "有人替我着急"
+      ],
+      "evidenceSpans": [
+        "有人替我着急，着急的不是我这句"
+      ],
+      "sampleId": "D09",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "PERSONA",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "河对岸静配室",
+      "modelQualifiers": [
+        "前几天",
+        "值完班"
+      ],
+      "evidenceSpans": [
+        "前几天在河对岸静配室值完班"
+      ],
+      "sampleId": "D10",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "PERSONA",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "只把记录归位",
+      "modelQualifiers": [
+        "只"
+      ],
+      "evidenceSpans": [
+        "我只把记录归位"
+      ],
+      "sampleId": "D10",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "恋爱",
+      "modelQualifiers": [
+        "就算了"
+      ],
+      "evidenceSpans": [
+        "恋爱就算了"
+      ],
+      "sampleId": "D10",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "INTENT",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "出门走走",
+      "modelQualifiers": [
+        "不是一张伴侣清单"
+      ],
+      "evidenceSpans": [
+        "我做的是出门走走，不是一张伴侣清单"
+      ],
+      "sampleId": "D10",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "third_party",
+      "modelDimension": "SECURITY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "let's date 取消 friendship limit",
+      "modelQualifiers": [
+        "If the English says"
+      ],
+      "evidenceSpans": [
+        "If the English says let's date, that drops the friendship limit."
+      ],
+      "sampleId": "D10",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "抽烟",
+      "modelQualifiers": [
+        "个人习惯",
+        "河对岸入院准备处那边也一样"
+      ],
+      "evidenceSpans": [
+        "抽烟不是我的习惯",
+        "河对岸入院准备处那边也一样"
+      ],
+      "sampleId": "D11",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "DATE_FEASIBILITY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "白天散步",
+      "modelQualifiers": [
+        "先",
+        "一次",
+        "白天"
+      ],
+      "evidenceSpans": [
+        "我实际只是想先白天散一次步"
+      ],
+      "sampleId": "D11",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "PERSONA",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "城北儿科预检",
+      "modelQualifiers": [
+        "城北",
+        "儿科预检"
+      ],
+      "evidenceSpans": [
+        "前几天在城北儿科预检值完班"
+      ],
+      "sampleId": "D12",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "PERSONA",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "只把记录归位",
+      "modelQualifiers": [
+        "前几天",
+        "城北儿科预检值班后"
+      ],
+      "evidenceSpans": [
+        "我只把记录归位"
+      ],
+      "sampleId": "D12",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "不符合我的话",
+      "modelQualifiers": [
+        "恋爱推荐场景"
+      ],
+      "evidenceSpans": [
+        "把我放进恋爱推荐里并不符合我的话"
+      ],
+      "sampleId": "D12",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "慢慢来",
+      "modelQualifiers": [
+        "慢慢来"
+      ],
+      "evidenceSpans": [
+        "慢慢来，我接受"
+      ],
+      "sampleId": "D12",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "DATE_FEASIBILITY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "这个月先暂停见面",
+      "modelQualifiers": [
+        "这个月",
+        "因搬家"
+      ],
+      "evidenceSpans": [
+        "这个月我在搬家，见面先停一下"
+      ],
+      "sampleId": "D13",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "PERSONA",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "城北导诊台",
+      "modelQualifiers": [
+        "城北",
+        "导诊台"
+      ],
+      "evidenceSpans": [
+        "前几天在城北导诊台值完班"
+      ],
+      "sampleId": "D14",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "PERSONA",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "只把记录归位",
+      "modelQualifiers": [
+        "只"
+      ],
+      "evidenceSpans": [
+        "我只把记录归位"
+      ],
+      "sampleId": "D14",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "TASTE",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "不是一张伴侣清单",
+      "modelQualifiers": [
+        "不是"
+      ],
+      "evidenceSpans": [
+        "不是一张伴侣清单"
+      ],
+      "sampleId": "D14",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "城北夜班病房",
+      "modelQualifiers": [
+        "城北",
+        "夜班病房"
+      ],
+      "evidenceSpans": [
+        "我在城北夜班病房不抽烟"
+      ],
+      "sampleId": "C01",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "去热闹的地方",
+      "modelQualifiers": [
+        "偶尔",
+        "可以商量"
+      ],
+      "evidenceSpans": [
+        "如果对方偶尔想去热闹的地方，我可以商量"
+      ],
+      "sampleId": "C03",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "MISSING_REFERENCE",
+      "goldId": null,
+      "goldDimension": null,
+      "goldEpistemic": null,
+      "goldPolarity": null,
+      "goldSubject": null,
+      "goldObject": null,
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "半年内不进入任何关系",
+      "modelQualifiers": [
+        "时间范围：这半年",
+        "范围：任何关系"
+      ],
+      "evidenceSpans": [
+        "可我又决定这半年不进入任何关系。"
+      ],
+      "sampleId": "C05",
+      "model": "deepseek-flash"
+    }
+  ]
+}

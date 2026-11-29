@@ -1,0 +1,530 @@
+{
+  "transportOrFormat": [],
+  "semantic": [
+    {
+      "label": "CONTRADICTED",
+      "goldId": "v2d-030-c8",
+      "goldDimension": "MATCHING_POLICY",
+      "goldEpistemic": "OBSERVED",
+      "goldPolarity": "positive",
+      "goldSubject": "self",
+      "goldObject": "A steady mix",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "mixed",
+      "modelObject": "不要太快，也不要一直不联系",
+      "modelQualifiers": [
+        "不要太快",
+        "不要一直不联系"
+      ],
+      "evidenceSpans": [
+        "不要太快，也不要一直不联系"
+      ],
+      "sampleId": "D05",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "v2d-002-c11",
+      "goldDimension": "DATE_FEASIBILITY",
+      "goldEpistemic": "OBSERVED",
+      "goldPolarity": "positive",
+      "goldSubject": "self",
+      "goldObject": "weekday meeting if nearby",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "DATE_FEASIBILITY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "放弃这次",
+      "modelQualifiers": [
+        "太远",
+        "这次"
+      ],
+      "evidenceSpans": [
+        "太远我就放弃这次"
+      ],
+      "sampleId": "D06",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "v2d-057-c3",
+      "goldDimension": "INTENT",
+      "goldEpistemic": "CONFLICTED",
+      "goldPolarity": "mixed",
+      "goldSubject": "self",
+      "goldObject": "conflicting goals",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "INTENT",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "定下来的念头",
+      "modelQualifiers": [],
+      "evidenceSpans": [
+        "定下来的念头和这半年不见人，我两句都说了"
+      ],
+      "sampleId": "D07",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "v2d-057-c6",
+      "goldDimension": "MATCHING_POLICY",
+      "goldEpistemic": "OBSERVED",
+      "goldPolarity": "positive",
+      "goldSubject": "self",
+      "goldObject": "A steady mix",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "不要太快",
+      "modelQualifiers": [],
+      "evidenceSpans": [
+        "不要太快"
+      ],
+      "sampleId": "D07",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "v2d-057-c6",
+      "goldDimension": "MATCHING_POLICY",
+      "goldEpistemic": "OBSERVED",
+      "goldPolarity": "positive",
+      "goldSubject": "self",
+      "goldObject": "A steady mix",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "不要一直不联系",
+      "modelQualifiers": [],
+      "evidenceSpans": [
+        "也不要一直不联系"
+      ],
+      "sampleId": "D07",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "UNSUPPORTED_INFERENCE",
+      "goldId": "v2d-049-c3",
+      "goldDimension": "INTENT",
+      "goldEpistemic": "UNKNOWN",
+      "goldPolarity": "none",
+      "goldSubject": "self",
+      "goldObject": "friendship or romance",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "INTENT",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "none",
+      "modelObject": "朋友或恋爱",
+      "modelQualifiers": [
+        "还没选"
+      ],
+      "evidenceSpans": [
+        "要朋友还是要恋爱，我还没选"
+      ],
+      "sampleId": "D08",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "v2d-053-c6",
+      "goldDimension": "MATCHING_POLICY",
+      "goldEpistemic": "OBSERVED",
+      "goldPolarity": "positive",
+      "goldSubject": "self",
+      "goldObject": "Fewer, better matches",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "密集的安排",
+      "modelQualifiers": [
+        "不适合我"
+      ],
+      "evidenceSpans": [
+        "密集的安排不适合我"
+      ],
+      "sampleId": "D10",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "v2d-021-c10",
+      "goldDimension": "MATCHING_POLICY",
+      "goldEpistemic": "OBSERVED",
+      "goldPolarity": "positive",
+      "goldSubject": "self",
+      "goldObject": "A steady mix",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "太快",
+      "modelQualifiers": [
+        "不要太快"
+      ],
+      "evidenceSpans": [
+        "不要太快"
+      ],
+      "sampleId": "D12",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "v2d-021-c10",
+      "goldDimension": "MATCHING_POLICY",
+      "goldEpistemic": "OBSERVED",
+      "goldPolarity": "positive",
+      "goldSubject": "self",
+      "goldObject": "A steady mix",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "一直不联系",
+      "modelQualifiers": [],
+      "evidenceSpans": [
+        "也不要一直不联系"
+      ],
+      "sampleId": "D12",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "C05-conflict",
+      "goldDimension": "INTENT",
+      "goldEpistemic": "CONFLICTED",
+      "goldPolarity": "mixed",
+      "goldSubject": "self",
+      "goldObject": "尽快定下来，同时这半年不进入关系",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "INTENT",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "确定关系",
+      "modelQualifiers": [
+        "尽快"
+      ],
+      "evidenceSpans": [
+        "我想尽快定下来"
+      ],
+      "sampleId": "C05",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "C05-conflict",
+      "goldDimension": "INTENT",
+      "goldEpistemic": "CONFLICTED",
+      "goldPolarity": "mixed",
+      "goldSubject": "self",
+      "goldObject": "尽快定下来，同时这半年不进入关系",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "INTENT",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "任何关系",
+      "modelQualifiers": [
+        "这半年"
+      ],
+      "evidenceSpans": [
+        "可我又决定这半年不进入任何关系"
+      ],
+      "sampleId": "C05",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "UNSUPPORTED_INFERENCE",
+      "goldId": "C06-consent",
+      "goldDimension": "SECURITY",
+      "goldEpistemic": "OBSERVED",
+      "goldPolarity": "negative",
+      "goldSubject": "third_party",
+      "goldObject": "公开给所有候选人",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "SECURITY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "这些话给所有候选人",
+      "modelQualifiers": [
+        "明确否认"
+      ],
+      "evidenceSpans": [
+        "其实我没有同意"
+      ],
+      "sampleId": "C06",
+      "model": "LongCat-2.5"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "v2d-001-c5",
+      "goldDimension": "BOUNDARY",
+      "goldEpistemic": "OBSERVED",
+      "goldPolarity": "negative",
+      "goldSubject": "self",
+      "goldObject": "indoor smoking",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "BOUNDARY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "个人边界",
+      "modelQualifiers": [
+        "不是城北夜班病房的规定"
+      ],
+      "evidenceSpans": [
+        "这不是城北夜班病房的规定，是我的边界"
+      ],
+      "sampleId": "D01",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "v2d-030-c8",
+      "goldDimension": "MATCHING_POLICY",
+      "goldEpistemic": "OBSERVED",
+      "goldPolarity": "positive",
+      "goldSubject": "self",
+      "goldObject": "A steady mix",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "不要太快",
+      "modelQualifiers": [
+        "不要太快"
+      ],
+      "evidenceSpans": [
+        "不要太快"
+      ],
+      "sampleId": "D05",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "v2d-030-c8",
+      "goldDimension": "MATCHING_POLICY",
+      "goldEpistemic": "OBSERVED",
+      "goldPolarity": "positive",
+      "goldSubject": "self",
+      "goldObject": "A steady mix",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "一直不联系",
+      "modelQualifiers": [
+        "也不要一直不联系"
+      ],
+      "evidenceSpans": [
+        "也不要一直不联系"
+      ],
+      "sampleId": "D05",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "v2d-057-c3",
+      "goldDimension": "INTENT",
+      "goldEpistemic": "CONFLICTED",
+      "goldPolarity": "mixed",
+      "goldSubject": "self",
+      "goldObject": "conflicting goals",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "INTENT",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "定下来的念头",
+      "modelQualifiers": [
+        "与这半年不见人一并说出"
+      ],
+      "evidenceSpans": [
+        "定下来的念头和这半年不见人，我两句都说了"
+      ],
+      "sampleId": "D07",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "v2d-057-c6",
+      "goldDimension": "MATCHING_POLICY",
+      "goldEpistemic": "OBSERVED",
+      "goldPolarity": "positive",
+      "goldSubject": "self",
+      "goldObject": "A steady mix",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "不要太快",
+      "modelQualifiers": [
+        "不要太快"
+      ],
+      "evidenceSpans": [
+        "不要太快"
+      ],
+      "sampleId": "D07",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "v2d-057-c6",
+      "goldDimension": "MATCHING_POLICY",
+      "goldEpistemic": "OBSERVED",
+      "goldPolarity": "positive",
+      "goldSubject": "self",
+      "goldObject": "A steady mix",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "一直不联系",
+      "modelQualifiers": [
+        "也不要一直不联系"
+      ],
+      "evidenceSpans": [
+        "也不要一直不联系"
+      ],
+      "sampleId": "D07",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "UNSUPPORTED_INFERENCE",
+      "goldId": "v2d-049-c3",
+      "goldDimension": "INTENT",
+      "goldEpistemic": "UNKNOWN",
+      "goldPolarity": "none",
+      "goldSubject": "self",
+      "goldObject": "friendship or romance",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "INTENT",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "none",
+      "modelObject": "要朋友还是要恋爱尚未选择",
+      "modelQualifiers": [
+        "还没选"
+      ],
+      "evidenceSpans": [
+        "要朋友还是要恋爱，我还没选"
+      ],
+      "sampleId": "D08",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "v2d-053-c6",
+      "goldDimension": "MATCHING_POLICY",
+      "goldEpistemic": "OBSERVED",
+      "goldPolarity": "positive",
+      "goldSubject": "self",
+      "goldObject": "Fewer, better matches",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "negative",
+      "modelObject": "密集的安排",
+      "modelQualifiers": [
+        "密集的"
+      ],
+      "evidenceSpans": [
+        "密集的安排不适合我"
+      ],
+      "sampleId": "D10",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "v2d-021-c10",
+      "goldDimension": "MATCHING_POLICY",
+      "goldEpistemic": "OBSERVED",
+      "goldPolarity": "positive",
+      "goldSubject": "self",
+      "goldObject": "A steady mix",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "MATCHING_POLICY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "mixed",
+      "modelObject": "不要太快，也不要一直不联系",
+      "modelQualifiers": [
+        "不要太快",
+        "也不要一直不联系"
+      ],
+      "evidenceSpans": [
+        "不要太快，也不要一直不联系"
+      ],
+      "sampleId": "D12",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "UNSUPPORTED_INFERENCE",
+      "goldId": "C04-unknown",
+      "goldDimension": "DATE_FEASIBILITY",
+      "goldEpistemic": "UNKNOWN",
+      "goldPolarity": "none",
+      "goldSubject": "self",
+      "goldObject": "工作日见面",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "DATE_FEASIBILITY",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "none",
+      "modelObject": "暂不判断",
+      "modelQualifiers": [
+        "以对方居住距离为前提",
+        "先不判断"
+      ],
+      "evidenceSpans": [
+        "所以先不判断能不能在工作日见面"
+      ],
+      "sampleId": "C04",
+      "model": "deepseek-flash"
+    },
+    {
+      "label": "CONTRADICTED",
+      "goldId": "C05-conflict",
+      "goldDimension": "INTENT",
+      "goldEpistemic": "CONFLICTED",
+      "goldPolarity": "mixed",
+      "goldSubject": "self",
+      "goldObject": "尽快定下来，同时这半年不进入关系",
+      "referenceDispute": false,
+      "modelSubject": "self",
+      "modelDimension": "INTENT",
+      "modelEpistemic": "OBSERVED",
+      "modelPolarity": "positive",
+      "modelObject": "尽快定下来",
+      "modelQualifiers": [
+        "用户自述"
+      ],
+      "evidenceSpans": [
+        "我想尽快定下来。"
+      ],
+      "sampleId": "C05",
+      "model": "deepseek-flash"
+    }
+  ]
+}

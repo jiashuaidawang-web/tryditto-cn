@@ -17,7 +17,13 @@
 
 ## B02.1 已经做的事
 
-按独立审计新建 `r08b-dataset-b02-v2`。没有调用模型，没有开始 B03。
+按独立审计新建 `r08b-dataset-b02-v2`。B03-A 对同一 20 条 Development 样本调用了 LongCat-2.5 和 deepseek-flash 各一次，共 40 次。没有跑 Holdout，没有开始 B04。
+
+```bash
+PYTHONPATH=src python3 -m questionnaire.run_b03a
+```
+
+默认只打印调用预算，不调用模型。已完成的原始输出在 `runs/b03-a/`。
 
 B02 及以后的模型、召回、推理、决策和学习还没有运行。
 

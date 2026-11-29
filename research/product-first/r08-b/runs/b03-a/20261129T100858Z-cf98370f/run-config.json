@@ -1,0 +1,16 @@
+{
+  "runId": "20261129T100858Z-cf98370f",
+  "calls": 40,
+  "retries": 0,
+  "models": [
+    "LongCat-2.5",
+    "deepseek-flash"
+  ],
+  "independentComparison": true,
+  "temperature": 0,
+  "maxTokens": 1000,
+  "timeoutSeconds": 90,
+  "thinking": "disabled",
+  "structuredOutput": "json_object",
+  "budgetApproval": "40 calls, cost unknown"
+}
