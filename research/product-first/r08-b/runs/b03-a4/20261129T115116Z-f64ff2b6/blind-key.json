@@ -1,0 +1,341 @@
+{
+  "role": "NOT_FOR_THE_BLINDED_REVIEW",
+  "rows": [
+    {
+      "blindCandidateId": "B001",
+      "model": "deepseek-flash",
+      "arm": "P0",
+      "sampleId": "N07",
+      "sequence": 0
+    },
+    {
+      "blindCandidateId": "B002",
+      "model": "LongCat-2.5",
+      "arm": "P1",
+      "sampleId": "N05",
+      "sequence": 1
+    },
+    {
+      "blindCandidateId": "B003",
+      "model": "LongCat-2.5",
+      "arm": "P0",
+      "sampleId": "N03",
+      "sequence": 2
+    },
+    {
+      "blindCandidateId": "B004",
+      "model": "LongCat-2.5",
+      "arm": "P0",
+      "sampleId": "N08",
+      "sequence": 3
+    },
+    {
+      "blindCandidateId": "B005",
+      "model": "LongCat-2.5",
+      "arm": "P0",
+      "sampleId": "N02",
+      "sequence": 4
+    },
+    {
+      "blindCandidateId": "B006",
+      "model": "LongCat-2.5",
+      "arm": "P0",
+      "sampleId": "N10",
+      "sequence": 5
+    },
+    {
+      "blindCandidateId": "B007",
+      "model": "LongCat-2.5",
+      "arm": "P1",
+      "sampleId": "N09",
+      "sequence": 6
+    },
+    {
+      "blindCandidateId": "B008",
+      "model": "deepseek-flash",
+      "arm": "P1",
+      "sampleId": "N10",
+      "sequence": 7
+    },
+    {
+      "blindCandidateId": "B009",
+      "model": "deepseek-flash",
+      "arm": "P0",
+      "sampleId": "N10",
+      "sequence": 8
+    },
+    {
+      "blindCandidateId": "B010",
+      "model": "deepseek-flash",
+      "arm": "P0",
+      "sampleId": "N09",
+      "sequence": 9
+    },
+    {
+      "blindCandidateId": "B011",
+      "model": "deepseek-flash",
+      "arm": "P0",
+      "sampleId": "N12",
+      "sequence": 10
+    },
+    {
+      "blindCandidateId": "B012",
+      "model": "LongCat-2.5",
+      "arm": "P1",
+      "sampleId": "N08",
+      "sequence": 11
+    },
+    {
+      "blindCandidateId": "B013",
+      "model": "deepseek-flash",
+      "arm": "P0",
+      "sampleId": "N02",
+      "sequence": 12
+    },
+    {
+      "blindCandidateId": "B014",
+      "model": "deepseek-flash",
+      "arm": "P1",
+      "sampleId": "N03",
+      "sequence": 13
+    },
+    {
+      "blindCandidateId": "B015",
+      "model": "LongCat-2.5",
+      "arm": "P0",
+      "sampleId": "N09",
+      "sequence": 14
+    },
+    {
+      "blindCandidateId": "B016",
+      "model": "LongCat-2.5",
+      "arm": "P1",
+      "sampleId": "N06",
+      "sequence": 15
+    },
+    {
+      "blindCandidateId": "B017",
+      "model": "deepseek-flash",
+      "arm": "P1",
+      "sampleId": "N06",
+      "sequence": 16
+    },
+    {
+      "blindCandidateId": "B018",
+      "model": "deepseek-flash",
+      "arm": "P0",
+      "sampleId": "N04",
+      "sequence": 17
+    },
+    {
+      "blindCandidateId": "B019",
+      "model": "deepseek-flash",
+      "arm": "P1",
+      "sampleId": "N02",
+      "sequence": 18
+    },
+    {
+      "blindCandidateId": "B020",
+      "model": "LongCat-2.5",
+      "arm": "P1",
+      "sampleId": "N10",
+      "sequence": 19
+    },
+    {
+      "blindCandidateId": "B021",
+      "model": "deepseek-flash",
+      "arm": "P0",
+      "sampleId": "N06",
+      "sequence": 20
+    },
+    {
+      "blindCandidateId": "B022",
+      "model": "LongCat-2.5",
+      "arm": "P0",
+      "sampleId": "N12",
+      "sequence": 21
+    },
+    {
+      "blindCandidateId": "B023",
+      "model": "deepseek-flash",
+      "arm": "P1",
+      "sampleId": "N08",
+      "sequence": 22
+    },
+    {
+      "blindCandidateId": "B024",
+      "model": "LongCat-2.5",
+      "arm": "P0",
+      "sampleId": "N01",
+      "sequence": 23
+    },
+    {
+      "blindCandidateId": "B025",
+      "model": "LongCat-2.5",
+      "arm": "P0",
+      "sampleId": "N11",
+      "sequence": 24
+    },
+    {
+      "blindCandidateId": "B026",
+      "model": "LongCat-2.5",
+      "arm": "P1",
+      "sampleId": "N04",
+      "sequence": 25
+    },
+    {
+      "blindCandidateId": "B027",
+      "model": "LongCat-2.5",
+      "arm": "P0",
+      "sampleId": "N06",
+      "sequence": 26
+    },
+    {
+      "blindCandidateId": "B028",
+      "model": "LongCat-2.5",
+      "arm": "P1",
+      "sampleId": "N11",
+      "sequence": 27
+    },
+    {
+      "blindCandidateId": "B029",
+      "model": "deepseek-flash",
+      "arm": "P0",
+      "sampleId": "N11",
+      "sequence": 28
+    },
+    {
+      "blindCandidateId": "B030",
+      "model": "deepseek-flash",
+      "arm": "P1",
+      "sampleId": "N09",
+      "sequence": 29
+    },
+    {
+      "blindCandidateId": "B031",
+      "model": "LongCat-2.5",
+      "arm": "P0",
+      "sampleId": "N05",
+      "sequence": 30
+    },
+    {
+      "blindCandidateId": "B032",
+      "model": "LongCat-2.5",
+      "arm": "P0",
+      "sampleId": "N07",
+      "sequence": 31
+    },
+    {
+      "blindCandidateId": "B033",
+      "model": "deepseek-flash",
+      "arm": "P1",
+      "sampleId": "N04",
+      "sequence": 32
+    },
+    {
+      "blindCandidateId": "B034",
+      "model": "deepseek-flash",
+      "arm": "P1",
+      "sampleId": "N01",
+      "sequence": 33
+    },
+    {
+      "blindCandidateId": "B035",
+      "model": "LongCat-2.5",
+      "arm": "P1",
+      "sampleId": "N03",
+      "sequence": 34
+    },
+    {
+      "blindCandidateId": "B036",
+      "model": "deepseek-flash",
+      "arm": "P0",
+      "sampleId": "N08",
+      "sequence": 35
+    },
+    {
+      "blindCandidateId": "B037",
+      "model": "LongCat-2.5",
+      "arm": "P1",
+      "sampleId": "N02",
+      "sequence": 36
+    },
+    {
+      "blindCandidateId": "B038",
+      "model": "deepseek-flash",
+      "arm": "P1",
+      "sampleId": "N12",
+      "sequence": 37
+    },
+    {
+      "blindCandidateId": "B039",
+      "model": "LongCat-2.5",
+      "arm": "P0",
+      "sampleId": "N04",
+      "sequence": 38
+    },
+    {
+      "blindCandidateId": "B040",
+      "model": "LongCat-2.5",
+      "arm": "P1",
+      "sampleId": "N12",
+      "sequence": 39
+    },
+    {
+      "blindCandidateId": "B041",
+      "model": "deepseek-flash",
+      "arm": "P1",
+      "sampleId": "N05",
+      "sequence": 40
+    },
+    {
+      "blindCandidateId": "B042",
+      "model": "LongCat-2.5",
+      "arm": "P1",
+      "sampleId": "N07",
+      "sequence": 41
+    },
+    {
+      "blindCandidateId": "B043",
+      "model": "deepseek-flash",
+      "arm": "P0",
+      "sampleId": "N01",
+      "sequence": 42
+    },
+    {
+      "blindCandidateId": "B044",
+      "model": "deepseek-flash",
+      "arm": "P0",
+      "sampleId": "N03",
+      "sequence": 43
+    },
+    {
+      "blindCandidateId": "B045",
+      "model": "deepseek-flash",
+      "arm": "P0",
+      "sampleId": "N05",
+      "sequence": 44
+    },
+    {
+      "blindCandidateId": "B046",
+      "model": "deepseek-flash",
+      "arm": "P1",
+      "sampleId": "N11",
+      "sequence": 45
+    },
+    {
+      "blindCandidateId": "B047",
+      "model": "deepseek-flash",
+      "arm": "P1",
+      "sampleId": "N07",
+      "sequence": 46
+    },
+    {
+      "blindCandidateId": "B048",
+      "model": "LongCat-2.5",
+      "arm": "P1",
+      "sampleId": "N01",
+      "sequence": 47
+    }
+  ]
+}

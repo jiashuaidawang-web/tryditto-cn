@@ -1,0 +1,8 @@
+{
+  "p0Id": "b03a-extract-v1",
+  "p0Sha256": "2798952f6c55a9509f868ab021e3fa7c51c60547152c07b685c81d7ad5d85cf5",
+  "p0UserTemplate": "问卷字段：{field}\n原文：\n{text}",
+  "p1Sha256": "1b610062d4afffafd536107d92f48d237840d068fe379d3d5948cae03d76a06d",
+  "p1Excludes": "P2 and P0 sections of PROMPT-V2.md are not injected into the P1 system prompt",
+  "goldInjected": false
+}

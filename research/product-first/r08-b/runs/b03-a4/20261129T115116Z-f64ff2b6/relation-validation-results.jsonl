@@ -1,0 +1,48 @@
+{"sequence": 0, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 1, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 2, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 3, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 4, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 5, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 6, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 7, "arm": "P1", "relations": []}
+{"sequence": 8, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 9, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 10, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 11, "arm": "P1", "relations": [{"valid": true, "issues": []}, {"valid": true, "issues": []}]}
+{"sequence": 12, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 13, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 14, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 15, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 16, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 17, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 18, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 19, "arm": "P1", "relations": []}
+{"sequence": 20, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 21, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 22, "arm": "P1", "relations": [{"valid": true, "issues": [{"code": "NOT_STRICT_CONTRADICTION", "detail": "potential tension is not CONTRADICTS"}]}, {"valid": true, "issues": []}]}
+{"sequence": 23, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 24, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 25, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 26, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 27, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 28, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 29, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 30, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 31, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 32, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 33, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 34, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 35, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 36, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 37, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 38, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 39, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 40, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 41, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 42, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 43, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 44, "arm": "P0", "status": "NOT_APPLICABLE"}
+{"sequence": 45, "arm": "P1", "relations": [{"valid": true, "issues": []}]}
+{"sequence": 46, "arm": "P1", "relations": [{"valid": true, "issues": [{"code": "NOT_STRICT_CONTRADICTION", "detail": "potential tension is not CONTRADICTS"}]}]}
+{"sequence": 47, "arm": "P1", "relations": [{"valid": true, "issues": []}]}

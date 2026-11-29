@@ -1,0 +1,46 @@
+{
+  "status": "EXPERIMENT_FREEZE_PREPARATION",
+  "callsAuthorized": false,
+  "files": {
+    "challenge-inputs-0.2.json": {
+      "sha256": "f9366b764b8ad1b6d752ca60f73c4fc2654613853ed89be9ac3594c5bae9de38",
+      "bytes": 2441
+    },
+    "challenge-references-0.2.json": {
+      "sha256": "fbccc19f2f44b49dd371c30a07dfb95181a6e32f056f7a8a9d09e20b135dec6c",
+      "bytes": 20608
+    },
+    "predicate-dictionary.json": {
+      "sha256": "9e52a1db3e8db51d322c499501e0c9e2ea9c50334aaad3ccf8bfe11269e93527",
+      "bytes": 10504
+    },
+    "candidate-output.schema.json": {
+      "sha256": "65f300cbac130a3349b4d3fe32d18d417e421571d7856b398db16acb319b5a37",
+      "bytes": 10498
+    },
+    "operator-constraints.json": {
+      "sha256": "49c0c1aaad479a57743c358a9b4ec6a4bea81e2dcc9ec519eebdbde47eb3b2f9",
+      "bytes": 2455
+    },
+    "prompt-hashes.json": {
+      "sha256": "2d6cab8d8842fcd7c6ae2cc2c375e8d5f216f3cb475029f6dcc505421d116883",
+      "bytes": 383
+    },
+    "call-config.json": {
+      "sha256": "87efe633b1b1f33f3d373eeea805fa1fe238a4a10103628d5879c997f186342f",
+      "bytes": 438
+    },
+    "call-plan.json": {
+      "sha256": "926c5d3d1ccc2fdaae13545fcdb3e3633f58c80e4fcce893b6ce7fddd0e42986",
+      "bytes": 7169
+    },
+    "p0-system.txt": {
+      "sha256": "2798952f6c55a9509f868ab021e3fa7c51c60547152c07b685c81d7ad5d85cf5",
+      "bytes": 2184
+    },
+    "p1-rendered.txt": {
+      "sha256": "1b610062d4afffafd536107d92f48d237840d068fe379d3d5948cae03d76a06d",
+      "bytes": 27052
+    }
+  }
+}

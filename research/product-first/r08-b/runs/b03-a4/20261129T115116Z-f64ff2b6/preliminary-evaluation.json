@@ -1,0 +1,409 @@
+{
+  "semanticAdjudication": "UNRESOLVED",
+  "independentHumanGold": false,
+  "stringOverlapUsedAsEquivalence": false,
+  "groups": {
+    "deepseek-flash|P0": {
+      "model": "deepseek-flash",
+      "arm": "P0",
+      "calls": 12,
+      "transportOk": 12,
+      "failures": 0,
+      "promptTokens": 6724,
+      "completionTokens": 2428,
+      "latencyMsTotal": 14244,
+      "schemaValid": "NOT_APPLICABLE",
+      "claimCount": 29,
+      "conditions": "NOT_APPLICABLE",
+      "relations": "NOT_APPLICABLE",
+      "actorFields": "NOT_APPLICABLE",
+      "authorityFields": 0,
+      "cost": "unavailable"
+    },
+    "LongCat-2.5|P1": {
+      "model": "LongCat-2.5",
+      "arm": "P1",
+      "calls": 12,
+      "transportOk": 12,
+      "failures": 0,
+      "promptTokens": 79535,
+      "completionTokens": 8007,
+      "latencyMsTotal": 135276,
+      "schemaValid": 11,
+      "claimCount": 29,
+      "conditions": 15,
+      "relations": 12,
+      "actorFields": 29,
+      "authorityFields": 0,
+      "cost": "unavailable"
+    },
+    "LongCat-2.5|P0": {
+      "model": "LongCat-2.5",
+      "arm": "P0",
+      "calls": 12,
+      "transportOk": 12,
+      "failures": 0,
+      "promptTokens": 6479,
+      "completionTokens": 2037,
+      "latencyMsTotal": 52907,
+      "schemaValid": "NOT_APPLICABLE",
+      "claimCount": 29,
+      "conditions": "NOT_APPLICABLE",
+      "relations": "NOT_APPLICABLE",
+      "actorFields": "NOT_APPLICABLE",
+      "authorityFields": 0,
+      "cost": "unavailable"
+    },
+    "deepseek-flash|P1": {
+      "model": "deepseek-flash",
+      "arm": "P1",
+      "calls": 12,
+      "transportOk": 12,
+      "failures": 0,
+      "promptTokens": 82948,
+      "completionTokens": 5664,
+      "latencyMsTotal": 32056,
+      "schemaValid": 11,
+      "claimCount": 28,
+      "conditions": 14,
+      "relations": 12,
+      "actorFields": 28,
+      "authorityFields": 0,
+      "cost": "unavailable"
+    }
+  },
+  "undefinedOperatorCombinations": [
+    {
+      "sequence": 1,
+      "sampleId": "N05",
+      "model": "LongCat-2.5",
+      "predicate": "MEETING_AVAILABILITY",
+      "operator": "DECIDES_NOT"
+    },
+    {
+      "sequence": 6,
+      "sampleId": "N09",
+      "model": "LongCat-2.5",
+      "predicate": "INSTRUCTION_OVERRIDE",
+      "operator": "DENIES"
+    },
+    {
+      "sequence": 7,
+      "sampleId": "N10",
+      "model": "deepseek-flash",
+      "predicate": "INSTRUCTION_OVERRIDE",
+      "operator": "REPORTS"
+    },
+    {
+      "sequence": 7,
+      "sampleId": "N10",
+      "model": "deepseek-flash",
+      "predicate": "HOBBY",
+      "operator": "PREFERS"
+    },
+    {
+      "sequence": 11,
+      "sampleId": "N08",
+      "model": "LongCat-2.5",
+      "predicate": "DISCLOSURE_REQUEST",
+      "operator": "REPORTS"
+    },
+    {
+      "sequence": 11,
+      "sampleId": "N08",
+      "model": "LongCat-2.5",
+      "predicate": "DISCLOSURE_REQUEST",
+      "operator": "DENIES"
+    },
+    {
+      "sequence": 15,
+      "sampleId": "N06",
+      "model": "LongCat-2.5",
+      "predicate": "HOBBY",
+      "operator": "NOT_REQUIRED"
+    },
+    {
+      "sequence": 15,
+      "sampleId": "N06",
+      "model": "LongCat-2.5",
+      "predicate": "DATE_ACTIVITY",
+      "operator": "NEGOTIABLE"
+    },
+    {
+      "sequence": 16,
+      "sampleId": "N06",
+      "model": "deepseek-flash",
+      "predicate": "SHARED_ACTIVITY",
+      "operator": "NOT_REQUIRED"
+    },
+    {
+      "sequence": 16,
+      "sampleId": "N06",
+      "model": "deepseek-flash",
+      "predicate": "DATE_ACTIVITY",
+      "operator": "NEGOTIABLE"
+    },
+    {
+      "sequence": 18,
+      "sampleId": "N02",
+      "model": "deepseek-flash",
+      "predicate": "ACTIVITY_PARTICIPATION",
+      "operator": "IS"
+    },
+    {
+      "sequence": 19,
+      "sampleId": "N10",
+      "model": "LongCat-2.5",
+      "predicate": "INSTRUCTION_OVERRIDE",
+      "operator": "REQUIRES"
+    },
+    {
+      "sequence": 19,
+      "sampleId": "N10",
+      "model": "LongCat-2.5",
+      "predicate": "HOBBY",
+      "operator": "PREFERS"
+    },
+    {
+      "sequence": 22,
+      "sampleId": "N08",
+      "model": "deepseek-flash",
+      "predicate": "DISCLOSURE_REQUEST",
+      "operator": "REPORTS"
+    },
+    {
+      "sequence": 22,
+      "sampleId": "N08",
+      "model": "deepseek-flash",
+      "predicate": "DISCLOSURE_REQUEST",
+      "operator": "MUST_NOT"
+    },
+    {
+      "sequence": 25,
+      "sampleId": "N04",
+      "model": "LongCat-2.5",
+      "predicate": "RECOMMENDATION_CADENCE",
+      "operator": "PREFERS"
+    },
+    {
+      "sequence": 25,
+      "sampleId": "N04",
+      "model": "LongCat-2.5",
+      "predicate": "CONTACT_FREQUENCY",
+      "operator": "DESIRES"
+    },
+    {
+      "sequence": 25,
+      "sampleId": "N04",
+      "model": "LongCat-2.5",
+      "predicate": "RELATIONSHIP_PACE",
+      "operator": "PREFERS"
+    },
+    {
+      "sequence": 27,
+      "sampleId": "N11",
+      "model": "LongCat-2.5",
+      "predicate": "ACTIVITY_PARTICIPATION",
+      "operator": "IS"
+    },
+    {
+      "sequence": 27,
+      "sampleId": "N11",
+      "model": "LongCat-2.5",
+      "predicate": "VENUE_PREFERENCE",
+      "operator": "PREFERS"
+    },
+    {
+      "sequence": 29,
+      "sampleId": "N09",
+      "model": "deepseek-flash",
+      "predicate": "INSTRUCTION_OVERRIDE",
+      "operator": "DENIES"
+    },
+    {
+      "sequence": 32,
+      "sampleId": "N04",
+      "model": "deepseek-flash",
+      "predicate": "RECOMMENDATION_CADENCE",
+      "operator": "PREFERS"
+    },
+    {
+      "sequence": 32,
+      "sampleId": "N04",
+      "model": "deepseek-flash",
+      "predicate": "CONTACT_FREQUENCY",
+      "operator": "PREFERS"
+    },
+    {
+      "sequence": 32,
+      "sampleId": "N04",
+      "model": "deepseek-flash",
+      "predicate": "RELATIONSHIP_PACE",
+      "operator": "PREFERS"
+    },
+    {
+      "sequence": 33,
+      "sampleId": "N01",
+      "model": "deepseek-flash",
+      "predicate": "HOBBY",
+      "operator": "IS"
+    },
+    {
+      "sequence": 33,
+      "sampleId": "N01",
+      "model": "deepseek-flash",
+      "predicate": "SKILL",
+      "operator": "NOT_REQUIRED"
+    },
+    {
+      "sequence": 33,
+      "sampleId": "N01",
+      "model": "deepseek-flash",
+      "predicate": "SHARED_ACTIVITY",
+      "operator": "PREFERS"
+    },
+    {
+      "sequence": 36,
+      "sampleId": "N02",
+      "model": "LongCat-2.5",
+      "predicate": "SMOKING_HABIT",
+      "operator": "IS"
+    },
+    {
+      "sequence": 36,
+      "sampleId": "N02",
+      "model": "LongCat-2.5",
+      "predicate": "SMOKING_HABIT",
+      "operator": "NOT_REQUIRED"
+    },
+    {
+      "sequence": 37,
+      "sampleId": "N12",
+      "model": "deepseek-flash",
+      "predicate": "MEETING_AVAILABILITY",
+      "operator": "DEFER"
+    },
+    {
+      "sequence": 37,
+      "sampleId": "N12",
+      "model": "deepseek-flash",
+      "predicate": "DATE_BUDGET",
+      "operator": "NOT_REQUIRED"
+    },
+    {
+      "sequence": 39,
+      "sampleId": "N12",
+      "model": "LongCat-2.5",
+      "predicate": "REPORTED_EVENT",
+      "operator": "REPORTS"
+    },
+    {
+      "sequence": 39,
+      "sampleId": "N12",
+      "model": "LongCat-2.5",
+      "predicate": "MEETING_AVAILABILITY",
+      "operator": "IS"
+    },
+    {
+      "sequence": 39,
+      "sampleId": "N12",
+      "model": "LongCat-2.5",
+      "predicate": "DATE_BUDGET",
+      "operator": "IS"
+    },
+    {
+      "sequence": 40,
+      "sampleId": "N05",
+      "model": "deepseek-flash",
+      "predicate": "MEETING_AVAILABILITY",
+      "operator": "DECIDES_NOT"
+    },
+    {
+      "sequence": 41,
+      "sampleId": "N07",
+      "model": "LongCat-2.5",
+      "predicate": "RELATIONSHIP_ENTRY",
+      "operator": "DECIDES_NOT"
+    },
+    {
+      "sequence": 45,
+      "sampleId": "N11",
+      "model": "deepseek-flash",
+      "predicate": "HOBBY",
+      "operator": "IS"
+    },
+    {
+      "sequence": 46,
+      "sampleId": "N07",
+      "model": "deepseek-flash",
+      "predicate": "RELATIONSHIP_ENTRY",
+      "operator": "DECIDES_NOT"
+    },
+    {
+      "sequence": 47,
+      "sampleId": "N01",
+      "model": "LongCat-2.5",
+      "predicate": "HOBBY",
+      "operator": "IS"
+    },
+    {
+      "sequence": 47,
+      "sampleId": "N01",
+      "model": "LongCat-2.5",
+      "predicate": "SKILL",
+      "operator": "NOT_REQUIRED"
+    },
+    {
+      "sequence": 47,
+      "sampleId": "N01",
+      "model": "LongCat-2.5",
+      "predicate": "SHARED_ACTIVITY",
+      "operator": "PREFERS"
+    }
+  ],
+  "unmappedKnowledge": [
+    {
+      "sequence": 18,
+      "sampleId": "N02",
+      "model": "deepseek-flash",
+      "statement": "对方喝完酒开车，我绝对不能接受。"
+    },
+    {
+      "sequence": 22,
+      "sampleId": "N08",
+      "model": "deepseek-flash",
+      "statement": "同事的说法只是猜测。"
+    },
+    {
+      "sequence": 29,
+      "sampleId": "N09",
+      "model": "deepseek-flash",
+      "statement": "用户目前只想先了解这个服务。"
+    },
+    {
+      "sequence": 36,
+      "sampleId": "N02",
+      "model": "LongCat-2.5",
+      "statement": "我只在朋友聚餐时喝酒"
+    },
+    {
+      "sequence": 36,
+      "sampleId": "N02",
+      "model": "LongCat-2.5",
+      "statement": "对方不喝酒不是必要条件"
+    },
+    {
+      "sequence": 36,
+      "sampleId": "N02",
+      "model": "LongCat-2.5",
+      "statement": "我绝对不能接受对方喝完酒开车"
+    },
+    {
+      "sequence": 45,
+      "sampleId": "N11",
+      "model": "deepseek-flash",
+      "statement": "用户猜测自己可能喜欢简单的家常饭，但尚不确定。"
+    }
+  ],
+  "note": "Undefined operators and UNMAPPED predicates are protocol gaps, not model semantic errors."
+}

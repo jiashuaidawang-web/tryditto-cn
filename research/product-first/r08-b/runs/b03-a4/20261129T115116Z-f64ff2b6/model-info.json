@@ -1,0 +1,11 @@
+{
+  "requested": [
+    "LongCat-2.5",
+    "deepseek-flash"
+  ],
+  "responseModels": [
+    "LongCat-2.5",
+    "deepseek-flash"
+  ],
+  "cost": "unavailable"
+}

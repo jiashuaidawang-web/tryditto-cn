@@ -1,0 +1,16 @@
+{
+  "runId": "20261129T115116Z-f64ff2b6",
+  "sourceCommit": "5f266014c8079522b7cd0aa0445edd6391f15489",
+  "frozenManifestSha256": "e73c7f1dcf931eb4402797cdebba5ae04ce9560ab96636e475444ed3800bf29b",
+  "calls": 48,
+  "retries": 0,
+  "fallback": false,
+  "temperature": 0,
+  "maxTokens": 2000,
+  "thinking": "disabled",
+  "responseFormat": "json_object",
+  "transportTimeoutSeconds": 150,
+  "order": "frozen call-plan.json",
+  "p2": "NOT_RUN",
+  "productionRelease": "NO-GO"
+}

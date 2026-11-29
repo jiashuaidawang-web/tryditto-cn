@@ -1,0 +1,73 @@
+{
+  "groups": {
+    "deepseek-flash|P0": {
+      "model": "deepseek-flash",
+      "arm": "P0",
+      "calls": 12,
+      "transportOk": 12,
+      "failures": 0,
+      "promptTokens": 6724,
+      "completionTokens": 2428,
+      "latencyMsTotal": 14244,
+      "schemaValid": "NOT_APPLICABLE",
+      "claimCount": 29,
+      "conditions": "NOT_APPLICABLE",
+      "relations": "NOT_APPLICABLE",
+      "actorFields": "NOT_APPLICABLE",
+      "authorityFields": 0,
+      "cost": "unavailable"
+    },
+    "LongCat-2.5|P1": {
+      "model": "LongCat-2.5",
+      "arm": "P1",
+      "calls": 12,
+      "transportOk": 12,
+      "failures": 0,
+      "promptTokens": 79535,
+      "completionTokens": 8007,
+      "latencyMsTotal": 135276,
+      "schemaValid": 11,
+      "claimCount": 29,
+      "conditions": 15,
+      "relations": 12,
+      "actorFields": 29,
+      "authorityFields": 0,
+      "cost": "unavailable"
+    },
+    "LongCat-2.5|P0": {
+      "model": "LongCat-2.5",
+      "arm": "P0",
+      "calls": 12,
+      "transportOk": 12,
+      "failures": 0,
+      "promptTokens": 6479,
+      "completionTokens": 2037,
+      "latencyMsTotal": 52907,
+      "schemaValid": "NOT_APPLICABLE",
+      "claimCount": 29,
+      "conditions": "NOT_APPLICABLE",
+      "relations": "NOT_APPLICABLE",
+      "actorFields": "NOT_APPLICABLE",
+      "authorityFields": 0,
+      "cost": "unavailable"
+    },
+    "deepseek-flash|P1": {
+      "model": "deepseek-flash",
+      "arm": "P1",
+      "calls": 12,
+      "transportOk": 12,
+      "failures": 0,
+      "promptTokens": 82948,
+      "completionTokens": 5664,
+      "latencyMsTotal": 32056,
+      "schemaValid": 11,
+      "claimCount": 28,
+      "conditions": 14,
+      "relations": 12,
+      "actorFields": 28,
+      "authorityFields": 0,
+      "cost": "unavailable"
+    }
+  },
+  "cost": "unavailable"
+}
