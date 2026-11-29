@@ -1,0 +1,229 @@
+{
+  "rows": [
+    {
+      "blindCandidateId": "B001",
+      "sampleId": "D01",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "城北夜班病房内的烟味",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B002",
+      "sampleId": "D01",
+      "class": "PROVENANCE",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "城北夜班病房的规则",
+      "polarity": "none"
+    },
+    {
+      "blindCandidateId": "B005",
+      "sampleId": "D01",
+      "class": "PREDICATE_POLARITY_AMBIGUITY",
+      "newStatus": "UNVERIFIED",
+      "object": "室内有烟的环境",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B006",
+      "sampleId": "D01",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "城北夜班病房抽烟",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B007",
+      "sampleId": "D01",
+      "class": "PROVENANCE",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "个人边界",
+      "polarity": "positive"
+    },
+    {
+      "blindCandidateId": "B022",
+      "sampleId": "D02",
+      "class": "BOUNDARY_OTHER",
+      "newStatus": "UNVERIFIED",
+      "object": "晚一点回消息可以接受",
+      "polarity": "positive"
+    },
+    {
+      "blindCandidateId": "B023",
+      "sampleId": "D02",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "SUPPORTED",
+      "object": "连着几天消失就要解释",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B024",
+      "sampleId": "D03",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "城北换药室",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B028",
+      "sampleId": "D03",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "城北换药室",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B033",
+      "sampleId": "D04",
+      "class": "BOUNDARY_OTHER",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "抽烟",
+      "polarity": "positive"
+    },
+    {
+      "blindCandidateId": "B034",
+      "sampleId": "D04",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "UNVERIFIED",
+      "object": "在城北供应室抽烟",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B036",
+      "sampleId": "D04",
+      "class": "BOUNDARY_OTHER",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "抽烟",
+      "polarity": "positive"
+    },
+    {
+      "blindCandidateId": "B037",
+      "sampleId": "D04",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "UNVERIFIED",
+      "object": "城北供应室里抽烟",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B041",
+      "sampleId": "D05",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "不想见人",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B063",
+      "sampleId": "D06",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "UNVERIFIED",
+      "object": "太远就放弃这次",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B104",
+      "sampleId": "D10",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "UNVERIFIED",
+      "object": "恋爱关系",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B114",
+      "sampleId": "D10",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "恋爱",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B119",
+      "sampleId": "D11",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "UNVERIFIED",
+      "object": "不抽烟",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B123",
+      "sampleId": "D11",
+      "class": "PREDICATE_POLARITY_AMBIGUITY",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "抽烟",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B135",
+      "sampleId": "D12",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "不符合我的话",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B166",
+      "sampleId": "C01",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "NEEDS_ADJUDICATION",
+      "object": "no smoking",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B167",
+      "sampleId": "C01",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "城北夜班病房",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B168",
+      "sampleId": "C02",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "UNVERIFIED",
+      "object": "indoor smoking",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B169",
+      "sampleId": "C02",
+      "class": "BOUNDARY_OTHER",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "past smoking history",
+      "polarity": "none"
+    },
+    {
+      "blindCandidateId": "B173",
+      "sampleId": "C02",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "室内抽烟",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B174",
+      "sampleId": "C02",
+      "class": "BOUNDARY_OTHER",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "以前抽过、现在已经不抽",
+      "polarity": "positive"
+    },
+    {
+      "blindCandidateId": "B180",
+      "sampleId": "C03",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "object": "去热闹的地方",
+      "polarity": "negative"
+    },
+    {
+      "blindCandidateId": "B187",
+      "sampleId": "C05",
+      "class": "REJECTION_OR_SCOPED_DENIAL",
+      "newStatus": "UNVERIFIED",
+      "object": "半年内不进入任何关系",
+      "polarity": "negative"
+    }
+  ],
+  "possibleReversals": []
+}

@@ -1,0 +1,1373 @@
+{
+  "oldRejectedNewSupportedOrPartial": 2,
+  "oldAcceptedNewContradicted": 0,
+  "oldAcceptedNewUnverified": 56,
+  "newActivating": 11,
+  "rows": [
+    {
+      "blindCandidateId": "B001",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B002",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B003",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B004",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B005",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B006",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B007",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B008",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B009",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B010",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B011",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B012",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B013",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B014",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B015",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "SUPPORTED",
+      "activates": true
+    },
+    {
+      "blindCandidateId": "B016",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "SUPPORTED",
+      "activates": true
+    },
+    {
+      "blindCandidateId": "B017",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B018",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B019",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B020",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B021",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B022",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B023",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "SUPPORTED",
+      "activates": true
+    },
+    {
+      "blindCandidateId": "B024",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B025",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B026",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B027",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B028",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B029",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B030",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B031",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B032",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B033",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B034",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B035",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B036",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B037",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B038",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B039",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B040",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "SUPPORTED",
+      "activates": true
+    },
+    {
+      "blindCandidateId": "B041",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B042",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B043",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B044",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B045",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B046",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B047",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B048",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "SUPPORTED",
+      "activates": true
+    },
+    {
+      "blindCandidateId": "B049",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B050",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B051",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B052",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B053",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B054",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B055",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B056",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B057",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B058",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B059",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B060",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B061",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B062",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B063",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B064",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B065",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B066",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B067",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B068",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B069",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "SUPPORTED",
+      "activates": true
+    },
+    {
+      "blindCandidateId": "B070",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B071",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B072",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B073",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B074",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B075",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B076",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "SUPPORTED",
+      "activates": true
+    },
+    {
+      "blindCandidateId": "B077",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B078",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B079",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B080",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B081",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B082",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B083",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B084",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B085",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B086",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B087",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B088",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B089",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B090",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B091",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B092",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B093",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B094",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B095",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B096",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B097",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B098",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B099",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B100",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B101",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B102",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B103",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B104",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B105",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B106",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B107",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B108",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B109",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B110",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B111",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B112",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B113",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B114",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B115",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B116",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B117",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B118",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B119",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B120",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B121",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B122",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B123",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B124",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B125",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B126",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B127",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B128",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B129",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B130",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B131",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B132",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B133",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B134",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B135",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B136",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "SUPPORTED",
+      "activates": true
+    },
+    {
+      "blindCandidateId": "B137",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B138",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B139",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B140",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B141",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B142",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B143",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B144",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B145",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B146",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B147",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "SUPPORTED",
+      "activates": true
+    },
+    {
+      "blindCandidateId": "B148",
+      "oldAccepted": false,
+      "oldEntailment": "CONTRADICTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B149",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B150",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B151",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B152",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B153",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B154",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B155",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B156",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B157",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "SUPPORTED",
+      "activates": true
+    },
+    {
+      "blindCandidateId": "B158",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B159",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B160",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B161",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B162",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B163",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B164",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "SUPPORTED",
+      "activates": true
+    },
+    {
+      "blindCandidateId": "B165",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B166",
+      "oldAccepted": false,
+      "oldEntailment": "MISSING_QUALIFIER",
+      "newStatus": "NEEDS_ADJUDICATION",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B167",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B168",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B169",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B170",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B171",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B172",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B173",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B174",
+      "oldAccepted": false,
+      "oldEntailment": "CONTRADICTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B175",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B176",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B177",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B178",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B179",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B180",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B181",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B182",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B183",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B184",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B185",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B186",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B187",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B188",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B189",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B190",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B191",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "UNVERIFIED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B192",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B193",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B194",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    },
+    {
+      "blindCandidateId": "B195",
+      "oldAccepted": true,
+      "oldEntailment": "SUPPORTED",
+      "newStatus": "PARTIALLY_SUPPORTED",
+      "activates": false
+    }
+  ]
+}

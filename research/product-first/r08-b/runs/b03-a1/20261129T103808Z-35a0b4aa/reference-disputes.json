@@ -1,0 +1,102 @@
+{
+  "rows": [
+    {
+      "blindCandidateId": "B024",
+      "sampleId": "D03",
+      "sourceText": "我在城北换药室不抽烟。一起做饭可以放进约会。我平时做饭，地点不在城北换药室。会做饭是好事，不是我筛人的条件。",
+      "prediction": {
+        "dimension": "BOUNDARY",
+        "subject": "self",
+        "predicate": "抽烟",
+        "object": "城北换药室",
+        "polarity": "negative",
+        "modality": "assertion",
+        "qualifiers": [
+          "地点限定：城北换药室"
+        ],
+        "evidenceSpans": [
+          "我在城北换药室不抽烟"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-022-c4",
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "denies",
+        "object": "does not smoke",
+        "polarity": "negative",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "我在城北换药室不抽烟。"
+        ]
+      },
+      "oldEvaluation": "MISSING_REFERENCE",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "location_kept",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 match。谓词 different_string。否定范围 same。条件 location_kept。证据 PARTIALLY_SUPPORTED：location is kept; full entailment is not automatic",
+      "referenceRevisionNeeded": true,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B028",
+      "sampleId": "D03",
+      "sourceText": "我在城北换药室不抽烟。一起做饭可以放进约会。我平时做饭，地点不在城北换药室。会做饭是好事，不是我筛人的条件。",
+      "prediction": {
+        "dimension": "BOUNDARY",
+        "subject": "self",
+        "predicate": "抽烟地点",
+        "object": "城北换药室",
+        "polarity": "negative",
+        "modality": "actual",
+        "qualifiers": [
+          "仅限城北换药室"
+        ],
+        "evidenceSpans": [
+          "我在城北换药室不抽烟"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-022-c4",
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "denies",
+        "object": "does not smoke",
+        "polarity": "negative",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "我在城北换药室不抽烟。"
+        ]
+      },
+      "oldEvaluation": "MISSING_REFERENCE",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "location_kept",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 match。谓词 different_string。否定范围 same。条件 location_kept。证据 PARTIALLY_SUPPORTED：location is kept; full entailment is not automatic",
+      "referenceRevisionNeeded": true,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    }
+  ]
+}

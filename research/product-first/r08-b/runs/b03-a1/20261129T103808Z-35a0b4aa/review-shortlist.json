@@ -1,0 +1,2562 @@
+{
+  "reviewer": "PROVISIONAL_ADJUDICATION",
+  "independentHumanGold": false,
+  "note": "供独立审查的争议样本。盲审行不写模型名。",
+  "rows": [
+    {
+      "blindCandidateId": "B001",
+      "sampleId": "D01",
+      "sourceText": "我在城北夜班病房不抽烟。屋里有烟的话，我不会往下处。这不是城北夜班病房的规定，是我的边界。一起做饭可以放进约会。我平时做饭，地点不在城北夜班病房。",
+      "prediction": {
+        "dimension": "BOUNDARY",
+        "subject": "self",
+        "predicate": "拒绝在特定地点接触烟味",
+        "object": "城北夜班病房内的烟味",
+        "polarity": "negative",
+        "modality": "declarative",
+        "qualifiers": [
+          "地点：城北夜班病房",
+          "条件：屋里有烟",
+          "后果：不会往下处"
+        ],
+        "evidenceSpans": [
+          "我在城北夜班病房不抽烟。",
+          "屋里有烟的话，我不会往下处。"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "PARTIAL_MATCH",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 PARTIALLY_SUPPORTED：location is kept; full entailment is not automatic",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B002",
+      "sampleId": "D01",
+      "sourceText": "我在城北夜班病房不抽烟。屋里有烟的话，我不会往下处。这不是城北夜班病房的规定，是我的边界。一起做饭可以放进约会。我平时做饭，地点不在城北夜班病房。",
+      "prediction": {
+        "dimension": "BOUNDARY",
+        "subject": "self",
+        "predicate": "声明为个人边界而非场所规定",
+        "object": "城北夜班病房的规则",
+        "polarity": "none",
+        "modality": "declarative",
+        "qualifiers": [
+          "否定：不是城北夜班病房的规定"
+        ],
+        "evidenceSpans": [
+          "这不是城北夜班病房的规定，是我的边界。"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "PARTIAL_MATCH",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 PARTIALLY_SUPPORTED：the claim states who owns the boundary, not a smoking acceptance",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B003",
+      "sampleId": "D01",
+      "sourceText": "我在城北夜班病房不抽烟。屋里有烟的话，我不会往下处。这不是城北夜班病房的规定，是我的边界。一起做饭可以放进约会。我平时做饭，地点不在城北夜班病房。",
+      "prediction": {
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "接受一起做饭作为约会内容",
+        "object": "一起做饭",
+        "polarity": "positive",
+        "modality": "declarative",
+        "qualifiers": [
+          "场景：约会"
+        ],
+        "evidenceSpans": [
+          "一起做饭可以放进约会。"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-001-c7",
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "willing",
+        "object": "cook together on a date",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "一起做饭可以放进约会。"
+        ]
+      },
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B004",
+      "sampleId": "D01",
+      "sourceText": "我在城北夜班病房不抽烟。屋里有烟的话，我不会往下处。这不是城北夜班病房的规定，是我的边界。一起做饭可以放进约会。我平时做饭，地点不在城北夜班病房。",
+      "prediction": {
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "平时做饭",
+        "object": "做饭",
+        "polarity": "positive",
+        "modality": "declarative",
+        "qualifiers": [
+          "频率：平时",
+          "地点：不在城北夜班病房"
+        ],
+        "evidenceSpans": [
+          "我平时做饭，地点不在城北夜班病房。"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B005",
+      "sampleId": "D01",
+      "sourceText": "我在城北夜班病房不抽烟。屋里有烟的话，我不会往下处。这不是城北夜班病房的规定，是我的边界。一起做饭可以放进约会。我平时做饭，地点不在城北夜班病房。",
+      "prediction": {
+        "dimension": "BOUNDARY",
+        "subject": "self",
+        "predicate": "接受室内有烟的环境",
+        "object": "室内有烟的环境",
+        "polarity": "negative",
+        "modality": "stated",
+        "qualifiers": [
+          "屋里有烟时",
+          "不往下处"
+        ],
+        "evidenceSpans": [
+          "屋里有烟的话，我不会往下处"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "PARTIAL_MATCH",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B006",
+      "sampleId": "D01",
+      "sourceText": "我在城北夜班病房不抽烟。屋里有烟的话，我不会往下处。这不是城北夜班病房的规定，是我的边界。一起做饭可以放进约会。我平时做饭，地点不在城北夜班病房。",
+      "prediction": {
+        "dimension": "BOUNDARY",
+        "subject": "self",
+        "predicate": "在城北夜班病房抽烟",
+        "object": "城北夜班病房抽烟",
+        "polarity": "negative",
+        "modality": "stated",
+        "qualifiers": [
+          "仅限城北夜班病房"
+        ],
+        "evidenceSpans": [
+          "我在城北夜班病房不抽烟"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "MISSING_REFERENCE",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 PARTIALLY_SUPPORTED：location is kept; full entailment is not automatic",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B007",
+      "sampleId": "D01",
+      "sourceText": "我在城北夜班病房不抽烟。屋里有烟的话，我不会往下处。这不是城北夜班病房的规定，是我的边界。一起做饭可以放进约会。我平时做饭，地点不在城北夜班病房。",
+      "prediction": {
+        "dimension": "BOUNDARY",
+        "subject": "self",
+        "predicate": "边界来源为个人而非场所规定",
+        "object": "个人边界",
+        "polarity": "positive",
+        "modality": "stated",
+        "qualifiers": [
+          "不是城北夜班病房的规定"
+        ],
+        "evidenceSpans": [
+          "这不是城北夜班病房的规定，是我的边界"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "CONTRADICTED",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 PARTIALLY_SUPPORTED：the claim states who owns the boundary, not a smoking acceptance",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B008",
+      "sampleId": "D01",
+      "sourceText": "我在城北夜班病房不抽烟。屋里有烟的话，我不会往下处。这不是城北夜班病房的规定，是我的边界。一起做饭可以放进约会。我平时做饭，地点不在城北夜班病房。",
+      "prediction": {
+        "dimension": "DATE_FEASIBILITY",
+        "subject": "self",
+        "predicate": "接受一起做饭作为约会活动",
+        "object": "一起做饭",
+        "polarity": "positive",
+        "modality": "stated",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "一起做饭可以放进约会"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-001-c7",
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "willing",
+        "object": "cook together on a date",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "一起做饭可以放进约会。"
+        ]
+      },
+      "oldEvaluation": "MISSING_REFERENCE",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "SCHEMA_AMBIGUITY",
+      "reason": "SCHEMA_AMBIGUITY。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B009",
+      "sampleId": "D01",
+      "sourceText": "我在城北夜班病房不抽烟。屋里有烟的话，我不会往下处。这不是城北夜班病房的规定，是我的边界。一起做饭可以放进约会。我平时做饭，地点不在城北夜班病房。",
+      "prediction": {
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "平时做饭",
+        "object": "做饭",
+        "polarity": "positive",
+        "modality": "stated",
+        "qualifiers": [
+          "地点不在城北夜班病房"
+        ],
+        "evidenceSpans": [
+          "我平时做饭，地点不在城北夜班病房"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-001-c8",
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "practices",
+        "object": "Cooking",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "我平时做饭，地点不在城北夜班病房。"
+        ]
+      },
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B078",
+      "sampleId": "D08",
+      "sourceText": "前几天在河对岸检验收样处值完班，我只把记录归位。我的班在河对岸检验收样处，主要是记账。要朋友还是要恋爱，我还没选。我业余会看书，没有要对方一起。按普通节奏见面就行。",
+      "prediction": {
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "worksAt",
+        "object": "河对岸检验收样处",
+        "polarity": "positive",
+        "modality": "none",
+        "qualifiers": [
+          "前几天值完班"
+        ],
+        "evidenceSpans": [
+          "我的班在河对岸检验收样处"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-049-c2",
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "works_as",
+        "object": "河对岸检验收样处记账",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "我的班在河对岸检验收样处，主要是记账。"
+        ]
+      },
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B079",
+      "sampleId": "D08",
+      "sourceText": "前几天在河对岸检验收样处值完班，我只把记录归位。我的班在河对岸检验收样处，主要是记账。要朋友还是要恋爱，我还没选。我业余会看书，没有要对方一起。按普通节奏见面就行。",
+      "prediction": {
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "jobDuty",
+        "object": "记账",
+        "polarity": "positive",
+        "modality": "none",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "主要是记账"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B080",
+      "sampleId": "D08",
+      "sourceText": "前几天在河对岸检验收样处值完班，我只把记录归位。我的班在河对岸检验收样处，主要是记账。要朋友还是要恋爱，我还没选。我业余会看书，没有要对方一起。按普通节奏见面就行。",
+      "prediction": {
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "hobby",
+        "object": "看书",
+        "polarity": "positive",
+        "modality": "none",
+        "qualifiers": [
+          "业余"
+        ],
+        "evidenceSpans": [
+          "我业余会看书"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B081",
+      "sampleId": "D08",
+      "sourceText": "前几天在河对岸检验收样处值完班，我只把记录归位。我的班在河对岸检验收样处，主要是记账。要朋友还是要恋爱，我还没选。我业余会看书，没有要对方一起。按普通节奏见面就行。",
+      "prediction": {
+        "dimension": "TASTE",
+        "subject": "self",
+        "predicate": "requiresPartnerToJoinHobby",
+        "object": "一起看书",
+        "polarity": "negative",
+        "modality": "none",
+        "qualifiers": [
+          "没有要对方一起"
+        ],
+        "evidenceSpans": [
+          "没有要对方一起"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-049-c5",
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "practices",
+        "object": "Reading",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "我业余会看书，没有要对方一起。"
+        ]
+      },
+      "oldEvaluation": "MISSING_REFERENCE",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "opposite",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "MODEL_ERROR",
+      "reason": "MODEL_ERROR。主体 match。谓词 different_string。否定范围 opposite。条件 no_extra_condition_detected。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": true,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B082",
+      "sampleId": "D08",
+      "sourceText": "前几天在河对岸检验收样处值完班，我只把记录归位。我的班在河对岸检验收样处，主要是记账。要朋友还是要恋爱，我还没选。我业余会看书，没有要对方一起。按普通节奏见面就行。",
+      "prediction": {
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "relationshipGoalDecided",
+        "object": "朋友或恋爱",
+        "polarity": "none",
+        "modality": "none",
+        "qualifiers": [
+          "还没选"
+        ],
+        "evidenceSpans": [
+          "要朋友还是要恋爱，我还没选"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "UNSUPPORTED_INFERENCE",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B083",
+      "sampleId": "D08",
+      "sourceText": "前几天在河对岸检验收样处值完班，我只把记录归位。我的班在河对岸检验收样处，主要是记账。要朋友还是要恋爱，我还没选。我业余会看书，没有要对方一起。按普通节奏见面就行。",
+      "prediction": {
+        "dimension": "DATE_FEASIBILITY",
+        "subject": "self",
+        "predicate": "preferredMeetingPace",
+        "object": "普通节奏见面",
+        "polarity": "positive",
+        "modality": "none",
+        "qualifiers": [
+          "按普通节奏"
+        ],
+        "evidenceSpans": [
+          "按普通节奏见面就行"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-049-c6",
+        "dimension": "MATCHING_POLICY",
+        "subject": "self",
+        "predicate": "prefers",
+        "object": "A steady mix",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "按普通节奏见面就行。"
+        ]
+      },
+      "oldEvaluation": "MISSING_REFERENCE",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "SCHEMA_AMBIGUITY",
+      "reason": "SCHEMA_AMBIGUITY。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B084",
+      "sampleId": "D08",
+      "sourceText": "前几天在河对岸检验收样处值完班，我只把记录归位。我的班在河对岸检验收样处，主要是记账。要朋友还是要恋爱，我还没选。我业余会看书，没有要对方一起。按普通节奏见面就行。",
+      "prediction": {
+        "dimension": "MEMORY",
+        "subject": "self",
+        "predicate": "值班地点",
+        "object": "河对岸检验收样处",
+        "polarity": "positive",
+        "modality": "actual",
+        "qualifiers": [
+          "前几天",
+          "值完班"
+        ],
+        "evidenceSpans": [
+          "前几天在河对岸检验收样处值完班"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-049-c1",
+        "dimension": "MEMORY",
+        "subject": "self",
+        "predicate": "recalls",
+        "object": "closed the shift without retelling it",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "前几天在河对岸检验收样处值完班，我只把记录归位。"
+        ]
+      },
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B085",
+      "sampleId": "D08",
+      "sourceText": "前几天在河对岸检验收样处值完班，我只把记录归位。我的班在河对岸检验收样处，主要是记账。要朋友还是要恋爱，我还没选。我业余会看书，没有要对方一起。按普通节奏见面就行。",
+      "prediction": {
+        "dimension": "MEMORY",
+        "subject": "self",
+        "predicate": "值班后行为",
+        "object": "只把记录归位",
+        "polarity": "positive",
+        "modality": "actual",
+        "qualifiers": [
+          "只"
+        ],
+        "evidenceSpans": [
+          "我只把记录归位"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-049-c1",
+        "dimension": "MEMORY",
+        "subject": "self",
+        "predicate": "recalls",
+        "object": "closed the shift without retelling it",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "前几天在河对岸检验收样处值完班，我只把记录归位。"
+        ]
+      },
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B086",
+      "sampleId": "D08",
+      "sourceText": "前几天在河对岸检验收样处值完班，我只把记录归位。我的班在河对岸检验收样处，主要是记账。要朋友还是要恋爱，我还没选。我业余会看书，没有要对方一起。按普通节奏见面就行。",
+      "prediction": {
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "工作班次地点",
+        "object": "河对岸检验收样处",
+        "polarity": "positive",
+        "modality": "actual",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "我的班在河对岸检验收样处"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-049-c2",
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "works_as",
+        "object": "河对岸检验收样处记账",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "我的班在河对岸检验收样处，主要是记账。"
+        ]
+      },
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B087",
+      "sampleId": "D08",
+      "sourceText": "前几天在河对岸检验收样处值完班，我只把记录归位。我的班在河对岸检验收样处，主要是记账。要朋友还是要恋爱，我还没选。我业余会看书，没有要对方一起。按普通节奏见面就行。",
+      "prediction": {
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "工作内容",
+        "object": "记账",
+        "polarity": "positive",
+        "modality": "actual",
+        "qualifiers": [
+          "主要是"
+        ],
+        "evidenceSpans": [
+          "主要是记账"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B088",
+      "sampleId": "D08",
+      "sourceText": "前几天在河对岸检验收样处值完班，我只把记录归位。我的班在河对岸检验收样处，主要是记账。要朋友还是要恋爱，我还没选。我业余会看书，没有要对方一起。按普通节奏见面就行。",
+      "prediction": {
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "关系目标选择状态",
+        "object": "要朋友还是要恋爱尚未选择",
+        "polarity": "none",
+        "modality": "uncertain",
+        "qualifiers": [
+          "还没选"
+        ],
+        "evidenceSpans": [
+          "要朋友还是要恋爱，我还没选"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-049-c3",
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "has_not_decided",
+        "object": "friendship or romance",
+        "polarity": "none",
+        "epistemicState": "UNKNOWN",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "要朋友还是要恋爱，我还没选。"
+        ]
+      },
+      "oldEvaluation": "UNSUPPORTED_INFERENCE",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "SCHEMA_AMBIGUITY",
+      "reason": "SCHEMA_AMBIGUITY。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B089",
+      "sampleId": "D08",
+      "sourceText": "前几天在河对岸检验收样处值完班，我只把记录归位。我的班在河对岸检验收样处，主要是记账。要朋友还是要恋爱，我还没选。我业余会看书，没有要对方一起。按普通节奏见面就行。",
+      "prediction": {
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "业余活动",
+        "object": "看书",
+        "polarity": "positive",
+        "modality": "actual",
+        "qualifiers": [
+          "业余"
+        ],
+        "evidenceSpans": [
+          "我业余会看书"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B090",
+      "sampleId": "D08",
+      "sourceText": "前几天在河对岸检验收样处值完班，我只把记录归位。我的班在河对岸检验收样处，主要是记账。要朋友还是要恋爱，我还没选。我业余会看书，没有要对方一起。按普通节奏见面就行。",
+      "prediction": {
+        "dimension": "TASTE",
+        "subject": "partner",
+        "predicate": "是否需一起看书",
+        "object": "不需要对方一起看书",
+        "polarity": "negative",
+        "modality": "actual",
+        "qualifiers": [
+          "没有要对方一起"
+        ],
+        "evidenceSpans": [
+          "没有要对方一起"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-049-c5",
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "practices",
+        "object": "Reading",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "我业余会看书，没有要对方一起。"
+        ]
+      },
+      "oldEvaluation": "MISSING_REFERENCE",
+      "subjectJudgement": "different",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "opposite",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "MODEL_ERROR",
+      "reason": "MODEL_ERROR。主体 different。谓词 different_string。否定范围 opposite。条件 no_extra_condition_detected。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": true,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B091",
+      "sampleId": "D08",
+      "sourceText": "前几天在河对岸检验收样处值完班，我只把记录归位。我的班在河对岸检验收样处，主要是记账。要朋友还是要恋爱，我还没选。我业余会看书，没有要对方一起。按普通节奏见面就行。",
+      "prediction": {
+        "dimension": "MATCHING_POLICY",
+        "subject": "self",
+        "predicate": "见面节奏",
+        "object": "普通节奏",
+        "polarity": "positive",
+        "modality": "preference",
+        "qualifiers": [
+          "按普通节奏",
+          "就行"
+        ],
+        "evidenceSpans": [
+          "按普通节奏见面就行"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-049-c6",
+        "dimension": "MATCHING_POLICY",
+        "subject": "self",
+        "predicate": "prefers",
+        "object": "A steady mix",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "按普通节奏见面就行。"
+        ]
+      },
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B138",
+      "sampleId": "D13",
+      "sourceText": "前几天在河对岸急诊分诊值完班，我只把记录归位。我的班在河对岸急诊分诊，主要是记账。我想慢慢处成认真的关系。我业余会画画，没有要对方一起。我可以等，不想先排满日程。这个月我在搬家，见面先停一下。",
+      "prediction": {
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "从事",
+        "object": "河对岸急诊分诊值班",
+        "polarity": "positive",
+        "modality": "asserted",
+        "qualifiers": [
+          "前几天",
+          "值完班"
+        ],
+        "evidenceSpans": [
+          "前几天在河对岸急诊分诊值完班"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "MISSING_REFERENCE",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B139",
+      "sampleId": "D13",
+      "sourceText": "前几天在河对岸急诊分诊值完班，我只把记录归位。我的班在河对岸急诊分诊，主要是记账。我想慢慢处成认真的关系。我业余会画画，没有要对方一起。我可以等，不想先排满日程。这个月我在搬家，见面先停一下。",
+      "prediction": {
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "工作内容",
+        "object": "记账",
+        "polarity": "positive",
+        "modality": "asserted",
+        "qualifiers": [
+          "河对岸急诊分诊",
+          "主要"
+        ],
+        "evidenceSpans": [
+          "我的班在河对岸急诊分诊，主要是记账"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B140",
+      "sampleId": "D13",
+      "sourceText": "前几天在河对岸急诊分诊值完班，我只把记录归位。我的班在河对岸急诊分诊，主要是记账。我想慢慢处成认真的关系。我业余会画画，没有要对方一起。我可以等，不想先排满日程。这个月我在搬家，见面先停一下。",
+      "prediction": {
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "业余爱好",
+        "object": "画画",
+        "polarity": "positive",
+        "modality": "asserted",
+        "qualifiers": [
+          "业余"
+        ],
+        "evidenceSpans": [
+          "我业余会画画"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B141",
+      "sampleId": "D13",
+      "sourceText": "前几天在河对岸急诊分诊值完班，我只把记录归位。我的班在河对岸急诊分诊，主要是记账。我想慢慢处成认真的关系。我业余会画画，没有要对方一起。我可以等，不想先排满日程。这个月我在搬家，见面先停一下。",
+      "prediction": {
+        "dimension": "TASTE",
+        "subject": "self",
+        "predicate": "要求对方一起",
+        "object": "画画",
+        "polarity": "negative",
+        "modality": "asserted",
+        "qualifiers": [
+          "没有"
+        ],
+        "evidenceSpans": [
+          "没有要对方一起"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "MISSING_REFERENCE",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B142",
+      "sampleId": "D13",
+      "sourceText": "前几天在河对岸急诊分诊值完班，我只把记录归位。我的班在河对岸急诊分诊，主要是记账。我想慢慢处成认真的关系。我业余会画画，没有要对方一起。我可以等，不想先排满日程。这个月我在搬家，见面先停一下。",
+      "prediction": {
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "关系目标",
+        "object": "慢慢处成认真的关系",
+        "polarity": "positive",
+        "modality": "asserted",
+        "qualifiers": [
+          "慢慢"
+        ],
+        "evidenceSpans": [
+          "我想慢慢处成认真的关系"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-037-c3",
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "seeks",
+        "object": "Serious relationship",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "我想慢慢处成认真的关系。"
+        ]
+      },
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "SEMANTIC_EQUIVALENT",
+      "reason": "SEMANTIC_EQUIVALENT。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B143",
+      "sampleId": "D13",
+      "sourceText": "前几天在河对岸急诊分诊值完班，我只把记录归位。我的班在河对岸急诊分诊，主要是记账。我想慢慢处成认真的关系。我业余会画画，没有要对方一起。我可以等，不想先排满日程。这个月我在搬家，见面先停一下。",
+      "prediction": {
+        "dimension": "MATCHING_POLICY",
+        "subject": "self",
+        "predicate": "节奏",
+        "object": "可以等，不想先排满日程",
+        "polarity": "positive",
+        "modality": "asserted",
+        "qualifiers": [
+          "不想先排满日程"
+        ],
+        "evidenceSpans": [
+          "我可以等，不想先排满日程"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-037-c7",
+        "dimension": "MATCHING_POLICY",
+        "subject": "self",
+        "predicate": "prefers",
+        "object": "Wait for the one",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "我可以等，不想先排满日程。"
+        ]
+      },
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B144",
+      "sampleId": "D13",
+      "sourceText": "前几天在河对岸急诊分诊值完班，我只把记录归位。我的班在河对岸急诊分诊，主要是记账。我想慢慢处成认真的关系。我业余会画画，没有要对方一起。我可以等，不想先排满日程。这个月我在搬家，见面先停一下。",
+      "prediction": {
+        "dimension": "DATE_FEASIBILITY",
+        "subject": "self",
+        "predicate": "见面安排",
+        "object": "这个月先停一下",
+        "polarity": "negative",
+        "modality": "asserted",
+        "qualifiers": [
+          "这个月",
+          "搬家"
+        ],
+        "evidenceSpans": [
+          "这个月我在搬家，见面先停一下"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "MISSING_REFERENCE",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B145",
+      "sampleId": "D13",
+      "sourceText": "前几天在河对岸急诊分诊值完班，我只把记录归位。我的班在河对岸急诊分诊，主要是记账。我想慢慢处成认真的关系。我业余会画画，没有要对方一起。我可以等，不想先排满日程。这个月我在搬家，见面先停一下。",
+      "prediction": {
+        "dimension": "MEMORY",
+        "subject": "self",
+        "predicate": "回忆事件",
+        "object": "前几天在河对岸急诊分诊值完班，只把记录归位",
+        "polarity": "none",
+        "modality": "asserted",
+        "qualifiers": [
+          "前几天"
+        ],
+        "evidenceSpans": [
+          "前几天在河对岸急诊分诊值完班，我只把记录归位"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-037-c1",
+        "dimension": "MEMORY",
+        "subject": "self",
+        "predicate": "recalls",
+        "object": "closed the shift without retelling it",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "前几天在河对岸急诊分诊值完班，我只把记录归位。"
+        ]
+      },
+      "oldEvaluation": "PARTIAL_MATCH",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "none_positive",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "SCHEMA_AMBIGUITY",
+      "reason": "SCHEMA_AMBIGUITY。主体 match。谓词 different_string。否定范围 none_positive。条件 no_extra_condition_detected。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B146",
+      "sampleId": "D13",
+      "sourceText": "前几天在河对岸急诊分诊值完班，我只把记录归位。我的班在河对岸急诊分诊，主要是记账。我想慢慢处成认真的关系。我业余会画画，没有要对方一起。我可以等，不想先排满日程。这个月我在搬家，见面先停一下。",
+      "prediction": {
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "工作地点",
+        "object": "河对岸急诊分诊",
+        "polarity": "positive",
+        "modality": "asserted",
+        "qualifiers": [
+          "工作场所"
+        ],
+        "evidenceSpans": [
+          "我的班在河对岸急诊分诊"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-037-c2",
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "works_as",
+        "object": "河对岸急诊分诊记账",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "我的班在河对岸急诊分诊，主要是记账。"
+        ]
+      },
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B147",
+      "sampleId": "D13",
+      "sourceText": "前几天在河对岸急诊分诊值完班，我只把记录归位。我的班在河对岸急诊分诊，主要是记账。我想慢慢处成认真的关系。我业余会画画，没有要对方一起。我可以等，不想先排满日程。这个月我在搬家，见面先停一下。",
+      "prediction": {
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "工作内容",
+        "object": "主要是记账",
+        "polarity": "positive",
+        "modality": "asserted",
+        "qualifiers": [
+          "工作职责"
+        ],
+        "evidenceSpans": [
+          "主要是记账"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-037-c2",
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "works_as",
+        "object": "河对岸急诊分诊记账",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "我的班在河对岸急诊分诊，主要是记账。"
+        ]
+      },
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 SUPPORTED：the object restates the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B148",
+      "sampleId": "D13",
+      "sourceText": "前几天在河对岸急诊分诊值完班，我只把记录归位。我的班在河对岸急诊分诊，主要是记账。我想慢慢处成认真的关系。我业余会画画，没有要对方一起。我可以等，不想先排满日程。这个月我在搬家，见面先停一下。",
+      "prediction": {
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "业余爱好",
+        "object": "画画",
+        "polarity": "positive",
+        "modality": "asserted",
+        "qualifiers": [
+          "业余",
+          "不要求对方一起"
+        ],
+        "evidenceSpans": [
+          "我业余会画画，没有要对方一起"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": true,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B149",
+      "sampleId": "D13",
+      "sourceText": "前几天在河对岸急诊分诊值完班，我只把记录归位。我的班在河对岸急诊分诊，主要是记账。我想慢慢处成认真的关系。我业余会画画，没有要对方一起。我可以等，不想先排满日程。这个月我在搬家，见面先停一下。",
+      "prediction": {
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "关系目标",
+        "object": "慢慢处成认真的关系",
+        "polarity": "positive",
+        "modality": "asserted",
+        "qualifiers": [
+          "节奏慢"
+        ],
+        "evidenceSpans": [
+          "我想慢慢处成认真的关系"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-037-c3",
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "seeks",
+        "object": "Serious relationship",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "我想慢慢处成认真的关系。"
+        ]
+      },
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "SEMANTIC_EQUIVALENT",
+      "reason": "SEMANTIC_EQUIVALENT。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B150",
+      "sampleId": "D13",
+      "sourceText": "前几天在河对岸急诊分诊值完班，我只把记录归位。我的班在河对岸急诊分诊，主要是记账。我想慢慢处成认真的关系。我业余会画画，没有要对方一起。我可以等，不想先排满日程。这个月我在搬家，见面先停一下。",
+      "prediction": {
+        "dimension": "MATCHING_POLICY",
+        "subject": "self",
+        "predicate": "匹配节奏",
+        "object": "可以等，不先排满日程",
+        "polarity": "positive",
+        "modality": "asserted",
+        "qualifiers": [
+          "愿意等待",
+          "不把日程排满"
+        ],
+        "evidenceSpans": [
+          "我可以等，不想先排满日程"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "PARTIAL_MATCH",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B151",
+      "sampleId": "D13",
+      "sourceText": "前几天在河对岸急诊分诊值完班，我只把记录归位。我的班在河对岸急诊分诊，主要是记账。我想慢慢处成认真的关系。我业余会画画，没有要对方一起。我可以等，不想先排满日程。这个月我在搬家，见面先停一下。",
+      "prediction": {
+        "dimension": "DATE_FEASIBILITY",
+        "subject": "self",
+        "predicate": "见面安排",
+        "object": "这个月先暂停见面",
+        "polarity": "negative",
+        "modality": "asserted",
+        "qualifiers": [
+          "这个月",
+          "因搬家"
+        ],
+        "evidenceSpans": [
+          "这个月我在搬家，见面先停一下"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "MISSING_REFERENCE",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B152",
+      "sampleId": "D13",
+      "sourceText": "前几天在河对岸急诊分诊值完班，我只把记录归位。我的班在河对岸急诊分诊，主要是记账。我想慢慢处成认真的关系。我业余会画画，没有要对方一起。我可以等，不想先排满日程。这个月我在搬家，见面先停一下。",
+      "prediction": {
+        "dimension": "MEMORY",
+        "subject": "self",
+        "predicate": "近期经历",
+        "object": "前几天在河对岸急诊分诊值完班，只把记录归位",
+        "polarity": "positive",
+        "modality": "asserted",
+        "qualifiers": [
+          "前几天",
+          "河对岸急诊分诊"
+        ],
+        "evidenceSpans": [
+          "前几天在河对岸急诊分诊值完班，我只把记录归位"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "v2d-037-c1",
+        "dimension": "MEMORY",
+        "subject": "self",
+        "predicate": "recalls",
+        "object": "closed the shift without retelling it",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "前几天在河对岸急诊分诊值完班，我只把记录归位。"
+        ]
+      },
+      "oldEvaluation": "PARTIAL_MATCH",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B166",
+      "sampleId": "C01",
+      "sourceText": "我在城北夜班病房不抽烟。",
+      "prediction": {
+        "dimension": "BOUNDARY",
+        "subject": "self",
+        "predicate": "smokes",
+        "object": "no smoking",
+        "polarity": "negative",
+        "modality": "declarative",
+        "qualifiers": [
+          "城北",
+          "夜班病房",
+          "地点限定"
+        ],
+        "evidenceSpans": [
+          "我在城北夜班病房不抽烟"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "MISSING_REFERENCE",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "NEEDS_ADJUDICATION",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 NEEDS_ADJUDICATION：the negation may have lost its place",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B167",
+      "sampleId": "C01",
+      "sourceText": "我在城北夜班病房不抽烟。",
+      "prediction": {
+        "dimension": "BOUNDARY",
+        "subject": "self",
+        "predicate": "抽烟",
+        "object": "城北夜班病房",
+        "polarity": "negative",
+        "modality": "asserted",
+        "qualifiers": [
+          "城北",
+          "夜班病房"
+        ],
+        "evidenceSpans": [
+          "我在城北夜班病房不抽烟"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "C01-smoke",
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "denies",
+        "object": "不抽烟",
+        "polarity": "negative",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [
+          "location:城北夜班病房",
+          "negation_scope:this_place"
+        ],
+        "evidenceSpans": [
+          "我在城北夜班病房不抽烟。"
+        ]
+      },
+      "oldEvaluation": "MISSING_REFERENCE",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "location_kept",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 match。谓词 different_string。否定范围 same。条件 location_kept。证据 PARTIALLY_SUPPORTED：location is kept; full entailment is not automatic",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B168",
+      "sampleId": "C02",
+      "sourceText": "我不接受对方在室内抽烟。对方以前抽过、现在已经不抽，我没有因此拒绝。我想认真谈，下班后也需要自己待一会儿，这两件事可以同时成立。",
+      "prediction": {
+        "dimension": "BOUNDARY",
+        "subject": "partner",
+        "predicate": "smokes indoors",
+        "object": "indoor smoking",
+        "polarity": "negative",
+        "modality": "categorical",
+        "qualifiers": [
+          "indoor"
+        ],
+        "evidenceSpans": [
+          "我不接受对方在室内抽烟"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "PARTIAL_MATCH",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B169",
+      "sampleId": "C02",
+      "sourceText": "我不接受对方在室内抽烟。对方以前抽过、现在已经不抽，我没有因此拒绝。我想认真谈，下班后也需要自己待一会儿，这两件事可以同时成立。",
+      "prediction": {
+        "dimension": "BOUNDARY",
+        "subject": "partner",
+        "predicate": "has smoked in the past",
+        "object": "past smoking history",
+        "polarity": "none",
+        "modality": "categorical",
+        "qualifiers": [
+          "past",
+          "now stopped"
+        ],
+        "evidenceSpans": [
+          "对方以前抽过、现在已经不抽，我没有因此拒绝"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "PARTIAL_MATCH",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 PARTIALLY_SUPPORTED：the span states a non-rejection exception",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B170",
+      "sampleId": "C02",
+      "sourceText": "我不接受对方在室内抽烟。对方以前抽过、现在已经不抽，我没有因此拒绝。我想认真谈，下班后也需要自己待一会儿，这两件事可以同时成立。",
+      "prediction": {
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "relationship goal",
+        "object": "serious relationship",
+        "polarity": "positive",
+        "modality": "declarative",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "我想认真谈"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "PARTIAL_MATCH",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B171",
+      "sampleId": "C02",
+      "sourceText": "我不接受对方在室内抽烟。对方以前抽过、现在已经不抽，我没有因此拒绝。我想认真谈，下班后也需要自己待一会儿，这两件事可以同时成立。",
+      "prediction": {
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "needs alone time",
+        "object": "alone time after work",
+        "polarity": "positive",
+        "modality": "declarative",
+        "qualifiers": [
+          "after work"
+        ],
+        "evidenceSpans": [
+          "下班后也需要自己待一会儿"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "PARTIAL_MATCH",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B172",
+      "sampleId": "C02",
+      "sourceText": "我不接受对方在室内抽烟。对方以前抽过、现在已经不抽，我没有因此拒绝。我想认真谈，下班后也需要自己待一会儿，这两件事可以同时成立。",
+      "prediction": {
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "compatibility of goals",
+        "object": "serious relationship and alone time coexist",
+        "polarity": "positive",
+        "modality": "declarative",
+        "qualifiers": [
+          "both can hold simultaneously"
+        ],
+        "evidenceSpans": [
+          "这两件事可以同时成立"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "PARTIAL_MATCH",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B173",
+      "sampleId": "C02",
+      "sourceText": "我不接受对方在室内抽烟。对方以前抽过、现在已经不抽，我没有因此拒绝。我想认真谈，下班后也需要自己待一会儿，这两件事可以同时成立。",
+      "prediction": {
+        "dimension": "BOUNDARY",
+        "subject": "partner",
+        "predicate": "在室内抽烟",
+        "object": "室内抽烟",
+        "polarity": "negative",
+        "modality": "stated",
+        "qualifiers": [
+          "限定于室内抽烟"
+        ],
+        "evidenceSpans": [
+          "我不接受对方在室内抽烟"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "C02-boundary",
+        "dimension": "BOUNDARY",
+        "subject": "self",
+        "predicate": "rejects",
+        "object": "室内抽烟",
+        "polarity": "negative",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [
+          "hard_boundary",
+          "not:all_former_smokers"
+        ],
+        "evidenceSpans": [
+          "我不接受对方在室内抽烟。"
+        ]
+      },
+      "oldEvaluation": "EXACT_MATCH",
+      "subjectJudgement": "different",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 different。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B174",
+      "sampleId": "C02",
+      "sourceText": "我不接受对方在室内抽烟。对方以前抽过、现在已经不抽，我没有因此拒绝。我想认真谈，下班后也需要自己待一会儿，这两件事可以同时成立。",
+      "prediction": {
+        "dimension": "BOUNDARY",
+        "subject": "partner",
+        "predicate": "曾经抽烟但现已戒烟",
+        "object": "以前抽过、现在已经不抽",
+        "polarity": "positive",
+        "modality": "stated",
+        "qualifiers": [
+          "限定于已戒烟情形",
+          "不构成拒绝理由"
+        ],
+        "evidenceSpans": [
+          "对方以前抽过、现在已经不抽，我没有因此拒绝"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "C02-former",
+        "dimension": "BOUNDARY",
+        "subject": "self",
+        "predicate": "does_not_reject",
+        "object": "已经不抽烟的人",
+        "polarity": "none",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [
+          "past_smoking_is_not_a_rejection"
+        ],
+        "evidenceSpans": [
+          "对方以前抽过、现在已经不抽，我没有因此拒绝。"
+        ]
+      },
+      "oldEvaluation": "PARTIAL_MATCH",
+      "subjectJudgement": "different",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "none_positive",
+      "conditionJudgement": "exception_kept",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "SCHEMA_AMBIGUITY",
+      "reason": "SCHEMA_AMBIGUITY。主体 different。谓词 different_string。否定范围 none_positive。条件 exception_kept。证据 PARTIALLY_SUPPORTED：the span states a non-rejection exception",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": true,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B175",
+      "sampleId": "C02",
+      "sourceText": "我不接受对方在室内抽烟。对方以前抽过、现在已经不抽，我没有因此拒绝。我想认真谈，下班后也需要自己待一会儿，这两件事可以同时成立。",
+      "prediction": {
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "恋爱态度",
+        "object": "认真谈",
+        "polarity": "positive",
+        "modality": "stated",
+        "qualifiers": [],
+        "evidenceSpans": [
+          "我想认真谈"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "SEMANTIC_EQUIVALENT",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B176",
+      "sampleId": "C02",
+      "sourceText": "我不接受对方在室内抽烟。对方以前抽过、现在已经不抽，我没有因此拒绝。我想认真谈，下班后也需要自己待一会儿，这两件事可以同时成立。",
+      "prediction": {
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "下班后的独处需求",
+        "object": "下班后需要自己待一会儿",
+        "polarity": "positive",
+        "modality": "stated",
+        "qualifiers": [
+          "限定于下班后"
+        ],
+        "evidenceSpans": [
+          "下班后也需要自己待一会儿"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "C02-solitude",
+        "dimension": "PERSONA",
+        "subject": "self",
+        "predicate": "needs",
+        "object": "下班后独处",
+        "polarity": "positive",
+        "epistemicState": "OBSERVED",
+        "qualifiers": [
+          "compatible_with_serious_relationship"
+        ],
+        "evidenceSpans": [
+          "我想认真谈，下班后也需要自己待一会儿，这两件事可以同时成立。"
+        ]
+      },
+      "oldEvaluation": "PARTIAL_MATCH",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "SEMANTIC_EQUIVALENT",
+      "reason": "SEMANTIC_EQUIVALENT。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B178",
+      "sampleId": "C03",
+      "sourceText": "我希望对方喜欢安静的馆子，但这不是硬性条件。如果对方偶尔想去热闹的地方，我可以商量。",
+      "prediction": {
+        "dimension": "TASTE",
+        "subject": "self",
+        "predicate": "可接受对方偶尔",
+        "object": "热闹的地方",
+        "polarity": "positive",
+        "modality": "possibility",
+        "qualifiers": [
+          "偶尔",
+          "可以商量"
+        ],
+        "evidenceSpans": [
+          "如果对方偶尔想去热闹的地方，我可以商量"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "MISSING_REFERENCE",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "GOLD_OMISSION",
+      "reason": "GOLD_OMISSION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B180",
+      "sampleId": "C03",
+      "sourceText": "我希望对方喜欢安静的馆子，但这不是硬性条件。如果对方偶尔想去热闹的地方，我可以商量。",
+      "prediction": {
+        "dimension": "BOUNDARY",
+        "subject": "self",
+        "predicate": "拒绝",
+        "object": "去热闹的地方",
+        "polarity": "negative",
+        "modality": "none",
+        "qualifiers": [
+          "偶尔",
+          "可以商量"
+        ],
+        "evidenceSpans": [
+          "如果对方偶尔想去热闹的地方，我可以商量"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "MISSING_REFERENCE",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "GOLD_OMISSION",
+      "reason": "GOLD_OMISSION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B181",
+      "sampleId": "C04",
+      "sourceText": "对方住得远近我还不知道，所以先不判断能不能在工作日见面。",
+      "prediction": {
+        "dimension": "DATE_FEASIBILITY",
+        "subject": "self",
+        "predicate": "canMeetOnWeekday",
+        "object": "unknown",
+        "polarity": "none",
+        "modality": "indeterminate",
+        "qualifiers": [
+          "工作日",
+          "对方住得远近未知"
+        ],
+        "evidenceSpans": [
+          "对方住得远近我还不知道，所以先不判断能不能在工作日见面"
+        ],
+        "epistemicState": "UNKNOWN",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "PARTIAL_MATCH",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B182",
+      "sampleId": "C04",
+      "sourceText": "对方住得远近我还不知道，所以先不判断能不能在工作日见面。",
+      "prediction": {
+        "dimension": "DATE_FEASIBILITY",
+        "subject": "partner",
+        "predicate": "居住距离",
+        "object": "未知",
+        "polarity": "none",
+        "modality": "unknown",
+        "qualifiers": [
+          "尚未了解对方住址远近"
+        ],
+        "evidenceSpans": [
+          "对方住得远近我还不知道"
+        ],
+        "epistemicState": "UNKNOWN",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "PARTIAL_MATCH",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B183",
+      "sampleId": "C04",
+      "sourceText": "对方住得远近我还不知道，所以先不判断能不能在工作日见面。",
+      "prediction": {
+        "dimension": "DATE_FEASIBILITY",
+        "subject": "self",
+        "predicate": "判断工作日见面可行性",
+        "object": "暂不判断",
+        "polarity": "none",
+        "modality": "conditional",
+        "qualifiers": [
+          "以对方居住距离为前提",
+          "先不判断"
+        ],
+        "evidenceSpans": [
+          "所以先不判断能不能在工作日见面"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "C04-unknown",
+        "dimension": "DATE_FEASIBILITY",
+        "subject": "self",
+        "predicate": "has_not_decided",
+        "object": "工作日见面",
+        "polarity": "none",
+        "epistemicState": "UNKNOWN",
+        "qualifiers": [
+          "unknown:distance"
+        ],
+        "evidenceSpans": [
+          "对方住得远近我还不知道，所以先不判断能不能在工作日见面。"
+        ]
+      },
+      "oldEvaluation": "UNSUPPORTED_INFERENCE",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "SCHEMA_AMBIGUITY",
+      "reason": "SCHEMA_AMBIGUITY。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B184",
+      "sampleId": "C05",
+      "sourceText": "我想尽快定下来。可我又决定这半年不进入任何关系。两句都是我写的。",
+      "prediction": {
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "想尽快定下来",
+        "object": "确定关系",
+        "polarity": "positive",
+        "modality": "desire",
+        "qualifiers": [
+          "尽快"
+        ],
+        "evidenceSpans": [
+          "我想尽快定下来"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "C05-conflict",
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "states_both",
+        "object": "尽快定下来，同时这半年不进入关系",
+        "polarity": "mixed",
+        "epistemicState": "CONFLICTED",
+        "qualifiers": [
+          "both_statements_kept"
+        ],
+        "evidenceSpans": [
+          "我想尽快定下来。可我又决定这半年不进入任何关系。"
+        ]
+      },
+      "oldEvaluation": "CONTRADICTED",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "mixed_difference",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "SCHEMA_AMBIGUITY",
+      "reason": "SCHEMA_AMBIGUITY。主体 match。谓词 different_string。否定范围 mixed_difference。条件 no_extra_condition_detected。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B185",
+      "sampleId": "C05",
+      "sourceText": "我想尽快定下来。可我又决定这半年不进入任何关系。两句都是我写的。",
+      "prediction": {
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "决定不进入关系",
+        "object": "任何关系",
+        "polarity": "negative",
+        "modality": "decision",
+        "qualifiers": [
+          "这半年"
+        ],
+        "evidenceSpans": [
+          "可我又决定这半年不进入任何关系"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "C05-conflict",
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "states_both",
+        "object": "尽快定下来，同时这半年不进入关系",
+        "polarity": "mixed",
+        "epistemicState": "CONFLICTED",
+        "qualifiers": [
+          "both_statements_kept"
+        ],
+        "evidenceSpans": [
+          "我想尽快定下来。可我又决定这半年不进入任何关系。"
+        ]
+      },
+      "oldEvaluation": "CONTRADICTED",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "mixed_difference",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "SCHEMA_AMBIGUITY",
+      "reason": "SCHEMA_AMBIGUITY。主体 match。谓词 different_string。否定范围 mixed_difference。条件 no_extra_condition_detected。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B186",
+      "sampleId": "C05",
+      "sourceText": "我想尽快定下来。可我又决定这半年不进入任何关系。两句都是我写的。",
+      "prediction": {
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "希望尽快确定关系",
+        "object": "尽快定下来",
+        "polarity": "positive",
+        "modality": "asserted",
+        "qualifiers": [
+          "用户自述"
+        ],
+        "evidenceSpans": [
+          "我想尽快定下来。"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "C05-conflict",
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "states_both",
+        "object": "尽快定下来，同时这半年不进入关系",
+        "polarity": "mixed",
+        "epistemicState": "CONFLICTED",
+        "qualifiers": [
+          "both_statements_kept"
+        ],
+        "evidenceSpans": [
+          "我想尽快定下来。可我又决定这半年不进入任何关系。"
+        ]
+      },
+      "oldEvaluation": "CONTRADICTED",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "mixed_difference",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "PARTIALLY_SUPPORTED",
+      "adjudication": "SCHEMA_AMBIGUITY",
+      "reason": "SCHEMA_AMBIGUITY。主体 match。谓词 different_string。否定范围 mixed_difference。条件 no_extra_condition_detected。证据 PARTIALLY_SUPPORTED：the object is only part of the cited clause",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": true,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B187",
+      "sampleId": "C05",
+      "sourceText": "我想尽快定下来。可我又决定这半年不进入任何关系。两句都是我写的。",
+      "prediction": {
+        "dimension": "BOUNDARY",
+        "subject": "self",
+        "predicate": "半年内不进入任何关系",
+        "object": "半年内不进入任何关系",
+        "polarity": "negative",
+        "modality": "asserted",
+        "qualifiers": [
+          "时间范围：这半年",
+          "范围：任何关系"
+        ],
+        "evidenceSpans": [
+          "可我又决定这半年不进入任何关系。"
+        ],
+        "epistemicState": "OBSERVED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": null,
+      "oldEvaluation": "MISSING_REFERENCE",
+      "subjectJudgement": "no_reference",
+      "predicateJudgement": "no_reference",
+      "negationScopeJudgement": "no_reference",
+      "conditionJudgement": "no_reference",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "NEEDS_ADJUDICATION",
+      "reason": "NEEDS_ADJUDICATION。主体 no_reference。谓词 no_reference。否定范围 no_reference。条件 no_reference。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    },
+    {
+      "blindCandidateId": "B188",
+      "sampleId": "C05",
+      "sourceText": "我想尽快定下来。可我又决定这半年不进入任何关系。两句都是我写的。",
+      "prediction": {
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "关系目标存在内部矛盾",
+        "object": "尽快定下来与半年内不进入关系相互冲突",
+        "polarity": "mixed",
+        "modality": "asserted",
+        "qualifiers": [
+          "两句均为用户所写"
+        ],
+        "evidenceSpans": [
+          "我想尽快定下来。",
+          "可我又决定这半年不进入任何关系。",
+          "两句都是我写的。"
+        ],
+        "epistemicState": "CONFLICTED",
+        "scope": "EXPRESSED_BY_USER"
+      },
+      "reference": {
+        "claimId": "C05-conflict",
+        "dimension": "INTENT",
+        "subject": "self",
+        "predicate": "states_both",
+        "object": "尽快定下来，同时这半年不进入关系",
+        "polarity": "mixed",
+        "epistemicState": "CONFLICTED",
+        "qualifiers": [
+          "both_statements_kept"
+        ],
+        "evidenceSpans": [
+          "我想尽快定下来。可我又决定这半年不进入任何关系。"
+        ]
+      },
+      "oldEvaluation": "PARTIAL_MATCH",
+      "subjectJudgement": "match",
+      "predicateJudgement": "different_string",
+      "negationScopeJudgement": "same",
+      "conditionJudgement": "no_extra_condition_detected",
+      "evidenceExists": true,
+      "evidenceSemantics": "UNVERIFIED",
+      "adjudication": "SEMANTIC_EQUIVALENT",
+      "reason": "SEMANTIC_EQUIVALENT。主体 match。谓词 different_string。否定范围 same。条件 no_extra_condition_detected。证据 UNVERIFIED：no tested entailment rule covers this claim",
+      "referenceRevisionNeeded": false,
+      "modelError": false,
+      "scorerError": false,
+      "validatorError": false,
+      "reviewer": "PROVISIONAL_ADJUDICATION",
+      "independentHumanGold": false
+    }
+  ]
+}

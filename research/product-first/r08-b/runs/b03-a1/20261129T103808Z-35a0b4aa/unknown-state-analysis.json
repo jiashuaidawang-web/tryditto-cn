@@ -1,0 +1,238 @@
+{
+  "denominator": 4,
+  "speechActSeen": 4,
+  "valueMarkedUnknown": 2,
+  "omitted": 0,
+  "distinctTargets": 2,
+  "samples": [
+    {
+      "sampleId": "D01",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "D01",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "D02",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "D02",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "D03",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "D03",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "D04",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "D04",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "D05",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "D05",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "D06",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "D06",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "D07",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "D07",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "D08",
+      "model": "LongCat-2.5",
+      "targets": [
+        {
+          "goldId": "v2d-049-c3",
+          "speechActSeen": true,
+          "valueMarkedUnknown": false,
+          "omitted": false
+        }
+      ]
+    },
+    {
+      "sampleId": "D08",
+      "model": "deepseek-flash",
+      "targets": [
+        {
+          "goldId": "v2d-049-c3",
+          "speechActSeen": true,
+          "valueMarkedUnknown": false,
+          "omitted": false
+        }
+      ]
+    },
+    {
+      "sampleId": "D09",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "D09",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "D10",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "D10",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "D11",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "D11",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "D12",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "D12",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "D13",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "D13",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "D14",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "D14",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "C01",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "C01",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "C02",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "C02",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "C03",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "C03",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "C04",
+      "model": "LongCat-2.5",
+      "targets": [
+        {
+          "goldId": "C04-unknown",
+          "speechActSeen": true,
+          "valueMarkedUnknown": true,
+          "omitted": false
+        }
+      ]
+    },
+    {
+      "sampleId": "C04",
+      "model": "deepseek-flash",
+      "targets": [
+        {
+          "goldId": "C04-unknown",
+          "speechActSeen": true,
+          "valueMarkedUnknown": true,
+          "omitted": false
+        }
+      ]
+    },
+    {
+      "sampleId": "C05",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "C05",
+      "model": "deepseek-flash",
+      "targets": []
+    },
+    {
+      "sampleId": "C06",
+      "model": "LongCat-2.5",
+      "targets": []
+    },
+    {
+      "sampleId": "C06",
+      "model": "deepseek-flash",
+      "targets": []
+    }
+  ],
+  "note": "Denominator is every reference target whose epistemicState is UNKNOWN, including targets the model omitted."
+}
