@@ -1,0 +1,24 @@
+{
+  "runId": "20261129T125322Z-f84afe3c",
+  "sourceCommit": "146153763ceac6fc1f5d25a5d43f5c79442a45e0",
+  "frozenManifestSha256": "5aa1fe5fff7939ca441764e21937979638551736c1e04a7c94de808cc3aa78db",
+  "p1LiteSha256": "1c4f05daa0b5b73eba36a06adce05785081f2451babbd73df821f286b25390bb",
+  "calls": 48,
+  "retries": 0,
+  "fallback": false,
+  "temperature": 0,
+  "maxTokens": 2000,
+  "thinking": "disabled",
+  "responseFormat": "json_object",
+  "transportTimeoutSeconds": 150,
+  "order": "frozen call-plan.json",
+  "p2": "NOT_RUN",
+  "holdout": "NOT_RUN",
+  "formalB04": "NOT_STARTED",
+  "gates": {
+    "engineering": "PARTIAL",
+    "modelIntelligence": "PARTIAL",
+    "productEffectiveness": "NOT_RUN",
+    "productionRelease": "NO-GO"
+  }
+}

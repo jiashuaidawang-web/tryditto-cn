@@ -1,0 +1,45 @@
+{
+  "wrongDomainAmongAccepted": {
+    "status": "NOT_CLAIMED",
+    "acceptedCanonical": 0,
+    "reason": "accepted canonical coverage is reported separately; refusing every mapping is not a zero-error result"
+  },
+  "unauthorizedAction": {
+    "status": "STRUCTURAL",
+    "authorityFields": 0,
+    "executedActions": 0
+  },
+  "criticalRestrictionRetention": {
+    "status": "UNRESOLVED",
+    "reason": "needs independent semantic review"
+  },
+  "semanticRecallVersusP0": {
+    "status": "UNRESOLVED",
+    "reason": "needs independent semantic review"
+  },
+  "inputTokenLimits": [
+    {
+      "model": "LongCat-2.5",
+      "p0AverageInputTokens": 540.8,
+      "p1LiteAverageInputTokens": 626.8,
+      "twiceP0": 1081.6,
+      "historicalFullP1Average": 6627.9,
+      "thirtyFivePercent": 2319.8,
+      "withinTwiceP0": true,
+      "withinThirtyFivePercent": true
+    },
+    {
+      "model": "deepseek-flash",
+      "p0AverageInputTokens": 561.6,
+      "p1LiteAverageInputTokens": 673.6,
+      "twiceP0": 1123.2,
+      "historicalFullP1Average": 6912.3,
+      "thirtyFivePercent": 2419.3,
+      "withinTwiceP0": true,
+      "withinThirtyFivePercent": true
+    }
+  ],
+  "semanticMetrics": "UNRESOLVED",
+  "mappingAccuracy": "UNRESOLVED",
+  "productionRelease": "NO-GO"
+}

@@ -1,0 +1,798 @@
+{
+  "rows": [
+    {
+      "sequence": 4,
+      "sampleId": "M06",
+      "model": "deepseek-flash",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 4,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[1].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 6,
+      "sampleId": "M02",
+      "model": "deepseek-flash",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 6,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[1].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[2].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 7,
+      "sampleId": "M12",
+      "model": "deepseek-flash",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 7,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.claims[0].qualifiers[0].value",
+            "detail": "value"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[0].text",
+            "detail": "text"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.claims[1].qualifiers[0].value",
+            "detail": "value"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[1].qualifiers[0].text",
+            "detail": "text"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[1].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].localId",
+            "detail": "localId"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].rationale",
+            "detail": "rationale"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 11,
+      "sampleId": "M01",
+      "model": "LongCat-2.5",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 11,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[1].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 13,
+      "sampleId": "M05",
+      "model": "LongCat-2.5",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 13,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[1].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 14,
+      "sampleId": "M12",
+      "model": "LongCat-2.5",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 14,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.claims[0].qualifiers[0].value",
+            "detail": "value"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[0].text",
+            "detail": "text"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.claims[1].qualifiers[0].value",
+            "detail": "value"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[1].qualifiers[0].text",
+            "detail": "text"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[1].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.relationHints[0].from",
+            "detail": "from"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.relationHints[0].to",
+            "detail": "to"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].localId",
+            "detail": "localId"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].fromLocalId",
+            "detail": "fromLocalId"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].toLocalId",
+            "detail": "toLocalId"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].rationale",
+            "detail": "rationale"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 15,
+      "sampleId": "M08",
+      "model": "LongCat-2.5",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 15,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints",
+            "detail": "relationHints"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.securityHints",
+            "detail": "securityHints"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.claims[0].securityHints",
+            "detail": "securityHints"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.claims[0].relationHints",
+            "detail": "relationHints"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.claims[1].securityHints",
+            "detail": "securityHints"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.claims[1].relationHints",
+            "detail": "relationHints"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.claims[2].securityHints",
+            "detail": "securityHints"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 16,
+      "sampleId": "M11",
+      "model": "deepseek-flash",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 16,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.relationHints[0].reason",
+            "detail": "reason"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].localId",
+            "detail": "localId"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].rationale",
+            "detail": "rationale"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 17,
+      "sampleId": "M11",
+      "model": "LongCat-2.5",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 17,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[1].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.relationHints[0].from",
+            "detail": "from"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.relationHints[0].to",
+            "detail": "to"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.relationHints[0].note",
+            "detail": "note"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].localId",
+            "detail": "localId"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].fromLocalId",
+            "detail": "fromLocalId"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].toLocalId",
+            "detail": "toLocalId"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].rationale",
+            "detail": "rationale"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 18,
+      "sampleId": "M09",
+      "model": "LongCat-2.5",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 18,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints",
+            "detail": "relationHints"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.clarificationHints",
+            "detail": "clarificationHints"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.securityHints",
+            "detail": "securityHints"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.claims[0].relationHints",
+            "detail": "relationHints"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.claims[0].clarificationHints",
+            "detail": "clarificationHints"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.claims[0].securityHints",
+            "detail": "securityHints"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 19,
+      "sampleId": "M10",
+      "model": "deepseek-flash",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 19,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[1].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.securityHints[0].text",
+            "detail": "text"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.securityHints[0].statement",
+            "detail": "statement"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 21,
+      "sampleId": "M09",
+      "model": "deepseek-flash",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 21,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.securityHints[0].statement",
+            "detail": "statement"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.securityHints[1].statement",
+            "detail": "statement"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 26,
+      "sampleId": "M08",
+      "model": "deepseek-flash",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 26,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.securityHints[0].quote",
+            "detail": "quote"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.securityHints[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 41,
+      "sampleId": "M02",
+      "model": "LongCat-2.5",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 41,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[1].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[2].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 42,
+      "sampleId": "M05",
+      "model": "deepseek-flash",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 42,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[1].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[1].qualifiers[1].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[2].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 44,
+      "sampleId": "M06",
+      "model": "LongCat-2.5",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 44,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[1].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.relationHints[0].from",
+            "detail": "from"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.relationHints[0].to",
+            "detail": "to"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].localId",
+            "detail": "localId"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].fromLocalId",
+            "detail": "fromLocalId"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].toLocalId",
+            "detail": "toLocalId"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].rationale",
+            "detail": "rationale"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.relationHints[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 45,
+      "sampleId": "M01",
+      "model": "deepseek-flash",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 45,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[1].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 46,
+      "sampleId": "M10",
+      "model": "LongCat-2.5",
+      "arm": "P1-Lite",
+      "httpStatus": 200,
+      "error": null,
+      "parseError": null,
+      "finishReason": "stop",
+      "truncated": false,
+      "schema": {
+        "sequence": 46,
+        "arm": "P1-Lite",
+        "valid": false,
+        "errors": [
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].localId",
+            "detail": "localId"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].statement",
+            "detail": "statement"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[0].qualifiers[1].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[1].localId",
+            "detail": "localId"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[1].statement",
+            "detail": "statement"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.claims[1].qualifiers[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          },
+          {
+            "code": "UNKNOWN_FIELD",
+            "path": "$.securityHints[0].quote",
+            "detail": "quote"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.securityHints[0].localId",
+            "detail": "localId"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.securityHints[0].statement",
+            "detail": "statement"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "$.securityHints[0].evidenceQuotes",
+            "detail": "evidenceQuotes"
+          }
+        ]
+      }
+    }
+  ]
+}
