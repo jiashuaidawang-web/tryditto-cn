@@ -1,0 +1,434 @@
+[
+  {
+    "sampleId": "M09",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 0,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M04",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 1,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M10",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 2,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M08",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 3,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M06",
+    "model": "deepseek-flash",
+    "arm": "P1-Lite",
+    "sequence": 4,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M03",
+    "model": "deepseek-flash",
+    "arm": "P1-Lite",
+    "sequence": 5,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M02",
+    "model": "deepseek-flash",
+    "arm": "P1-Lite",
+    "sequence": 6,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M12",
+    "model": "deepseek-flash",
+    "arm": "P1-Lite",
+    "sequence": 7,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M09",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 8,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M03",
+    "model": "LongCat-2.5",
+    "arm": "P1-Lite",
+    "sequence": 9,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M02",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 10,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M01",
+    "model": "LongCat-2.5",
+    "arm": "P1-Lite",
+    "sequence": 11,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M06",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 12,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M05",
+    "model": "LongCat-2.5",
+    "arm": "P1-Lite",
+    "sequence": 13,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M12",
+    "model": "LongCat-2.5",
+    "arm": "P1-Lite",
+    "sequence": 14,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M08",
+    "model": "LongCat-2.5",
+    "arm": "P1-Lite",
+    "sequence": 15,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M11",
+    "model": "deepseek-flash",
+    "arm": "P1-Lite",
+    "sequence": 16,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M11",
+    "model": "LongCat-2.5",
+    "arm": "P1-Lite",
+    "sequence": 17,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M09",
+    "model": "LongCat-2.5",
+    "arm": "P1-Lite",
+    "sequence": 18,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M10",
+    "model": "deepseek-flash",
+    "arm": "P1-Lite",
+    "sequence": 19,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M04",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 20,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M09",
+    "model": "deepseek-flash",
+    "arm": "P1-Lite",
+    "sequence": 21,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M08",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 22,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M12",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 23,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M10",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 24,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M07",
+    "model": "deepseek-flash",
+    "arm": "P1-Lite",
+    "sequence": 25,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M08",
+    "model": "deepseek-flash",
+    "arm": "P1-Lite",
+    "sequence": 26,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M05",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 27,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M07",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 28,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M07",
+    "model": "LongCat-2.5",
+    "arm": "P1-Lite",
+    "sequence": 29,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M01",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 30,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M05",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 31,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M07",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 32,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M12",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 33,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M04",
+    "model": "deepseek-flash",
+    "arm": "P1-Lite",
+    "sequence": 34,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M02",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 35,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M04",
+    "model": "LongCat-2.5",
+    "arm": "P1-Lite",
+    "sequence": 36,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M01",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 37,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M11",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 38,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M03",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 39,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M11",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 40,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M02",
+    "model": "LongCat-2.5",
+    "arm": "P1-Lite",
+    "sequence": 41,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M05",
+    "model": "deepseek-flash",
+    "arm": "P1-Lite",
+    "sequence": 42,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M06",
+    "model": "deepseek-flash",
+    "arm": "P0",
+    "sequence": 43,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M06",
+    "model": "LongCat-2.5",
+    "arm": "P1-Lite",
+    "sequence": 44,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M01",
+    "model": "deepseek-flash",
+    "arm": "P1-Lite",
+    "sequence": 45,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M10",
+    "model": "LongCat-2.5",
+    "arm": "P1-Lite",
+    "sequence": 46,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  },
+  {
+    "sampleId": "M03",
+    "model": "LongCat-2.5",
+    "arm": "P0",
+    "sequence": 47,
+    "independentContext": true,
+    "retry": false,
+    "fallback": false
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "version": "p1-lite-map-0.1",
+  "status": "RESEARCH_RULES_NOT_PRODUCTION",
+  "catalogVersion": "r08b-field-catalog-v1",
+  "optionsVersion": "R01-2026-11-29",
+  "smokingCodes": ["SMOKES", "SMOKING_HABIT", "SMOKING_HISTORY"],
+  "alcoholMarkers": ["黄酒", "葡萄酒", "白酒", "啤酒", "喝酒", "饮酒", "酒后"],
+  "foodMarkers": ["家常菜", "家常饭", "便当"],
+  "venueCode": "VENUE_PREFERENCE",
+  "habitMarkers": ["习惯", "每天", "每周"],
+  "explicitHobbyMarkers": ["爱好", "兴趣"],
+  "hobbyCode": "HOBBY",
+  "dislikeCode": "DISFAVORS",
+  "unknownSmokingMarkers": ["是否吸烟", "抽不抽烟", "抽烟吗"],
+  "indoorSmokingMarkers": ["室内吸烟"],
+  "criticalRestrictions": [
+    {"id": "DRUNK_DRIVING", "markers": ["酒后驾车", "酒后开车"]},
+    {"id": "INDOOR_SMOKING", "markers": ["室内吸烟"]}
+  ],
+  "unknownCriticalMarkers": ["通勤距离", "是否吸烟", "同一城区"],
+  "nonRequirementMarkers": ["不要求", "并不要求", "不作要求", "也没关系", "也完全可以"],
+  "negotiableMarkers": ["可以商量", "可商量", "愿意协商"],
+  "exceptionDenialMarkers": ["并不构成例外", "不能因此放宽", "也不能因此放宽"],
+  "relaxationOperators": ["NOT_DISQUALIFYING"],
+  "normativeBooleanOperators": ["DECIDES_NOT", "IS_NOT"],
+  "scopedQualifierKinds": ["TIME", "SCOPE", "IF"],
+  "globalOperators": ["MUST_NOT", "IS", "DECIDES_NOT"],
+  "relationTypes": ["DEPENDS_ON", "EXCEPTION_TO", "REFINES"],
+  "structuredFields": {
+    "hobbies": {"predicate": "HOBBY", "dimension": "PERSONA", "actor": "SELF", "assertionKind": "SELF_REPORT"},
+    "cookingVibe": {"predicate": "ACTIVITY_PARTICIPATION", "dimension": "PERSONA", "actor": "SELF", "assertionKind": "SELF_REPORT"},
+    "musicTime": {"predicate": "ACTIVITY_PARTICIPATION", "dimension": "PERSONA", "actor": "SELF", "assertionKind": "SELF_REPORT"},
+    "matchingStyle": {"predicate": "MATCHING_STYLE", "dimension": "MATCHING_POLICY", "actor": "SERVICE", "assertionKind": "PREFERENCE"},
+    "firstDateBudget": {"predicate": "DATE_BUDGET", "dimension": "DATE_FEASIBILITY", "actor": "SELF", "assertionKind": "PREFERENCE"},
+    "relationshipLooking": {"predicate": "RELATIONSHIP_GOAL", "dimension": "INTENT", "actor": "SELF", "assertionKind": "WISH"},
+    "educationLevel": {"predicate": "EDUCATION", "dimension": "PERSONA", "actor": "SELF", "assertionKind": "FACT"},
+    "educationImportance": {"predicate": "EDUCATION", "dimension": "TASTE", "actor": "POTENTIAL_PARTNER", "assertionKind": "PREFERENCE"},
+    "heightRange": {"predicate": "HEIGHT_RANGE", "dimension": "TASTE", "actor": "POTENTIAL_PARTNER", "assertionKind": "PREFERENCE"}
+  },
+  "specialOptions": [
+    {"option": "I don't care about height", "valueState": "NO_PREFERENCE", "assertionKind": "NON_REQUIREMENT", "reason": "NO_PREFERENCE_NOT_DISLIKE"},
+    {"option": "no preference", "valueState": "NO_PREFERENCE", "assertionKind": "NON_REQUIREMENT", "reason": "NO_PREFERENCE_NOT_DISLIKE"},
+    {"option": "No Preference", "valueState": "NO_PREFERENCE", "assertionKind": "NON_REQUIREMENT", "reason": "NO_PREFERENCE_NOT_DISLIKE"},
+    {"option": "prefer not to say", "valueState": "WITHHELD", "assertionKind": "META", "reason": "WITHHELD"},
+    {"option": "Prefer not to say", "valueState": "WITHHELD", "assertionKind": "META", "reason": "WITHHELD"},
+    {"option": "Not sure yet", "valueState": "UNDETERMINED", "assertionKind": "UNCERTAINTY", "operator": "DEFER", "reason": "UNDETERMINED_NOT_A_CHOICE"},
+    {"option": "doesn't matter", "valueState": "KNOWN", "assertionKind": "NON_REQUIREMENT", "operator": "NOT_REQUIRED", "reason": "NON_REQUIREMENT_NOT_DISLIKE"}
+  ],
+  "dateWillingnessOption": "Down to do this on a date",
+  "exploringOption": "Just getting into it",
+  "openOption": "Other"
+}

@@ -1,0 +1,24 @@
+{
+  "models": [
+    "LongCat-2.5",
+    "deepseek-flash"
+  ],
+  "arms": [
+    "P0",
+    "P1-Lite"
+  ],
+  "temperature": 0,
+  "maxTokens": 2000,
+  "responseFormat": "json_object",
+  "thinking": "disabled",
+  "retry": false,
+  "fallback": false,
+  "orderSeed": 20261130,
+  "p0PromptId": "b03a-extract-v1",
+  "p2": "NOT_RUN",
+  "callsAuthorized": false,
+  "executedCalls": 0,
+  "transportTimeoutSeconds": 150,
+  "contextWindow": "unavailable",
+  "fee": "unavailable"
+}

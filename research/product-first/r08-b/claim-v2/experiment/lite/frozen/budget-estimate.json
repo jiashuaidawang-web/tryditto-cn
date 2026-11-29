@@ -1,0 +1,43 @@
+{
+  "method": "character ratio from the archived P0 calls; not a provider tokenizer bill",
+  "p0PromptCharacters": 1126,
+  "fullP1PromptCharacters": 25158,
+  "p1LitePromptCharacters": 1492,
+  "p1LiteVersusP0Characters": 1.325,
+  "p1LiteVersusFullP1Characters": 0.059,
+  "proposedCalls": 48,
+  "executedCalls": 0,
+  "fee": "unavailable",
+  "models": {
+    "LongCat-2.5": {
+      "estimatedAverageInputTokens": 707.7,
+      "estimatedP0AverageOnNewSamples": 540.5,
+      "estimatedArmInputTokens": {
+        "P0": 6486.3,
+        "P1-Lite": 8492.6
+      },
+      "p0AverageInputTokens": 539.9,
+      "fullP1AverageInputTokens": 6627.9,
+      "limitTwiceP0": 1079.8,
+      "limitThirtyFivePercentFullP1": 2319.8,
+      "withinTwiceP0Estimate": true,
+      "withinThirtyFivePercentEstimate": true,
+      "charsPerTokenFromP0": 2.189
+    },
+    "deepseek-flash": {
+      "estimatedAverageInputTokens": 734.5,
+      "estimatedP0AverageOnNewSamples": 561.0,
+      "estimatedArmInputTokens": {
+        "P0": 6731.6,
+        "P1-Lite": 8813.8
+      },
+      "p0AverageInputTokens": 560.3,
+      "fullP1AverageInputTokens": 6912.3,
+      "limitTwiceP0": 1120.7,
+      "limitThirtyFivePercentFullP1": 2419.3,
+      "withinTwiceP0Estimate": true,
+      "withinThirtyFivePercentEstimate": true,
+      "charsPerTokenFromP0": 2.109
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "status": "B03A41_PREPARATION_FREEZE",
+  "callsAuthorized": false,
+  "executedCalls": 0,
+  "p0PromptSha256": "2798952f6c55a9509f868ab021e3fa7c51c60547152c07b685c81d7ad5d85cf5",
+  "p1LitePromptSha256": "1c4f05daa0b5b73eba36a06adce05785081f2451babbd73df821f286b25390bb",
+  "historicalFullP1Sha256": "1b610062d4afffafd536107d92f48d237840d068fe379d3d5948cae03d76a06d",
+  "historicalP0FileSha256": "2798952f6c55a9509f868ab021e3fa7c51c60547152c07b685c81d7ad5d85cf5",
+  "files": {
+    "p0-system.txt": {
+      "sha256": "2798952f6c55a9509f868ab021e3fa7c51c60547152c07b685c81d7ad5d85cf5",
+      "bytes": 2184
+    },
+    "p1-lite-prompt.txt": {
+      "sha256": "1c4f05daa0b5b73eba36a06adce05785081f2451babbd73df821f286b25390bb",
+      "bytes": 2356
+    },
+    "p1-lite-schema.json": {
+      "sha256": "901e3504d8e815572b6b1c2c345e04705352b6d462d4e3b15180d97cc56776f7",
+      "bytes": 5063
+    },
+    "mapping-rules.json": {
+      "sha256": "19bd13a4b33274ce63132cca50ec85f0411d5a49721750b0cad31f2191efeba5",
+      "bytes": 3787
+    },
+    "challenges-0.1.json": {
+      "sha256": "11008e5e79a41150330927d92bc205fa10f56c9ee8bd05983c87dc70cbf89be0",
+      "bytes": 2549
+    },
+    "references-0.1.json": {
+      "sha256": "800b906195417abf4eacca4748ab200af476baec83b74e89a9c698662e48827a",
+      "bytes": 19501
+    },
+    "call-config.json": {
+      "sha256": "f87355709c3d9e494c4b37c1a9451eb5e97b8bb7f071b90743322e97c4d871c8",
+      "bytes": 465
+    },
+    "call-plan.json": {
+      "sha256": "b0a1f513c02279b0986bdbe910b032744f86793ed3c774afc703140b0a14b012",
+      "bytes": 8393
+    },
+    "budget-estimate.json": {
+      "sha256": "ba42a9346660dcff3efc5d88519ed2b80df253cf53f2c28019b2e54f025cd2c4",
+      "bytes": 1329
+    }
+  }
+}
