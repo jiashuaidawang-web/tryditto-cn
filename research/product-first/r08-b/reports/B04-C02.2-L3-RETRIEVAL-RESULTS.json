@@ -1,0 +1,14 @@
+{
+  "status": "NOT_RUN",
+  "reason": "PUBLIC_SEND_BLOCKED",
+  "models": ["qwen3-embedding-0.6b", "bge-m3"],
+  "strategies": ["R1", "R2-FORWARD", "R2-REVERSE", "R3", "R4"],
+  "k": [5, 10, 20],
+  "metrics": {},
+  "simulatedVectors": false,
+  "externalModelCalls": 0,
+  "externalEmbeddingCalls": 0,
+  "winnerDeclared": false,
+  "publishesMatch": false,
+  "c021Overwritten": false
+}

@@ -1,0 +1,295 @@
+{
+  "status": "FROZEN_NOT_SENT",
+  "batchSize": 8,
+  "serial": true,
+  "instructionMode": "Q0",
+  "perModel": {
+    "L1": {
+      "formalUniqueTexts": 43,
+      "continuityRequests": 2,
+      "embeddingRequests": 8,
+      "encodedTexts": 45,
+      "withinBudget": true
+    },
+    "L2": {
+      "formalUniqueTexts": 43,
+      "continuityRequests": 1,
+      "embeddingRequests": 7,
+      "encodedTexts": 44,
+      "withinBudget": true
+    }
+  },
+  "combinedEmbeddingRequests": 15,
+  "combinedEncodedTexts": 89,
+  "withinCombinedBudget": true,
+  "sendBlockedReasons": [
+    "EVIDENCE_FILES_MISSING",
+    "IDENTITY_GATE_L1",
+    "IDENTITY_GATE_L2",
+    "API_KEY_UNSET",
+    "TOKEN_LENGTH_UNVERIFIED"
+  ],
+  "thirdPartyCloudModelRequests": 0,
+  "publishesMatch": false,
+  "continuityText": "你好，这是一段测试文本。",
+  "batchesAreDigests": [
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "00be5a1672a394958edff2b07c2d60f84f0020837c193bae40bba2a55c23baca",
+      "text": "activity=guitar; participation=ATTENDS; motivation=SOCIAL\nwilling=guitar",
+      "charLength": 72
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "099347844851906feaeb42d4b35dbc549b25ae1b378067aa2ee5abf29c8242b5",
+      "text": "activity=cooking; participation=DOES; motivation=CRAFT",
+      "charLength": 54
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "0a3eeaae2f13da8e2f1a7fcb7bd4722ddcc8138f3369ea931d4b061b48c97a99",
+      "text": "activity=games; participation=DOES; motivation=CRAFT",
+      "charLength": 52
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "1c504719ef0086a9f7effa420b646d3e192c9262e13454cf2dcb330ab58c194a",
+      "text": "activity=cooking; participation=DOES; motivation=CRAFT\nactivity=music; participation=DOES; motivation=CRAFT\nactivity=reading; participation=DOES; motivation=CRAFT",
+      "charLength": 162
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "353d1c333efb67ae0f863bd1cb9ca94831ee856f9a70e1eb5faef58b49df766a",
+      "text": "activity=music; participation=DOES; motivation=SOCIAL\nwilling=music",
+      "charLength": 67
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "38384e342adc0e8e154bc716b2b694fe25d38714757591ff3382843d4d4cb05f",
+      "text": "activity=cooking; participation=DOES; motivation=CRAFT\nactivity=music; participation=DOES; motivation=CRAFT\nactivity=reading; participation=DOES; motivation=CRAFT\nwilling=cooking\nwilling=music\nwilling=reading",
+      "charLength": 208
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "6376e554a3ec1ddca63ebaf7d659fcee1079fae3615a601045b93ac22bebb8b9",
+      "text": "activity=cooking; participation=DOES; motivation=SOCIAL\nactivity=music; participation=DOES; motivation=SOCIAL\nwilling=music",
+      "charLength": 123
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "6f393af1678d0f2ebeec8a74f4f478fdff292397f8d6e3f2b731075ee75807ff",
+      "text": "activity=games; participation=DOES; motivation=CRAFT\nactivity=photography; participation=DOES; motivation=CRAFT\nwilling=games\nwilling=photography",
+      "charLength": 145
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "73a77eb134c6fb09c57047d027ba666bfffae448d02a0ae4fe717ca0ff797e31",
+      "text": "activity=cooking; participation=DOES; motivation=SOCIAL\nactivity=music; participation=DOES; motivation=CRAFT\nwilling=cooking\nwilling=music",
+      "charLength": 138
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "774e6d376f7ba934396b5559575c7558a3616481e6b8c02111c6b1f5d8e80864",
+      "text": "activity=hiking; participation=ATTENDS; motivation=SOCIAL\nactivity=photography; participation=ATTENDS; motivation=SOCIAL\nwilling=hiking\nwilling=photography",
+      "charLength": 155
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "792a09c306cd9254afd83ebeab13248b3fcc2af026d9dd104d1038b4ce0dbfb8",
+      "text": "activity=hiking; participation=DOES; motivation=SOCIAL\nactivity=photography; participation=DOES; motivation=CRAFT\nwilling=hiking\nwilling=photography",
+      "charLength": 148
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "956ccec74a6d3590aaaf69d4ad3bb84037466539150d2bcf5fc6c6bfe33ca654",
+      "text": "activity=hiking; participation=DOES; motivation=SOCIAL",
+      "charLength": 54
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "b4a7d3212251a59b461b3b8129af05f1eb27c97768c26e6f2f8c40a19de5cfb4",
+      "text": "activity=hiking; participation=DOES; motivation=SOCIAL\nwilling=hiking",
+      "charLength": 69
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "b952e663858cd633ba63fcd3e72b1e0865371a3ab549c69d63610b23ed9415df",
+      "text": "activity=reading; participation=DOES; motivation=CRAFT",
+      "charLength": 54
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "c3debc3e0605c3996be0232db28bed27a0d3fff3c897f299c6bc6f7ca126bad0",
+      "text": "activity=games; participation=DOES; motivation=CRAFT\nwilling=games",
+      "charLength": 66
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "c58089ef4cda52779e1f6fae9f169baae1e966bb745a93dd61b27d92b215669d",
+      "text": "activity=photography; participation=DOES; motivation=CRAFT\nwilling=photography",
+      "charLength": 78
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "cd3f8bdfbf661eaed704fac2fa87a657173c66c397a9ea57634c36f9b0b67721",
+      "text": "activity=cooking; participation=DOES; motivation=SOLITUDE\nwilling=cooking",
+      "charLength": 73
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "e16ed374327826429a85c3854e86985b2cab2b5461bc3cbc01c7db107d3aaf06",
+      "text": "activity=live_shows; participation=ATTENDS; motivation=SOCIAL\nwilling=live_shows",
+      "charLength": 80
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "eca084c5aadb6517f7e20fb88c3261f0584385bf534e3c42c1ae3dd4977a93a4",
+      "text": "activity=cooking; participation=DOES; motivation=SOCIAL\nactivity=music; participation=DOES; motivation=SOCIAL\nwilling=cooking\nwilling=music",
+      "charLength": 139
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "ecf80991e4b8f7f44af28ececfde47436b8fe21e347ae4c39a5bc1f8a31e3632",
+      "text": "activity=reading; participation=DOES; motivation=CRAFT\nwilling=reading",
+      "charLength": 70
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "efe9f1dee52d02d0594bafde19b7ff5eab324eb4db2878875a1ff699f44ef345",
+      "text": "activity=guitar; participation=DOES; motivation=CRAFT\nwilling=guitar",
+      "charLength": 68
+    },
+    {
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "textDigest": "f0d60024bc7c8971b33fb3cc2134b9833f711bf0ea1543277fa1de292e87edd1",
+      "text": "activity=music; participation=DOES; motivation=SOCIAL",
+      "charLength": 53
+    },
+    {
+      "projectionType": "PERSONA_DOCUMENT",
+      "textDigest": "0df9040951153062265c7be9402f1d185e429a4431a3812b55bc627acb8c5431",
+      "text": "activity=cooking; participation=DOES\nactivity=music; participation=DOES",
+      "charLength": 71
+    },
+    {
+      "projectionType": "PERSONA_DOCUMENT",
+      "textDigest": "10ca4f4d4f70ffcd0368a6fce02a8d56baebe5910057230d29f3cc2d0a41551a",
+      "text": "activity=music; participation=DOES",
+      "charLength": 34
+    },
+    {
+      "projectionType": "PERSONA_DOCUMENT",
+      "textDigest": "11009a23498aeb208bcdb727f951d293d158adb79582a2d78e55724ec5962f6d",
+      "text": "activity=reading; participation=DOES",
+      "charLength": 36
+    },
+    {
+      "projectionType": "PERSONA_DOCUMENT",
+      "textDigest": "44ff298ab54eb543f305bb26f074f9e6afed9a0a75cebaf6c737649046015291",
+      "text": "activity=hiking; participation=DOES",
+      "charLength": 35
+    },
+    {
+      "projectionType": "PERSONA_DOCUMENT",
+      "textDigest": "66104325ecfe08979e7820062a9cbc6aa80c7da13d072f3ed8057d3321f4e91b",
+      "text": "activity=live_shows; participation=ATTENDS",
+      "charLength": 42
+    },
+    {
+      "projectionType": "PERSONA_DOCUMENT",
+      "textDigest": "664229c435f44871e864ad0ed2557600f72496d900fd29dd62404a1a99c48c11",
+      "text": "activity=games; participation=DOES\nactivity=photography; participation=DOES",
+      "charLength": 75
+    },
+    {
+      "projectionType": "PERSONA_DOCUMENT",
+      "textDigest": "8ee09005c9d3c14fdd79e695ee3303882e1f51ca1ab59c3873d3949ffa0a1de8",
+      "text": "activity=guitar; participation=DOES",
+      "charLength": 35
+    },
+    {
+      "projectionType": "PERSONA_DOCUMENT",
+      "textDigest": "96632777c2fb6007161fc69786a4471320a7bc60983fbdc7644b2cd99518011a",
+      "text": "activity=guitar; participation=ATTENDS",
+      "charLength": 38
+    },
+    {
+      "projectionType": "PERSONA_DOCUMENT",
+      "textDigest": "d2795d45cd78640fe58d608f89a7ae4f079f933532e714477b4db705a674cfe2",
+      "text": "activity=games; participation=DOES",
+      "charLength": 34
+    },
+    {
+      "projectionType": "PERSONA_DOCUMENT",
+      "textDigest": "d961af5b5a629d122d34dae43c540873a8529de26e9f60a394d43c4645912c89",
+      "text": "activity=cooking; participation=DOES",
+      "charLength": 36
+    },
+    {
+      "projectionType": "PERSONA_DOCUMENT",
+      "textDigest": "daaf572e8b29ba81cdb31d2d1b53985e6cb1b5c691b4bc6db82e437f02337478",
+      "text": "activity=cooking; participation=DOES\nactivity=music; participation=DOES\nactivity=reading; participation=DOES",
+      "charLength": 108
+    },
+    {
+      "projectionType": "PERSONA_DOCUMENT",
+      "textDigest": "ec64da932bad4707ae66c0af5e299c606726dfb76981983ea51e88d0c53daf38",
+      "text": "activity=hiking; participation=DOES\nactivity=photography; participation=DOES",
+      "charLength": 76
+    },
+    {
+      "projectionType": "PERSONA_DOCUMENT",
+      "textDigest": "f23e798abf56bf1035c459fbbf30e3cf258c3bae92aef2dd251321b16308e05f",
+      "text": "activity=photography; participation=DOES",
+      "charLength": 40
+    },
+    {
+      "projectionType": "PERSONA_DOCUMENT",
+      "textDigest": "f9944adb9fd4e8d7667eaebcff48d6ab39f5ba2bb1ce37aac6135ab9fb5a9f81",
+      "text": "activity=hiking; participation=ATTENDS\nactivity=photography; participation=ATTENDS",
+      "charLength": 82
+    },
+    {
+      "projectionType": "PREFERENCE_QUERY",
+      "textDigest": "49eaa9a8385318f8b68dc2b889f092bf65a24f6f791620818171d7479149cea7",
+      "text": "prefers=live_shows; strength=SOFT",
+      "charLength": 33
+    },
+    {
+      "projectionType": "PREFERENCE_QUERY",
+      "textDigest": "67063ee7fb4c52bef057ff3915391b852d885155883d27a6fc9eaa7e294df8c8",
+      "text": "prefers=guitar; strength=SOFT",
+      "charLength": 29
+    },
+    {
+      "projectionType": "PREFERENCE_QUERY",
+      "textDigest": "b90920b2b26089064847949c0e3594f771ebe6313ac86bbe214cd682ea860fd8",
+      "text": "prefers=games; strength=SOFT",
+      "charLength": 28
+    },
+    {
+      "projectionType": "PREFERENCE_QUERY",
+      "textDigest": "ba0e043e36c24e03fca141684bb3e4df8e166492fa7ab26b56e8bb52bd9f0301",
+      "text": "prefers=cooking; strength=SOFT",
+      "charLength": 30
+    },
+    {
+      "projectionType": "PREFERENCE_QUERY",
+      "textDigest": "c6ceff0b51ff7ffa5c5f2f8130638731832ebca78175d32177be04c9a1d1d603",
+      "text": "prefers=photography; strength=SOFT",
+      "charLength": 34
+    },
+    {
+      "projectionType": "PREFERENCE_QUERY",
+      "textDigest": "e15e739b72ee043daece7b8c2cfa68b75fcdc9055b9d603a992a80ed2aa78760",
+      "text": "prefers=hiking; strength=SOFT",
+      "charLength": 29
+    },
+    {
+      "projectionType": "PREFERENCE_QUERY",
+      "textDigest": "fc478a4b50eb1aa92e536648ccd1cd8c0bd8d5294b4c01efeda68ee69c28230e",
+      "text": "prefers=music; strength=SOFT",
+      "charLength": 28
+    }
+  ]
+}

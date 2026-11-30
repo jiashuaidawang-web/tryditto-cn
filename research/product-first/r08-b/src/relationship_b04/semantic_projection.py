@@ -92,8 +92,12 @@ def _experience_lines(claim: dict, excluded: list[dict]) -> str | None:
     if predicate == "SHARED_INTENTION":
         excluded.append({"claimId": claim.get("claimId"), "reason": "GLOBAL_WILLINGNESS_DOES_NOT_CONFIRM_ACTIVITY"})
         return None
-    if predicate == "ACTIVITY" and _confirmed_fact(claim) and isinstance(obj, str):
-        return f"activity={obj}; participation={claim.get('participation') or 'UNSPECIFIED'}; motivation={claim.get('motivation') or 'UNSPECIFIED'}"
+    if predicate == "ACTIVITY" and isinstance(obj, str):
+        if claim.get("polarity") in NEGATIVE_POLARITY:
+            excluded.append({"claimId": claim.get("claimId"), "reason": "NEGATIVE_ACTIVITY_NOT_RENDERED"})
+            return None
+        if _confirmed_fact(claim):
+            return f"activity={obj}; participation={claim.get('participation') or 'UNSPECIFIED'}; motivation={claim.get('motivation') or 'UNSPECIFIED'}"
     if predicate != "ACTIVITY_INTENTION":
         return None
     stance = claim.get("stance")
@@ -459,9 +463,13 @@ def _select_formal(kind: str, claims: list[dict], purpose: object) -> tuple[list
         if claim.get("provenance") == "AI_CANDIDATE":
             excluded.append({"claimId": claim.get("claimId"), "reason": "AI_CANDIDATE_NOT_A_FACT"})
             continue
-        if claim.get("epistemicState") in {"UNKNOWN", "WITHHELD"} or claim.get("confirmationState") != "USER_CONFIRMED":
-            reason = "WITHHELD_NOT_RENDERED" if claim.get("epistemicState") == "WITHHELD" else "UNKNOWN_NOT_NEGATED"
+        epistemic = claim.get("epistemicState")
+        if epistemic in {"UNKNOWN", "WITHHELD"} or claim.get("confirmationState") != "USER_CONFIRMED":
+            reason = "WITHHELD_NOT_RENDERED" if epistemic == "WITHHELD" else "UNKNOWN_NOT_NEGATED"
             excluded.append({"claimId": claim.get("claimId"), "reason": reason})
+            continue
+        if epistemic != "OBSERVED":
+            excluded.append({"claimId": claim.get("claimId"), "reason": "UNRECOGNIZED_EPISTEMIC"})
             continue
         if predicate == "HABIT":
             excluded.append({"claimId": claim.get("claimId"), "reason": "HABIT_NOT_IN_MODEL_TEXT"})
@@ -479,8 +487,33 @@ def _select_formal(kind: str, claims: list[dict], purpose: object) -> tuple[list
     return sorted(set(lines)), sorted(set(claim_refs)), sorted(set(evidence_refs)), excluded
 
 
-def project_documents(owner_input: dict, *, evaluated_at: str) -> list[dict]:
-    """Project one verified owner. A forged view.ok flag is not accepted."""
+def _snapshot_authorization_problems(owner_input: dict) -> list[str]:
+    """Authorize one owner-purpose snapshot. A direction receipt is not consulted."""
+    problems = []
+    snapshot = owner_input.get("snapshot") if isinstance(owner_input.get("snapshot"), dict) else {}
+    problems.extend(_receipt_authorization_codes(snapshot.get("eligibilityReceipt")))
+    context = snapshot.get("consentContext") if isinstance(snapshot.get("consentContext"), dict) else {}
+    context_code = _state_code(context.get("kind"), present="kind" in context, kind="consent")
+    if context_code is not None:
+        problems.append(context_code)
+    account = owner_input.get("account")
+    account_code = _account_consent_code(account)
+    if account_code is not None:
+        problems.append(account_code)
+    if (
+        isinstance(account, dict)
+        and isinstance(account.get("ownerId"), str)
+        and account.get("ownerId") != owner_input.get("ownerId")
+    ):
+        problems.append("CROSS_USER_EVIDENCE")
+    unique = []
+    for problem in problems:
+        if problem not in unique:
+            unique.append(problem)
+    return unique
+
+
+def _bound_snapshot(owner_input: dict, evaluated_at: str, *, direction_bound: bool) -> dict:
     if not isinstance(evaluated_at, str) or not evaluated_at.strip():
         raise ProjectionRejected("EVALUATED_AT_REQUIRED")
     if not isinstance(owner_input, dict):
@@ -500,10 +533,31 @@ def project_documents(owner_input: dict, *, evaluated_at: str) -> list[dict]:
         raise ProjectionRejected("PURPOSE_MISMATCH")
     if owner_input.get("sourceDigest") != snapshot.get("sourceDigest"):
         raise ProjectionRejected("SNAPSHOT_DIGEST_MISMATCH")
-    authorization = _authorization_problems(owner_input)
-    authorization.extend(problem for problem in _outer_receipt_problems(owner_input, evaluated_at) if problem not in authorization)
+    if direction_bound:
+        authorization = _authorization_problems(owner_input)
+        authorization.extend(problem for problem in _outer_receipt_problems(owner_input, evaluated_at) if problem not in authorization)
+    else:
+        if owner_input.get("candidateId") or owner_input.get("pairId") or owner_input.get("eligibilityReceipt") is not None:
+            raise ProjectionRejected("PAIR_AUTHORIZATION_NOT_OWNER_KNOWLEDGE")
+        authorization = _snapshot_authorization_problems(owner_input)
     if authorization:
         raise ProjectionRejected(authorization[0], authorization)
+    return snapshot
+
+
+def project_owner_knowledge(owner_input: dict, *, evaluated_at: str) -> list[dict]:
+    """Project owner-purpose knowledge. Pair eligibility stays a separate check."""
+    snapshot = _bound_snapshot(owner_input, evaluated_at, direction_bound=False)
+    return _project_bound(owner_input, snapshot, evaluated_at)
+
+
+def project_documents(owner_input: dict, *, evaluated_at: str) -> list[dict]:
+    """Project one verified owner. A forged view.ok flag is not accepted."""
+    snapshot = _bound_snapshot(owner_input, evaluated_at, direction_bound=True)
+    return _project_bound(owner_input, snapshot, evaluated_at)
+
+
+def _project_bound(owner_input: dict, snapshot: dict, evaluated_at: str) -> list[dict]:
     window = time_window_problems(snapshot.get("asOf"), snapshot.get("expiresAt"), evaluated_at)
     if window:
         raise ProjectionRejected(window[0], window)
@@ -545,6 +599,7 @@ def project_documents(owner_input: dict, *, evaluated_at: str) -> list[dict]:
             "excluded": excluded,
             "formalProjection": True,
             "evaluatedAt": evaluated_at,
+            "sourceDigest": snapshot.get("sourceDigest"),
             "publishesMatch": False,
         }
         if kind == "PERSONA_DOCUMENT":

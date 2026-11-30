@@ -994,7 +994,7 @@ def render_assets() -> dict[str, str]:
     return files
 
 
-def materialize_inputs(stored: dict) -> dict:
+def materialize_inputs(stored: dict, *, pool_version: str = C02_POOL_VERSION) -> dict:
     receipts = {(item["ownerId"], item["candidateId"], item["purpose"]): item for item in stored["receipts"]}
     inputs = {}
     for owner in stored["users"]:
@@ -1015,6 +1015,7 @@ def materialize_inputs(stored: dict) -> dict:
                     snapshot,
                     stored["accounts"][owner["id"]],
                     receipt,
+                    pool_version=pool_version,
                 )
     return {"users": stored["users"], "inputs": inputs}
 

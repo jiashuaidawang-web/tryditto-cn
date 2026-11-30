@@ -1,0 +1,25 @@
+{
+  "status": "NOT_SENT",
+  "attempts": 0,
+  "successes": 0,
+  "encodedTexts": 0,
+  "vectors": 0,
+  "failures": 0,
+  "thirdPartyCloudModelRequests": 0,
+  "healthChecks": 0,
+  "continuityChecks": 0,
+  "planned": {
+    "L1": {"embeddingRequests": 8, "encodedTexts": 45},
+    "L2": {"embeddingRequests": 7, "encodedTexts": 44},
+    "combinedEmbeddingRequests": 15,
+    "combinedEncodedTexts": 89
+  },
+  "sendBlockedReasons": [
+    "EVIDENCE_FILES_MISSING",
+    "IDENTITY_GATE_L1",
+    "IDENTITY_GATE_L2",
+    "API_KEY_UNSET",
+    "TOKEN_LENGTH_UNVERIFIED"
+  ],
+  "publishesMatch": false
+}
