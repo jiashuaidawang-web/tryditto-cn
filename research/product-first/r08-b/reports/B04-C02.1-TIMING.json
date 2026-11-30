@@ -1,0 +1,9 @@
+{
+  "datasetVersion": "b04-c02.1",
+  "elapsedMs": 4487.595,
+  "externalEmbeddingCalls": 0,
+  "externalModelCalls": 0,
+  "includes": "C02.1 population, evidence content binding, unchanged C1/C3/C4-PARTIAL rankings, binary precision scoring",
+  "notPartOfConfigHash": true,
+  "weightsChanged": false
+}

@@ -1,0 +1,41 @@
+{
+  "absentMeans": "NO_KNOWN_RELATION",
+  "generationMethod": "RESEARCH_DICTIONARY",
+  "id": "b04-c02-activity-relations-0.1",
+  "independentOfReferencePairIds": true,
+  "independentOfUsers": true,
+  "publishesMatch": false,
+  "relations": [
+    {
+      "context": "音乐表演与现场聆听",
+      "left": "guitar",
+      "relation": "COMPLEMENTARY_ROLE",
+      "right": "live_shows"
+    },
+    {
+      "context": "音乐与现场演出",
+      "left": "music",
+      "relation": "RELATED_ACTIVITY",
+      "right": "live_shows"
+    },
+    {
+      "context": "音乐实践",
+      "left": "music",
+      "relation": "RELATED_ACTIVITY",
+      "right": "guitar"
+    },
+    {
+      "context": "户外",
+      "left": "hiking",
+      "relation": "SHARED_CONTEXT",
+      "right": "photography"
+    },
+    {
+      "context": "用餐",
+      "left": "cooking",
+      "relation": "SHARED_CONTEXT",
+      "right": "dining"
+    }
+  ],
+  "sameActivity": "SAME_ACTIVITY"
+}

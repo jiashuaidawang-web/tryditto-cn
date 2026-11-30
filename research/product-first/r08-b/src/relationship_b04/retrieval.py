@@ -80,7 +80,14 @@ def _activities(knowledge: dict) -> list[dict]:
 
 
 def draft_experience_opportunity(left: dict, right: dict) -> dict:
-    """One traceable opportunity. Complementary does not mean both parties are satisfied."""
+    """LEGACY_UNSAFE_HEURISTIC.
+
+    Deprecated historical draft. DOES plus ATTENDS can become COMPLEMENTARY
+    without an activity-relation dictionary. C1, C3, and C4-PARTIAL must call
+    experience_opportunities instead. This function remains only so the C01
+    historical reproduction and the recorded counterexample still run.
+    Do not connect a new research or product entry to it.
+    """
     willingness_a = _willingness(left)
     willingness_b = _willingness(right)
     left_activities = {claim.get("object"): claim.get("participation") for claim in _activities(left)}
@@ -98,7 +105,6 @@ def draft_experience_opportunity(left: dict, right: dict) -> dict:
     else:
         relation = "EXPLORATORY"
     return {
-        "status": "CANDIDATE",
         "comparison": "NOT_RUN",
         "relationType": relation,
         "activities": {
@@ -117,6 +123,10 @@ def draft_experience_opportunity(left: dict, right: dict) -> dict:
             for ref in claim.get("evidenceRefs") or []
         }),
         "externalModelCalls": 0,
+        "status": "LEGACY_UNSAFE_HEURISTIC",
+        "deprecated": True,
+        "researchUse": "HISTORICAL_REPRODUCTION_ONLY",
+        "c1c3c4MayCall": False,
     }
 
 
@@ -323,6 +333,12 @@ def experiment_plan() -> dict:
         "externalModelCalls": 0,
         "externalEmbeddingCalls": 0,
         "publishesMatch": False,
+        "legacyExperienceHeuristic": {
+            "name": "draft_experience_opportunity",
+            "status": "LEGACY_UNSAFE_HEURISTIC",
+            "researchUse": "HISTORICAL_REPRODUCTION_ONLY",
+            "c1c3c4MayCall": False,
+        },
     }
 
 
@@ -357,7 +373,10 @@ def _global_willingness(claims: list[dict]) -> str:
 
 
 def experience_opportunities(left_view: dict, right_view: dict) -> list[dict]:
-    """Traceable experience candidates. DOES plus ATTENDS is not enough to be complementary."""
+    """Traceable experience candidates. DOES plus ATTENDS is not enough to be complementary.
+
+    This is the C3 research entry. It must not call draft_experience_opportunity.
+    """
     from relationship_b04.activity_relations import relation_between
 
     left_claims = _require_public(left_view)

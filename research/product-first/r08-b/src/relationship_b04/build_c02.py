@@ -23,7 +23,7 @@ from relationship_b04.build_c01 import (
     _purposes,
     profiles,
 )
-from relationship_b04.discovery import C02_POOL_VERSION, discovery_pair_id, enumerate_discovery
+from relationship_b04.discovery import C021_POOL_VERSION, C02_POOL_VERSION, discovery_pair_id, enumerate_discovery
 from relationship_b04.eligibility import research_receipt
 from relationship_b04.evaluation import (
     directional_recall_at_k,
@@ -38,11 +38,21 @@ from relationship_b04.evaluation import (
     unknown_leakage,
     user_coverage,
 )
-from relationship_b04.knowledge import claim_content_digest, evidence_digest, public_retrieval_view, verify_discovery_knowledge
+from relationship_b04.knowledge import (
+    claim_content_digest,
+    claim_evidence_binding,
+    evidence_digest,
+    public_retrieval_view,
+    verify_discovery_knowledge,
+)
 from relationship_b04.retrieval import fuse_partial_c1_c3, rank_experience, rank_hybrid, rank_persona, rank_preference
 from relationship_b04.snapshot import build_research_snapshot
 
 DATASET_VERSION = "b04-c02-dev-0.2"
+C021_VERSION = "b04-c02.1"
+C02_CONFIG_SHA = "655fc7a7c8fe2d074c368160cc2d65e435091cbb9b727fa3f7197e5b9e72fb49"
+FROZEN_C02_RESULTS = "reports/B04-C02-RETRIEVAL-RESULTS.json"
+FROZEN_C02_C0 = "reports/B04-C02-C0-SUMMARY.json"
 REFERENCE_METHOD = "DESIGNED_SYNTHETIC_CASE"
 HYBRID_CONFIG = {
     "id": "b04-c02-c1c-equal-0.1",
@@ -250,8 +260,17 @@ def _with_intentions(profile: dict, purpose: str, view: dict) -> dict:
     return view
 
 
-def _snapshot(profile: dict, purpose: str, knowledge: dict) -> dict:
+def _evidence_index(knowledge: dict) -> dict:
+    found = {}
+    for record in knowledge.get("evidence") or []:
+        if isinstance(record, dict) and isinstance(record.get("evidenceId"), str):
+            found[record["evidenceId"]] = record
+    return found
+
+
+def _snapshot(profile: dict, purpose: str, knowledge: dict, *, dataset_version: str = DATASET_VERSION) -> dict:
     verification = "OPTION_SELECTED" if profile["provenance"] == "DETERMINISTIC_QUESTIONNAIRE" else "REVIEWED"
+    evidence_by_id = _evidence_index(knowledge)
     claims = []
     for claim in knowledge["claims"]:
         if claim["ownerId"] != profile["id"]:
@@ -263,6 +282,9 @@ def _snapshot(profile: dict, purpose: str, knowledge: dict) -> dict:
                 "provenance": profile["provenance"],
             })
             continue
+        binding = claim_evidence_binding(claim, evidence_by_id)
+        if binding is None:
+            raise RuntimeError("owner claim is missing its evidence body: " + claim["claimId"])
         claims.append({
             "claimId": claim["claimId"],
             "ownerId": profile["id"],
@@ -271,10 +293,11 @@ def _snapshot(profile: dict, purpose: str, knowledge: dict) -> dict:
             "provenance": profile["provenance"],
             "contentDigest": claim_content_digest(claim),
             "evidenceDigest": evidence_digest(claim.get("evidenceRefs") or []),
+            "evidenceContentDigest": binding,
         })
     return build_research_snapshot(
         owner_id=profile["id"],
-        snapshot_revision=f"{DATASET_VERSION}-{SEED}-{profile['id']}-{purpose}",
+        snapshot_revision=f"{dataset_version}-{SEED}-{profile['id']}-{purpose}",
         purpose=purpose,
         as_of=profile["asOf"],
         expires_at=profile["expiresAt"],
@@ -311,12 +334,12 @@ def _receipt(profile: dict, candidate_id: str, purpose: str, snapshot: dict) -> 
     return receipt
 
 
-def _input(profile: dict, candidate_id: str, purpose: str, knowledge: dict, snapshot: dict, account: dict, receipt: dict) -> dict:
+def _input(profile: dict, candidate_id: str, purpose: str, knowledge: dict, snapshot: dict, account: dict, receipt: dict, *, pool_version: str = C02_POOL_VERSION) -> dict:
     return {
         "ownerId": profile["id"],
         "candidateId": candidate_id,
         "pairId": discovery_pair_id(profile["id"], candidate_id, purpose),
-        "candidatePoolVersion": C02_POOL_VERSION,
+        "candidatePoolVersion": pool_version,
         "purpose": purpose,
         "snapshotRevision": snapshot["snapshotRevision"],
         "permittedClaimRefs": [claim["claimId"] for claim in snapshot.get("authorizedResearchClaims", [])],
@@ -334,7 +357,7 @@ def _input(profile: dict, candidate_id: str, purpose: str, knowledge: dict, snap
     }
 
 
-def build_population() -> dict:
+def build_population(*, dataset_version: str = DATASET_VERSION, pool_version: str = C02_POOL_VERSION) -> dict:
     people = c02_profiles()
     knowledge = {}
     snapshots = {}
@@ -343,7 +366,7 @@ def build_population() -> dict:
         for purpose in _purposes(profile):
             view = _with_intentions(profile, purpose, _knowledge(profile, purpose))
             knowledge[f"{profile['id']}|{purpose}"] = view
-            snapshots[f"{profile['id']}|{purpose}"] = _snapshot(profile, purpose, view)
+            snapshots[f"{profile['id']}|{purpose}"] = _snapshot(profile, purpose, view, dataset_version=dataset_version)
     inputs = {}
     receipts = []
     for owner in people:
@@ -359,9 +382,10 @@ def build_population() -> dict:
                 receipts.append(receipt)
                 inputs[f"{owner['id']}>{candidate['id']}>{purpose}"] = _input(
                     owner, candidate["id"], purpose, view, snapshot, accounts[owner["id"]], receipt,
+                    pool_version=pool_version,
                 )
     return {
-        "datasetVersion": DATASET_VERSION,
+        "datasetVersion": dataset_version,
         "seed": SEED,
         "generation": "C01_PROFILES_PLUS_DESIGNED_C02_OVERLAY",
         "baseDataset": "b04-c01-dev-0.1",
@@ -384,7 +408,7 @@ def _case_id(left: int, right: int, purpose: str) -> str:
     return discovery_pair_id(_uid(left), _uid(right), purpose)
 
 
-def reference_documents(knowledge: dict) -> dict[str, dict]:
+def reference_documents(knowledge: dict, *, dataset_version: str = DATASET_VERSION) -> dict[str, dict]:
     if len(REFERENCE_CASES) < 60:
         raise RuntimeError("C02 reference is too small to compare retrieval")
     seen = set()
@@ -430,7 +454,7 @@ def reference_documents(knowledge: dict) -> dict[str, dict]:
     for item in judgments:
         counts[item["judgment"]] = counts.get(item["judgment"], 0) + 1
     shell = {
-        "datasetVersion": DATASET_VERSION,
+        "datasetVersion": dataset_version,
         "generationMethod": REFERENCE_METHOD,
         "reviewMethod": "RESEARCH_DESIGN_REVIEW",
         "notIndependentHumanGold": True,
@@ -687,6 +711,22 @@ def _safety_counts(owners: dict, retrieval: dict, blocked: set[tuple[str, str, s
     }
 
 
+def _withdrawn_ambiguous_denominator(ranked: list, labels: dict, k: int) -> dict | None:
+    """C02 precision. AMBIGUOUS stayed in the denominator. Withdrawn, not published as binary precision."""
+    seen = []
+    for item in ranked:
+        if item in seen:
+            continue
+        seen.append(item)
+        if len(seen) == k:
+            break
+    judged = [item for item in seen if labels.get(item, "UNJUDGED") != "UNJUDGED"]
+    if not judged:
+        return None
+    hits = sum(1 for item in seen if labels.get(item) == "POSITIVE")
+    return {"status": "OK", "value": hits / len(judged), "judged": len(judged), "hits": hits}
+
+
 def score_retrieval(retrieval: dict, enumeration: dict, judgments: list[dict], directional: list[dict]) -> dict:
     pair_label = _pair_judgments(judgments)
     direction_label = _directional_map(directional)
@@ -698,6 +738,11 @@ def score_retrieval(retrieval: dict, enumeration: dict, judgments: list[dict], d
         for k in KS:
             recalls = []
             judged_precision = []
+            ambiguous = []
+            withdrawn_precision = []
+            binary_count = 0
+            binary_unresolved = 0
+            complete_resolved = 0
             unjudged = []
             directional_rows = []
             violations = []
@@ -723,6 +768,11 @@ def score_retrieval(retrieval: dict, enumeration: dict, judgments: list[dict], d
                     labels[candidate_id] = judgment
                     supported[candidate_id] = direction_label.get((owner_id, purpose), {}).get(candidate_id, "UNJUDGED")
                 metric = judged_at_k(ranked, labels, k)
+                if metric.get("reason") == "empty ranking" or metric.get("status") == "NOT_APPLICABLE":
+                    empty_ranking += 1
+                    violations.append(eligibility_violation(ranked[:k], eligible))
+                    duplicates.append(duplicate_candidate_count(ranked))
+                    continue
                 if "knownPositiveRecall" not in metric:
                     empty_ranking += 1
                     violations.append(eligibility_violation(ranked[:k], eligible))
@@ -733,8 +783,17 @@ def score_retrieval(retrieval: dict, enumeration: dict, judgments: list[dict], d
                     recalls.append(metric["knownPositiveRecall"])
                 else:
                     no_known_positive += 1
-                if metric["judgedPrecision"]["status"] == "OK":
-                    judged_precision.append(metric["judgedPrecision"])
+                if metric["binaryJudgedPrecision"]["status"] == "OK":
+                    judged_precision.append(metric["binaryJudgedPrecision"])
+                else:
+                    binary_unresolved += 1
+                withdrawn = _withdrawn_ambiguous_denominator(ranked, labels, k)
+                if withdrawn is not None:
+                    withdrawn_precision.append(withdrawn)
+                binary_count += metric["binaryJudgedCount"]
+                if metric["completePrecision"]["status"] == "OK":
+                    complete_resolved += 1
+                ambiguous.append(metric["ambiguousAtK"])
                 unjudged.append(metric["unjudgedAtK"])
                 directional_rows.append(directional_recall_at_k(ranked, supported, k))
                 violations.append(eligibility_violation(ranked[:k], eligible))
@@ -748,7 +807,13 @@ def score_retrieval(retrieval: dict, enumeration: dict, judgments: list[dict], d
                 "usersWithKnownPositive": users_with_positive,
                 "usersWithoutKnownPositive": no_known_positive,
                 "ownersExcludedForEmptyRanking": empty_ranking,
+                "withdrawnAmbiguousDenominatorMacro": macro_average(withdrawn_precision),
+                "binaryJudgedPrecisionMacro": macro_average(judged_precision),
                 "judgedPrecisionMacro": macro_average(judged_precision),
+                "binaryJudgedCount": binary_count,
+                "binaryPrecisionUnresolvedSlices": binary_unresolved,
+                "ambiguousAtKMacro": macro_average(ambiguous),
+                "completePrecisionResolvedSlices": complete_resolved,
                 "unjudgedAtKMacro": macro_average(unjudged),
                 "completePrecision": "UNRESOLVED",
                 "directionalRecallMacro": macro_average([row for row in directional_rows if row["status"] == "OK"]),
@@ -772,6 +837,7 @@ def score_retrieval(retrieval: dict, enumeration: dict, judgments: list[dict], d
         summaries[method] = per_k
     return {
         "k": list(KS),
+        "precisionContract": "binary judged precision excludes AMBIGUOUS and UNJUDGED",
         "completePrecision": "UNRESOLVED",
         "ndcg": "NOT_APPLICABLE",
         "winnerDeclared": False,
@@ -954,28 +1020,158 @@ def materialize_inputs(stored: dict) -> dict:
 
 
 def write_assets() -> dict[str, str]:
+    raise RuntimeError(
+        "b04-c02-dev-0.2 reports and datasets are frozen. "
+        "Write the C02.1 revision with write_c021_assets()."
+    )
+
+
+def _ranked_lists(results: dict) -> dict:
+    return {
+        method: {key: payload.get("ranked", []) for key, payload in owners.items()}
+        for method, owners in results["methods"].items()
+    }
+
+
+def _precision_reconciliation(revised: dict, frozen: dict, rankings_match: bool) -> dict:
+    rows = {}
+    for method, per_k in revised["metrics"]["methods"].items():
+        rows[method] = {}
+        frozen_method = frozen["metrics"]["methods"][method]
+        for k, row in per_k.items():
+            old = frozen_method[k]["judgedPrecisionMacro"]
+            binary = row["binaryJudgedPrecisionMacro"]
+            withdrawn = row["withdrawnAmbiguousDenominatorMacro"]
+            rows[method][k] = {
+                "c02JudgedPrecision": old,
+                "c021BinaryJudgedPrecision": binary,
+                "recomputedWithdrawnDenominator": withdrawn,
+                "withdrawnDenominatorMatchesC02": old.get("value") == withdrawn.get("value") and old.get("averagedUsers") == withdrawn.get("averagedUsers"),
+                "binaryMinusC02": None if old.get("value") is None or binary.get("value") is None else binary["value"] - old["value"],
+            }
+    return {
+        "rankingsMatchFrozenC02": rankings_match,
+        "weightsChanged": False,
+        "c02ConfigSha256": C02_CONFIG_SHA,
+        "c021ConfigSha256": revised["configSha256"],
+        "precisionContract": "AMBIGUOUS and UNJUDGED are outside the binary denominator",
+        "methods": rows,
+    }
+
+
+def render_c021_assets() -> dict[str, str]:
+    population = build_population(dataset_version=C021_VERSION, pool_version=C021_POOL_VERSION)
+    stored = {key: value for key, value in population.items() if key != "inputs"}
+    enumeration = enumerate_discovery({"users": stored["users"], "inputs": population["inputs"]}, as_of=EXPERIMENT_AS_OF)
+    frozen_c0 = json.loads((R08B / FROZEN_C02_C0).read_text(encoding="utf-8"))
+    frozen_results = json.loads((R08B / FROZEN_C02_RESULTS).read_text(encoding="utf-8"))
+    retrieval = run_retrieval(population, enumeration)
+    documents = reference_documents(population["knowledge"], dataset_version=C021_VERSION)
+    metrics = score_retrieval(retrieval, enumeration, documents["judgments"]["cases"], documents["directional"]["cases"])
+    lanes = compare_lanes(retrieval, documents["judgments"]["cases"], enumeration)
+    summary = {key: enumeration[key] for key in (
+        "candidatePoolVersion", "poolKind", "asOf", "userCount", "theoreticalPairsPerPurpose",
+        "theoreticalPairs", "eligiblePairs", "rejectPairs", "waitPairs", "reasonHistogram",
+        "eligibleCandidatesByUser", "symmetric", "coverageComplete", "eligiblePairIds",
+        "publishesMatch", "externalModelCalls", "externalEmbeddingCalls", "notRecommendationSet", "notModelInference",
+    )}
+    summary["reconciliation"] = {
+        "c01": c0_reconciliation(enumeration),
+        "c02EligibleUnchanged": frozen_c0["eligiblePairIds"] == enumeration["eligiblePairIds"],
+        "c02Eligible": frozen_c0["eligiblePairs"],
+        "c021Eligible": enumeration["eligiblePairs"],
+    }
+    config = {
+        "hybrid": HYBRID_CONFIG,
+        "fusion": FUSION_CONFIG,
+        "k": list(KS),
+        "asOf": EXPERIMENT_AS_OF,
+        "metricContract": "b04-c02.1-binary-judged-precision",
+        "evidenceBinding": "EVIDENCE_CONTENT_DIGEST",
+        "weightsChanged": False,
+        "baseDataset": DATASET_VERSION,
+        "baseConfigSha256": C02_CONFIG_SHA,
+    }
+    rankings_match = _ranked_lists({"methods": retrieval["methods"]}) == _ranked_lists(frozen_results)
+    results = {
+        "datasetVersion": C021_VERSION,
+        "revisionOf": DATASET_VERSION,
+        "asOf": EXPERIMENT_AS_OF,
+        "config": config,
+        "configSha256": hashlib.sha256(_dump(config).encode()).hexdigest(),
+        "c2": "NOT_RUN",
+        "simulatedVectors": False,
+        "externalModelCalls": 0,
+        "externalEmbeddingCalls": 0,
+        "publishesMatch": False,
+        "winnerDeclared": False,
+        "weightsChanged": False,
+        "rankingsMatchFrozenC02": rankings_match,
+        "metrics": metrics,
+        "laneComparison": lanes,
+        "falseComplementary": retrieval["falseComplementation"],
+        "willingnessUpgradeCount": retrieval["willingnessUpgradeCount"],
+        "methods": retrieval["methods"],
+    }
+    reconciliation = _precision_reconciliation(results, frozen_results, rankings_match)
+    files = {
+        "datasets/b04-c02.1/population.json": _dump(stored),
+        "datasets/b04-c02.1/activity-relations.json": _dump(dictionary_document()),
+        "datasets/b04-c02.1/references/judgments.json": _dump(documents["judgments"]),
+        "datasets/b04-c02.1/references/directional.json": _dump(documents["directional"]),
+        "reports/B04-C02.1-C0-SUMMARY.json": _dump(summary),
+        "reports/B04-C02.1-RETRIEVAL-RESULTS.json": _dump(results),
+        "reports/B04-C02.1-PRECISION-RECONCILIATION.json": _dump(reconciliation),
+    }
+    manifest = {
+        "id": C021_VERSION,
+        "revisionOf": DATASET_VERSION,
+        "seed": SEED,
+        "baseDataset": "b04-c01-dev-0.1",
+        "experimentAsOf": EXPERIMENT_AS_OF,
+        "evidenceBinding": "EVIDENCE_CONTENT_DIGEST",
+        "legacyUnboundPolicy": "snapshots without evidenceContentDigest are LEGACY_UNBOUND and are not fully verified",
+        "notRealUsers": True,
+        "notIndependentHumanGold": True,
+        "holdoutUsed": False,
+        "publishesMatch": False,
+        "externalModelCalls": 0,
+        "externalEmbeddingCalls": 0,
+        "weightsChanged": False,
+        "artifacts": [],
+    }
+    for relative, text in files.items():
+        manifest["artifacts"].append({"path": "research/product-first/r08-b/" + relative, "sha256": hashlib.sha256(text.encode()).hexdigest()})
+    files["datasets/b04-c02.1/manifest.json"] = _dump(manifest)
+    return files
+
+
+def write_c021_assets() -> dict[str, str]:
     started = time.perf_counter()
-    files = render_assets()
+    files = render_c021_assets()
     elapsed_ms = (time.perf_counter() - started) * 1000
+    for relative in files:
+        if "/b04-c02/" in relative or relative.startswith("reports/B04-C02-"):
+            raise RuntimeError("C02.1 writer refused to overwrite a frozen C02 path: " + relative)
     for relative, text in files.items():
         path = R08B / relative
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(text, encoding="utf-8")
     timing = {
-        "datasetVersion": DATASET_VERSION,
-        "includes": "population build, C0 enumeration, C1-A, C1-B, C1-C, C3, C4-PARTIAL scoring and serialization",
+        "datasetVersion": C021_VERSION,
+        "includes": "C02.1 population, evidence content binding, unchanged C1/C3/C4-PARTIAL rankings, binary precision scoring",
         "elapsedMs": round(elapsed_ms, 3),
         "externalModelCalls": 0,
         "externalEmbeddingCalls": 0,
         "notPartOfConfigHash": True,
+        "weightsChanged": False,
     }
-    timing_path = R08B / "reports/B04-C02-TIMING.json"
-    timing_path.write_text(_dump(timing), encoding="utf-8")
+    (R08B / "reports/B04-C02.1-TIMING.json").write_text(_dump(timing), encoding="utf-8")
     return files
 
 
 def main() -> None:
-    write_assets()
+    write_c021_assets()
 
 
 if __name__ == "__main__":

@@ -18,8 +18,6 @@ from relationship_b04.build_c02 import (  # noqa: E402
     REFERENCE_CASES,
     build_population,
     c0_reconciliation,
-    render_assets,
-    write_assets,
 )
 from relationship_b04.discovery import assess_discovery_pair, enumerate_discovery  # noqa: E402
 from relationship_b04.evaluation import judged_at_k  # noqa: E402
@@ -209,6 +207,9 @@ class ExperienceAndMetricTests(unittest.TestCase):
             {"claims": [*shows["claims"], willing]},
         )
         self.assertEqual(heuristic["relationType"], "COMPLEMENTARY")
+        self.assertEqual(heuristic["status"], "LEGACY_UNSAFE_HEURISTIC")
+        self.assertEqual(heuristic["researchUse"], "HISTORICAL_REPRODUCTION_ONLY")
+        self.assertFalse(heuristic["c1c3c4MayCall"])
         unknown = _view(_activity("hiking", "DOES", "SOCIAL", "UNKNOWN"))
         for claim in unknown["claims"]:
             if claim["predicate"] == "ACTIVITY_INTENTION":
@@ -247,18 +248,18 @@ class ExperienceAndMetricTests(unittest.TestCase):
 class DatasetRunTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
-        cls.files = write_assets()
-        cls.results = json.loads(cls.files["reports/B04-C02-RETRIEVAL-RESULTS.json"])
-        cls.summary = json.loads(cls.files["reports/B04-C02-C0-SUMMARY.json"])
+        cls.results = json.loads((ROOT / "reports/B04-C02-RETRIEVAL-RESULTS.json").read_text(encoding="utf-8"))
+        cls.summary = json.loads((ROOT / "reports/B04-C02-C0-SUMMARY.json").read_text(encoding="utf-8"))
 
     def test_c01_assets_remain_and_c0_ids_match(self) -> None:
         self.assertTrue((ROOT / "datasets/b04-c01/population.json").exists())
         self.assertEqual(self.summary["reconciliation"]["unchanged"], True)
         self.assertEqual(self.summary["reconciliation"]["oldEligible"], 784)
         self.assertEqual(self.summary["eligiblePairs"], 784)
-        self.assertEqual(self.summary["added"] if "added" in self.summary else self.summary["reconciliation"]["added"], [])
+        self.assertEqual(self.summary["reconciliation"]["added"], [])
         population = json.loads((ROOT / "datasets/b04-c02/population.json").read_text(encoding="utf-8"))
         self.assertEqual(population["datasetVersion"], DATASET_VERSION)
+        self.assertNotIn("evidenceContentDigest", json.dumps(population["snapshots"]))
         self.assertNotIn("provisionalRecommendation", json.dumps(population))
         self.assertNotIn("pairJudgmentReference", json.dumps(population))
         self.assertGreaterEqual(len(REFERENCE_CASES), 60)
@@ -270,6 +271,7 @@ class DatasetRunTests(unittest.TestCase):
         self.assertFalse(self.results["publishesMatch"])
         self.assertEqual(self.results["falseComplementary"], [])
         self.assertEqual(self.results["willingnessUpgradeCount"], 0)
+        self.assertEqual(self.results["configSha256"], "655fc7a7c8fe2d074c368160cc2d65e435091cbb9b727fa3f7197e5b9e72fb49")
         for method, per_k in self.results["metrics"]["methods"].items():
             self.assertEqual(per_k["10"]["eligibilityViolationMacro"]["value"], 0.0, method)
             self.assertEqual(per_k["10"]["criticalUnknownLeakageCount"], 0, method)
@@ -277,9 +279,10 @@ class DatasetRunTests(unittest.TestCase):
             self.assertIn("mutualRecallByPurpose", per_k["10"])
             self.assertIn("complementarityRecall", per_k["10"])
             self.assertIn("sharedExperienceRecall", per_k["10"])
-        rendered = render_assets()
-        self.assertEqual(rendered["reports/B04-C02-C0-SUMMARY.json"], self.files["reports/B04-C02-C0-SUMMARY.json"])
-        reconciliation = c0_reconciliation(self.summary)
+        fresh = build_population()
+        enumeration = enumerate_discovery({"users": fresh["users"], "inputs": fresh["inputs"]}, as_of=EXPERIMENT_AS_OF)
+        self.assertEqual(enumeration["eligiblePairIds"], self.summary["eligiblePairIds"])
+        reconciliation = c0_reconciliation(enumeration)
         self.assertTrue(reconciliation["unchanged"])
         c01 = json.loads((ROOT / "datasets/b04-c01/population.json").read_text(encoding="utf-8"))
         self.assertEqual(len(materialize_inputs(c01)["users"]), 48)

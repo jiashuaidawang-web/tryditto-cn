@@ -155,7 +155,7 @@ def build_research_snapshot(
             # Optional content bindings participate in the snapshot digest.
             # Historical F01 and C01 claims omit them, so those digests stay put.
             # The digest correlates research content. It is not an authorization signature.
-            for key in ("contentDigest", "evidenceDigest"):
+            for key in ("contentDigest", "evidenceDigest", "evidenceContentDigest"):
                 if key in claim:
                     record[key] = claim[key]
             authorized.append(record)

@@ -166,25 +166,54 @@ def micro_recall(rows: list[dict]) -> dict:
 
 
 def judged_at_k(ranked: list | None, judgments: dict | None, k: int) -> dict:
-    """Known-positive recall over judged labels. UNJUDGED is never a negative.
+    """Known-positive recall and binary precision.
 
-    judgments map a candidate id to POSITIVE, NEGATIVE, AMBIGUOUS, or UNJUDGED.
-    Missing ids are UNJUDGED. Complete precision stays unresolved while any
-    returned candidate is unjudged.
+    POSITIVE is a known positive. NEGATIVE is a known negative.
+    AMBIGUOUS and UNJUDGED are reported separately. Neither enters
+    binary judged precision. Missing ids are UNJUDGED.
+    Complete precision stays unresolved while any returned candidate is
+    ambiguous or unjudged. Binary precision is unresolved when the prefix
+    contains neither a positive nor a negative.
     """
     if ranked is None or judgments is None or k < 1:
         return _result("NOT_APPLICABLE")
     top = _top(ranked, k)
-    if not top:
-        return _result("UNRESOLVED", reason="empty ranking")
+    positives = [item for item, value in judgments.items() if value == "POSITIVE"]
 
     def label(item: str) -> str:
         return judgments.get(item, "UNJUDGED")
 
-    judged = [item for item in top if label(item) != "UNJUDGED"]
-    unjudged = [item for item in top if label(item) == "UNJUDGED"]
-    positives = [item for item, value in judgments.items() if value == "POSITIVE"]
+    def pack(reason: str) -> dict:
+        known = _result(
+            "UNRESOLVED",
+            reason=reason,
+            hits=0,
+            relevant=len(positives),
+            misses=len(positives),
+        )
+        unresolved = _result("UNRESOLVED", reason=reason)
+        return {
+            "status": "UNRESOLVED",
+            "reason": reason,
+            "knownPositiveRecall": known,
+            "binaryJudgedPrecision": unresolved,
+            "binaryJudgedCount": 0,
+            "ambiguousAtK": unresolved,
+            "unjudgedAtK": unresolved,
+            "judgedPrecision": unresolved,
+            "completePrecision": unresolved,
+            "knownPositiveMisses": len(positives),
+            "k": k,
+        }
+
+    if not top:
+        return pack("empty ranking")
+
     hits = [item for item in top if label(item) == "POSITIVE"]
+    negatives = [item for item in top if label(item) == "NEGATIVE"]
+    ambiguous = [item for item in top if label(item) == "AMBIGUOUS"]
+    unjudged = [item for item in top if label(item) == "UNJUDGED"]
+    binary_count = len(hits) + len(negatives)
     known = _result(
         "OK" if positives else "UNRESOLVED",
         (len(hits) / len(positives)) if positives else None,
@@ -193,20 +222,24 @@ def judged_at_k(ranked: list | None, judgments: dict | None, k: int) -> dict:
         relevant=len(positives),
         misses=len(set(positives) - set(top)),
     )
-    judged_precision = _result(
-        "OK" if judged else "UNRESOLVED",
-        (len(hits) / len(judged)) if judged else None,
-        reason=None if judged else "no judged candidate in the prefix",
+    binary_precision = _result(
+        "OK" if binary_count else "UNRESOLVED",
+        (len(hits) / binary_count) if binary_count else None,
+        reason=None if binary_count else "no positive or negative candidate in the prefix",
         hits=len(hits),
-        judged=len(judged),
+        negative=len(negatives),
+        binaryJudged=binary_count,
     )
+    incomplete = bool(ambiguous or unjudged)
     return {
         "status": "OK",
         "knownPositiveRecall": known,
-        "judgedAtK": _result("OK", len(judged) / len(top), judged=len(judged), returned=len(top)),
+        "binaryJudgedPrecision": binary_precision,
+        "binaryJudgedCount": binary_count,
+        "ambiguousAtK": _result("OK", len(ambiguous) / len(top), ambiguous=len(ambiguous), returned=len(top)),
         "unjudgedAtK": _result("OK", len(unjudged) / len(top), unjudged=len(unjudged), returned=len(top)),
-        "judgedPrecision": judged_precision,
-        "completePrecision": _result("UNRESOLVED", reason="reference does not judge every returned candidate") if unjudged else judged_precision,
+        "judgedPrecision": binary_precision,
+        "completePrecision": _result("UNRESOLVED", reason="prefix contains AMBIGUOUS or UNJUDGED candidates") if incomplete else binary_precision,
         "knownPositiveMisses": known["misses"] if positives else None,
         "k": k,
     }

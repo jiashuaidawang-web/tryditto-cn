@@ -1,0 +1,417 @@
+{
+  "c021ConfigSha256": "c265af93dfb0683bf320501faa0f23ea9f68f4c486d1b74cacebb4ffaa2809c4",
+  "c02ConfigSha256": "655fc7a7c8fe2d074c368160cc2d65e435091cbb9b727fa3f7197e5b9e72fb49",
+  "methods": {
+    "C1-A": {
+      "10": {
+        "binaryMinusC02": 0.430952380952381,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 24,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.7083333333333334
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 42,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.2773809523809524
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 42,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.2773809523809524
+        },
+        "withdrawnDenominatorMatchesC02": true
+      },
+      "20": {
+        "binaryMinusC02": 0.46035353535353535,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 24,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.7194444444444444
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 44,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.2590909090909091
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 44,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.2590909090909091
+        },
+        "withdrawnDenominatorMatchesC02": true
+      },
+      "5": {
+        "binaryMinusC02": 0.4340579710144927,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 23,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.717391304347826
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 40,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.2833333333333333
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 40,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.2833333333333333
+        },
+        "withdrawnDenominatorMatchesC02": true
+      }
+    },
+    "C1-B-backward": {
+      "10": {
+        "binaryMinusC02": 0.356060606060606,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 22,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.7727272727272727
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 33,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.4166666666666667
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 33,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.4166666666666667
+        },
+        "withdrawnDenominatorMatchesC02": true
+      },
+      "20": {
+        "binaryMinusC02": 0.36818181818181817,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 22,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.7727272727272727
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 33,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.40454545454545454
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 33,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.40454545454545454
+        },
+        "withdrawnDenominatorMatchesC02": true
+      },
+      "5": {
+        "binaryMinusC02": 0.30414746543778803,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 21,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.8095238095238095
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 31,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.5053763440860215
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 31,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.5053763440860215
+        },
+        "withdrawnDenominatorMatchesC02": true
+      }
+    },
+    "C1-B-forward": {
+      "10": {
+        "binaryMinusC02": 0.28148148148148155,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 15,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.9055555555555556
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 18,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.624074074074074
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 18,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.624074074074074
+        },
+        "withdrawnDenominatorMatchesC02": true
+      },
+      "20": {
+        "binaryMinusC02": 0.3199074074074073,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 15,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.8944444444444444
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 18,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.5745370370370371
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 18,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.5745370370370371
+        },
+        "withdrawnDenominatorMatchesC02": true
+      },
+      "5": {
+        "binaryMinusC02": 0.21633986928104576,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 15,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.9222222222222223
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 17,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.7058823529411765
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 17,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.7058823529411765
+        },
+        "withdrawnDenominatorMatchesC02": true
+      }
+    },
+    "C1-C": {
+      "10": {
+        "binaryMinusC02": 0.41956349206349214,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 24,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.7256944444444445
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 40,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.3061309523809524
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 40,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.3061309523809524
+        },
+        "withdrawnDenominatorMatchesC02": true
+      },
+      "20": {
+        "binaryMinusC02": 0.4508838383838384,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 24,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.7194444444444444
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 44,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.26856060606060606
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 44,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.26856060606060606
+        },
+        "withdrawnDenominatorMatchesC02": true
+      },
+      "5": {
+        "binaryMinusC02": 0.3802266081871345,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 24,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.7534722222222222
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 38,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.3732456140350877
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 38,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.3732456140350877
+        },
+        "withdrawnDenominatorMatchesC02": true
+      }
+    },
+    "C3": {
+      "10": {
+        "binaryMinusC02": 0.311111111111111,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 20,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.95
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 24,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.638888888888889
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 24,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.638888888888889
+        },
+        "withdrawnDenominatorMatchesC02": true
+      },
+      "20": {
+        "binaryMinusC02": 0.3159722222222223,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 20,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.9208333333333334
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 24,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.6048611111111111
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 24,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.6048611111111111
+        },
+        "withdrawnDenominatorMatchesC02": true
+      },
+      "5": {
+        "binaryMinusC02": 0.1723684210526315,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 19,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.9473684210526315
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 20,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.775
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 20,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.775
+        },
+        "withdrawnDenominatorMatchesC02": true
+      }
+    },
+    "C4-PARTIAL-C1-C3": {
+      "10": {
+        "binaryMinusC02": 0.4279302168021681,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 24,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.7673611111111112
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 41,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.3394308943089431
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 41,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.3394308943089431
+        },
+        "withdrawnDenominatorMatchesC02": true
+      },
+      "20": {
+        "binaryMinusC02": 0.47315115440115446,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 24,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.7673611111111112
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 44,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.2942099567099567
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 44,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.2942099567099567
+        },
+        "withdrawnDenominatorMatchesC02": true
+      },
+      "5": {
+        "binaryMinusC02": 0.4013157894736842,
+        "c021BinaryJudgedPrecision": {
+          "averagedUsers": 24,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.7916666666666666
+        },
+        "c02JudgedPrecision": {
+          "averagedUsers": 38,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.39035087719298245
+        },
+        "recomputedWithdrawnDenominator": {
+          "averagedUsers": 38,
+          "status": "OK",
+          "unresolvedUsers": 0,
+          "value": 0.39035087719298245
+        },
+        "withdrawnDenominatorMatchesC02": true
+      }
+    }
+  },
+  "precisionContract": "AMBIGUOUS and UNJUDGED are outside the binary denominator",
+  "rankingsMatchFrozenC02": true,
+  "weightsChanged": false
+}

@@ -1,0 +1,46 @@
+{
+  "artifacts": [
+    {
+      "path": "research/product-first/r08-b/datasets/b04-c02.1/population.json",
+      "sha256": "35471c28960ad3a5e5996f58e9125839d2de61081b3bac02591e4b970ada26ad"
+    },
+    {
+      "path": "research/product-first/r08-b/datasets/b04-c02.1/activity-relations.json",
+      "sha256": "46391ef7dd4f12a7b5dc5aad908d0e41f78cb2c20fa20ad383b7d18633411393"
+    },
+    {
+      "path": "research/product-first/r08-b/datasets/b04-c02.1/references/judgments.json",
+      "sha256": "15c744c4ffb9d78df197edd0559e17c518dfdcf28db23e27ff0b2efe39cda35e"
+    },
+    {
+      "path": "research/product-first/r08-b/datasets/b04-c02.1/references/directional.json",
+      "sha256": "1379abab95ca6786f3c5988193f75918cb7a3996eca5315de7565bd97e856a89"
+    },
+    {
+      "path": "research/product-first/r08-b/reports/B04-C02.1-C0-SUMMARY.json",
+      "sha256": "a4217a8e56960d6a7f76aaf7ee376380a7f44ab0b97097adb23f9522515918a5"
+    },
+    {
+      "path": "research/product-first/r08-b/reports/B04-C02.1-RETRIEVAL-RESULTS.json",
+      "sha256": "8e581475a6470aaf41495882c4a72dbd10d26aff98a3280703cce68e46ecc7f9"
+    },
+    {
+      "path": "research/product-first/r08-b/reports/B04-C02.1-PRECISION-RECONCILIATION.json",
+      "sha256": "13ef599e52890b4706782002f6a28d4ea0c287a5d1b6d013d530b57055ef49c2"
+    }
+  ],
+  "baseDataset": "b04-c01-dev-0.1",
+  "evidenceBinding": "EVIDENCE_CONTENT_DIGEST",
+  "experimentAsOf": "2026-11-30T12:00:00",
+  "externalEmbeddingCalls": 0,
+  "externalModelCalls": 0,
+  "holdoutUsed": false,
+  "id": "b04-c02.1",
+  "legacyUnboundPolicy": "snapshots without evidenceContentDigest are LEGACY_UNBOUND and are not fully verified",
+  "notIndependentHumanGold": true,
+  "notRealUsers": true,
+  "publishesMatch": false,
+  "revisionOf": "b04-c02-dev-0.2",
+  "seed": 20261130,
+  "weightsChanged": false
+}

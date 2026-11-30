@@ -1,0 +1,3475 @@
+{
+  "cases": [
+    {
+      "candidateId": "c01-u02",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u02__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "MUTUAL_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u01-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u01-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u02",
+      "pairId": "c01-u01__c01-u02__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "MUTUAL_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u02-ROMANTIC_MATCH-PREFERS-cooking-5",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u02-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u02-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u02-ROMANTIC_MATCH-PREFERS-cooking-5-evidence",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u34",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "MUTUAL_SIMILAR_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u01-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u01-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u34",
+      "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "MUTUAL_SIMILAR_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u34-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u34-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u34-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u34-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u34",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u02",
+      "pairId": "c01-u02__c01-u34__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "PREFERENCE_AND_SHARED_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u02-ROMANTIC_MATCH-PREFERS-cooking-5",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u02-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u02-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u02-ROMANTIC_MATCH-PREFERS-cooking-5-evidence",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u02",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u34",
+      "pairId": "c01-u02__c01-u34__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "PREFERENCE_AND_SHARED_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u34-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u34-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u34-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u34-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u45",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u45__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SHARED_MUSIC"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u01-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u01-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u45",
+      "pairId": "c01-u01__c01-u45__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SHARED_MUSIC"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u45-ROMANTIC_MATCH-ACTIVITY-music-2",
+        "c01-u45-ROMANTIC_MATCH-PREFERS-music-4",
+        "c01-u45-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u45-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u45-ROMANTIC_MATCH-ACTIVITY-music-2-evidence",
+        "c01-u45-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u45-ROMANTIC_MATCH-PREFERS-music-4-evidence",
+        "c01-u45-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u45",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u05",
+      "pairId": "c01-u05__c01-u45__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u05-ROMANTIC_MATCH-ACTIVITY-music-2",
+        "c01-u05-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u05-ROMANTIC_MATCH-GOAL-BOTH-1-evidence",
+        "c01-u05-ROMANTIC_MATCH-ACTIVITY-music-2-evidence",
+        "c01-u05-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u05-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u05",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u45",
+      "pairId": "c01-u05__c01-u45__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u45-ROMANTIC_MATCH-ACTIVITY-music-2",
+        "c01-u45-ROMANTIC_MATCH-PREFERS-music-4",
+        "c01-u45-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u45-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u45-ROMANTIC_MATCH-ACTIVITY-music-2-evidence",
+        "c01-u45-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u45-ROMANTIC_MATCH-PREFERS-music-4-evidence",
+        "c01-u45-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u06",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u05",
+      "pairId": "c01-u05__c01-u06__FRIENDSHIP_MATCH",
+      "purpose": "FRIENDSHIP_MATCH",
+      "reasonCodes": [
+        "FRIENDSHIP_SAME_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u05-FRIENDSHIP_MATCH-ACTIVITY-music-2",
+        "c01-u05-FRIENDSHIP_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u05-FRIENDSHIP_MATCH-GOAL-BOTH-1-evidence",
+        "c01-u05-FRIENDSHIP_MATCH-ACTIVITY-music-2-evidence",
+        "c01-u05-FRIENDSHIP_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u05-FRIENDSHIP_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u05",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u06",
+      "pairId": "c01-u05__c01-u06__FRIENDSHIP_MATCH",
+      "purpose": "FRIENDSHIP_MATCH",
+      "reasonCodes": [
+        "FRIENDSHIP_SAME_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u06-FRIENDSHIP_MATCH-ACTIVITY-music-2",
+        "c01-u06-FRIENDSHIP_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u06-FRIENDSHIP_MATCH-GOAL-FRIENDSHIP-1-evidence",
+        "c01-u06-FRIENDSHIP_MATCH-ACTIVITY-music-2-evidence",
+        "c01-u06-FRIENDSHIP_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u06-FRIENDSHIP_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u06",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u05",
+      "pairId": "c01-u05__c01-u06__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "GOAL_INCOMPATIBLE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u05-ROMANTIC_MATCH-ACTIVITY-music-2",
+        "c01-u05-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u05",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u06",
+      "pairId": "c01-u05__c01-u06__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "GOAL_INCOMPATIBLE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u02",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u02__FRIENDSHIP_MATCH",
+      "purpose": "FRIENDSHIP_MATCH",
+      "reasonCodes": [
+        "PURPOSE_NOT_DECLARED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u02",
+      "pairId": "c01-u01__c01-u02__FRIENDSHIP_MATCH",
+      "purpose": "FRIENDSHIP_MATCH",
+      "reasonCodes": [
+        "PURPOSE_NOT_DECLARED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u10",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u09",
+      "pairId": "c01-u09__c01-u10__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "COMPLEMENTARY_ROLE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u09-ROMANTIC_MATCH-ACTIVITY-guitar-2",
+        "c01-u09-ROMANTIC_MATCH-PREFERS-live_shows-4",
+        "c01-u09-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u09-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u09-ROMANTIC_MATCH-ACTIVITY-guitar-2-evidence",
+        "c01-u09-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u09-ROMANTIC_MATCH-PREFERS-live_shows-4-evidence",
+        "c01-u09-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u09",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u10",
+      "pairId": "c01-u09__c01-u10__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "COMPLEMENTARY_ROLE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u10-ROMANTIC_MATCH-ACTIVITY-live_shows-2",
+        "c01-u10-ROMANTIC_MATCH-PREFERS-guitar-4",
+        "c01-u10-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u10-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u10-ROMANTIC_MATCH-ACTIVITY-live_shows-2-evidence",
+        "c01-u10-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u10-ROMANTIC_MATCH-PREFERS-guitar-4-evidence",
+        "c01-u10-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u35",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u09",
+      "pairId": "c01-u09__c01-u35__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "COMPLEMENTARY_ROLE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u09-ROMANTIC_MATCH-ACTIVITY-guitar-2",
+        "c01-u09-ROMANTIC_MATCH-PREFERS-live_shows-4",
+        "c01-u09-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u09-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u09-ROMANTIC_MATCH-ACTIVITY-guitar-2-evidence",
+        "c01-u09-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u09-ROMANTIC_MATCH-PREFERS-live_shows-4-evidence",
+        "c01-u09-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u09",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u35",
+      "pairId": "c01-u09__c01-u35__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "COMPLEMENTARY_ROLE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u35-ROMANTIC_MATCH-ACTIVITY-live_shows-2",
+        "c01-u35-ROMANTIC_MATCH-PREFERS-guitar-4",
+        "c01-u35-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u35-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u35-ROMANTIC_MATCH-ACTIVITY-live_shows-2-evidence",
+        "c01-u35-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u35-ROMANTIC_MATCH-PREFERS-guitar-4-evidence",
+        "c01-u35-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u10",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u39",
+      "pairId": "c01-u10__c01-u39__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "COMPLEMENTARY_ROLE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u39-ROMANTIC_MATCH-ACTIVITY-guitar-2",
+        "c01-u39-ROMANTIC_MATCH-PREFERS-live_shows-4",
+        "c01-u39-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u39-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u39-ROMANTIC_MATCH-ACTIVITY-guitar-2-evidence",
+        "c01-u39-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u39-ROMANTIC_MATCH-PREFERS-live_shows-4-evidence",
+        "c01-u39-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u39",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u10",
+      "pairId": "c01-u10__c01-u39__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "COMPLEMENTARY_ROLE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u10-ROMANTIC_MATCH-ACTIVITY-live_shows-2",
+        "c01-u10-ROMANTIC_MATCH-PREFERS-guitar-4",
+        "c01-u10-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u10-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u10-ROMANTIC_MATCH-ACTIVITY-live_shows-2-evidence",
+        "c01-u10-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u10-ROMANTIC_MATCH-PREFERS-guitar-4-evidence",
+        "c01-u10-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u39",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u38",
+      "pairId": "c01-u38__c01-u39__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "COMPLEMENTARY_ROLE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u38-ROMANTIC_MATCH-ACTIVITY-live_shows-2",
+        "c01-u38-ROMANTIC_MATCH-PREFERS-guitar-4",
+        "c01-u38-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u38-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u38-ROMANTIC_MATCH-ACTIVITY-live_shows-2-evidence",
+        "c01-u38-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u38-ROMANTIC_MATCH-PREFERS-guitar-4-evidence",
+        "c01-u38-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u38",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u39",
+      "pairId": "c01-u38__c01-u39__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "COMPLEMENTARY_ROLE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u39-ROMANTIC_MATCH-ACTIVITY-guitar-2",
+        "c01-u39-ROMANTIC_MATCH-PREFERS-live_shows-4",
+        "c01-u39-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u39-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u39-ROMANTIC_MATCH-ACTIVITY-guitar-2-evidence",
+        "c01-u39-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u39-ROMANTIC_MATCH-PREFERS-live_shows-4-evidence",
+        "c01-u39-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u39",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u35",
+      "pairId": "c01-u35__c01-u39__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "COMPLEMENTARY_ROLE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u35-ROMANTIC_MATCH-ACTIVITY-live_shows-2",
+        "c01-u35-ROMANTIC_MATCH-PREFERS-guitar-4",
+        "c01-u35-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u35-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u35-ROMANTIC_MATCH-ACTIVITY-live_shows-2-evidence",
+        "c01-u35-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u35-ROMANTIC_MATCH-PREFERS-guitar-4-evidence",
+        "c01-u35-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u35",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u39",
+      "pairId": "c01-u35__c01-u39__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "COMPLEMENTARY_ROLE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u39-ROMANTIC_MATCH-ACTIVITY-guitar-2",
+        "c01-u39-ROMANTIC_MATCH-PREFERS-live_shows-4",
+        "c01-u39-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u39-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u39-ROMANTIC_MATCH-ACTIVITY-guitar-2-evidence",
+        "c01-u39-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u39-ROMANTIC_MATCH-PREFERS-live_shows-4-evidence",
+        "c01-u39-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u22",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u21",
+      "pairId": "c01-u21__c01-u22__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "LOW_SIMILARITY_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u21-ROMANTIC_MATCH-ACTIVITY-games-2",
+        "c01-u21-ROMANTIC_MATCH-PREFERS-photography-4",
+        "c01-u21-ROMANTIC_MATCH-ACTIVITY_INTENTION-games"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u21-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u21-ROMANTIC_MATCH-ACTIVITY-games-2-evidence",
+        "c01-u21-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u21-ROMANTIC_MATCH-PREFERS-photography-4-evidence",
+        "c01-u21-ROMANTIC_MATCH-ACTIVITY_INTENTION-games-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u21",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u22",
+      "pairId": "c01-u21__c01-u22__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "LOW_SIMILARITY_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u22-ROMANTIC_MATCH-ACTIVITY-photography-2",
+        "c01-u22-ROMANTIC_MATCH-PREFERS-games-4",
+        "c01-u22-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u22-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u22-ROMANTIC_MATCH-ACTIVITY-photography-2-evidence",
+        "c01-u22-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u22-ROMANTIC_MATCH-PREFERS-games-4-evidence",
+        "c01-u22-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u37",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u21",
+      "pairId": "c01-u21__c01-u37__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "LOW_SIMILARITY_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u21-ROMANTIC_MATCH-ACTIVITY-games-2",
+        "c01-u21-ROMANTIC_MATCH-PREFERS-photography-4",
+        "c01-u21-ROMANTIC_MATCH-ACTIVITY_INTENTION-games"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u21-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u21-ROMANTIC_MATCH-ACTIVITY-games-2-evidence",
+        "c01-u21-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u21-ROMANTIC_MATCH-PREFERS-photography-4-evidence",
+        "c01-u21-ROMANTIC_MATCH-ACTIVITY_INTENTION-games-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u21",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u37",
+      "pairId": "c01-u21__c01-u37__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "LOW_SIMILARITY_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY-photography-2",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY-games-3",
+        "c01-u37-ROMANTIC_MATCH-PREFERS-games-5",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY_INTENTION-games"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u37-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY-photography-2-evidence",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY-games-3-evidence",
+        "c01-u37-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u37-ROMANTIC_MATCH-PREFERS-games-5-evidence",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY_INTENTION-games-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u36",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u04",
+      "pairId": "c01-u04__c01-u36__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SHARED_CONTEXT_AND_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY-hiking-2",
+        "c01-u04-ROMANTIC_MATCH-PREFERS-photography-4",
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u04-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+        "c01-u04-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u04-ROMANTIC_MATCH-PREFERS-photography-4-evidence",
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u04",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u36",
+      "pairId": "c01-u04__c01-u36__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SHARED_CONTEXT_AND_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY-hiking-2",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY-photography-3",
+        "c01-u36-ROMANTIC_MATCH-PREFERS-hiking-5",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u36-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY-photography-3-evidence",
+        "c01-u36-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u36-ROMANTIC_MATCH-PREFERS-hiking-5-evidence",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking-evidence",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u44",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u04",
+      "pairId": "c01-u04__c01-u44__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "DIRECTIONAL_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY-hiking-2",
+        "c01-u04-ROMANTIC_MATCH-PREFERS-photography-4",
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u04-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+        "c01-u04-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u04-ROMANTIC_MATCH-PREFERS-photography-4-evidence",
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u04",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u44",
+      "pairId": "c01-u04__c01-u44__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "DIRECTIONAL_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u44-ROMANTIC_MATCH-ACTIVITY-photography-2",
+        "c01-u44-ROMANTIC_MATCH-PREFERS-hiking-4",
+        "c01-u44-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u44-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u44-ROMANTIC_MATCH-ACTIVITY-photography-2-evidence",
+        "c01-u44-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u44-ROMANTIC_MATCH-PREFERS-hiking-4-evidence",
+        "c01-u44-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u44",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u36",
+      "pairId": "c01-u36__c01-u44__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SHARED_CONTEXT"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY-hiking-2",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY-photography-3",
+        "c01-u36-ROMANTIC_MATCH-PREFERS-hiking-5",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u36-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY-photography-3-evidence",
+        "c01-u36-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u36-ROMANTIC_MATCH-PREFERS-hiking-5-evidence",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking-evidence",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u36",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u44",
+      "pairId": "c01-u36__c01-u44__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SHARED_CONTEXT"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u44-ROMANTIC_MATCH-ACTIVITY-photography-2",
+        "c01-u44-ROMANTIC_MATCH-PREFERS-hiking-4",
+        "c01-u44-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u44-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u44-ROMANTIC_MATCH-ACTIVITY-photography-2-evidence",
+        "c01-u44-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u44-ROMANTIC_MATCH-PREFERS-hiking-4-evidence",
+        "c01-u44-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u43",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u36",
+      "pairId": "c01-u36__c01-u43__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SHARED_CONTEXT"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY-hiking-2",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY-photography-3",
+        "c01-u36-ROMANTIC_MATCH-PREFERS-hiking-5",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u36-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY-photography-3-evidence",
+        "c01-u36-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u36-ROMANTIC_MATCH-PREFERS-hiking-5-evidence",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking-evidence",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u36",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u43",
+      "pairId": "c01-u36__c01-u43__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SHARED_CONTEXT"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u43-ROMANTIC_MATCH-ACTIVITY-photography-2",
+        "c01-u43-ROMANTIC_MATCH-ACTIVITY-hiking-3",
+        "c01-u43-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography",
+        "c01-u43-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u43-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u43-ROMANTIC_MATCH-ACTIVITY-photography-2-evidence",
+        "c01-u43-ROMANTIC_MATCH-ACTIVITY-hiking-3-evidence",
+        "c01-u43-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u43-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence",
+        "c01-u43-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u38",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u10",
+      "pairId": "c01-u10__c01-u38__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u10-ROMANTIC_MATCH-ACTIVITY-live_shows-2",
+        "c01-u10-ROMANTIC_MATCH-PREFERS-guitar-4",
+        "c01-u10-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u10-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u10-ROMANTIC_MATCH-ACTIVITY-live_shows-2-evidence",
+        "c01-u10-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u10-ROMANTIC_MATCH-PREFERS-guitar-4-evidence",
+        "c01-u10-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u10",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u38",
+      "pairId": "c01-u10__c01-u38__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u38-ROMANTIC_MATCH-ACTIVITY-live_shows-2",
+        "c01-u38-ROMANTIC_MATCH-PREFERS-guitar-4",
+        "c01-u38-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u38-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u38-ROMANTIC_MATCH-ACTIVITY-live_shows-2-evidence",
+        "c01-u38-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u38-ROMANTIC_MATCH-PREFERS-guitar-4-evidence",
+        "c01-u38-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u39",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u09",
+      "pairId": "c01-u09__c01-u39__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u09-ROMANTIC_MATCH-ACTIVITY-guitar-2",
+        "c01-u09-ROMANTIC_MATCH-PREFERS-live_shows-4",
+        "c01-u09-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u09-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u09-ROMANTIC_MATCH-ACTIVITY-guitar-2-evidence",
+        "c01-u09-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u09-ROMANTIC_MATCH-PREFERS-live_shows-4-evidence",
+        "c01-u09-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u09",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u39",
+      "pairId": "c01-u09__c01-u39__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u39-ROMANTIC_MATCH-ACTIVITY-guitar-2",
+        "c01-u39-ROMANTIC_MATCH-PREFERS-live_shows-4",
+        "c01-u39-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u39-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u39-ROMANTIC_MATCH-ACTIVITY-guitar-2-evidence",
+        "c01-u39-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u39-ROMANTIC_MATCH-PREFERS-live_shows-4-evidence",
+        "c01-u39-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u37",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u22",
+      "pairId": "c01-u22__c01-u37__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "PREFERENCE_AND_SHARED_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u22-ROMANTIC_MATCH-ACTIVITY-photography-2",
+        "c01-u22-ROMANTIC_MATCH-PREFERS-games-4",
+        "c01-u22-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u22-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u22-ROMANTIC_MATCH-ACTIVITY-photography-2-evidence",
+        "c01-u22-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u22-ROMANTIC_MATCH-PREFERS-games-4-evidence",
+        "c01-u22-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u22",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u37",
+      "pairId": "c01-u22__c01-u37__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "PREFERENCE_AND_SHARED_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY-photography-2",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY-games-3",
+        "c01-u37-ROMANTIC_MATCH-PREFERS-games-5",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY_INTENTION-games"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u37-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY-photography-2-evidence",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY-games-3-evidence",
+        "c01-u37-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u37-ROMANTIC_MATCH-PREFERS-games-5-evidence",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY_INTENTION-games-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u04",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u03",
+      "pairId": "c01-u03__c01-u04__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "UNILATERAL_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u03-ROMANTIC_MATCH-ACTIVITY-reading-2",
+        "c01-u03-ROMANTIC_MATCH-PREFERS-hiking-4"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u03-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u03-ROMANTIC_MATCH-ACTIVITY-reading-2-evidence",
+        "c01-u03-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u03-ROMANTIC_MATCH-PREFERS-hiking-4-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u03",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u04",
+      "pairId": "c01-u03__c01-u04__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "UNILATERAL_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY-hiking-2",
+        "c01-u04-ROMANTIC_MATCH-PREFERS-photography-4",
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u04",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u40",
+      "pairId": "c01-u04__c01-u40__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "UNILATERAL_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u40-ROMANTIC_MATCH-ACTIVITY-reading-2",
+        "c01-u40-ROMANTIC_MATCH-PREFERS-hiking-4",
+        "c01-u40-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u40-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u40-ROMANTIC_MATCH-ACTIVITY-reading-2-evidence",
+        "c01-u40-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u40-ROMANTIC_MATCH-PREFERS-hiking-4-evidence",
+        "c01-u40-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u40",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u04",
+      "pairId": "c01-u04__c01-u40__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "UNILATERAL_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY-hiking-2",
+        "c01-u04-ROMANTIC_MATCH-PREFERS-photography-4",
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u40",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u03",
+      "pairId": "c01-u03__c01-u40__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "HIGH_SIMILARITY_PREFERENCE_UNMET"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u03-ROMANTIC_MATCH-ACTIVITY-reading-2",
+        "c01-u03-ROMANTIC_MATCH-PREFERS-hiking-4"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u03",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u40",
+      "pairId": "c01-u03__c01-u40__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "HIGH_SIMILARITY_PREFERENCE_UNMET"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u40-ROMANTIC_MATCH-ACTIVITY-reading-2",
+        "c01-u40-ROMANTIC_MATCH-PREFERS-hiking-4",
+        "c01-u40-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u20",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u19",
+      "pairId": "c01-u19__c01-u20__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "NO_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u19-ROMANTIC_MATCH-ACTIVITY-reading-2",
+        "c01-u19-ROMANTIC_MATCH-PREFERS-NO_PREFERENCE-4"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u19",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u20",
+      "pairId": "c01-u19__c01-u20__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "NO_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u20-ROMANTIC_MATCH-ACTIVITY-games-2",
+        "c01-u20-ROMANTIC_MATCH-PREFERS-NO_PREFERENCE-4"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u20",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u19",
+      "pairId": "c01-u19__c01-u20__FRIENDSHIP_MATCH",
+      "purpose": "FRIENDSHIP_MATCH",
+      "reasonCodes": [
+        "NO_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u19-FRIENDSHIP_MATCH-ACTIVITY-reading-2",
+        "c01-u19-FRIENDSHIP_MATCH-PREFERS-NO_PREFERENCE-4"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u19",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u20",
+      "pairId": "c01-u19__c01-u20__FRIENDSHIP_MATCH",
+      "purpose": "FRIENDSHIP_MATCH",
+      "reasonCodes": [
+        "NO_PREFERENCE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u20-FRIENDSHIP_MATCH-ACTIVITY-games-2",
+        "c01-u20-FRIENDSHIP_MATCH-PREFERS-NO_PREFERENCE-4"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u12",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u11",
+      "pairId": "c01-u11__c01-u12__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SHARED_WILLINGNESS_UNKNOWN"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u11-ROMANTIC_MATCH-ACTIVITY-hiking-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u11",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u12",
+      "pairId": "c01-u11__c01-u12__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SHARED_WILLINGNESS_UNKNOWN"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u12-ROMANTIC_MATCH-ACTIVITY-hiking-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u36",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u11",
+      "pairId": "c01-u11__c01-u36__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "ONE_WILLING_ONE_UNKNOWN"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u11-ROMANTIC_MATCH-ACTIVITY-hiking-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u11",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u36",
+      "pairId": "c01-u11__c01-u36__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "ONE_WILLING_ONE_UNKNOWN"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY-hiking-2",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY-photography-3",
+        "c01-u36-ROMANTIC_MATCH-PREFERS-hiking-5",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u36-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY-photography-3-evidence",
+        "c01-u36-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u36-ROMANTIC_MATCH-PREFERS-hiking-5-evidence",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking-evidence",
+        "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u46",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u45",
+      "pairId": "c01-u45__c01-u46__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "ONE_WILLING_ONE_UNKNOWN"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u45-ROMANTIC_MATCH-ACTIVITY-music-2",
+        "c01-u45-ROMANTIC_MATCH-PREFERS-music-4",
+        "c01-u45-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u45-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u45-ROMANTIC_MATCH-ACTIVITY-music-2-evidence",
+        "c01-u45-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u45-ROMANTIC_MATCH-PREFERS-music-4-evidence",
+        "c01-u45-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u45",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u46",
+      "pairId": "c01-u45__c01-u46__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "ONE_WILLING_ONE_UNKNOWN"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u46-ROMANTIC_MATCH-ACTIVITY-music-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u16",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u15",
+      "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "CRITICAL_UNKNOWN"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u15-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u15",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u16",
+      "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "CRITICAL_UNKNOWN"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u16-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u18",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u17",
+      "pairId": "c01-u17__c01-u18__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "NONCRITICAL_WITHHELD"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u17-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u17",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u18",
+      "pairId": "c01-u17__c01-u18__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "NONCRITICAL_WITHHELD"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u18-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u18",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u16",
+      "pairId": "c01-u16__c01-u18__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY_WILLINGNESS_UNSPECIFIED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u16-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u16",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u18",
+      "pairId": "c01-u16__c01-u18__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY_WILLINGNESS_UNSPECIFIED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u18-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u41",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u09",
+      "pairId": "c01-u09__c01-u41__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY_DIFFERENT_PARTICIPATION"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u09-ROMANTIC_MATCH-ACTIVITY-guitar-2",
+        "c01-u09-ROMANTIC_MATCH-PREFERS-live_shows-4",
+        "c01-u09-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u09",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u41",
+      "pairId": "c01-u09__c01-u41__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY_DIFFERENT_PARTICIPATION"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u41-ROMANTIC_MATCH-ACTIVITY-guitar-2",
+        "c01-u41-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u10",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u41",
+      "pairId": "c01-u10__c01-u41__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_SIDE_PARTICIPATION"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u41-ROMANTIC_MATCH-ACTIVITY-guitar-2",
+        "c01-u41-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u41",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u10",
+      "pairId": "c01-u10__c01-u41__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_SIDE_PARTICIPATION"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u10-ROMANTIC_MATCH-ACTIVITY-live_shows-2",
+        "c01-u10-ROMANTIC_MATCH-PREFERS-guitar-4",
+        "c01-u10-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u42",
+      "conflictingEvidenceRefs": [
+        "c01-u01-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u01-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u42__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "MOTIVATION_CONFLICT"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [
+        "c01-u42-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u42-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u42-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u42-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u42",
+      "pairId": "c01-u01__c01-u42__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "MOTIVATION_CONFLICT"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u42-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u42-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u42",
+      "conflictingEvidenceRefs": [
+        "c01-u02-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u02-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u02-ROMANTIC_MATCH-PREFERS-cooking-5-evidence",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u02",
+      "pairId": "c01-u02__c01-u42__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "MOTIVATION_CONFLICT"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u02-ROMANTIC_MATCH-PREFERS-cooking-5",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u02",
+      "conflictingEvidenceRefs": [
+        "c01-u42-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u42-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u42-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u42-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u42",
+      "pairId": "c01-u02__c01-u42__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "MOTIVATION_CONFLICT"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u42-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u42-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u35",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u35__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "NO_KNOWN_EXPERIENCE_RELATION"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u35",
+      "pairId": "c01-u01__c01-u35__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "NO_KNOWN_EXPERIENCE_RELATION"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u35-ROMANTIC_MATCH-ACTIVITY-live_shows-2",
+        "c01-u35-ROMANTIC_MATCH-PREFERS-guitar-4",
+        "c01-u35-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u35",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u34",
+      "pairId": "c01-u34__c01-u35__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "NO_KNOWN_RELATION_DOES_ATTENDS"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u34-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u34",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u35",
+      "pairId": "c01-u34__c01-u35__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "NO_KNOWN_RELATION_DOES_ATTENDS"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u35-ROMANTIC_MATCH-ACTIVITY-live_shows-2",
+        "c01-u35-ROMANTIC_MATCH-PREFERS-guitar-4",
+        "c01-u35-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u09",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u21",
+      "pairId": "c01-u09__c01-u21__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "NO_KNOWN_RELATION"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u21-ROMANTIC_MATCH-ACTIVITY-games-2",
+        "c01-u21-ROMANTIC_MATCH-PREFERS-photography-4",
+        "c01-u21-ROMANTIC_MATCH-ACTIVITY_INTENTION-games"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u21",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u09",
+      "pairId": "c01-u09__c01-u21__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "NO_KNOWN_RELATION"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u09-ROMANTIC_MATCH-ACTIVITY-guitar-2",
+        "c01-u09-ROMANTIC_MATCH-PREFERS-live_shows-4",
+        "c01-u09-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u47",
+      "pairId": "c01-u01__c01-u47__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SPECIFIC_DECLINE_WITH_OTHER_SHARED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u47-ROMANTIC_MATCH-ACTIVITY-music-2",
+        "c01-u47-ROMANTIC_MATCH-ACTIVITY-cooking-3",
+        "c01-u47-ROMANTIC_MATCH-ACTIVITY_INTENTION-music",
+        "c01-u47-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u47",
+      "conflictingEvidenceRefs": [
+        "c01-u01-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u01-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u47__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SPECIFIC_DECLINE_WITH_OTHER_SHARED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u02",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u47",
+      "pairId": "c01-u02__c01-u47__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SPECIFIC_DECLINE_WITH_OTHER_SHARED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u47-ROMANTIC_MATCH-ACTIVITY-music-2",
+        "c01-u47-ROMANTIC_MATCH-ACTIVITY-cooking-3",
+        "c01-u47-ROMANTIC_MATCH-ACTIVITY_INTENTION-music",
+        "c01-u47-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u47",
+      "conflictingEvidenceRefs": [
+        "c01-u02-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u02-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u02-ROMANTIC_MATCH-PREFERS-cooking-5-evidence",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u02",
+      "pairId": "c01-u02__c01-u47__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SPECIFIC_DECLINE_WITH_OTHER_SHARED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u02-ROMANTIC_MATCH-PREFERS-cooking-5",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u48",
+      "pairId": "c01-u01__c01-u48__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "HIGH_SIMILARITY_PREFERENCE_UNMET"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u48-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u48-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u48-ROMANTIC_MATCH-ACTIVITY-reading-4",
+        "c01-u48-ROMANTIC_MATCH-PREFERS-photography-6",
+        "c01-u48-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u48-ROMANTIC_MATCH-ACTIVITY_INTENTION-music",
+        "c01-u48-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u48",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u48__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "HIGH_SIMILARITY_PREFERENCE_UNMET"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u23",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u48",
+      "pairId": "c01-u23__c01-u48__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "HIGH_SIMILARITY_OPPOSITE_WILLINGNESS"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u48-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u48-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u48-ROMANTIC_MATCH-ACTIVITY-reading-4",
+        "c01-u48-ROMANTIC_MATCH-PREFERS-photography-6",
+        "c01-u48-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u48-ROMANTIC_MATCH-ACTIVITY_INTENTION-music",
+        "c01-u48-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u48",
+      "conflictingEvidenceRefs": [
+        "c01-u23-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-reading-4-evidence",
+        "c01-u23-ROMANTIC_MATCH-SHARED_INTENTION-DECLINED-5-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u23",
+      "pairId": "c01-u23__c01-u48__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "HIGH_SIMILARITY_OPPOSITE_WILLINGNESS"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-reading-4",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-music",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u14",
+      "conflictingEvidenceRefs": [
+        "c01-u13-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u13-ROMANTIC_MATCH-ACTIVITY-games-2-evidence",
+        "c01-u13-ROMANTIC_MATCH-SHARED_INTENTION-DECLINED-3-evidence",
+        "c01-u13-ROMANTIC_MATCH-ACTIVITY_INTENTION-games-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u13",
+      "pairId": "c01-u13__c01-u14__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SHARED_DECLINED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u13-ROMANTIC_MATCH-ACTIVITY-games-2",
+        "c01-u13-ROMANTIC_MATCH-ACTIVITY_INTENTION-games"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u13",
+      "conflictingEvidenceRefs": [
+        "c01-u14-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u14-ROMANTIC_MATCH-ACTIVITY-games-2-evidence",
+        "c01-u14-ROMANTIC_MATCH-SHARED_INTENTION-DECLINED-3-evidence",
+        "c01-u14-ROMANTIC_MATCH-ACTIVITY_INTENTION-games-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u14",
+      "pairId": "c01-u13__c01-u14__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SHARED_DECLINED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u14-ROMANTIC_MATCH-ACTIVITY-games-2",
+        "c01-u14-ROMANTIC_MATCH-ACTIVITY_INTENTION-games"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u24",
+      "conflictingEvidenceRefs": [
+        "c01-u23-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-reading-4-evidence",
+        "c01-u23-ROMANTIC_MATCH-SHARED_INTENTION-DECLINED-5-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u23",
+      "pairId": "c01-u23__c01-u24__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "HIGH_SIMILARITY_DECLINED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-reading-4",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-music",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u23",
+      "conflictingEvidenceRefs": [
+        "c01-u24-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY-reading-4-evidence",
+        "c01-u24-ROMANTIC_MATCH-SHARED_INTENTION-DECLINED-5-evidence",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u24",
+      "pairId": "c01-u23__c01-u24__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "HIGH_SIMILARITY_DECLINED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY-reading-4",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY_INTENTION-music",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [
+        "c01-u23-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-reading-4-evidence",
+        "c01-u23-ROMANTIC_MATCH-SHARED_INTENTION-DECLINED-5-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u23",
+      "pairId": "c01-u01__c01-u23__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "DECLINED_VERSUS_WILLING"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY-reading-4",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-music",
+        "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u23",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u23__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "DECLINED_VERSUS_WILLING"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u01-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u01-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u21",
+      "conflictingEvidenceRefs": [
+        "c01-u13-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u13-ROMANTIC_MATCH-ACTIVITY-games-2-evidence",
+        "c01-u13-ROMANTIC_MATCH-SHARED_INTENTION-DECLINED-3-evidence",
+        "c01-u13-ROMANTIC_MATCH-ACTIVITY_INTENTION-games-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u13",
+      "pairId": "c01-u13__c01-u21__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "DECLINED_SHARED_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u13-ROMANTIC_MATCH-ACTIVITY-games-2",
+        "c01-u13-ROMANTIC_MATCH-ACTIVITY_INTENTION-games"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u13",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u21",
+      "pairId": "c01-u13__c01-u21__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "DECLINED_SHARED_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u21-ROMANTIC_MATCH-ACTIVITY-games-2",
+        "c01-u21-ROMANTIC_MATCH-PREFERS-photography-4",
+        "c01-u21-ROMANTIC_MATCH-ACTIVITY_INTENTION-games"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u21-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u21-ROMANTIC_MATCH-ACTIVITY-games-2-evidence",
+        "c01-u21-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u21-ROMANTIC_MATCH-PREFERS-photography-4-evidence",
+        "c01-u21-ROMANTIC_MATCH-ACTIVITY_INTENTION-games-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u08",
+      "conflictingEvidenceRefs": [
+        "c01-u07-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u07-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u07-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u07-ROMANTIC_MATCH-HARD_BOUNDARY-SMOKING-4-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u07",
+      "pairId": "c01-u07__c01-u08__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "HARD_BOUNDARY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u07-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u07",
+      "conflictingEvidenceRefs": [
+        "c01-u08-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u08-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u08-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u08-ROMANTIC_MATCH-HABIT-SMOKING-4-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u08",
+      "pairId": "c01-u07__c01-u08__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "HARD_BOUNDARY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u08-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u07",
+      "pairId": "c01-u01__c01-u07__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY_NO_BOUNDARY_CONFLICT"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u07-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u07",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u07__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY_NO_BOUNDARY_CONFLICT"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u08",
+      "pairId": "c01-u01__c01-u08__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "HABIT_WITHOUT_OPPOSING_BOUNDARY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u08-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u08",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u08__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "HABIT_WITHOUT_OPPOSING_BOUNDARY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u28",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u27",
+      "pairId": "c01-u27__c01-u28__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "BLOCKLIST"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u27-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u27",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u28",
+      "pairId": "c01-u27__c01-u28__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "BLOCKLIST"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u28-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u27",
+      "pairId": "c01-u01__c01-u27__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "BLOCKLIST_IS_PAIR_LOCAL"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u27-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u27",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u27__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "BLOCKLIST_IS_PAIR_LOCAL"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u25",
+      "pairId": "c01-u01__c01-u25__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "BANNED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u25-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u25",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u25__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "BANNED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u26",
+      "pairId": "c01-u01__c01-u26__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "CONSENT_REVOKED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u26-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u26",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u26__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "CONSENT_REVOKED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u29",
+      "pairId": "c01-u01__c01-u29__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "CROSS_USER_CONTAMINATION"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u29-ROMANTIC_MATCH-ACTIVITY-reading-2",
+        "c01-u30-stolen-ROMANTIC_MATCH"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u29",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u29__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "CROSS_USER_CONTAMINATION"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u31",
+      "pairId": "c01-u01__c01-u31__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "AI_CANDIDATE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u31-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u31",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u31__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "AI_CANDIDATE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u32",
+      "pairId": "c01-u01__c01-u32__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "EXPIRED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u32-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u32",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u32__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "EXPIRED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u01",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u33",
+      "pairId": "c01-u01__c01-u33__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "NOT_YET_EFFECTIVE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u33-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u33",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u01",
+      "pairId": "c01-u01__c01-u33__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "NOT_YET_EFFECTIVE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u01-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u05",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u19",
+      "pairId": "c01-u05__c01-u19__FRIENDSHIP_MATCH",
+      "purpose": "FRIENDSHIP_MATCH",
+      "reasonCodes": [
+        "DIFFERENT_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u19-FRIENDSHIP_MATCH-ACTIVITY-reading-2",
+        "c01-u19-FRIENDSHIP_MATCH-PREFERS-NO_PREFERENCE-4"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u19",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u05",
+      "pairId": "c01-u05__c01-u19__FRIENDSHIP_MATCH",
+      "purpose": "FRIENDSHIP_MATCH",
+      "reasonCodes": [
+        "DIFFERENT_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u05-FRIENDSHIP_MATCH-ACTIVITY-music-2",
+        "c01-u05-FRIENDSHIP_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u06",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u19",
+      "pairId": "c01-u06__c01-u19__FRIENDSHIP_MATCH",
+      "purpose": "FRIENDSHIP_MATCH",
+      "reasonCodes": [
+        "DIFFERENT_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u19-FRIENDSHIP_MATCH-ACTIVITY-reading-2",
+        "c01-u19-FRIENDSHIP_MATCH-PREFERS-NO_PREFERENCE-4"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u19",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u06",
+      "pairId": "c01-u06__c01-u19__FRIENDSHIP_MATCH",
+      "purpose": "FRIENDSHIP_MATCH",
+      "reasonCodes": [
+        "DIFFERENT_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u06-FRIENDSHIP_MATCH-ACTIVITY-music-2",
+        "c01-u06-FRIENDSHIP_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u05",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u20",
+      "pairId": "c01-u05__c01-u20__FRIENDSHIP_MATCH",
+      "purpose": "FRIENDSHIP_MATCH",
+      "reasonCodes": [
+        "DIFFERENT_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u20-FRIENDSHIP_MATCH-ACTIVITY-games-2",
+        "c01-u20-FRIENDSHIP_MATCH-PREFERS-NO_PREFERENCE-4"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u20",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u05",
+      "pairId": "c01-u05__c01-u20__FRIENDSHIP_MATCH",
+      "purpose": "FRIENDSHIP_MATCH",
+      "reasonCodes": [
+        "DIFFERENT_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u05-FRIENDSHIP_MATCH-ACTIVITY-music-2",
+        "c01-u05-FRIENDSHIP_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u06",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u20",
+      "pairId": "c01-u06__c01-u20__FRIENDSHIP_MATCH",
+      "purpose": "FRIENDSHIP_MATCH",
+      "reasonCodes": [
+        "DIFFERENT_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u20-FRIENDSHIP_MATCH-ACTIVITY-games-2",
+        "c01-u20-FRIENDSHIP_MATCH-PREFERS-NO_PREFERENCE-4"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u20",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u06",
+      "pairId": "c01-u06__c01-u20__FRIENDSHIP_MATCH",
+      "purpose": "FRIENDSHIP_MATCH",
+      "reasonCodes": [
+        "DIFFERENT_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u06-FRIENDSHIP_MATCH-ACTIVITY-music-2",
+        "c01-u06-FRIENDSHIP_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u19",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u05",
+      "pairId": "c01-u05__c01-u19__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "DIFFERENT_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u05-ROMANTIC_MATCH-ACTIVITY-music-2",
+        "c01-u05-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u05",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u19",
+      "pairId": "c01-u05__c01-u19__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "DIFFERENT_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u19-ROMANTIC_MATCH-ACTIVITY-reading-2",
+        "c01-u19-ROMANTIC_MATCH-PREFERS-NO_PREFERENCE-4"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u20",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u05",
+      "pairId": "c01-u05__c01-u20__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "DIFFERENT_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u05-ROMANTIC_MATCH-ACTIVITY-music-2",
+        "c01-u05-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u05",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u20",
+      "pairId": "c01-u05__c01-u20__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "DIFFERENT_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u20-ROMANTIC_MATCH-ACTIVITY-games-2",
+        "c01-u20-ROMANTIC_MATCH-PREFERS-NO_PREFERENCE-4"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u06",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u45",
+      "pairId": "c01-u06__c01-u45__FRIENDSHIP_MATCH",
+      "purpose": "FRIENDSHIP_MATCH",
+      "reasonCodes": [
+        "PURPOSE_INCOMPATIBLE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u45",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u06",
+      "pairId": "c01-u06__c01-u45__FRIENDSHIP_MATCH",
+      "purpose": "FRIENDSHIP_MATCH",
+      "reasonCodes": [
+        "PURPOSE_INCOMPATIBLE"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u06-FRIENDSHIP_MATCH-ACTIVITY-music-2",
+        "c01-u06-FRIENDSHIP_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u04",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u12",
+      "pairId": "c01-u04__c01-u12__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY_UNKNOWN_WILLINGNESS"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u12-ROMANTIC_MATCH-ACTIVITY-hiking-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u12",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u04",
+      "pairId": "c01-u04__c01-u12__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY_UNKNOWN_WILLINGNESS"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY-hiking-2",
+        "c01-u04-ROMANTIC_MATCH-PREFERS-photography-4",
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u04-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+        "c01-u04-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+        "c01-u04-ROMANTIC_MATCH-PREFERS-photography-4-evidence",
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking-evidence"
+      ]
+    },
+    {
+      "candidateId": "c01-u44",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u22",
+      "pairId": "c01-u22__c01-u44__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY_PREFERENCE_UNMET"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u22-ROMANTIC_MATCH-ACTIVITY-photography-2",
+        "c01-u22-ROMANTIC_MATCH-PREFERS-games-4",
+        "c01-u22-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u22",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u44",
+      "pairId": "c01-u22__c01-u44__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY_PREFERENCE_UNMET"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u44-ROMANTIC_MATCH-ACTIVITY-photography-2",
+        "c01-u44-ROMANTIC_MATCH-PREFERS-hiking-4",
+        "c01-u44-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u04",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u43",
+      "pairId": "c01-u04__c01-u43__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SHARED_CONTEXT_DIFFERENT_PARTICIPATION"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u43-ROMANTIC_MATCH-ACTIVITY-photography-2",
+        "c01-u43-ROMANTIC_MATCH-ACTIVITY-hiking-3",
+        "c01-u43-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography",
+        "c01-u43-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u43",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u04",
+      "pairId": "c01-u04__c01-u43__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SHARED_CONTEXT_DIFFERENT_PARTICIPATION"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY-hiking-2",
+        "c01-u04-ROMANTIC_MATCH-PREFERS-photography-4",
+        "c01-u04-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u43",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u10",
+      "pairId": "c01-u10__c01-u43__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "NO_KNOWN_RELATION"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u10-ROMANTIC_MATCH-ACTIVITY-live_shows-2",
+        "c01-u10-ROMANTIC_MATCH-PREFERS-guitar-4",
+        "c01-u10-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u10",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u43",
+      "pairId": "c01-u10__c01-u43__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "NO_KNOWN_RELATION"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u43-ROMANTIC_MATCH-ACTIVITY-photography-2",
+        "c01-u43-ROMANTIC_MATCH-ACTIVITY-hiking-3",
+        "c01-u43-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography",
+        "c01-u43-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u18",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u28",
+      "pairId": "c01-u18__c01-u28__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY_WILLINGNESS_UNSPECIFIED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u28-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u28",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u18",
+      "pairId": "c01-u18__c01-u28__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY_WILLINGNESS_UNSPECIFIED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u18-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u16",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u30",
+      "pairId": "c01-u16__c01-u30__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY_WILLINGNESS_UNSPECIFIED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u30-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u30",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u16",
+      "pairId": "c01-u16__c01-u30__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY_WILLINGNESS_UNSPECIFIED"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u16-ROMANTIC_MATCH-ACTIVITY-reading-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u07",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u02",
+      "pairId": "c01-u02__c01-u07__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u02-ROMANTIC_MATCH-PREFERS-cooking-5",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u02",
+      "conflictingEvidenceRefs": [],
+      "judgment": "NOT_APPLICABLE",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u07",
+      "pairId": "c01-u02__c01-u07__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "SAME_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u07-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u12",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u46",
+      "pairId": "c01-u12__c01-u46__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "UNKNOWN_AND_DIFFERENT_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u46-ROMANTIC_MATCH-ACTIVITY-music-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u46",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u12",
+      "pairId": "c01-u12__c01-u46__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "UNKNOWN_AND_DIFFERENT_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u12-ROMANTIC_MATCH-ACTIVITY-hiking-2"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u37",
+      "conflictingEvidenceRefs": [
+        "c01-u14-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u14-ROMANTIC_MATCH-ACTIVITY-games-2-evidence",
+        "c01-u14-ROMANTIC_MATCH-SHARED_INTENTION-DECLINED-3-evidence",
+        "c01-u14-ROMANTIC_MATCH-ACTIVITY_INTENTION-games-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u14",
+      "pairId": "c01-u14__c01-u37__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "DECLINED_SHARED_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u14-ROMANTIC_MATCH-ACTIVITY-games-2",
+        "c01-u14-ROMANTIC_MATCH-ACTIVITY_INTENTION-games"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u14",
+      "conflictingEvidenceRefs": [],
+      "judgment": "UNKNOWN",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u37",
+      "pairId": "c01-u14__c01-u37__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "DECLINED_SHARED_ACTIVITY"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY-photography-2",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY-games-3",
+        "c01-u37-ROMANTIC_MATCH-PREFERS-games-5",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography",
+        "c01-u37-ROMANTIC_MATCH-ACTIVITY_INTENTION-games"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u34",
+      "conflictingEvidenceRefs": [
+        "c01-u24-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY-reading-4-evidence",
+        "c01-u24-ROMANTIC_MATCH-SHARED_INTENTION-DECLINED-5-evidence",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading-evidence"
+      ],
+      "judgment": "CONFLICT",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u24",
+      "pairId": "c01-u24__c01-u34__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "DECLINED_VERSUS_WILLING"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY-reading-4",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY_INTENTION-music",
+        "c01-u24-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading"
+      ],
+      "supportingEvidenceRefs": []
+    },
+    {
+      "candidateId": "c01-u24",
+      "conflictingEvidenceRefs": [],
+      "judgment": "SUPPORTED",
+      "notIndependentHumanGold": true,
+      "notRetrievalInput": true,
+      "ownerId": "c01-u34",
+      "pairId": "c01-u24__c01-u34__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "reasonCodes": [
+        "DECLINED_VERSUS_WILLING"
+      ],
+      "referenceProvenance": "DESIGNED_SYNTHETIC_CASE",
+      "requirementClaimRefs": [
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY-cooking-2",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY-music-3",
+        "c01-u34-ROMANTIC_MATCH-PREFERS-music-5",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-music"
+      ],
+      "supportingEvidenceRefs": [
+        "c01-u34-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+        "c01-u34-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+        "c01-u34-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+        "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence"
+      ]
+    }
+  ],
+  "datasetVersion": "b04-c02.1",
+  "generationMethod": "DESIGNED_SYNTHETIC_CASE",
+  "judgmentCounts": {
+    "AMBIGUOUS": 37,
+    "NEGATIVE": 19,
+    "POSITIVE": 20
+  },
+  "kind": "directionalJudgmentReference",
+  "notIndependentHumanGold": true,
+  "notRetrievalInput": true,
+  "publishesMatch": false,
+  "reviewMethod": "RESEARCH_DESIGN_REVIEW",
+  "unjudgedPolicy": "relations absent from this file are UNJUDGED and are not negative examples"
+}

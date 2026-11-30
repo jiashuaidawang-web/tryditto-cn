@@ -21,7 +21,9 @@ from relationship_b04.snapshot import recommendation_blocking_problems
 
 DISCOVERY_POOL_VERSION = "b04-c01-dev-0.1"
 C02_POOL_VERSION = "b04-c02-dev-0.2"
-ACCEPTED_POOL_VERSIONS = frozenset({DISCOVERY_POOL_VERSION, C02_POOL_VERSION})
+C021_POOL_VERSION = "b04-c02.1"
+ACCEPTED_POOL_VERSIONS = frozenset({DISCOVERY_POOL_VERSION, C02_POOL_VERSION, C021_POOL_VERSION})
+EVIDENCE_VERIFIED_POOLS = frozenset({C02_POOL_VERSION, C021_POOL_VERSION})
 LEGAL_PURPOSES = frozenset({"ROMANTIC_MATCH", "FRIENDSHIP_MATCH"})
 ACCOUNT_CONSENT = frozenset({
     "ACTIVE",
@@ -213,7 +215,7 @@ def assess_discovery_direction(owner_input: dict, candidate_input: dict | None, 
             receipt = owner_input.get("eligibilityReceipt")
             if isinstance(receipt, dict) and receipt.get("provenance") != snapshot.get("provenance"):
                 reasons.add("RECEIPT_SNAPSHOT_PROVENANCE_CONFLICT")
-            if owner_input.get("candidatePoolVersion") == C02_POOL_VERSION:
+            if owner_input.get("candidatePoolVersion") in EVIDENCE_VERIFIED_POOLS:
                 verified = verify_discovery_knowledge(owner_input)
                 if not verified["ok"]:
                     reasons.update(verified["problems"])

@@ -51,8 +51,45 @@ def claim_content_digest(claim: dict) -> str:
     return _digest({field: claim.get(field) for field in CONTENT_FIELDS})
 
 
+EVIDENCE_CONTENT_FIELDS = (
+    "evidenceId",
+    "ownerId",
+    "role",
+    "sourceType",
+    "ref",
+)
+
+
 def evidence_digest(refs: list) -> str:
+    """Digest of an evidence id list. This does not bind the evidence body."""
     return _digest(list(refs))
+
+
+def evidence_body(record: dict) -> dict:
+    return {field: record.get(field) for field in EVIDENCE_CONTENT_FIELDS}
+
+
+def evidence_content_digest(records: list[dict]) -> str:
+    """Digest of evidence bodies. SHA-256 detects a change. It is not an authorization signature."""
+    return _digest([evidence_body(record) for record in records])
+
+
+def claim_evidence_binding(claim: dict, evidence_by_id: dict) -> str | None:
+    """Bind a claim to the evidence bodies it actually cites."""
+    refs = claim.get("evidenceRefs")
+    if not isinstance(refs, list):
+        return None
+    records = []
+    for ref_id in refs:
+        found = evidence_by_id.get(ref_id)
+        if not isinstance(found, dict):
+            return None
+        records.append(found)
+    return _digest({
+        "claimId": claim.get("claimId"),
+        "evidenceRefs": list(refs),
+        "evidence": [evidence_body(record) for record in records],
+    })
 
 
 def confirmed_boundaries(claims: list[dict]) -> set[str]:
@@ -127,6 +164,8 @@ def verify_discovery_knowledge(owner_input: dict) -> dict:
         bound[record["claimId"]] = record
         if "contentDigest" not in record or "evidenceDigest" not in record:
             problems.append("KNOWLEDGE_CONTENT_UNBOUND")
+        elif "evidenceContentDigest" not in record:
+            problems.append("LEGACY_UNBOUND")
     if set(permitted) != set(bound):
         problems.append("PERMITTED_CLAIMS_DO_NOT_MATCH_SNAPSHOT")
     by_id = {}
@@ -162,6 +201,10 @@ def verify_discovery_knowledge(owner_input: dict) -> dict:
                 found = evidence_by_id.get(ref_id)
                 if found is None or found.get("ownerId") != claim.get("ownerId"):
                     problems.append("EVIDENCE_MISMATCH")
+        if "evidenceContentDigest" in record:
+            binding = claim_evidence_binding(claim, evidence_by_id)
+            if binding != record.get("evidenceContentDigest"):
+                problems.append("EVIDENCE_CONTENT_MISMATCH")
         if purpose not in set(claim.get("allowedPurposes") or []):
             problems.append("PURPOSE_NOT_AUTHORIZED")
         verified.append(claim)
