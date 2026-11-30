@@ -1,0 +1,18 @@
+{
+  "redaction": [
+    "host label replaced with REDACTED_HOST",
+    "Windows account name replaced with REDACTED",
+    "local D:\\Development prefix replaced with <local>"
+  ],
+  "secretsFound": false,
+  "originalSha256": {
+    "WINDOWS-EMBEDDING-MODEL-IDENTITY.json": "7e11db48179d92ee6ba18b9fa65a0898d840a7af0209bc573ad4248135c214d5",
+    "WINDOWS-EMBEDDING-DEPLOYMENT-EVIDENCE.md": "68465298cec59e4c9014e93b479af98be0a3b529f6928f8b109c033ada1089e7"
+  },
+  "sanitizedSha256": {
+    "WINDOWS-EMBEDDING-MODEL-IDENTITY.json": "c0ab29c0d31998af5ac5f5b5591f4d5bae91a43ba697c0da5981f31dcad829df",
+    "WINDOWS-EMBEDDING-DEPLOYMENT-EVIDENCE.md": "509012691bd0e8bdf8c81352e6545168b38fcf746e5ed99cf2c7a0b383b4c5b0"
+  },
+  "originalFilesCommitted": false,
+  "publishesMatch": false
+}

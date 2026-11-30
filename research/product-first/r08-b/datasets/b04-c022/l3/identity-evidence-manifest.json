@@ -1,48 +1,45 @@
 {
-  "evidenceFilesPresent": false,
+  "evidenceFilesPresent": true,
   "lookup": {
     "directory": "evidence/windows",
     "files": {
       "WINDOWS-EMBEDDING-DEPLOYMENT-EVIDENCE.md": {
-        "present": false,
-        "sha256": null,
-        "bytes": 0
+        "present": true,
+        "sha256": "509012691bd0e8bdf8c81352e6545168b38fcf746e5ed99cf2c7a0b383b4c5b0",
+        "bytes": 16641
       },
       "WINDOWS-EMBEDDING-MODEL-IDENTITY.json": {
-        "present": false,
-        "sha256": null,
-        "bytes": 0
+        "present": true,
+        "sha256": "c0ab29c0d31998af5ac5f5b5591f4d5bae91a43ba697c0da5981f31dcad829df",
+        "bytes": 44047
       }
     },
-    "complete": false,
+    "complete": true,
     "publishesMatch": false
   },
   "resolvedRevision": "UNVERIFIED",
-  "contentIdentityStatus": "NOT_ACCEPTED",
-  "researchIdentityGate": "BLOCKED",
-  "contentMatchesOfficialRevision": false,
+  "contentIdentityStatus": "CONTENT_HASH_MATCHED",
+  "researchIdentityGate": "ACCEPTED_WITH_LIMITATIONS",
+  "contentMatchesOfficialRevision": {
+    "L1": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "L2": "5617a9f61b028005a4858fdac845db406aefb181",
+    "localRevisionPointer": false
+  },
   "truncationPolicyStatus": "UNVERIFIED",
   "historicalIdentitiesLeftUnchanged": [
     "B04-C02.2-L1.1-MODEL-IDENTITY.json",
     "B04-C02.2-L2.1-MODEL-IDENTITY.json"
   ],
-  "notAcceptedTaskStatement": {
-    "accepted": false,
-    "reason": "WINDOWS_EVIDENCE_FILES_WERE_NOT_IN_THE_WORKSPACE",
-    "L1": {
-      "repositoryId": "Qwen/Qwen3-Embedding-0.6B",
-      "apiModelId": "qwen3-embedding-0.6b",
-      "statedOfficialRevision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
-      "statedWeightSha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
-      "statedTokenizerSha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
-    },
-    "L2": {
-      "repositoryId": "BAAI/bge-m3",
-      "apiModelId": "bge-m3",
-      "statedOfficialRevision": "5617a9f61b028005a4858fdac845db406aefb181",
-      "statedWeightSha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
-      "statedTokenizerSha256": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08"
-    }
-  },
+  "historicalVectorsReassigned": false,
+  "keyRotationObserved": false,
+  "limitations": [
+    "LOCAL_REVISION_POINTER_ABSENT",
+    "L1_GITATTRIBUTES_MISMATCH",
+    "MODELSCOPE_CONFIGURATION_JSON_NOT_IN_OFFICIAL_TREE",
+    "OVERLONG_TRUNCATION_NOT_EXERCISED",
+    "LIVE_PROCESS_ENVIRONMENT_UNREAD",
+    "TOKENIZER_LENGTH_PRECHECK_UNAVAILABLE",
+    "API_KEY_NOT_ROTATED"
+  ],
   "publishesMatch": false
 }

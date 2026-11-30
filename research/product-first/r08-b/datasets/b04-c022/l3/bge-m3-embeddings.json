@@ -1,9 +1,6 @@
 {
   "status": "NOT_RUN",
   "reason": [
-    "EVIDENCE_FILES_MISSING",
-    "IDENTITY_GATE_L1",
-    "IDENTITY_GATE_L2",
     "API_KEY_UNSET",
     "TOKEN_LENGTH_UNVERIFIED"
   ],

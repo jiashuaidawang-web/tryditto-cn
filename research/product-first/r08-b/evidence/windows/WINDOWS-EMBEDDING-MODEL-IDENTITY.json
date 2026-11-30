@@ -1,0 +1,740 @@
+{
+  "task": "Ditto V5 / B04-C02.2",
+  "title": "Windows L1/L2 embedding model identity and runtime evidence",
+  "collectedAt": "2026-12-01T00:33:34+08:00",
+  "collectedAtZone": "Asia/Shanghai",
+  "host": {
+    "label": "REDACTED_HOST",
+    "os": "Windows 11 (observed as Windows host; exact OS caption not re-queried in this collection window)",
+    "note": "Evidence was collected read-only. Existing HTTP service and Cloudflare tunnel were left running. No weights were modified or re-downloaded. No API keys are included in this document."
+  },
+  "service": {
+    "framework": "FastAPI + uvicorn",
+    "listen": "http://127.0.0.1:8088",
+    "publicUrlAtCollection": "https://operation-deluxe-exceed-beijing.trycloudflare.com",
+    "healthPath": "/health",
+    "embeddingsPath": "/v1/embeddings",
+    "auth": "Authorization Bearer or X-API-Key required for /v1/*; /health is unauthenticated",
+    "codePath": "<local>\\embedding-server\\server.py",
+    "workingDirectoryAppDir": "<local>\\embedding-server",
+    "venvPath": "<local>\\embedding-server\\venv",
+    "venvInterpreter": "<local>\\embedding-server\\venv\\Scripts\\python.exe",
+    "baseInterpreter": "<local>\\Environment\\Python\\python-3.12\\python.exe",
+    "pyvenvCfg": {
+      "home": "<local>\\Environment\\Python\\python-3.12",
+      "includeSystemSitePackages": false,
+      "version": "3.12.10"
+    },
+    "processes": {
+      "starterPid": 22540,
+      "listenerPid": 26984,
+      "starterParentPid": 18180,
+      "starterParentPresentAtCollection": false,
+      "startedAtLocal": "2026-11-30 23:42:27",
+      "pidFile": "<local>\\embedding-server\\run\\server.pid",
+      "pidFileValue": "22540",
+      "starterCommandLine": "<local>\\embedding-server\\venv\\Scripts\\python.exe -m uvicorn server:app --host 127.0.0.1 --port 8088 --app-dir <local>\\embedding-server",
+      "listenerCommandLine": "<local>\\Environment\\Python\\python-3.12\\python.exe -m uvicorn server:app --host 127.0.0.1 --port 8088 --app-dir <local>\\embedding-server",
+      "note": "The live listener executable path is the venv home Python. Loaded native modules were observed under <local>\\embedding-server\\venv\\Lib\\site-packages (torch, numpy, etc.), so the process is using the embedding-server venv, not a system site-packages install."
+    },
+    "startupScriptObservation": {
+      "processCommandLineDoesNotReferenceAPs1": true,
+      "onDiskStarters": [
+        "<local>\\embedding-server\\start-local.ps1",
+        "<local>\\embedding-server\\start-local.bat",
+        "<local>\\embedding-server\\start.ps1",
+        "<local>\\embedding-server\\start.bat"
+      ],
+      "note": "The current process was launched as a direct uvicorn command, not as a visible *.ps1 in its command line. start-local.ps1 is the on-disk helper that starts only the HTTP server. start.ps1 would also start a Cloudflare tunnel and should not be used while PID 24056 is already running."
+    },
+    "cloudflared": {
+      "pid": 24056,
+      "startedAtLocal": "2026-11-30 23:29:24",
+      "executable": "<local>\\Tool\\cloudflared-windows-amd64.exe",
+      "commandLine": "<local>\\Tool\\cloudflared-windows-amd64.exe tunnel --no-autoupdate --url http://127.0.0.1:8088",
+      "leftRunning": true
+    },
+    "modelRootDefaultInCode": "<local>\\embedding-models",
+    "cache": {
+      "sentenceTransformerCacheFolderArgument": "not passed in server.py SentenceTransformer(...) call",
+      "explicitLocalDirectoriesUsed": true,
+      "modelscopeUserCacheObserved": "C:\\Users\\REDACTED\\.cache\\modelscope contained only a .lock file; no local snapshot trees for these two models were found there",
+      "liveProcessHfHomeOrTransformersCache": "UNVERIFIED",
+      "liveProcessHfHomeOrTransformersCacheReason": "The live process environment block was not inspected. Command line has no cache flags. Weights were loaded from explicit local directories per server.py and startup logs."
+    }
+  },
+  "runtime": {
+    "pythonVersion": "3.12.10",
+    "pythonImplementation": "CPython MSC v.1943 64 bit (AMD64)",
+    "pytorch": "2.6.0+cu124",
+    "pytorchCudaCompiled": "12.4",
+    "transformers": "5.24.1",
+    "sentenceTransformers": "6.3.0",
+    "flagEmbedding": "not installed / not imported",
+    "fastapi": "0.165.0",
+    "uvicorn": "0.55.0",
+    "numpy": "2.5.5",
+    "safetensors": "0.8.0",
+    "accelerate": "1.16.0",
+    "modelscopePresentInVenv": "1.40.3 (download helper only; not the inference API used by the running encode path)",
+    "source": "Imported from <local>\\embedding-server\\venv (same venv whose site-packages DLLs are loaded by listener PID 26984)."
+  },
+  "l1": {
+    "repositoryId": "Qwen/Qwen3-Embedding-0.6B",
+    "repositoryIdEvidence": "Identity is based on (1) the local directory used by the running server and (2) SHA-256 agreement of model.safetensors, tokenizer.json, and other official files with Hugging Face Qwen/Qwen3-Embedding-0.6B revision 97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3. The local directory itself has no remotes, .git, or snapshot commit pointer.",
+    "apiModelId": "qwen3-embedding-0.6b",
+    "loadedModelPath": "<local>\\embedding-models\\Qwen3-Embedding-0.6B",
+    "loadedModelPathEvidence": "server.py MODEL_SPECS plus startup log line: [load] qwen3-embedding-0.6b from <local>\\embedding-models\\Qwen3-Embedding-0.6B device=cuda dtype=torch.float16",
+    "resolvedRevision": "UNVERIFIED",
+    "resolvedRevisionReason": "No .git directory, no refs/hash, no ModelScope snapshot pointer, and no revision field in local config files. ModelScope API only reports Revision=master without a commit SHA. Content hashes match official HF revision 97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3, recorded separately under officialComparison.",
+    "contentMatchesOfficialRevision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "modelLoaderClass": "sentence_transformers.SentenceTransformer",
+    "loadCode": "SentenceTransformer(str(path), device=DEVICE, model_kwargs={'torch_dtype': torch.float16 if cuda else torch.float32})",
+    "modulesFromLocalModulesJson": [
+      "sentence_transformers.models.Transformer",
+      "sentence_transformers.models.Pooling",
+      "sentence_transformers.models.Normalize"
+    ],
+    "device": "cuda",
+    "weightDtypeAtLoad": "torch.float16",
+    "weightDtypeEvidence": "server.py uses torch.float16 when CUDA is available; startup log prints dtype=torch.float16. Note: local config.json contains torch_dtype=bfloat16 as file metadata, which is not the observed runtime load dtype.",
+    "outputDimensionMeasured": 1024,
+    "outputDimensionEvidence": "Local and public /v1/embeddings calls with a valid key returned embedding length 1024. Startup log also printed dim=1024 after load.",
+    "poolingMethod": "lasttoken",
+    "poolingMethodEvidence": "Local file 1_Pooling/config.json has pooling_mode_lasttoken=true and the other pooling_mode_* flags false. This file is part of the SentenceTransformer module tree actually used at load (modules.json path 1_Pooling).",
+    "normalizeEmbeddings": true,
+    "normalizeEmbeddingsEvidence": "server.py encode() is called with normalize_embeddings=True. Local modules.json also includes a Normalize module. Response values are JSON floats.",
+    "maxInputTokens": 8192,
+    "maxInputTokensEvidence": "server.py sets model.max_seq_length from EMBEDDING_MAX_SEQ_LENGTH, default 8192. The launch command line does not override it. tokenizer_config.json model_max_length=131072 and config.json max_position_embeddings=32768 are file metadata, not the runtime cap applied by the server.",
+    "truncationPolicy": "UNVERIFIED as a named policy flag; observed mechanism is SentenceTransformer.max_seq_length=8192",
+    "truncationPolicyEvidence": "SentenceTransformer.encode in venv 6.3.0 has no truncate argument. The server does not pass a truncation flag. Inputs are tokenized under the model's max_seq_length, which the server sets to 8192. The exact tokenizer truncation/error behavior for over-long inputs was not separately exercised.",
+    "quantization": "none observed",
+    "quantizationEvidence": "Load kwargs set only torch_dtype=float16. No bitsandbytes, AWQ, GPTQ, or GGUF loader in server.py. encode() precision argument is left at the library default float32 for the returned vector dtype, which is separate from weight dtype.",
+    "encodeMethod": "SentenceTransformer.encode(..., normalize_embeddings=True, convert_to_numpy=True, show_progress_bar=False, batch_size=16)",
+    "modelWeightFiles": [
+      {
+        "relativePath": "model.safetensors",
+        "sizeBytes": 1191586416,
+        "windowsLocalSha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd"
+      }
+    ],
+    "tokenizerFiles": [
+      {
+        "relativePath": "tokenizer.json",
+        "sizeBytes": 11423705,
+        "windowsLocalSha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
+      },
+      {
+        "relativePath": "tokenizer_config.json",
+        "sizeBytes": 9706,
+        "windowsLocalSha256": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0"
+      },
+      {
+        "relativePath": "merges.txt",
+        "sizeBytes": 1671853,
+        "windowsLocalSha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+      },
+      {
+        "relativePath": "vocab.json",
+        "sizeBytes": 2776833,
+        "windowsLocalSha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    ],
+    "configJsonSha256": "b5bf1f51fc45be473a54718cef92448d90a1be001bf9b9a44b8c7f10a19feaa9",
+    "fileInventory": [
+      {
+        "relativePath": ".gitattributes",
+        "sizeBytes": 2127,
+        "windowsLocalSha256": "f33c26d5a2361ddd22d41239e071765bb571b615526a27c245616a1363ce2e87",
+        "officialPublishedSha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+        "match": false,
+        "officialSource": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/resolve/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "1_Pooling/config.json",
+        "sizeBytes": 313,
+        "windowsLocalSha256": "37bf193fa101f19101bfad9c31d3eb0f786e247b7b1e5cb7f007d730eed1ddbd",
+        "officialPublishedSha256": "37bf193fa101f19101bfad9c31d3eb0f786e247b7b1e5cb7f007d730eed1ddbd",
+        "match": true,
+        "officialSource": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/resolve/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "config.json",
+        "sizeBytes": 727,
+        "windowsLocalSha256": "b5bf1f51fc45be473a54718cef92448d90a1be001bf9b9a44b8c7f10a19feaa9",
+        "officialPublishedSha256": "b5bf1f51fc45be473a54718cef92448d90a1be001bf9b9a44b8c7f10a19feaa9",
+        "match": true,
+        "officialSource": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/resolve/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "config_sentence_transformers.json",
+        "sizeBytes": 215,
+        "windowsLocalSha256": "10667c72ddb772627bf1780cb7f86af8e2ae0032b8c243c731172064105c6961",
+        "officialPublishedSha256": "10667c72ddb772627bf1780cb7f86af8e2ae0032b8c243c731172064105c6961",
+        "match": true,
+        "officialSource": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/resolve/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "configuration.json",
+        "sizeBytes": 73,
+        "windowsLocalSha256": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9",
+        "officialPublishedSha256": "UNVERIFIED",
+        "match": "UNVERIFIED",
+        "officialSource": "not present in official Hugging Face tree for the comparison revision"
+      },
+      {
+        "relativePath": "generation_config.json",
+        "sizeBytes": 117,
+        "windowsLocalSha256": "28396d421a2108acce96383f6a7de78008f7f1b17f807958f3c14c51dbfb65fb",
+        "officialPublishedSha256": "28396d421a2108acce96383f6a7de78008f7f1b17f807958f3c14c51dbfb65fb",
+        "match": true,
+        "officialSource": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/resolve/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "merges.txt",
+        "sizeBytes": 1671853,
+        "windowsLocalSha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "officialPublishedSha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "match": true,
+        "officialSource": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/resolve/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "model.safetensors",
+        "sizeBytes": 1191586416,
+        "windowsLocalSha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+        "officialPublishedSha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+        "match": true,
+        "officialSource": "https://huggingface.co/api/models/Qwen/Qwen3-Embedding-0.6B/tree/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3?recursive=1 (lfs.oid is content SHA-256)"
+      },
+      {
+        "relativePath": "modules.json",
+        "sizeBytes": 349,
+        "windowsLocalSha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+        "officialPublishedSha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+        "match": true,
+        "officialSource": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/resolve/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "tokenizer.json",
+        "sizeBytes": 11423705,
+        "windowsLocalSha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a",
+        "officialPublishedSha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a",
+        "match": true,
+        "officialSource": "https://huggingface.co/api/models/Qwen/Qwen3-Embedding-0.6B/tree/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3?recursive=1 (lfs.oid is content SHA-256)"
+      },
+      {
+        "relativePath": "tokenizer_config.json",
+        "sizeBytes": 9706,
+        "windowsLocalSha256": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0",
+        "officialPublishedSha256": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0",
+        "match": true,
+        "officialSource": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/resolve/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "vocab.json",
+        "sizeBytes": 2776833,
+        "windowsLocalSha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+        "officialPublishedSha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+        "match": true,
+        "officialSource": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/resolve/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/<path> SHA-256 computed on this collection host"
+      }
+    ],
+    "officialComparison": {
+      "targetRepository": "Qwen/Qwen3-Embedding-0.6B",
+      "targetRevision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "targetModelSafetensorsSha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+      "targetTokenizerJsonSha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a",
+      "modelSafetensorsMatch": true,
+      "tokenizerJsonMatch": true,
+      "officialSources": [
+        "https://huggingface.co/api/models/Qwen/Qwen3-Embedding-0.6B (current sha at collection was 97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3)",
+        "https://huggingface.co/api/models/Qwen/Qwen3-Embedding-0.6B/tree/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3?recursive=1",
+        "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/resolve/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/<path>"
+      ],
+      "mismatches": [
+        {
+          "relativePath": ".gitattributes",
+          "sizeBytes": 2127,
+          "windowsLocalSha256": "f33c26d5a2361ddd22d41239e071765bb571b615526a27c245616a1363ce2e87",
+          "officialPublishedSha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+          "match": false,
+          "officialSource": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/resolve/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/<path> SHA-256 computed on this collection host"
+        }
+      ],
+      "unverifiedOrAbsentFromOfficialTree": [
+        {
+          "relativePath": "configuration.json",
+          "sizeBytes": 73,
+          "windowsLocalSha256": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9",
+          "officialPublishedSha256": "UNVERIFIED",
+          "match": "UNVERIFIED",
+          "officialSource": "not present in official Hugging Face tree for the comparison revision"
+        }
+      ],
+      "note": "model.safetensors and tokenizer.json match the stated target hashes. Other official files at that revision also match, except local .gitattributes (2127 bytes vs official 1570 bytes) which does not match, and local configuration.json which is not in the official Hugging Face tree (typical ModelScope extra metadata)."
+    }
+  },
+  "l2": {
+    "repositoryId": "BAAI/bge-m3",
+    "repositoryIdEvidence": "Identity is based on the local directory used by the running server and SHA-256 agreement of pytorch_model.bin, tokenizer files, and other official files with Hugging Face BAAI/bge-m3 revision 5617a9f61b028005a4858fdac845db406aefb181. The local directory itself has no remotes, .git, or snapshot commit pointer.",
+    "apiModelId": "bge-m3",
+    "loadedModelPath": "<local>\\embedding-models\\bge-m3",
+    "loadedModelPathEvidence": "server.py MODEL_SPECS plus startup log line: [load] bge-m3 from <local>\\embedding-models\\bge-m3 device=cuda dtype=torch.float16",
+    "resolvedRevision": "UNVERIFIED",
+    "resolvedRevisionReason": "No .git directory, no refs/hash, and no revision field in local config files. ModelScope user cache had no snapshot pointer. ModelScope API reports Revision=master without a commit SHA. Content hashes match official HF revision 5617a9f61b028005a4858fdac845db406aefb181, recorded separately under officialComparison.",
+    "contentMatchesOfficialRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "modelLoaderClass": "sentence_transformers.SentenceTransformer",
+    "loadCode": "SentenceTransformer(str(path), device=DEVICE, model_kwargs={'torch_dtype': torch.float16 if cuda else torch.float32})",
+    "modulesFromLocalModulesJson": [
+      "sentence_transformers.models.Transformer",
+      "sentence_transformers.models.Pooling",
+      "sentence_transformers.models.Normalize"
+    ],
+    "device": "cuda",
+    "weightDtypeAtLoad": "torch.float16",
+    "weightDtypeEvidence": "server.py uses torch.float16 when CUDA is available; startup log prints dtype=torch.float16. Local config.json contains torch_dtype=float32 as file metadata, which is not the observed runtime load dtype.",
+    "outputDimensionMeasured": 1024,
+    "outputDimensionEvidence": "Local and public /v1/embeddings calls with a valid key returned embedding length 1024. Startup log also printed dim=1024 after load. Response keys were object/data/model/usage/elapsed_ms/id; each data item had object/index/embedding only.",
+    "poolingMethod": "cls_token",
+    "poolingMethodEvidence": "Local file 1_Pooling/config.json has pooling_mode_cls_token=true and other pooling_mode_* flags false. This file is referenced by modules.json and is used by the SentenceTransformer pooling module.",
+    "normalizeEmbeddings": true,
+    "normalizeEmbeddingsEvidence": "server.py encode() is called with normalize_embeddings=True. Local modules.json also includes a Normalize module.",
+    "maxInputTokens": 8192,
+    "maxInputTokensEvidence": "server.py sets model.max_seq_length to 8192 at load. Local sentence_bert_config.json and tokenizer_config.json also contain 8192, but the runtime cap applied by the server is the 8192 assignment in server.py.",
+    "truncationPolicy": "UNVERIFIED as a named policy flag; observed mechanism is SentenceTransformer.max_seq_length=8192",
+    "truncationPolicyEvidence": "Same as L1: no explicit truncate argument is passed to encode(); the server sets max_seq_length=8192. Over-long input behavior was not separately exercised.",
+    "quantization": "none observed",
+    "quantizationEvidence": "Same load path as L1: torch_dtype=float16 only.",
+    "encodeMethod": "SentenceTransformer.encode(..., normalize_embeddings=True, convert_to_numpy=True, show_progress_bar=False, batch_size=16)",
+    "denseOnlyEvidence": {
+      "conclusion": "The running /v1/embeddings path outputs only a dense float vector. Sparse and ColBERT artifacts exist on disk but are not in the loaded SentenceTransformer module graph and were not present in the HTTP response.",
+      "basis": [
+        "modules.json lists only Transformer, Pooling, and Normalize — no ColBERT or sparse modules",
+        "server.py calls SentenceTransformer.encode and returns data[].embedding as a dense list of floats",
+        "Measured vector length was 1024; response had no sparse/colbert/lexical fields",
+        "colbert_linear.pt and sparse_linear.pt are present on disk but are not referenced by modules.json",
+        "FlagEmbedding is not installed in the service venv",
+        "onnx/ is present on disk but is not selected by the SentenceTransformer load path used in server.py"
+      ]
+    },
+    "modelWeightFilesLoadedByService": [
+      {
+        "relativePath": "pytorch_model.bin",
+        "sizeBytes": 2271145830,
+        "windowsLocalSha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+        "role": "Primary transformer weights loaded by sentence_transformers.models.Transformer"
+      }
+    ],
+    "additionalWeightFilesPresentOnDiskNotInModulesJson": [
+      {
+        "relativePath": "colbert_linear.pt",
+        "sizeBytes": 2100674,
+        "windowsLocalSha256": "19bfbae397c2b7524158c919d0e9b19393c5639d098f0a66932c91ed8f5f9abb",
+        "role": "Present in the model directory but not listed in modules.json, so not part of the loaded dense ST pipeline"
+      },
+      {
+        "relativePath": "sparse_linear.pt",
+        "sizeBytes": 3516,
+        "windowsLocalSha256": "45c93804d2142b8f6d7ec6914ae23a1eee9c6a1d27d83d908a20d2afb3595ad9",
+        "role": "Present in the model directory but not listed in modules.json, so not part of the loaded dense ST pipeline"
+      }
+    ],
+    "onnxFilesPresentOnDiskNotLoadedByCurrentServer": [
+      {
+        "relativePath": "onnx/model.onnx",
+        "sizeBytes": 724923,
+        "windowsLocalSha256": "f84251230831afb359ab26d9fd37d5936d4d9bb5d1d5410e66442f630f24435b"
+      },
+      {
+        "relativePath": "onnx/model.onnx_data",
+        "sizeBytes": 2266820608,
+        "windowsLocalSha256": "1eebfb28493f67bba03ce0ef64bfdc7fc5a3bd9d7493f818bb1d78cd798416b4"
+      },
+      {
+        "relativePath": "onnx/config.json",
+        "sizeBytes": 698,
+        "windowsLocalSha256": "f24afd5de914fba8c668426c43d208a1a54022500c63b2c160be20891686fce8"
+      },
+      {
+        "relativePath": "onnx/Constant_7_attr__value",
+        "sizeBytes": 65552,
+        "windowsLocalSha256": "cdf16f72c5d07b36484056e601ed9687f78477e5d85cee85a34f2406b7fb5906"
+      },
+      {
+        "relativePath": "onnx/sentencepiece.bpe.model",
+        "sizeBytes": 5069051,
+        "windowsLocalSha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865"
+      },
+      {
+        "relativePath": "onnx/special_tokens_map.json",
+        "sizeBytes": 964,
+        "windowsLocalSha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835"
+      },
+      {
+        "relativePath": "onnx/tokenizer.json",
+        "sizeBytes": 17082821,
+        "windowsLocalSha256": "6710678b12670bc442b99edc952c4d996ae309a7020c1fa0096dd245c2faf790"
+      },
+      {
+        "relativePath": "onnx/tokenizer_config.json",
+        "sizeBytes": 1173,
+        "windowsLocalSha256": "7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4"
+      }
+    ],
+    "tokenizerFiles": [
+      {
+        "relativePath": "tokenizer.json",
+        "sizeBytes": 17098108,
+        "windowsLocalSha256": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08"
+      },
+      {
+        "relativePath": "tokenizer_config.json",
+        "sizeBytes": 444,
+        "windowsLocalSha256": "a62b2b6784f990259fddef5f16388693a8043be4f69179e6a5257eeb3f9abac4"
+      },
+      {
+        "relativePath": "sentencepiece.bpe.model",
+        "sizeBytes": 5069051,
+        "windowsLocalSha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865"
+      },
+      {
+        "relativePath": "special_tokens_map.json",
+        "sizeBytes": 964,
+        "windowsLocalSha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835"
+      }
+    ],
+    "configJsonSha256": "26159e7ad065073448460117eb24b7a4572f6f4e78eadff65dc0a11c052449fa",
+    "fileInventory": [
+      {
+        "relativePath": ".gitattributes",
+        "sizeBytes": 1627,
+        "windowsLocalSha256": "7363a8ebd782ede400e72bb3e88c19248478eb6f280a7376d398fc2f22707b9a",
+        "officialPublishedSha256": "7363a8ebd782ede400e72bb3e88c19248478eb6f280a7376d398fc2f22707b9a",
+        "match": true,
+        "officialSource": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "1_Pooling/config.json",
+        "sizeBytes": 191,
+        "windowsLocalSha256": "e54c164a07274f2eb45bb724f54a79d1efcc90c41573887cd9a29aeee0597352",
+        "officialPublishedSha256": "e54c164a07274f2eb45bb724f54a79d1efcc90c41573887cd9a29aeee0597352",
+        "match": true,
+        "officialSource": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "colbert_linear.pt",
+        "sizeBytes": 2100674,
+        "windowsLocalSha256": "19bfbae397c2b7524158c919d0e9b19393c5639d098f0a66932c91ed8f5f9abb",
+        "officialPublishedSha256": "19bfbae397c2b7524158c919d0e9b19393c5639d098f0a66932c91ed8f5f9abb",
+        "match": true,
+        "officialSource": "https://huggingface.co/api/models/BAAI/bge-m3/tree/5617a9f61b028005a4858fdac845db406aefb181?recursive=1 (lfs.oid is content SHA-256); model head https://huggingface.co/api/models/BAAI/bge-m3 sha=5617a9f61b028005a4858fdac845db406aefb181"
+      },
+      {
+        "relativePath": "config.json",
+        "sizeBytes": 687,
+        "windowsLocalSha256": "26159e7ad065073448460117eb24b7a4572f6f4e78eadff65dc0a11c052449fa",
+        "officialPublishedSha256": "26159e7ad065073448460117eb24b7a4572f6f4e78eadff65dc0a11c052449fa",
+        "match": true,
+        "officialSource": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "config_sentence_transformers.json",
+        "sizeBytes": 123,
+        "windowsLocalSha256": "1eef72430e7194a1e59680e635aed81ffa083f05668dbc5bb1c56c04c0999c38",
+        "officialPublishedSha256": "1eef72430e7194a1e59680e635aed81ffa083f05668dbc5bb1c56c04c0999c38",
+        "match": true,
+        "officialSource": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "configuration.json",
+        "sizeBytes": 77,
+        "windowsLocalSha256": "007c616ed9187f4f3d6096ed2d55cece33c3f48866dbd7bc6afefcb9645a37c1",
+        "officialPublishedSha256": "UNVERIFIED",
+        "match": "UNVERIFIED",
+        "officialSource": "not present in official Hugging Face tree for the comparison revision"
+      },
+      {
+        "relativePath": "modules.json",
+        "sizeBytes": 349,
+        "windowsLocalSha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+        "officialPublishedSha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+        "match": true,
+        "officialSource": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "onnx/config.json",
+        "sizeBytes": 698,
+        "windowsLocalSha256": "f24afd5de914fba8c668426c43d208a1a54022500c63b2c160be20891686fce8",
+        "officialPublishedSha256": "f24afd5de914fba8c668426c43d208a1a54022500c63b2c160be20891686fce8",
+        "match": true,
+        "officialSource": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "onnx/Constant_7_attr__value",
+        "sizeBytes": 65552,
+        "windowsLocalSha256": "cdf16f72c5d07b36484056e601ed9687f78477e5d85cee85a34f2406b7fb5906",
+        "officialPublishedSha256": "cdf16f72c5d07b36484056e601ed9687f78477e5d85cee85a34f2406b7fb5906",
+        "match": true,
+        "officialSource": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "onnx/model.onnx",
+        "sizeBytes": 724923,
+        "windowsLocalSha256": "f84251230831afb359ab26d9fd37d5936d4d9bb5d1d5410e66442f630f24435b",
+        "officialPublishedSha256": "f84251230831afb359ab26d9fd37d5936d4d9bb5d1d5410e66442f630f24435b",
+        "match": true,
+        "officialSource": "https://huggingface.co/api/models/BAAI/bge-m3/tree/5617a9f61b028005a4858fdac845db406aefb181?recursive=1 (lfs.oid is content SHA-256); model head https://huggingface.co/api/models/BAAI/bge-m3 sha=5617a9f61b028005a4858fdac845db406aefb181"
+      },
+      {
+        "relativePath": "onnx/model.onnx_data",
+        "sizeBytes": 2266820608,
+        "windowsLocalSha256": "1eebfb28493f67bba03ce0ef64bfdc7fc5a3bd9d7493f818bb1d78cd798416b4",
+        "officialPublishedSha256": "1eebfb28493f67bba03ce0ef64bfdc7fc5a3bd9d7493f818bb1d78cd798416b4",
+        "match": true,
+        "officialSource": "https://huggingface.co/api/models/BAAI/bge-m3/tree/5617a9f61b028005a4858fdac845db406aefb181?recursive=1 (lfs.oid is content SHA-256); model head https://huggingface.co/api/models/BAAI/bge-m3 sha=5617a9f61b028005a4858fdac845db406aefb181"
+      },
+      {
+        "relativePath": "onnx/sentencepiece.bpe.model",
+        "sizeBytes": 5069051,
+        "windowsLocalSha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+        "officialPublishedSha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+        "match": true,
+        "officialSource": "https://huggingface.co/api/models/BAAI/bge-m3/tree/5617a9f61b028005a4858fdac845db406aefb181?recursive=1 (lfs.oid is content SHA-256); model head https://huggingface.co/api/models/BAAI/bge-m3 sha=5617a9f61b028005a4858fdac845db406aefb181"
+      },
+      {
+        "relativePath": "onnx/special_tokens_map.json",
+        "sizeBytes": 964,
+        "windowsLocalSha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+        "officialPublishedSha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+        "match": true,
+        "officialSource": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "onnx/tokenizer.json",
+        "sizeBytes": 17082821,
+        "windowsLocalSha256": "6710678b12670bc442b99edc952c4d996ae309a7020c1fa0096dd245c2faf790",
+        "officialPublishedSha256": "6710678b12670bc442b99edc952c4d996ae309a7020c1fa0096dd245c2faf790",
+        "match": true,
+        "officialSource": "https://huggingface.co/api/models/BAAI/bge-m3/tree/5617a9f61b028005a4858fdac845db406aefb181?recursive=1 (lfs.oid is content SHA-256); model head https://huggingface.co/api/models/BAAI/bge-m3 sha=5617a9f61b028005a4858fdac845db406aefb181"
+      },
+      {
+        "relativePath": "onnx/tokenizer_config.json",
+        "sizeBytes": 1173,
+        "windowsLocalSha256": "7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4",
+        "officialPublishedSha256": "7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4",
+        "match": true,
+        "officialSource": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "pytorch_model.bin",
+        "sizeBytes": 2271145830,
+        "windowsLocalSha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+        "officialPublishedSha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+        "match": true,
+        "officialSource": "https://huggingface.co/api/models/BAAI/bge-m3/tree/5617a9f61b028005a4858fdac845db406aefb181?recursive=1 (lfs.oid is content SHA-256); model head https://huggingface.co/api/models/BAAI/bge-m3 sha=5617a9f61b028005a4858fdac845db406aefb181"
+      },
+      {
+        "relativePath": "sentence_bert_config.json",
+        "sizeBytes": 54,
+        "windowsLocalSha256": "eb9b44b13c0f52a3b3685c3b1cbdea1ba8b04bea123b98f61610048940776eb1",
+        "officialPublishedSha256": "eb9b44b13c0f52a3b3685c3b1cbdea1ba8b04bea123b98f61610048940776eb1",
+        "match": true,
+        "officialSource": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "sentencepiece.bpe.model",
+        "sizeBytes": 5069051,
+        "windowsLocalSha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+        "officialPublishedSha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+        "match": true,
+        "officialSource": "https://huggingface.co/api/models/BAAI/bge-m3/tree/5617a9f61b028005a4858fdac845db406aefb181?recursive=1 (lfs.oid is content SHA-256); model head https://huggingface.co/api/models/BAAI/bge-m3 sha=5617a9f61b028005a4858fdac845db406aefb181"
+      },
+      {
+        "relativePath": "sparse_linear.pt",
+        "sizeBytes": 3516,
+        "windowsLocalSha256": "45c93804d2142b8f6d7ec6914ae23a1eee9c6a1d27d83d908a20d2afb3595ad9",
+        "officialPublishedSha256": "45c93804d2142b8f6d7ec6914ae23a1eee9c6a1d27d83d908a20d2afb3595ad9",
+        "match": true,
+        "officialSource": "https://huggingface.co/api/models/BAAI/bge-m3/tree/5617a9f61b028005a4858fdac845db406aefb181?recursive=1 (lfs.oid is content SHA-256); model head https://huggingface.co/api/models/BAAI/bge-m3 sha=5617a9f61b028005a4858fdac845db406aefb181"
+      },
+      {
+        "relativePath": "special_tokens_map.json",
+        "sizeBytes": 964,
+        "windowsLocalSha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+        "officialPublishedSha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+        "match": true,
+        "officialSource": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/<path> SHA-256 computed on this collection host"
+      },
+      {
+        "relativePath": "tokenizer.json",
+        "sizeBytes": 17098108,
+        "windowsLocalSha256": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+        "officialPublishedSha256": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+        "match": true,
+        "officialSource": "https://huggingface.co/api/models/BAAI/bge-m3/tree/5617a9f61b028005a4858fdac845db406aefb181?recursive=1 (lfs.oid is content SHA-256); model head https://huggingface.co/api/models/BAAI/bge-m3 sha=5617a9f61b028005a4858fdac845db406aefb181"
+      },
+      {
+        "relativePath": "tokenizer_config.json",
+        "sizeBytes": 444,
+        "windowsLocalSha256": "a62b2b6784f990259fddef5f16388693a8043be4f69179e6a5257eeb3f9abac4",
+        "officialPublishedSha256": "a62b2b6784f990259fddef5f16388693a8043be4f69179e6a5257eeb3f9abac4",
+        "match": true,
+        "officialSource": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/<path> SHA-256 computed on this collection host"
+      }
+    ],
+    "officialComparison": {
+      "comparisonRepository": "BAAI/bge-m3",
+      "comparisonRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "comparisonRevisionLabel": "Hugging Face main / model sha at collection time",
+      "officialSources": [
+        "https://huggingface.co/api/models/BAAI/bge-m3 (sha=5617a9f61b028005a4858fdac845db406aefb181, lastModified=2024-07-03T14:50:10.000Z)",
+        "https://huggingface.co/api/models/BAAI/bge-m3/tree/5617a9f61b028005a4858fdac845db406aefb181?recursive=1",
+        "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/<path>",
+        "https://huggingface.co/api/models/BAAI/bge-m3/commits/main"
+      ],
+      "pytorchModelBinMatch": true,
+      "tokenizerJsonMatch": true,
+      "mismatches": [],
+      "unverifiedOrAbsentFromOfficialTree": [
+        {
+          "relativePath": "configuration.json",
+          "sizeBytes": 77,
+          "windowsLocalSha256": "007c616ed9187f4f3d6096ed2d55cece33c3f48866dbd7bc6afefcb9645a37c1",
+          "officialPublishedSha256": "UNVERIFIED",
+          "match": "UNVERIFIED",
+          "officialSource": "not present in official Hugging Face tree for the comparison revision"
+        }
+      ],
+      "note": "All retrieved official SHA-256 values for this revision matched the Windows local hashes, including pytorch_model.bin, tokenizer.json, sentencepiece.bpe.model, pooling/config, and the ONNX tree. Local configuration.json is not in the official Hugging Face tree (ModelScope extra metadata). Because the local checkout has no revision pointer, the revision itself remains UNVERIFIED as a local metadata field even though content matches this official revision."
+    }
+  },
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3070",
+    "driverVersion": "617.42",
+    "nvidiaSmiCudaUmdVersion": "13.4",
+    "pytorchCudaCompiled": "12.4",
+    "driverModel": "WDDM",
+    "memoryTotalMiB": 8192,
+    "memoryUsedMiB_nvidiaSmi": 5423,
+    "memoryUsedNote": "5423 MiB is the whole-GPU used memory from nvidia-smi at 2026-12-01 00:23:33, including desktop/C+G processes, not only the embedding server.",
+    "serviceProcess": {
+      "pid": 26984,
+      "type": "C",
+      "nvidiaSmiUsedGpuMemory": "UNVERIFIED",
+      "nvidiaSmiUsedGpuMemoryReason": "nvidia-smi on this WDDM host reports used GPU memory as N/A for all processes, including the compute python process. Per-process bytes cannot be read from nvidia-smi here.",
+      "torchMemoryAllocatedGiB_fromHealth": 2.175,
+      "torchMemoryReservedGiB_fromHealth": 2.201,
+      "sharedProcessNote": "L1 and L2 are loaded in the same Python process (PID 26984). Torch allocated/reserved memory is a process total and must not be split into per-model VRAM figures."
+    },
+    "sources": [
+      "artifacts/nvidia-smi-full.txt",
+      "GET /health gpu fields at collection"
+    ]
+  },
+  "api": {
+    "healthLocal": {
+      "httpStatus": 200,
+      "device": "cuda",
+      "models": [
+        "qwen3-embedding-0.6b",
+        "bge-m3"
+      ]
+    },
+    "healthPublic": {
+      "httpStatus": 200,
+      "device": "cuda",
+      "models": [
+        "qwen3-embedding-0.6b",
+        "bge-m3"
+      ],
+      "publicUrl": "https://operation-deluxe-exceed-beijing.trycloudflare.com"
+    },
+    "embeddingsLocal": {
+      "l1": {
+        "httpStatus": 200,
+        "dim": 1024,
+        "elapsedMs": 112.36
+      },
+      "l2": {
+        "httpStatus": 200,
+        "dim": 1024,
+        "elapsedMs": 56.56
+      }
+    },
+    "embeddingsPublic": {
+      "l1": {
+        "httpStatus": 200,
+        "dim": 1024
+      },
+      "l2": {
+        "httpStatus": 200,
+        "dim": 1024
+      }
+    },
+    "researchModelInfoEndpoint": "not added in this collection (default was to emit JSON instead of restarting the server). A GET /research/model-info from the public host during collection returned 404, which matches the absence of that route."
+  },
+  "security": {
+    "unauthenticatedEmbeddings": {
+      "local": 401,
+      "public": 401,
+      "detail": "Invalid or missing API key"
+    },
+    "invalidKeyEmbeddings": {
+      "local": 401,
+      "public": 401,
+      "detail": "Invalid or missing API key"
+    },
+    "unknownModel": {
+      "local": 404,
+      "detailObserved": "Unknown model 'not-a-real-model-b04-c02-2'. Use one of: qwen3-embedding-0.6b, bge-m3",
+      "modelDirectoriesUnchangedAfterRequest": true
+    },
+    "unknownModelCannotTriggerDownload": "server.py looks up the requested name in already-loaded MODELS and raises HTTP 404. It does not call snapshot_download or SentenceTransformer(repo_id) on request. A probe with a nonexistent model name returned 404 and left model directory mtimes unchanged.",
+    "authorizationHeaderLogging": {
+      "codeLogsAuthorizationHeader": false,
+      "recentLogKeywordHitsForAuthorizationBearerOrKeyMaterial": 0,
+      "accessLogFormatObserved": "uvicorn default client / method / path / status only",
+      "logPathsChecked": [
+        "<local>\\embedding-server\\logs\\server.out.log",
+        "<local>\\embedding-server\\logs\\server.err.log"
+      ]
+    },
+    "requestSizeConcurrencyTimeoutLimits": {
+      "setInServerPy": false,
+      "setInLaunchCommand": false,
+      "measuredExactUvicornDefaults": "UNVERIFIED",
+      "note": "No max body size, concurrency cap, or request timeout is configured in server.py or the observed uvicorn command line. Exact framework default values were not separately measured."
+    },
+    "keyRotation": "Not performed in this task. This report does not include key material."
+  },
+  "unverifiedFields": [
+    {
+      "field": "l1.resolvedRevision and l2.resolvedRevision",
+      "reason": "Local model directories have no git/ModelScope snapshot commit pointer. Revision identity is only inferred via content hash comparison, recorded under officialComparison / contentMatchesOfficialRevision."
+    },
+    {
+      "field": "live process environment values (EMBEDDING_MODEL_ROOT, EMBEDDING_MAX_SEQ_LENGTH, EMBEDDING_MODELS, HF_HOME, TRANSFORMERS_CACHE)",
+      "reason": "The environment block of PID 26984/22540 was not inspected. Command line has no such flags. Runtime behavior is consistent with server.py defaults (model root <local>\\embedding-models, max_seq_length 8192, load all locally present models)."
+    },
+    {
+      "field": "gpu.serviceProcess.nvidiaSmiUsedGpuMemory",
+      "reason": "WDDM nvidia-smi prints N/A for per-process GPU memory."
+    },
+    {
+      "field": "truncationPolicy as a named flag",
+      "reason": "encode() has no truncate argument; over-long input behavior was not experimentally measured beyond noting max_seq_length=8192."
+    },
+    {
+      "field": "exact uvicorn default request size / timeout / concurrency numbers",
+      "reason": "Not configured in app or launch command; defaults were not separately measured."
+    },
+    {
+      "field": "cloudflared parent process and exact cloudflared version string",
+      "reason": "Parent PID 1108 was not successfully resolved in this collection window. cloudflared --version was not re-run against the live process in this window (historical note from prior work was 2026.11.0, but that is not re-verified here)."
+    },
+    {
+      "field": "official SHA-256 for local ModelScope-only configuration.json files",
+      "reason": "configuration.json exists in both local model directories but is not in the official Hugging Face trees used for comparison."
+    }
+  ]
+}

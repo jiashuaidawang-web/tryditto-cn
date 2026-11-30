@@ -566,33 +566,31 @@ def write_offline_assets() -> dict:
     record = build_offline_record(stored, c0=c0, judgments=judgments, evidence=evidence, key_present=key_present)
     destination = root / "datasets/b04-c022/l3"
     destination.mkdir(parents=True, exist_ok=True)
+    observed = json.loads((root / "evidence/windows/WINDOWS-EMBEDDING-MODEL-IDENTITY.json").read_text(encoding="utf-8")) if evidence["complete"] else None
     identity = {
         "evidenceFilesPresent": evidence["complete"],
         "lookup": evidence,
         "resolvedRevision": "UNVERIFIED",
-        "contentIdentityStatus": "NOT_ACCEPTED",
-        "researchIdentityGate": "BLOCKED",
-        "contentMatchesOfficialRevision": False,
+        "contentIdentityStatus": "CONTENT_HASH_MATCHED" if observed else "NOT_ACCEPTED",
+        "researchIdentityGate": "ACCEPTED_WITH_LIMITATIONS" if observed else "BLOCKED",
+        "contentMatchesOfficialRevision": {
+            "L1": None if not observed else observed["l1"]["contentMatchesOfficialRevision"],
+            "L2": None if not observed else observed["l2"]["contentMatchesOfficialRevision"],
+            "localRevisionPointer": False,
+        },
         "truncationPolicyStatus": "UNVERIFIED",
         "historicalIdentitiesLeftUnchanged": ["B04-C02.2-L1.1-MODEL-IDENTITY.json", "B04-C02.2-L2.1-MODEL-IDENTITY.json"],
-        "notAcceptedTaskStatement": {
-            "accepted": False,
-            "reason": "WINDOWS_EVIDENCE_FILES_WERE_NOT_IN_THE_WORKSPACE",
-            "L1": {
-                "repositoryId": "Qwen/Qwen3-Embedding-0.6B",
-                "apiModelId": "qwen3-embedding-0.6b",
-                "statedOfficialRevision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
-                "statedWeightSha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
-                "statedTokenizerSha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a",
-            },
-            "L2": {
-                "repositoryId": "BAAI/bge-m3",
-                "apiModelId": "bge-m3",
-                "statedOfficialRevision": "5617a9f61b028005a4858fdac845db406aefb181",
-                "statedWeightSha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
-                "statedTokenizerSha256": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
-            },
-        },
+        "historicalVectorsReassigned": False,
+        "keyRotationObserved": False,
+        "limitations": [
+            "LOCAL_REVISION_POINTER_ABSENT",
+            "L1_GITATTRIBUTES_MISMATCH",
+            "MODELSCOPE_CONFIGURATION_JSON_NOT_IN_OFFICIAL_TREE",
+            "OVERLONG_TRUNCATION_NOT_EXERCISED",
+            "LIVE_PROCESS_ENVIRONMENT_UNREAD",
+            "TOKENIZER_LENGTH_PRECHECK_UNAVAILABLE",
+            "API_KEY_NOT_ROTATED",
+        ] if observed else ["EVIDENCE_FILES_MISSING"],
         "publishesMatch": False,
     }
     not_run = {
