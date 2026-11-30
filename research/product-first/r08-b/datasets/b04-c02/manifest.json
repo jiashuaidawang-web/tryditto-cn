@@ -1,0 +1,38 @@
+{
+  "artifacts": [
+    {
+      "path": "research/product-first/r08-b/datasets/b04-c02/population.json",
+      "sha256": "4f115de43f204a37dbdea29ff312e17220023bc0e7bc35f7cc4a783c90749e08"
+    },
+    {
+      "path": "research/product-first/r08-b/datasets/b04-c02/activity-relations.json",
+      "sha256": "46391ef7dd4f12a7b5dc5aad908d0e41f78cb2c20fa20ad383b7d18633411393"
+    },
+    {
+      "path": "research/product-first/r08-b/datasets/b04-c02/references/judgments.json",
+      "sha256": "2d59d4b5bcbbb0fb6413597e9c423c6c54666d63578d3c13c70cd41f05263625"
+    },
+    {
+      "path": "research/product-first/r08-b/datasets/b04-c02/references/directional.json",
+      "sha256": "9f39a58dfa48389b0adab2a0a8a3b71dd60d1facecc5db739954fb1f98dc3cf9"
+    },
+    {
+      "path": "research/product-first/r08-b/reports/B04-C02-C0-SUMMARY.json",
+      "sha256": "4132d49107e9c8e3e92f035b775d4b52a8177df1bff26102c31a418f3319c859"
+    },
+    {
+      "path": "research/product-first/r08-b/reports/B04-C02-RETRIEVAL-RESULTS.json",
+      "sha256": "1d8b9ca19ff6d9caae7ce4a0e9ac60fb60c76965e80467c6890eabde590c193a"
+    }
+  ],
+  "baseDataset": "b04-c01-dev-0.1",
+  "experimentAsOf": "2026-11-30T12:00:00",
+  "externalEmbeddingCalls": 0,
+  "externalModelCalls": 0,
+  "holdoutUsed": false,
+  "id": "b04-c02-dev-0.2",
+  "notIndependentHumanGold": true,
+  "notRealUsers": true,
+  "publishesMatch": false,
+  "seed": 20261130
+}

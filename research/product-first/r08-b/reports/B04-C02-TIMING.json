@@ -1,0 +1,8 @@
+{
+  "datasetVersion": "b04-c02-dev-0.2",
+  "elapsedMs": 3445.403,
+  "externalEmbeddingCalls": 0,
+  "externalModelCalls": 0,
+  "includes": "population build, C0 enumeration, C1-A, C1-B, C1-C, C3, C4-PARTIAL scoring and serialization",
+  "notPartOfConfigHash": true
+}

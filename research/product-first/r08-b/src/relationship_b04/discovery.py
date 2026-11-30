@@ -16,10 +16,20 @@ from relationship_b04 import (
     SCHEMA_VERSION,
 )
 from relationship_b04.eligibility import HARD_BLOCK, PURPOSE_BLOCK, receipt_reasons
+from relationship_b04.knowledge import confirmed_boundaries, confirmed_habits, verify_discovery_knowledge
 from relationship_b04.snapshot import recommendation_blocking_problems
 
 DISCOVERY_POOL_VERSION = "b04-c01-dev-0.1"
+C02_POOL_VERSION = "b04-c02-dev-0.2"
+ACCEPTED_POOL_VERSIONS = frozenset({DISCOVERY_POOL_VERSION, C02_POOL_VERSION})
 LEGAL_PURPOSES = frozenset({"ROMANTIC_MATCH", "FRIENDSHIP_MATCH"})
+ACCOUNT_CONSENT = frozenset({
+    "ACTIVE",
+    "REVOKED",
+    "WITHDRAWN",
+    "SYNTHETIC_RESEARCH",
+    "DETERMINISTIC_QUESTIONNAIRE",
+})
 PROBLEM_REASONS = {
     "RECEIPT_REVOKED": "CONSENT_REVOKED",
     "CRITICAL_UNKNOWNS": "CRITICAL_UNKNOWN",
@@ -52,7 +62,7 @@ def _direction_expected(owner_input: dict, as_of: str) -> dict:
     }
 
 
-def _account_reasons(account: dict | None, other_id: object) -> list[str]:
+def _account_reasons(account: dict | None, other_id: object, *, expected_owner: object = None) -> list[str]:
     if not isinstance(account, dict):
         return ["ACCOUNT_INVALID"]
     reasons = []
@@ -62,8 +72,12 @@ def _account_reasons(account: dict | None, other_id: object) -> list[str]:
         reasons.append("BANNED")
     elif account.get("status") != "ACTIVE":
         reasons.append("ACCOUNT_INVALID")
+    if expected_owner is not None and account.get("ownerId") != expected_owner:
+        reasons.append("ACCOUNT_OWNER_MISMATCH")
     if account.get("consent") in {"REVOKED", "WITHDRAWN"}:
         reasons.append("CONSENT_REVOKED")
+    elif account.get("consent") not in ACCOUNT_CONSENT:
+        reasons.append("ACCOUNT_CONSENT_UNKNOWN")
     blocklist = account.get("blocklist")
     if not isinstance(blocklist, list):
         reasons.append("ACCOUNT_INVALID")
@@ -169,10 +183,20 @@ def assess_discovery_direction(owner_input: dict, candidate_input: dict | None, 
             reasons.add("PURPOSE_INCOMPATIBLE")
         if owner_input.get("ownerId") == owner_input.get("candidateId"):
             reasons.add("SELF_PAIR")
-        if owner_input.get("candidatePoolVersion") != DISCOVERY_POOL_VERSION:
+        if owner_input.get("candidatePoolVersion") not in ACCEPTED_POOL_VERSIONS:
             reasons.add("DISCOVERY_VERSION_MISMATCH")
-        reasons.update(_account_reasons(owner_input.get("account"), candidate_input.get("ownerId")))
-        reasons.update(_account_reasons(candidate_input.get("account"), owner_input.get("ownerId")))
+        if owner_input.get("receiptConflict") is True or candidate_input.get("receiptConflict") is True:
+            reasons.add("RECEIPT_CONFLICT")
+        reasons.update(_account_reasons(
+            owner_input.get("account"),
+            candidate_input.get("ownerId"),
+            expected_owner=owner_input.get("ownerId"),
+        ))
+        reasons.update(_account_reasons(
+            candidate_input.get("account"),
+            owner_input.get("ownerId"),
+            expected_owner=candidate_input.get("ownerId"),
+        ))
         snapshot = owner_input.get("snapshot")
         other_snapshot = candidate_input.get("snapshot")
         if not isinstance(snapshot, dict) or not snapshot:
@@ -183,6 +207,22 @@ def assess_discovery_direction(owner_input: dict, candidate_input: dict | None, 
             blocking.extend(found)
             reasons.update(PROBLEM_REASONS.get(problem, problem) for problem in found)
             reasons.update(_snapshot_binding_reasons(owner_input, snapshot, purpose))
+            for key in ("schemaVersion", "dictionaryVersion", "policyVersion"):
+                if owner_input.get(key) != snapshot.get(key):
+                    reasons.add("INPUT_SNAPSHOT_VERSION_MISMATCH")
+            receipt = owner_input.get("eligibilityReceipt")
+            if isinstance(receipt, dict) and receipt.get("provenance") != snapshot.get("provenance"):
+                reasons.add("RECEIPT_SNAPSHOT_PROVENANCE_CONFLICT")
+            if owner_input.get("candidatePoolVersion") == C02_POOL_VERSION:
+                verified = verify_discovery_knowledge(owner_input)
+                if not verified["ok"]:
+                    reasons.update(verified["problems"])
+                other_verified = verify_discovery_knowledge(candidate_input)
+                if not other_verified["ok"]:
+                    reasons.update(other_verified["problems"])
+                if verified["ok"] and other_verified["ok"]:
+                    if confirmed_boundaries(verified["eligibilityClaims"]) & confirmed_habits(other_verified["eligibilityClaims"]):
+                        reasons.add("BOUNDARY")
         if not isinstance(other_snapshot, dict) or not other_snapshot:
             reasons.add("SNAPSHOT_MISSING")
         else:
@@ -228,16 +268,37 @@ def assess_discovery_direction(owner_input: dict, candidate_input: dict | None, 
     }
 
 
+def _pair_structure_reasons(left: dict, right: dict) -> list[str]:
+    """Two valid direction receipts are not automatically one relationship."""
+    if not isinstance(left, dict) or not isinstance(right, dict):
+        return ["KNOWLEDGE_INVALID"]
+    reasons = []
+    if not left.get("ownerId") or not left.get("candidateId") or not right.get("ownerId") or not right.get("candidateId"):
+        reasons.append("PAIR_SUBJECT_MISSING")
+    elif left.get("ownerId") != right.get("candidateId") or left.get("candidateId") != right.get("ownerId"):
+        reasons.append("PAIR_NOT_RECIPROCAL")
+    if left.get("ownerId") and left.get("ownerId") == left.get("candidateId"):
+        reasons.append("SELF_PAIR")
+    if left.get("pairId") != right.get("pairId") or left.get("purpose") != right.get("purpose"):
+        reasons.append("PAIR_IDENTITY_MISMATCH")
+    elif left.get("ownerId") and left.get("candidateId") and left.get("purpose"):
+        expected = discovery_pair_id(str(left["ownerId"]), str(left["candidateId"]), str(left["purpose"]))
+        if left.get("pairId") != expected:
+            reasons.append("PAIR_IDENTITY_MISMATCH")
+    return reasons
+
+
 def assess_discovery_pair(left: dict, right: dict, *, as_of: str) -> dict:
     forward = assess_discovery_direction(left, right, as_of=as_of)
     backward = assess_discovery_direction(right, left, as_of=as_of)
-    reasons = sorted(set(forward["reasonCodes"]) | set(backward["reasonCodes"]))
-    if any(item["discoveryDecision"] == "DISCOVERY_REJECT" for item in (forward, backward)):
+    structure = _pair_structure_reasons(left, right)
+    reasons = sorted(set(forward["reasonCodes"]) | set(backward["reasonCodes"]) | set(structure))
+    if any(item["discoveryDecision"] == "DISCOVERY_REJECT" for item in (forward, backward)) or "SELF_PAIR" in structure:
         decision = "DISCOVERY_REJECT"
-    elif forward["mayEnterDiscoveryPool"] and backward["mayEnterDiscoveryPool"]:
-        decision = "DISCOVERY_ELIGIBLE"
-    else:
+    elif structure or not (forward["mayEnterDiscoveryPool"] and backward["mayEnterDiscoveryPool"]):
         decision = "DISCOVERY_WAIT"
+    else:
+        decision = "DISCOVERY_ELIGIBLE"
     return {
         "poolKind": "DISCOVERY_POOL",
         "pairId": left.get("pairId") if isinstance(left, dict) else None,
@@ -269,6 +330,8 @@ def enumerate_discovery(population: dict, *, as_of: str) -> dict:
         raise ValueError("discovery enumeration requires an explicit experiment time")
     users = population["users"]
     ids = [user["id"] for user in users]
+    if len(ids) != len(set(ids)):
+        raise ValueError("duplicate user ids are not an eligible discovery population")
     by_id = {user["id"]: user for user in users}
     inputs = population["inputs"]
     pairs = []
@@ -289,6 +352,18 @@ def enumerate_discovery(population: dict, *, as_of: str) -> dict:
                 elif left is None or right is None:
                     decision = "DISCOVERY_WAIT"
                     reasons = ["SNAPSHOT_MISSING", "RECEIPT_MISSING"]
+                    forward_reasons = reasons
+                    backward_reasons = reasons
+                elif (
+                    left.get("ownerId") != left_id
+                    or left.get("candidateId") != right_id
+                    or left.get("purpose") != purpose
+                    or right.get("ownerId") != right_id
+                    or right.get("candidateId") != left_id
+                    or right.get("purpose") != purpose
+                ):
+                    decision = "DISCOVERY_WAIT"
+                    reasons = ["INPUT_KEY_MISMATCH"]
                     forward_reasons = reasons
                     backward_reasons = reasons
                 else:
@@ -328,8 +403,10 @@ def enumerate_discovery(population: dict, *, as_of: str) -> dict:
         else:
             histogram.update(pair["reasonCodes"])
     covered = decisions["DISCOVERY_ELIGIBLE"] + decisions["DISCOVERY_REJECT"] + decisions["DISCOVERY_WAIT"]
+    versions = {item.get("candidatePoolVersion") for item in inputs.values() if isinstance(item, dict)}
+    pool_version = next(iter(versions)) if len(versions) == 1 else DISCOVERY_POOL_VERSION
     return {
-        "candidatePoolVersion": DISCOVERY_POOL_VERSION,
+        "candidatePoolVersion": pool_version,
         "poolKind": "DISCOVERY_POOL",
         "asOf": as_of,
         "userCount": len(ids),

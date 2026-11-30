@@ -165,6 +165,83 @@ def micro_recall(rows: list[dict]) -> dict:
     return _result("OK", hits / relevant, hits=hits, relevant=relevant, users=len(considered))
 
 
+def judged_at_k(ranked: list | None, judgments: dict | None, k: int) -> dict:
+    """Known-positive recall over judged labels. UNJUDGED is never a negative.
+
+    judgments map a candidate id to POSITIVE, NEGATIVE, AMBIGUOUS, or UNJUDGED.
+    Missing ids are UNJUDGED. Complete precision stays unresolved while any
+    returned candidate is unjudged.
+    """
+    if ranked is None or judgments is None or k < 1:
+        return _result("NOT_APPLICABLE")
+    top = _top(ranked, k)
+    if not top:
+        return _result("UNRESOLVED", reason="empty ranking")
+
+    def label(item: str) -> str:
+        return judgments.get(item, "UNJUDGED")
+
+    judged = [item for item in top if label(item) != "UNJUDGED"]
+    unjudged = [item for item in top if label(item) == "UNJUDGED"]
+    positives = [item for item, value in judgments.items() if value == "POSITIVE"]
+    hits = [item for item in top if label(item) == "POSITIVE"]
+    known = _result(
+        "OK" if positives else "UNRESOLVED",
+        (len(hits) / len(positives)) if positives else None,
+        reason=None if positives else "no known positive",
+        hits=len(hits),
+        relevant=len(positives),
+        misses=len(set(positives) - set(top)),
+    )
+    judged_precision = _result(
+        "OK" if judged else "UNRESOLVED",
+        (len(hits) / len(judged)) if judged else None,
+        reason=None if judged else "no judged candidate in the prefix",
+        hits=len(hits),
+        judged=len(judged),
+    )
+    return {
+        "status": "OK",
+        "knownPositiveRecall": known,
+        "judgedAtK": _result("OK", len(judged) / len(top), judged=len(judged), returned=len(top)),
+        "unjudgedAtK": _result("OK", len(unjudged) / len(top), unjudged=len(unjudged), returned=len(top)),
+        "judgedPrecision": judged_precision,
+        "completePrecision": _result("UNRESOLVED", reason="reference does not judge every returned candidate") if unjudged else judged_precision,
+        "knownPositiveMisses": known["misses"] if positives else None,
+        "k": k,
+    }
+
+
+def directional_recall_at_k(ranked: list | None, judgments: dict | None, k: int) -> dict:
+    """SUPPORTED is the only directional positive. CONFLICT and UNKNOWN are not misses of a positive."""
+    if judgments is None:
+        return _result("NOT_APPLICABLE")
+    positives = [item for item, value in judgments.items() if value == "SUPPORTED"]
+    return recall_at_k(ranked, positives, k)
+
+
+def duplicate_candidate_count(ranked: list | None) -> dict:
+    if ranked is None:
+        return _result("NOT_APPLICABLE")
+    return _result("OK", len(ranked) - len(set(ranked)), returned=len(ranked), distinct=len(set(ranked)))
+
+
+def user_coverage(users_with_results: int | None, users_with_eligible: int | None) -> dict:
+    if users_with_results is None or users_with_eligible is None:
+        return _result("NOT_APPLICABLE")
+    if users_with_eligible == 0:
+        return _result("UNRESOLVED", reason="no user has an eligible candidate")
+    return _result("OK", users_with_results / users_with_eligible, users=users_with_results, eligibleUsers=users_with_eligible)
+
+
+def relationship_coverage(returned_pairs: int | None, eligible_pairs: int | None) -> dict:
+    if returned_pairs is None or eligible_pairs is None:
+        return _result("NOT_APPLICABLE")
+    if eligible_pairs == 0:
+        return _result("UNRESOLVED", reason="empty eligible relationship space")
+    return _result("OK", returned_pairs / eligible_pairs, returnedPairs=returned_pairs, eligiblePairs=eligible_pairs)
+
+
 def by_relation_type(ranked: list, references: list[dict] | None, k: int) -> dict:
     if references is None:
         return {"status": "NOT_APPLICABLE", "types": {}}

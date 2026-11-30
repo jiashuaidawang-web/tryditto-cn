@@ -146,12 +146,19 @@ def build_research_snapshot(
                     "ownerId": claim_owner,
                 })
                 continue
-            authorized.append({
+            record = {
                 "claimId": claim["claimId"],
                 "ownerId": owner_id,
                 "objectCode": claim.get("objectCode"),
                 "provenance": provenance,
-            })
+            }
+            # Optional content bindings participate in the snapshot digest.
+            # Historical F01 and C01 claims omit them, so those digests stay put.
+            # The digest correlates research content. It is not an authorization signature.
+            for key in ("contentDigest", "evidenceDigest"):
+                if key in claim:
+                    record[key] = claim[key]
+            authorized.append(record)
         for ref in evidence_refs or []:
             if ref.get("ownerId") != owner_id and ref.get("role") != "CANDIDATE_EVIDENCE":
                 restrictions.append({
