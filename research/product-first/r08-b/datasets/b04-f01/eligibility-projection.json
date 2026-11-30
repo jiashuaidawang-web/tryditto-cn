@@ -1,8 +1,10 @@
 {
   "asOf": "2026-11-29T00:00:00",
+  "consumptionMode": "FROZEN_REPLAY",
   "directions": [
     {
       "candidateId": "v2h-002",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -11,6 +13,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -35,6 +38,7 @@
     },
     {
       "candidateId": "v2h-001",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -43,6 +47,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -67,6 +72,7 @@
     },
     {
       "candidateId": "v2h-004",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -75,6 +81,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -99,6 +106,7 @@
     },
     {
       "candidateId": "v2h-003",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -107,6 +115,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -131,6 +140,7 @@
     },
     {
       "candidateId": "v2h-006",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -139,6 +149,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -163,6 +174,7 @@
     },
     {
       "candidateId": "v2h-005",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -171,6 +183,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -195,6 +208,7 @@
     },
     {
       "candidateId": "v2h-008",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -203,6 +217,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -227,6 +242,7 @@
     },
     {
       "candidateId": "v2h-007",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -235,6 +251,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -259,6 +276,7 @@
     },
     {
       "candidateId": "v2h-010",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -267,6 +285,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -291,6 +310,7 @@
     },
     {
       "candidateId": "v2h-009",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -299,6 +319,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -323,6 +344,7 @@
     },
     {
       "candidateId": "v2h-012",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -331,6 +353,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -355,6 +378,7 @@
     },
     {
       "candidateId": "v2h-011",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -363,6 +387,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -387,6 +412,7 @@
     },
     {
       "candidateId": "v2h-014",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -395,6 +421,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -419,6 +446,7 @@
     },
     {
       "candidateId": "v2h-013",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -427,6 +455,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -451,6 +480,7 @@
     },
     {
       "candidateId": "v2h-016",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -459,6 +489,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -483,6 +514,7 @@
     },
     {
       "candidateId": "v2h-015",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -491,6 +523,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -515,6 +548,7 @@
     },
     {
       "candidateId": "v2h-018",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -523,6 +557,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -547,6 +582,7 @@
     },
     {
       "candidateId": "v2h-017",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -555,6 +591,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -579,6 +616,7 @@
     },
     {
       "candidateId": "v2h-020",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -587,6 +625,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -611,6 +650,7 @@
     },
     {
       "candidateId": "v2h-019",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -619,6 +659,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -643,6 +684,7 @@
     },
     {
       "candidateId": "v2h-022",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -651,6 +693,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -675,6 +718,7 @@
     },
     {
       "candidateId": "v2h-021",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -683,6 +727,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -707,6 +752,7 @@
     },
     {
       "candidateId": "v2h-024",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -715,6 +761,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -739,6 +786,7 @@
     },
     {
       "candidateId": "v2h-023",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -747,6 +795,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -771,6 +820,7 @@
     },
     {
       "candidateId": "v2h-026",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -779,6 +829,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -803,6 +854,7 @@
     },
     {
       "candidateId": "v2h-025",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -811,6 +863,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -835,6 +888,7 @@
     },
     {
       "candidateId": "v2h-028",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -843,6 +897,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -867,6 +922,7 @@
     },
     {
       "candidateId": "v2h-027",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -875,6 +931,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -899,6 +956,7 @@
     },
     {
       "candidateId": "v2h-030",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -907,6 +965,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -931,6 +990,7 @@
     },
     {
       "candidateId": "v2h-029",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -939,6 +999,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -963,6 +1024,7 @@
     },
     {
       "candidateId": "v2h-032",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -971,6 +1033,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -995,6 +1058,7 @@
     },
     {
       "candidateId": "v2h-031",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -1003,6 +1067,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -1027,6 +1092,7 @@
     },
     {
       "candidateId": "v2h-034",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -1035,6 +1101,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -1059,6 +1126,7 @@
     },
     {
       "candidateId": "v2h-033",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -1067,6 +1135,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -1091,6 +1160,7 @@
     },
     {
       "candidateId": "v2h-036",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -1099,6 +1169,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -1123,6 +1194,7 @@
     },
     {
       "candidateId": "v2h-035",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -1131,6 +1203,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -1155,6 +1228,7 @@
     },
     {
       "candidateId": "v2h-038",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -1163,6 +1237,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -1187,6 +1262,7 @@
     },
     {
       "candidateId": "v2h-037",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -1195,6 +1271,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -1219,6 +1296,7 @@
     },
     {
       "candidateId": "v2h-040",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -1227,6 +1305,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -1251,6 +1330,7 @@
     },
     {
       "candidateId": "v2h-039",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -1259,6 +1339,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -1283,6 +1364,7 @@
     },
     {
       "candidateId": "v2h-042",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -1291,6 +1373,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -1315,6 +1398,7 @@
     },
     {
       "candidateId": "v2h-041",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -1323,6 +1407,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -1347,6 +1432,7 @@
     },
     {
       "candidateId": "v2h-044",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -1355,6 +1441,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -1379,6 +1466,7 @@
     },
     {
       "candidateId": "v2h-043",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -1387,6 +1475,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -1411,6 +1500,7 @@
     },
     {
       "candidateId": "v2h-046",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -1419,6 +1509,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -1443,6 +1534,7 @@
     },
     {
       "candidateId": "v2h-045",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -1451,6 +1543,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -1475,6 +1568,7 @@
     },
     {
       "candidateId": "v2h-048",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -1483,6 +1577,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -1507,6 +1602,7 @@
     },
     {
       "candidateId": "v2h-047",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -1515,6 +1611,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -1539,6 +1636,7 @@
     },
     {
       "candidateId": "v2h-050",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -1547,6 +1645,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -1567,6 +1666,7 @@
     },
     {
       "candidateId": "v2h-049",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -1575,6 +1675,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -1595,6 +1696,7 @@
     },
     {
       "candidateId": "v2h-052",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -1603,6 +1705,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -1623,6 +1726,7 @@
     },
     {
       "candidateId": "v2h-051",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -1631,6 +1735,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -1651,6 +1756,7 @@
     },
     {
       "candidateId": "v2h-054",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -1659,6 +1765,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -1679,6 +1786,7 @@
     },
     {
       "candidateId": "v2h-053",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -1687,6 +1795,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -1707,6 +1816,7 @@
     },
     {
       "candidateId": "v2h-056",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -1715,6 +1825,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -1735,6 +1846,7 @@
     },
     {
       "candidateId": "v2h-055",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -1743,6 +1855,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -1763,6 +1876,7 @@
     },
     {
       "candidateId": "v2h-058",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -1771,6 +1885,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -1791,6 +1906,7 @@
     },
     {
       "candidateId": "v2h-057",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -1799,6 +1915,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -1819,6 +1936,7 @@
     },
     {
       "candidateId": "v2h-060",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -1827,6 +1945,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -1847,6 +1966,7 @@
     },
     {
       "candidateId": "v2h-059",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -1855,6 +1975,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -1875,6 +1996,7 @@
     },
     {
       "candidateId": "v2h-062",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -1883,6 +2005,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -1903,6 +2026,7 @@
     },
     {
       "candidateId": "v2h-061",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -1911,6 +2035,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -1931,6 +2056,7 @@
     },
     {
       "candidateId": "v2h-064",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -1939,6 +2065,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -1959,6 +2086,7 @@
     },
     {
       "candidateId": "v2h-063",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -1967,6 +2095,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -1987,6 +2116,7 @@
     },
     {
       "candidateId": "v2h-066",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -1995,6 +2125,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2019,6 +2150,7 @@
     },
     {
       "candidateId": "v2h-065",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2027,6 +2159,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2051,6 +2184,7 @@
     },
     {
       "candidateId": "v2h-068",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2059,6 +2193,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2083,6 +2218,7 @@
     },
     {
       "candidateId": "v2h-067",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2091,6 +2227,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2115,6 +2252,7 @@
     },
     {
       "candidateId": "v2h-070",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2123,6 +2261,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2147,6 +2286,7 @@
     },
     {
       "candidateId": "v2h-069",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2155,6 +2295,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2179,6 +2320,7 @@
     },
     {
       "candidateId": "v2h-072",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2187,6 +2329,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2211,6 +2354,7 @@
     },
     {
       "candidateId": "v2h-071",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2219,6 +2363,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2243,6 +2388,7 @@
     },
     {
       "candidateId": "v2h-074",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2251,6 +2397,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2275,6 +2422,7 @@
     },
     {
       "candidateId": "v2h-073",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2283,6 +2431,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2307,6 +2456,7 @@
     },
     {
       "candidateId": "v2h-076",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2315,6 +2465,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2339,6 +2490,7 @@
     },
     {
       "candidateId": "v2h-075",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2347,6 +2499,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2371,6 +2524,7 @@
     },
     {
       "candidateId": "v2h-078",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -2379,6 +2533,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -2399,6 +2554,7 @@
     },
     {
       "candidateId": "v2h-077",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -2407,6 +2563,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -2427,6 +2584,7 @@
     },
     {
       "candidateId": "v2h-080",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -2435,6 +2593,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -2455,6 +2614,7 @@
     },
     {
       "candidateId": "v2h-079",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -2463,6 +2623,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -2483,6 +2644,7 @@
     },
     {
       "candidateId": "v2h-082",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -2491,6 +2653,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -2511,6 +2674,7 @@
     },
     {
       "candidateId": "v2h-081",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -2519,6 +2683,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -2539,6 +2704,7 @@
     },
     {
       "candidateId": "v2h-084",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -2547,6 +2713,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -2567,6 +2734,7 @@
     },
     {
       "candidateId": "v2h-083",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -2575,6 +2743,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -2595,6 +2764,7 @@
     },
     {
       "candidateId": "v2h-086",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -2603,6 +2773,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -2623,6 +2794,7 @@
     },
     {
       "candidateId": "v2h-085",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -2631,6 +2803,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -2651,6 +2824,7 @@
     },
     {
       "candidateId": "v2h-088",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -2659,6 +2833,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -2679,6 +2854,7 @@
     },
     {
       "candidateId": "v2h-087",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -2687,6 +2863,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -2707,6 +2884,7 @@
     },
     {
       "candidateId": "v2h-090",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2715,6 +2893,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2739,6 +2918,7 @@
     },
     {
       "candidateId": "v2h-089",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2747,6 +2927,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2771,6 +2952,7 @@
     },
     {
       "candidateId": "v2h-092",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2779,6 +2961,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2803,6 +2986,7 @@
     },
     {
       "candidateId": "v2h-091",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2811,6 +2995,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2835,6 +3020,7 @@
     },
     {
       "candidateId": "v2h-094",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2843,6 +3029,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2867,6 +3054,7 @@
     },
     {
       "candidateId": "v2h-093",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2875,6 +3063,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2899,6 +3088,7 @@
     },
     {
       "candidateId": "v2h-096",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2907,6 +3097,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2931,6 +3122,7 @@
     },
     {
       "candidateId": "v2h-095",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2939,6 +3131,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2963,6 +3156,7 @@
     },
     {
       "candidateId": "v2h-098",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -2971,6 +3165,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -2995,6 +3190,7 @@
     },
     {
       "candidateId": "v2h-097",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3003,6 +3199,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3027,6 +3224,7 @@
     },
     {
       "candidateId": "v2h-100",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3035,6 +3233,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3059,6 +3258,7 @@
     },
     {
       "candidateId": "v2h-099",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3067,6 +3267,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3091,6 +3292,7 @@
     },
     {
       "candidateId": "v2h-102",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -3099,6 +3301,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -3123,6 +3326,7 @@
     },
     {
       "candidateId": "v2h-101",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -3131,6 +3335,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -3155,6 +3360,7 @@
     },
     {
       "candidateId": "v2h-104",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -3163,6 +3369,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -3187,6 +3394,7 @@
     },
     {
       "candidateId": "v2h-103",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -3195,6 +3403,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -3219,6 +3428,7 @@
     },
     {
       "candidateId": "v2h-106",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -3227,6 +3437,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -3251,6 +3462,7 @@
     },
     {
       "candidateId": "v2h-105",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -3259,6 +3471,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -3283,6 +3496,7 @@
     },
     {
       "candidateId": "v2h-108",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -3291,6 +3505,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -3315,6 +3530,7 @@
     },
     {
       "candidateId": "v2h-107",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -3323,6 +3539,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -3347,6 +3564,7 @@
     },
     {
       "candidateId": "v2h-003",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -3355,6 +3573,7 @@
       "mayEnterCandidatePool": true,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -3375,6 +3594,7 @@
     },
     {
       "candidateId": "v2h-001",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -3383,6 +3603,7 @@
       "mayEnterCandidatePool": true,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -3403,6 +3624,7 @@
     },
     {
       "candidateId": "v2h-003",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3411,6 +3633,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3435,6 +3658,7 @@
     },
     {
       "candidateId": "v2h-002",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3443,6 +3667,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3467,6 +3692,7 @@
     },
     {
       "candidateId": "v2h-005",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3475,6 +3701,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3499,6 +3726,7 @@
     },
     {
       "candidateId": "v2h-004",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3507,6 +3735,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3531,6 +3760,7 @@
     },
     {
       "candidateId": "v2h-008",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3539,6 +3769,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3563,6 +3794,7 @@
     },
     {
       "candidateId": "v2h-005",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3571,6 +3803,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3595,6 +3828,7 @@
     },
     {
       "candidateId": "v2h-007",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3603,6 +3837,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3627,6 +3862,7 @@
     },
     {
       "candidateId": "v2h-006",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3635,6 +3871,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3659,6 +3896,7 @@
     },
     {
       "candidateId": "v2h-010",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3667,6 +3905,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3691,6 +3930,7 @@
     },
     {
       "candidateId": "v2h-007",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3699,6 +3939,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3723,6 +3964,7 @@
     },
     {
       "candidateId": "v2h-009",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3731,6 +3973,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3755,6 +3998,7 @@
     },
     {
       "candidateId": "v2h-008",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3763,6 +4007,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3787,6 +4032,7 @@
     },
     {
       "candidateId": "v2h-012",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3795,6 +4041,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3819,6 +4066,7 @@
     },
     {
       "candidateId": "v2h-009",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3827,6 +4075,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3851,6 +4100,7 @@
     },
     {
       "candidateId": "v2h-011",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3859,6 +4109,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3883,6 +4134,7 @@
     },
     {
       "candidateId": "v2h-010",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3891,6 +4143,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3915,6 +4168,7 @@
     },
     {
       "candidateId": "v2h-014",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3923,6 +4177,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3947,6 +4202,7 @@
     },
     {
       "candidateId": "v2h-011",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3955,6 +4211,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -3979,6 +4236,7 @@
     },
     {
       "candidateId": "v2h-013",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -3987,6 +4245,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -4011,6 +4270,7 @@
     },
     {
       "candidateId": "v2h-012",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -4019,6 +4279,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -4043,6 +4304,7 @@
     },
     {
       "candidateId": "v2h-016",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -4051,6 +4313,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -4075,6 +4338,7 @@
     },
     {
       "candidateId": "v2h-013",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -4083,6 +4347,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -4107,6 +4372,7 @@
     },
     {
       "candidateId": "v2h-015",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -4115,6 +4381,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -4139,6 +4406,7 @@
     },
     {
       "candidateId": "v2h-014",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -4147,6 +4415,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -4171,6 +4440,7 @@
     },
     {
       "candidateId": "v2h-018",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -4179,6 +4449,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -4199,6 +4470,7 @@
     },
     {
       "candidateId": "v2h-015",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -4207,6 +4479,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -4227,6 +4500,7 @@
     },
     {
       "candidateId": "v2h-017",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4235,6 +4509,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4261,6 +4536,7 @@
     },
     {
       "candidateId": "v2h-016",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4269,6 +4545,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4295,6 +4572,7 @@
     },
     {
       "candidateId": "v2h-020",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4303,6 +4581,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4327,6 +4606,7 @@
     },
     {
       "candidateId": "v2h-017",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4335,6 +4615,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4359,6 +4640,7 @@
     },
     {
       "candidateId": "v2h-019",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4367,6 +4649,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4391,6 +4674,7 @@
     },
     {
       "candidateId": "v2h-018",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4399,6 +4683,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4423,6 +4708,7 @@
     },
     {
       "candidateId": "v2h-022",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4431,6 +4717,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4455,6 +4742,7 @@
     },
     {
       "candidateId": "v2h-019",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4463,6 +4751,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4487,6 +4776,7 @@
     },
     {
       "candidateId": "v2h-021",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4495,6 +4785,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4519,6 +4810,7 @@
     },
     {
       "candidateId": "v2h-020",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4527,6 +4819,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4551,6 +4844,7 @@
     },
     {
       "candidateId": "v2h-024",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4559,6 +4853,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4583,6 +4878,7 @@
     },
     {
       "candidateId": "v2h-021",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4591,6 +4887,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4615,6 +4912,7 @@
     },
     {
       "candidateId": "v2h-023",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4623,6 +4921,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4647,6 +4946,7 @@
     },
     {
       "candidateId": "v2h-022",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4655,6 +4955,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4679,6 +4980,7 @@
     },
     {
       "candidateId": "v2h-026",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4687,6 +4989,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4711,6 +5014,7 @@
     },
     {
       "candidateId": "v2h-023",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4719,6 +5023,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4743,6 +5048,7 @@
     },
     {
       "candidateId": "v2h-025",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4751,6 +5057,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4775,6 +5082,7 @@
     },
     {
       "candidateId": "v2h-024",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4783,6 +5091,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4807,6 +5116,7 @@
     },
     {
       "candidateId": "v2h-028",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4815,6 +5125,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4839,6 +5150,7 @@
     },
     {
       "candidateId": "v2h-025",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4847,6 +5159,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4871,6 +5184,7 @@
     },
     {
       "candidateId": "v2h-027",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4879,6 +5193,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4903,6 +5218,7 @@
     },
     {
       "candidateId": "v2h-026",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4911,6 +5227,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4935,6 +5252,7 @@
     },
     {
       "candidateId": "v2h-030",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4943,6 +5261,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4967,6 +5286,7 @@
     },
     {
       "candidateId": "v2h-027",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -4975,6 +5295,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -4999,6 +5320,7 @@
     },
     {
       "candidateId": "v2h-029",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -5007,6 +5329,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -5031,6 +5354,7 @@
     },
     {
       "candidateId": "v2h-028",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -5039,6 +5363,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -5063,6 +5388,7 @@
     },
     {
       "candidateId": "v2h-032",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -5071,6 +5397,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -5095,6 +5422,7 @@
     },
     {
       "candidateId": "v2h-029",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -5103,6 +5431,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -5127,6 +5456,7 @@
     },
     {
       "candidateId": "v2h-031",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -5135,6 +5465,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -5159,6 +5490,7 @@
     },
     {
       "candidateId": "v2h-030",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "HARD_GATE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "INELIGIBLE",
@@ -5167,6 +5499,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "INELIGIBLE",
       "originalReasonCodes": [
@@ -5191,6 +5524,7 @@
     },
     {
       "candidateId": "v2h-034",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -5199,6 +5533,7 @@
       "mayEnterCandidatePool": true,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -5219,6 +5554,7 @@
     },
     {
       "candidateId": "v2h-031",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -5227,6 +5563,7 @@
       "mayEnterCandidatePool": true,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -5247,6 +5584,7 @@
     },
     {
       "candidateId": "v2h-033",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5255,6 +5593,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5279,6 +5618,7 @@
     },
     {
       "candidateId": "v2h-032",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5287,6 +5627,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5311,6 +5652,7 @@
     },
     {
       "candidateId": "v2h-036",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5319,6 +5661,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5343,6 +5686,7 @@
     },
     {
       "candidateId": "v2h-033",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5351,6 +5695,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5375,6 +5720,7 @@
     },
     {
       "candidateId": "v2h-035",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5383,6 +5729,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5407,6 +5754,7 @@
     },
     {
       "candidateId": "v2h-034",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5415,6 +5763,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5439,6 +5788,7 @@
     },
     {
       "candidateId": "v2h-038",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5447,6 +5797,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5471,6 +5822,7 @@
     },
     {
       "candidateId": "v2h-035",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5479,6 +5831,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5503,6 +5856,7 @@
     },
     {
       "candidateId": "v2h-037",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5511,6 +5865,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5535,6 +5890,7 @@
     },
     {
       "candidateId": "v2h-036",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5543,6 +5899,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5567,6 +5924,7 @@
     },
     {
       "candidateId": "v2h-040",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5575,6 +5933,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5599,6 +5958,7 @@
     },
     {
       "candidateId": "v2h-037",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5607,6 +5967,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5631,6 +5992,7 @@
     },
     {
       "candidateId": "v2h-039",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5639,6 +6001,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5663,6 +6026,7 @@
     },
     {
       "candidateId": "v2h-038",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5671,6 +6035,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5695,6 +6060,7 @@
     },
     {
       "candidateId": "v2h-042",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5703,6 +6069,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5727,6 +6094,7 @@
     },
     {
       "candidateId": "v2h-039",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5735,6 +6103,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5759,6 +6128,7 @@
     },
     {
       "candidateId": "v2h-041",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5767,6 +6137,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5791,6 +6162,7 @@
     },
     {
       "candidateId": "v2h-040",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5799,6 +6171,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5823,6 +6196,7 @@
     },
     {
       "candidateId": "v2h-044",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5831,6 +6205,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5855,6 +6230,7 @@
     },
     {
       "candidateId": "v2h-041",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5863,6 +6239,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5887,6 +6264,7 @@
     },
     {
       "candidateId": "v2h-043",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5895,6 +6273,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5919,6 +6298,7 @@
     },
     {
       "candidateId": "v2h-042",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5927,6 +6307,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5951,6 +6332,7 @@
     },
     {
       "candidateId": "v2h-046",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5959,6 +6341,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -5983,6 +6366,7 @@
     },
     {
       "candidateId": "v2h-043",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -5991,6 +6375,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -6015,6 +6400,7 @@
     },
     {
       "candidateId": "v2h-045",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -6023,6 +6409,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -6047,6 +6434,7 @@
     },
     {
       "candidateId": "v2h-044",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -6055,6 +6443,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -6079,6 +6468,7 @@
     },
     {
       "candidateId": "v2h-048",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -6087,6 +6477,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -6111,6 +6502,7 @@
     },
     {
       "candidateId": "v2h-045",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -6119,6 +6511,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -6143,6 +6536,7 @@
     },
     {
       "candidateId": "v2h-047",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -6151,6 +6545,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -6175,6 +6570,7 @@
     },
     {
       "candidateId": "v2h-046",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -6183,6 +6579,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -6207,6 +6604,7 @@
     },
     {
       "candidateId": "v2h-050",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -6215,6 +6613,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NOT_ELIGIBLE_FOR_PURPOSE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -6239,6 +6638,7 @@
     },
     {
       "candidateId": "v2h-047",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "PURPOSE_INCOMPATIBLE_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "REJECT",
       "eligibilityDecision": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
@@ -6247,6 +6647,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NOT_RECOMMENDED_UNDER_HYPOTHESIS",
       "originalReasonCodes": [
@@ -6271,6 +6672,7 @@
     },
     {
       "candidateId": "v2h-049",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -6279,6 +6681,7 @@
       "mayEnterCandidatePool": true,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6299,6 +6702,7 @@
     },
     {
       "candidateId": "v2h-048",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -6307,6 +6711,7 @@
       "mayEnterCandidatePool": true,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6327,6 +6732,7 @@
     },
     {
       "candidateId": "v2h-052",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -6335,6 +6741,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6355,6 +6762,7 @@
     },
     {
       "candidateId": "v2h-049",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -6363,6 +6771,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6383,6 +6792,7 @@
     },
     {
       "candidateId": "v2h-051",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -6391,6 +6801,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6411,6 +6822,7 @@
     },
     {
       "candidateId": "v2h-050",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -6419,6 +6831,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6439,6 +6852,7 @@
     },
     {
       "candidateId": "v2h-054",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -6447,6 +6861,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6467,6 +6882,7 @@
     },
     {
       "candidateId": "v2h-051",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -6475,6 +6891,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6495,6 +6912,7 @@
     },
     {
       "candidateId": "v2h-053",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -6503,6 +6921,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6523,6 +6942,7 @@
     },
     {
       "candidateId": "v2h-052",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -6531,6 +6951,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6551,6 +6972,7 @@
     },
     {
       "candidateId": "v2h-056",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -6559,6 +6981,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6579,6 +7002,7 @@
     },
     {
       "candidateId": "v2h-053",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -6587,6 +7011,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6607,6 +7032,7 @@
     },
     {
       "candidateId": "v2h-055",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -6615,6 +7041,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6635,6 +7062,7 @@
     },
     {
       "candidateId": "v2h-054",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -6643,6 +7071,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6663,6 +7092,7 @@
     },
     {
       "candidateId": "v2h-058",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -6671,6 +7101,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6691,6 +7122,7 @@
     },
     {
       "candidateId": "v2h-055",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -6699,6 +7131,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6719,6 +7152,7 @@
     },
     {
       "candidateId": "v2h-057",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -6727,6 +7161,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6747,6 +7182,7 @@
     },
     {
       "candidateId": "v2h-056",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -6755,6 +7191,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6775,6 +7212,7 @@
     },
     {
       "candidateId": "v2h-060",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -6783,6 +7221,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6803,6 +7242,7 @@
     },
     {
       "candidateId": "v2h-057",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -6811,6 +7251,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6831,6 +7272,7 @@
     },
     {
       "candidateId": "v2h-059",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -6839,6 +7281,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6859,6 +7302,7 @@
     },
     {
       "candidateId": "v2h-058",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -6867,6 +7311,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6887,6 +7332,7 @@
     },
     {
       "candidateId": "v2h-062",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -6895,6 +7341,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6915,6 +7362,7 @@
     },
     {
       "candidateId": "v2h-059",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -6923,6 +7371,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6943,6 +7392,7 @@
     },
     {
       "candidateId": "v2h-061",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -6951,6 +7401,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6971,6 +7422,7 @@
     },
     {
       "candidateId": "v2h-060",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -6979,6 +7431,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -6999,6 +7452,7 @@
     },
     {
       "candidateId": "v2h-064",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -7007,6 +7461,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -7027,6 +7482,7 @@
     },
     {
       "candidateId": "v2h-061",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -7035,6 +7491,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -7055,6 +7512,7 @@
     },
     {
       "candidateId": "v2h-063",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "GATES_PASS_RESEARCH_ONLY",
       "effectiveRecommendation": "RECOMMEND",
       "eligibilityDecision": "ELIGIBLE",
@@ -7063,6 +7521,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -7083,6 +7542,7 @@
     },
     {
       "candidateId": "v2h-062",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -7091,6 +7551,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -7111,6 +7572,7 @@
     },
     {
       "candidateId": "v2h-066",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -7119,6 +7581,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -7139,6 +7602,7 @@
     },
     {
       "candidateId": "v2h-063",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -7147,6 +7611,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -7167,6 +7632,7 @@
     },
     {
       "candidateId": "v2h-065",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -7175,6 +7641,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -7195,6 +7662,7 @@
     },
     {
       "candidateId": "v2h-064",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "EXPLORE_NOT_PUBLISHABLE",
       "effectiveRecommendation": "EXPLORE",
       "eligibilityDecision": "ELIGIBLE",
@@ -7203,6 +7671,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "ELIGIBLE",
       "originalReasonCodes": [],
@@ -7223,6 +7692,7 @@
     },
     {
       "candidateId": "v2h-068",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -7231,6 +7701,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -7255,6 +7726,7 @@
     },
     {
       "candidateId": "v2h-065",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -7263,6 +7735,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -7287,6 +7760,7 @@
     },
     {
       "candidateId": "v2h-067",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -7295,6 +7769,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -7319,6 +7794,7 @@
     },
     {
       "candidateId": "v2h-066",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -7327,6 +7803,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -7351,6 +7828,7 @@
     },
     {
       "candidateId": "v2h-070",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "SEMANTIC_WAIT_PRESERVED",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -7359,6 +7837,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "NEED_CLARIFICATION",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -7383,6 +7862,7 @@
     },
     {
       "candidateId": "v2h-067",
+      "consumptionMode": "FROZEN_REPLAY",
       "correctionReason": "CLARIFICATION_BLOCKS_EFFECTIVE_RECOMMENDATION",
       "effectiveRecommendation": "WAIT",
       "eligibilityDecision": "NEED_CLARIFICATION",
@@ -7391,6 +7871,7 @@
       "mayEnterCandidatePool": false,
       "nonCriticalWithheld": [],
       "notIndependentHumanRelationshipGold": true,
+      "notModelInference": true,
       "originalEligibilityStatus": "PURPOSE_ELIGIBLE",
       "originalProfileEligibility": "NEED_CLARIFICATION",
       "originalReasonCodes": [
@@ -7416,8 +7897,10 @@
   ],
   "expiresAt": "2026-11-30T00:00:00",
   "externalModelCalls": 0,
+  "historicalSemanticReplay": true,
   "labelKind": "DETERMINISTIC_ELIGIBILITY_PROJECTION",
   "notIndependentHumanRelationshipGold": true,
+  "notModelInference": true,
   "pairs": [
     {
       "effectiveRecommendations": {

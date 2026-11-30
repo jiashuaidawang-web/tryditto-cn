@@ -3,7 +3,7 @@
     {
       "path": "research/product-first/r08-b/datasets/b04-f01/eligibility-projection.json",
       "role": "eligibilityProjection",
-      "sha256": "ed1c706d9dfcce901b20adedfc8a390c308549b3c621cc5a4eddc5cfa82c8476"
+      "sha256": "de0ea7606bcdbe47408c830c963955f79fcaa6fa76f589ea7c40adf07071dcb3"
     },
     {
       "path": "research/product-first/r08-b/datasets/b04-f01/hp001-research-snapshots.json",
@@ -13,17 +13,17 @@
     {
       "path": "research/product-first/r08-b/reports/B04-F01-LABEL-RECONCILIATION.json",
       "role": "labelReconciliation",
-      "sha256": "ad1ff248b0116c6fe006789e62f730f2663c129d448e471d84c0fc769252581b"
+      "sha256": "989fbbfb5a30ae3d27b197e9d91ac69602fcd2ab41f2476a3192be08883b939c"
     },
     {
       "path": "research/product-first/r08-b/reports/B04-F01-GATE-MATRIX.json",
       "role": "gateMatrix",
-      "sha256": "4d520ef297064de07343048ff683dbb0fed8cbb35ddcf45ff00355210c536994"
+      "sha256": "1589675b93305fd78b33415a40266f9858a5ec484bf492bbf38eda02dbedf911"
     },
     {
       "path": "research/product-first/r08-b/reports/B04-F01-SNAPSHOT-CONTRACT.md",
       "role": "snapshotContract",
-      "sha256": "2ba15ecc4731e715920d5efe1fa8e18ddc55457e9e0090c4eca0ac4ffb6abeea"
+      "sha256": "75a384f7cd2826558601fd60b531646ba33f478308c33d4026b94133b9ef7d23"
     }
   ],
   "dictionaryVersion": "claim-v2-dict-0.2",

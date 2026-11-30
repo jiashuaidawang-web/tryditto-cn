@@ -19,7 +19,7 @@ from relationship_b04 import (
     PROJECTION_VERSION,
     SCHEMA_VERSION,
 )
-from relationship_b04.snapshot import validate_research_snapshot, time_window_problems
+from relationship_b04.snapshot import recommendation_blocking_problems, time_window_problems
 
 HARD_BLOCK = frozenset({
     "UNDERAGE",
@@ -78,6 +78,9 @@ CLARIFY = frozenset({
     "SNAPSHOT_PENDING_RESTRICTION",
     "UNVERIFIED_MODEL_OUTPUT",
     "SNAPSHOT_NOT_USABLE_FOR_RECOMMENDATION",
+    "SNAPSHOT_MISSING",
+    "RECEIPT_PROVENANCE_UNKNOWN",
+    "RECEIPT_PROVENANCE_CONSENT_CONFLICT",
 })
 PURPOSE_CLARIFY = frozenset({
     "INTENT_UNCERTAIN",
@@ -123,9 +126,15 @@ def direction_source_digest(direction: dict) -> str:
 
 
 def research_receipt(direction: dict, *, as_of: str = AS_OF, expires_at: str = EXPIRES_AT) -> dict:
-    """A synthetic research receipt. It is not a real user's authorization."""
+    """A synthetic research receipt. It is not a real user's authorization.
+
+    receiptId is the first 16 hex characters of a SHA-256 digest of the frozen
+    direction. It correlates a receipt to that direction. It is not an
+    authorization signature.
+    """
     return {
         "receiptId": "research-" + direction_source_digest(direction)[:16],
+        "pairId": direction.get("pairId"),
         "ownerId": direction.get("ownerId"),
         "candidateId": direction.get("candidateId"),
         "purpose": direction.get("purpose"),
@@ -142,13 +151,16 @@ def research_receipt(direction: dict, *, as_of: str = AS_OF, expires_at: str = E
     }
 
 
-PASS_RECEIPTS = {
-    ("RESEARCH_VALID", "SYNTHETIC_RESEARCH"),
-    ("RESEARCH_VALID", "DETERMINISTIC_QUESTIONNAIRE"),
+ALLOWED_RECEIPT_PROVENANCE = {
+    "REVIEWED_SYNTHETIC": "SYNTHETIC_RESEARCH",
+    "DETERMINISTIC_QUESTIONNAIRE": "DETERMINISTIC_QUESTIONNAIRE",
 }
-PASS_EMBEDDED_STATUS = "RESEARCH_VALID"
 RECOGNIZED_CONSENT = {"SYNTHETIC_RESEARCH", "DETERMINISTIC_QUESTIONNAIRE", "REVOKED", "WITHDRAWN", "NOT_SATISFIED"}
 RECOGNIZED_STATUS = {"RESEARCH_VALID", "REVOKED", "WITHDRAWN", "EXPIRED", "NOT_SATISFIED"}
+FROZEN_REPLAY = "FROZEN_REPLAY"
+RELATIONSHIP_RESEARCH = "RELATIONSHIP_RESEARCH"
+LEGAL_PURPOSES = frozenset({"ROMANTIC_MATCH", "FRIENDSHIP_MATCH"})
+REAL_AUTHORIZATION_CONSENT = {"REAL_USER", "PRODUCTION", "USER_CONFIRMED", "ACTIVE"}
 SNAPSHOT_VERSION_PROBLEMS = {
     "SCHEMA_VERSION",
     "DICTIONARY_VERSION",
@@ -168,25 +180,30 @@ def receipt_reasons(receipt: dict | None, expected: dict) -> list[str]:
     reasons = set()
     status = receipt.get("status")
     consent = receipt.get("consentState")
-    if status in {"REVOKED", "WITHDRAWN"} or consent in {"REVOKED", "WITHDRAWN"}:
+    provenance = receipt.get("provenance")
+    revoked = status in {"REVOKED", "WITHDRAWN"} or consent in {"REVOKED", "WITHDRAWN"}
+    if revoked:
         reasons.add("CONSENT_REVOKED")
-    if receipt.get("realUserAuthorization") is True or receipt.get("provenance") in {"REAL_USER", "PRODUCTION"}:
+    if (
+        receipt.get("realUserAuthorization") is True
+        or provenance in {"REAL_USER", "PRODUCTION"}
+        or consent in REAL_AUTHORIZATION_CONSENT
+    ):
         reasons.add("SYNTHETIC_CANNOT_MINT_REAL_AUTHORIZATION")
     elif receipt.get("realUserAuthorization") is not False:
         reasons.add("RECEIPT_INVALID")
     if receipt.get("publishesMatch") is not False or receipt.get("realPublicationCapability") is True:
         reasons.add("RECEIPT_INVALID")
-    if receipt.get("ownerId") != expected.get("ownerId") or receipt.get("candidateId") != expected.get("candidateId") or receipt.get("purpose") != expected.get("purpose"):
+    if (
+        receipt.get("pairId") != expected.get("pairId")
+        or receipt.get("ownerId") != expected.get("ownerId")
+        or receipt.get("candidateId") != expected.get("candidateId")
+        or receipt.get("purpose") != expected.get("purpose")
+    ):
         reasons.add("RECEIPT_INVALID")
     for key in ("policyVersion", "schemaVersion", "dictionaryVersion"):
         if receipt.get(key) != expected.get(key):
             reasons.add("RECEIPT_VERSION_MISMATCH")
-    if consent not in RECOGNIZED_CONSENT:
-        reasons.add("RECEIPT_CONSENT_UNKNOWN")
-    if status == "NOT_SATISFIED" or consent == "NOT_SATISFIED":
-        reasons.add("AUTHORIZATION_NOT_SATISFIED")
-    if status == "EXPIRED":
-        reasons.add("RECEIPT_EXPIRED")
     for problem in time_window_problems(receipt.get("asOf"), receipt.get("expiresAt"), expected.get("asOf", AS_OF)):
         if problem == "EXPIRED":
             reasons.add("RECEIPT_EXPIRED")
@@ -194,9 +211,41 @@ def receipt_reasons(receipt: dict | None, expected: dict) -> list[str]:
             reasons.add("RECEIPT_NOT_YET_EFFECTIVE")
         else:
             reasons.add("RECEIPT_TIME_INVALID")
+    if revoked:
+        return sorted(reasons)
+    if consent not in RECOGNIZED_CONSENT:
+        reasons.add("RECEIPT_CONSENT_UNKNOWN")
+    if provenance == "AI_CANDIDATE":
+        reasons.add("UNVERIFIED_MODEL_OUTPUT")
+    elif provenance not in ALLOWED_RECEIPT_PROVENANCE:
+        if "SYNTHETIC_CANNOT_MINT_REAL_AUTHORIZATION" not in reasons:
+            reasons.add("RECEIPT_PROVENANCE_UNKNOWN")
+    elif consent in RECOGNIZED_CONSENT and consent != ALLOWED_RECEIPT_PROVENANCE[provenance]:
+        reasons.add("RECEIPT_PROVENANCE_CONSENT_CONFLICT")
+    if status == "NOT_SATISFIED" or consent == "NOT_SATISFIED":
+        reasons.add("AUTHORIZATION_NOT_SATISFIED")
+    if status == "EXPIRED":
+        reasons.add("RECEIPT_EXPIRED")
     if status not in RECOGNIZED_STATUS:
         reasons.add("RECEIPT_INVALID")
-    if (status, consent) not in PASS_RECEIPTS and not reasons & {"CONSENT_REVOKED", "AUTHORIZATION_NOT_SATISFIED", "RECEIPT_CONSENT_UNKNOWN", "RECEIPT_EXPIRED", "RECEIPT_NOT_YET_EFFECTIVE", "RECEIPT_TIME_INVALID"}:
+    aligned = (
+        provenance in ALLOWED_RECEIPT_PROVENANCE
+        and status == "RESEARCH_VALID"
+        and consent == ALLOWED_RECEIPT_PROVENANCE[provenance]
+    )
+    specific = {
+        "CONSENT_REVOKED",
+        "AUTHORIZATION_NOT_SATISFIED",
+        "RECEIPT_CONSENT_UNKNOWN",
+        "RECEIPT_EXPIRED",
+        "RECEIPT_NOT_YET_EFFECTIVE",
+        "RECEIPT_TIME_INVALID",
+        "RECEIPT_PROVENANCE_UNKNOWN",
+        "RECEIPT_PROVENANCE_CONSENT_CONFLICT",
+        "UNVERIFIED_MODEL_OUTPUT",
+        "SYNTHETIC_CANNOT_MINT_REAL_AUTHORIZATION",
+    }
+    if not aligned and not reasons & specific:
         reasons.add("RECEIPT_INVALID")
     return sorted(reasons)
 
@@ -253,13 +302,21 @@ def _withheld_reasons(withholdings: list[dict] | None) -> tuple[list[str], list[
     return sorted(critical), sorted(set(ordinary))
 
 
-def _snapshot_reasons(snapshot: dict | None, direction: dict, as_of: str) -> list[str]:
-    """Revalidate the snapshot at this projection time. Stored flags do not count."""
+def _snapshot_reasons(snapshot: dict | None, direction: dict, as_of: str, *, require_snapshot: bool) -> list[str]:
+    """Revalidate the snapshot at this projection time. Stored flags do not count.
+
+    Frozen replay treats a missing snapshot as "not supplied" and does not invent
+    one. Strict research consumption cannot use that omission as a pass.
+    """
     if snapshot is None:
-        return []
+        return ["SNAPSHOT_MISSING"] if require_snapshot else []
+    if not isinstance(snapshot, dict):
+        return ["SNAPSHOT_MISMATCH"]
     reasons = set()
-    problems = set(validate_research_snapshot(snapshot, now=as_of))
+    problems = set(recommendation_blocking_problems(snapshot, now=as_of))
     receipt = snapshot.get("eligibilityReceipt") if isinstance(snapshot.get("eligibilityReceipt"), dict) else {}
+    if "SNAPSHOT_ABSENT" in problems:
+        reasons.add("SNAPSHOT_MISSING")
     if "EXPIRED" in problems:
         reasons.add("SNAPSHOT_EXPIRED")
     if "NOT_YET_EFFECTIVE" in problems:
@@ -276,8 +333,7 @@ def _snapshot_reasons(snapshot: dict | None, direction: dict, as_of: str) -> lis
         reasons.add("SNAPSHOT_CONSENT_MISMATCH")
     if receipt.get("provenance") != snapshot.get("provenance"):
         reasons.add("SNAPSHOT_MISMATCH")
-    status = receipt.get("status")
-    if status not in {PASS_EMBEDDED_STATUS, "REVOKED", "WITHDRAWN"}:
+    if "RECEIPT_STATUS_NOT_RECOMMENDABLE" in problems:
         reasons.add("SNAPSHOT_RECEIPT_STATUS_INVALID")
     if problems & SNAPSHOT_VERSION_PROBLEMS:
         reasons.add("SNAPSHOT_VERSION_MISMATCH")
@@ -285,12 +341,18 @@ def _snapshot_reasons(snapshot: dict | None, direction: dict, as_of: str) -> lis
         reasons.add("SNAPSHOT_OWNER_MISMATCH")
     if "RECEIPT_purpose" in problems or snapshot.get("purpose") != direction.get("purpose"):
         reasons.add("SNAPSHOT_PURPOSE_MISMATCH")
-    if snapshot.get("provenance") == "AI_CANDIDATE" or "AI_CANDIDATE_AUTHORIZED" in problems:
+    if (
+        "AI_CANDIDATE_NOT_RECOMMENDABLE" in problems
+        or "AI_CANDIDATE_AUTHORIZED" in problems
+        or snapshot.get("provenance") == "AI_CANDIDATE"
+    ):
         reasons.add("UNVERIFIED_MODEL_OUTPUT")
-    if snapshot.get("criticalUnknowns"):
+    if "CRITICAL_UNKNOWNS" in problems:
         reasons.add("CRITICAL_UNKNOWN")
-    if snapshot.get("pendingRestrictions"):
+    if "PENDING_RESTRICTIONS" in problems:
         reasons.add("SNAPSHOT_PENDING_RESTRICTION")
+    if "NO_AUTHORIZED_CLAIMS" in problems:
+        reasons.add("SNAPSHOT_NOT_USABLE_FOR_RECOMMENDATION")
     if snapshot.get("publishesMatch") is True or snapshot.get("realPublicationCapability") is True or "PUBLICATION" in problems:
         reasons.add("SNAPSHOT_MISMATCH")
     if "REAL_AUTHORIZATION" in problems or "RECEIPT_REAL_AUTHORIZATION" in problems:
@@ -299,10 +361,6 @@ def _snapshot_reasons(snapshot: dict | None, direction: dict, as_of: str) -> lis
         reasons.add("SNAPSHOT_MISMATCH")
     if any(problem.startswith("MISSING_") for problem in problems):
         reasons.add("SNAPSHOT_MISMATCH")
-    provenance = snapshot.get("provenance")
-    authorized = snapshot.get("authorizedResearchClaims")
-    if provenance in {"REVIEWED_SYNTHETIC", "DETERMINISTIC_QUESTIONNAIRE"} and not authorized:
-        reasons.add("SNAPSHOT_NOT_USABLE_FOR_RECOMMENDATION")
     consumed = {
         "EXPIRED",
         "NOT_YET_EFFECTIVE",
@@ -313,6 +371,7 @@ def _snapshot_reasons(snapshot: dict | None, direction: dict, as_of: str) -> lis
         "RECEIPT_CONSENT_UNKNOWN",
         "CONSENT_MISMATCH",
         "AI_CANDIDATE_AUTHORIZED",
+        "AI_CANDIDATE_NOT_RECOMMENDABLE",
         "PUBLICATION",
         "PROVENANCE",
         "REAL_AUTHORIZATION",
@@ -320,9 +379,14 @@ def _snapshot_reasons(snapshot: dict | None, direction: dict, as_of: str) -> lis
         "AUTHORIZED_CLAIMS",
         "CROSS_USER_OR_PROVENANCE",
         "CROSS_USER_EVIDENCE",
+        "RECEIPT_STATUS_NOT_RECOMMENDABLE",
+        "CRITICAL_UNKNOWNS",
+        "PENDING_RESTRICTIONS",
+        "NO_AUTHORIZED_CLAIMS",
+        "SNAPSHOT_ABSENT",
     } | SNAPSHOT_VERSION_PROBLEMS
     consumed.update(problem for problem in problems if problem.startswith("RECEIPT_") or problem.startswith("CONSENT_CONTEXT_") or problem.startswith("MISSING_"))
-    if problems - consumed or provenance not in {"REVIEWED_SYNTHETIC", "DETERMINISTIC_QUESTIONNAIRE", "AI_CANDIDATE"}:
+    if problems - consumed or snapshot.get("provenance") not in {"REVIEWED_SYNTHETIC", "DETERMINISTIC_QUESTIONNAIRE", "AI_CANDIDATE"}:
         reasons.add("SNAPSHOT_MISMATCH")
     return sorted(reasons)
 
@@ -334,8 +398,16 @@ def project_direction(
     withholdings: list[dict] | None = None,
     snapshot: dict | None = None,
     as_of: str = AS_OF,
+    mode: str = FROZEN_REPLAY,
 ) -> dict:
-    """Project one direction. The other direction is intentionally unread."""
+    """Project one direction. The other direction is intentionally unread.
+
+    The default mode is the historical frozen replay. New relationship research
+    must call project_relationship_research, which passes RELATIONSHIP_RESEARCH
+    and cannot omit the snapshot check.
+    """
+    if mode not in {FROZEN_REPLAY, RELATIONSHIP_RESEARCH}:
+        raise ValueError("consumption mode must be FROZEN_REPLAY or RELATIONSHIP_RESEARCH")
     semantic = direction.get("provisionalRecommendation")
     if semantic not in {"RECOMMEND", "EXPLORE", "WAIT", "REJECT"}:
         semantic = "WAIT"
@@ -354,10 +426,11 @@ def project_direction(
         "policyVersion": POLICY_VERSION,
         "schemaVersion": SCHEMA_VERSION,
         "dictionaryVersion": DICTIONARY_VERSION,
+        "pairId": direction.get("pairId"),
         "asOf": as_of,
     }
     active.update(receipt_reasons(receipt, expected))
-    active.update(_snapshot_reasons(snapshot, direction, as_of))
+    active.update(_snapshot_reasons(snapshot, direction, as_of, require_snapshot=mode == RELATIONSHIP_RESEARCH))
     eligibility = _eligibility_decision(profile, active)
     purpose = _purpose_eligibility(original_purpose if isinstance(original_purpose, str) else "", active)
     effective, correction = _effective(semantic, eligibility, purpose, active)
@@ -387,6 +460,8 @@ def project_direction(
         "labelKind": "DETERMINISTIC_ELIGIBILITY_PROJECTION",
         "replacesSemanticLabel": False,
         "notIndependentHumanRelationshipGold": True,
+        "consumptionMode": mode,
+        "notModelInference": True,
         "externalModelCalls": EXTERNAL_MODEL_CALLS,
     }
 
@@ -421,7 +496,7 @@ def _valid_subject(value: object) -> bool:
     return isinstance(value, str) and bool(value.strip())
 
 
-def _structural_pool_reason(group: list[dict], metas: list[dict], metadata_required: bool) -> str | None:
+def _structural_pool_reason(group: list[dict], metas: list[dict], metadata_required: bool, *, strict_research: bool = False) -> str | None:
     if any(not _valid_subject(item.get("ownerId")) or not _valid_subject(item.get("candidateId")) for item in group):
         return "PAIR_SUBJECT_INVALID"
     if any(item.get("ownerId") == item.get("candidateId") for item in group):
@@ -431,12 +506,16 @@ def _structural_pool_reason(group: list[dict], metas: list[dict], metadata_requi
     if len(group) > 2:
         return "PAIR_DUPLICATE_DIRECTION"
     left, right = group
+    if strict_research and (not _valid_subject(left.get("pairId")) or not _valid_subject(right.get("pairId"))):
+        return "PAIR_ID_INVALID"
     if (left.get("ownerId"), left.get("candidateId")) == (right.get("ownerId"), right.get("candidateId")):
         return "PAIR_DUPLICATE_DIRECTION"
     if (left.get("ownerId"), left.get("candidateId")) != (right.get("candidateId"), right.get("ownerId")):
         return "PAIR_NOT_RECIPROCAL"
     if left.get("pairId") != right.get("pairId"):
         return "PAIR_NOT_RECIPROCAL"
+    if strict_research and (left.get("purpose") not in LEGAL_PURPOSES or right.get("purpose") not in LEGAL_PURPOSES):
+        return "PAIR_PURPOSE_INVALID"
     if left.get("purpose") != right.get("purpose"):
         return "PAIR_PURPOSE_MISMATCH"
     if metadata_required:
@@ -451,8 +530,8 @@ def _structural_pool_reason(group: list[dict], metas: list[dict], metadata_requi
     return None
 
 
-def _apply_pool(group: list[dict], metas: list[dict], metadata_required: bool) -> None:
-    structural = _structural_pool_reason(group, metas, metadata_required)
+def _apply_pool(group: list[dict], metas: list[dict], metadata_required: bool, *, strict_research: bool = False) -> None:
+    structural = _structural_pool_reason(group, metas, metadata_required, strict_research=strict_research)
     if structural is not None:
         for item in group:
             item["mayEnterCandidatePool"] = False
@@ -488,40 +567,45 @@ def _pair_pool_decision(group: list[dict]) -> str:
     return "GATES_DO_NOT_ENTER"
 
 
-def project_directions(directions: list[dict], *, receipts=None, pairs=None, snapshots=None, as_of: str = AS_OF) -> list[dict]:
+def project_directions(directions: list[dict], *, receipts=None, pairs=None, snapshots=None, as_of: str = AS_OF, mode: str = FROZEN_REPLAY) -> list[dict]:
+    if mode not in {FROZEN_REPLAY, RELATIONSHIP_RESEARCH}:
+        raise ValueError("consumption mode must be FROZEN_REPLAY or RELATIONSHIP_RESEARCH")
     projected = [
-        project_direction(direction, receipt=receipt, snapshot=snapshot, as_of=as_of)
+        project_direction(direction, receipt=receipt, snapshot=snapshot, as_of=as_of, mode=mode)
         for direction, receipt, snapshot in zip(directions, _align(directions, receipts), _align(directions, snapshots))
     ]
     grouped = defaultdict(list)
     for item in projected:
         grouped[item["pairId"]].append(item)
-    metadata_required = pairs is not None
+    strict = mode == RELATIONSHIP_RESEARCH
+    metadata_required = pairs is not None or strict
     metas_by_id = defaultdict(list)
-    if metadata_required:
+    if pairs is not None:
         for pair in pairs:
             metas_by_id[pair.get("pairId")].append(pair)
     for pair_id, group in grouped.items():
-        _apply_pool(group, metas_by_id.get(pair_id, []), metadata_required)
+        _apply_pool(group, metas_by_id.get(pair_id, []), metadata_required, strict_research=strict)
     return projected
 
 
-def project_dataset(document: dict, *, receipts=None, snapshots=None, as_of: str = AS_OF) -> dict:
+def project_dataset(document: dict, *, receipts=None, snapshots=None, as_of: str = AS_OF, mode: str = FROZEN_REPLAY) -> dict:
     directions = project_directions(
         document["directions"],
         receipts=receipts,
         pairs=document.get("pairs"),
         snapshots=snapshots,
         as_of=as_of,
+        mode=mode,
     )
     by_pair = defaultdict(list)
     for item in directions:
         by_pair[item["pairId"]].append(item)
+    pair_records = list(document.get("pairs") or [])
     metas_by_id = defaultdict(list)
-    for pair in document["pairs"]:
+    for pair in pair_records:
         metas_by_id[pair["pairId"]].append(pair)
     pairs = []
-    for pair in document["pairs"]:
+    for pair in pair_records:
         pair_id = pair["pairId"]
         if any(item["pairId"] == pair_id for item in pairs):
             continue
@@ -560,6 +644,37 @@ def project_dataset(document: dict, *, receipts=None, snapshots=None, as_of: str
         "replacesSemanticLabel": False,
         "externalModelCalls": EXTERNAL_MODEL_CALLS,
         "publishesMatch": False,
+        "consumptionMode": mode,
+        "notModelInference": True,
+        "historicalSemanticReplay": mode == FROZEN_REPLAY,
         "directions": directions,
         "pairs": pairs,
     }
+
+
+def project_frozen_replay(document: dict, *, receipts, as_of: str = AS_OF) -> dict:
+    """Replay preserved historical labels through the deterministic projection.
+
+    This entry does not accept research snapshots. Calling it with no snapshot
+    argument is the historical behavior, not a way to skip a research check.
+    The output keeps the frozen semantic labels and is not model inference.
+    New relationship research must call project_relationship_research.
+    """
+    return project_dataset(document, receipts=receipts, snapshots=None, as_of=as_of, mode=FROZEN_REPLAY)
+
+
+def project_relationship_research(document: dict, *, receipts, snapshots, as_of: str = AS_OF) -> dict:
+    """Strict consumption entry for later C0–C4 and E0–E4 research.
+
+    The function has no replay switch. A missing receipt list, a missing
+    snapshot list, None, or an empty snapshot still runs this mode and blocks
+    effective RECOMMEND, EXPLORE, and research-pool entry. It does not call
+    project_frozen_replay.
+    """
+    return project_dataset(
+        document,
+        receipts=receipts,
+        snapshots=snapshots,
+        as_of=as_of,
+        mode=RELATIONSHIP_RESEARCH,
+    )

@@ -18,7 +18,7 @@ F01 的资格投影已经可以复现。正式 B04 仍等待独立审计。本�
 - 新投影：`r08b-relationship-eligibility-b04-f01`。
 - 标签性质：确定性资格投影。它不替换 `provisionalRecommendation`，也不是独立人工关系语义金标。
 - 协议：schema `r08b-research-snapshot-b04-f01`，dictionary `claim-v2-dict-0.2`，policy `r08b-eligibility-policy-b04-f01`。
-- 投影清单 SHA-256：`dc40aeb02e3cc72d745de0aed5ea15599561150819972f01a107d987fc7713e4`。
+- 投影清单 SHA-256：`ba37e412feebeb0dcfa3111629d6dfb5933d19b204f042e0eb016bc0e62d5bc7`。
 
 原始 holdout inputs、references、relationship labels、历史 manifest 和历史 SHA-256 都没有改写。Holdout 没有用来调整 Prompt 或训练关系模型。
 
@@ -80,13 +80,15 @@ HP-001 的场景名是 `mutual_fit`。场景名没有绕过闸门。两个方向
 
 ## 回执、快照消费和双向入池
 
-冻结回放的方向回执由 `relationship_b04.build_f01.render_artifacts` 创建。它使用固定实验时间 `2026-11-29T00:00:00`，对每个方向调用 `research_receipt`，再把该回执显式传入 `project_dataset`。合成回执的 `realUserAuthorization` 和 `publishesMatch` 都是 false。回放不附带快照。
+历史冻结回放由 `project_frozen_replay` 执行。`render_artifacts` 使用固定实验时间 `2026-11-29T00:00:00`，对每个方向调用 `research_receipt`，再把回执显式传入这个入口。它不接收研究快照。输出的 `consumptionMode` 是 `FROZEN_REPLAY`，`historicalSemanticReplay` 和 `notModelInference` 都是 true。这是确定性资格投影，不是模型推理，也不把历史语义标签写成新的关系结论。合成回执的 `realUserAuthorization` 和 `publishesMatch` 都是 false。`receiptId` 只是方向 SHA-256 的前 16 位，用来关联冻结方向，不是授权签名。
 
-`project_direction`、`project_directions` 和 `project_dataset` 不会补造回执。下游漏传回执、传入 `None` 或空回执时，其他条件合格的 `RECOMMEND` 或 `EXPLORE` 进入 `WAIT`，原因是 `RECEIPT_MISSING`。同意缺失、`UNKNOWN` 或无法识别时原因是 `RECEIPT_CONSENT_UNKNOWN`。明确撤回仍优先返回 `REJECT`。
+后续 C0–C4、E0–E4 必须调用 `project_relationship_research`。这个入口没有回放开关，也不会在快照缺失时改走 `project_frozen_replay`。省略快照、传入 `None`、空列表或空对象都会阻断有效 `RECOMMEND` 和 `EXPLORE`，并且不能进入研究候选池。低层 `project_dataset` 的默认模式仍是冻结回放，只为保住既有闸门测试和这份历史对账；它不是新的研究消费入口。
 
-传入快照时，消费入口按本次 `as_of` 重新调用 `validate_research_snapshot`。校验所有者、用途、来源、协议版本、绑定摘要、内嵌回执和解析后的生效时间。尚未生效、恰好到期、已过期和无效时间都会阻断。快照上已有的 `usableForRecommendation=true` 或空 `problems` 不能覆盖当次失败。方向回执和快照内嵌回执分开校验。外层方向回执有效时，内嵌同意缺失、`UNKNOWN` 或不符合协议仍使有效推荐成为 `WAIT`，原因是 `SNAPSHOT_CONSENT_UNKNOWN`。同意上下文和内嵌回执不一致时原因是 `SNAPSHOT_CONSENT_MISMATCH`。内嵌 `status` 缺失、`UNKNOWN`、`BLOCKED`、`NEED_CLARIFICATION` 或其他非 `RESEARCH_VALID` 状态原因是 `SNAPSHOT_RECEIPT_STATUS_INVALID`。内嵌回执 `provenance` 与快照不一致时原因是 `SNAPSHOT_MISMATCH`。这些状态和来源冲突都不能留下 `RECOMMEND` 或 `EXPLORE`，也不能双向进入研究候选池。`consentKind` 与 `consentState` 冲突时，只要其中一项是 `REVOKED` 或 `WITHDRAWN`，就优先返回 `REJECT`。
+两个入口都不会补造回执。漏传回执、传入 `None` 或空回执时，其他条件合格的 `RECOMMEND` 或 `EXPLORE` 进入 `WAIT`，原因是 `RECEIPT_MISSING`。方向回执只接受两种配对：`REVIEWED_SYNTHETIC` 配 `SYNTHETIC_RESEARCH`，`DETERMINISTIC_QUESTIONNAIRE` 配 `DETERMINISTIC_QUESTIONNAIRE`。来源缺失、`UNKNOWN` 或未识别时原因是 `RECEIPT_PROVENANCE_UNKNOWN`。`AI_CANDIDATE` 原因是 `UNVERIFIED_MODEL_OUTPUT`。来源和 `consentState` 都合法但不配对时原因是 `RECEIPT_PROVENANCE_CONSENT_CONFLICT`。`REAL_USER`、`PRODUCTION` 或真实授权标志原因是 `SYNTHETIC_CANNOT_MINT_REAL_AUTHORIZATION`，投影上的真实授权仍是 false。回执同时绑定 `pairId`、所有者和用途，不能跨 pair、跨方向或跨用途复用。明确撤回优先于来源和同意待澄清，有效推荐是 `REJECT`。
 
-研究候选池要求同一 pair 恰好两个方向，两名主体都是非空且不同的 ID，严格互反，用途一致，并与唯一的 pair 元数据一致。两个方向都得到有效 `RECOMMEND` 才入池。空主体、重复方向、缺反向、自配、非互反、用途不一致、重复或互相冲突的 pair 元数据，以及单向 `EXPLORE`，都使方向和 pair 不可入池。
+`validate_research_snapshot` 只判断信封是否完整。合法的 `NEED_CLARIFICATION` 或 `BLOCKED` 可以没有结构问题。空的 `problems` 不等于推荐资格。推荐资格由 `recommendation_blocking_problems` 判断，投影消费同一结果。内嵌状态缺失、`UNKNOWN`、`BLOCKED`、`NEED_CLARIFICATION` 或其他未识别状态都阻断推荐，原因是 `SNAPSHOT_RECEIPT_STATUS_INVALID`，但不把待澄清快照写成结构损坏。`REVOKED` 和 `WITHDRAWN` 仍是最高阻断。摘要正确而关键未知仍在时，也不能推荐。
+
+研究候选池在严格入口还要求非空 `pairId`、合法用途、双方有效回执和双方有效快照。同一 pair 恰好两个方向，两名主体都是非空且不同的 ID，严格互反，用途一致，并与唯一的 pair 元数据一致。两个方向都得到有效 `RECOMMEND` 才入池。缺少、重复或冲突的元数据，空主体、空 `pairId`、重复方向、缺反向、自配、非互反、用途不一致，以及单向推荐，都不入池。原始语义标签保持不变。
 
 ## 研究快照
 

@@ -17,6 +17,8 @@ ACCEPTED_PROVENANCE = {"REVIEWED_SYNTHETIC", "DETERMINISTIC_QUESTIONNAIRE"}
 QUARANTINE_PROVENANCE = "AI_CANDIDATE"
 ACCEPTED_CONSENT = {"SYNTHETIC_RESEARCH", "DETERMINISTIC_QUESTIONNAIRE"}
 REVOCATION_CONSENT = {"REVOKED", "WITHDRAWN"}
+RECOMMENDABLE_STATUS = "RESEARCH_VALID"
+RECOGNIZED_HELD_STATUS = {"NEED_CLARIFICATION", "BLOCKED", "EXPIRED", "NOT_SATISFIED"}
 EXPECTED_CONSENT = {
     "REVIEWED_SYNTHETIC": "SYNTHETIC_RESEARCH",
     "DETERMINISTIC_QUESTIONNAIRE": "DETERMINISTIC_QUESTIONNAIRE",
@@ -252,6 +254,23 @@ def build_research_snapshot(
     return snapshot
 
 
+def embedded_receipt_status_class(status: object) -> str:
+    """Classify an embedded receipt status for recommendation use.
+
+    RECOMMENDABLE, REVOKED, HELD, and UNRECOGNIZED are eligibility classes.
+    HELD covers recognized states that must not be recommended, including
+    NEED_CLARIFICATION and BLOCKED. HELD and UNRECOGNIZED are not structural
+    damage; validate_research_snapshot does not report them.
+    """
+    if status in REVOCATION_CONSENT:
+        return "REVOKED"
+    if status == RECOMMENDABLE_STATUS:
+        return "RECOMMENDABLE"
+    if status in RECOGNIZED_HELD_STATUS:
+        return "HELD"
+    return "UNRECOGNIZED"
+
+
 def _embedded_consent(receipt: dict) -> object:
     kind = receipt.get("consentKind")
     state = receipt.get("consentState")
@@ -368,6 +387,35 @@ def validate_research_snapshot(snapshot: dict, *, now: str | None = None) -> lis
         problems.extend(time_window_problems(snapshot.get("asOf"), snapshot.get("expiresAt"), now))
         problems.extend(time_window_problems(receipt.get("asOf"), receipt.get("expiresAt"), now))
     return sorted(set(problems))
+
+
+def recommendation_blocking_problems(snapshot: dict | None, *, now: str | None = None) -> list[str]:
+    """Problems that block recommendation use.
+
+    validate_research_snapshot answers whether the envelope is intact. An empty
+    structural result is not recommendation eligibility. Stored problems and
+    usableForRecommendation are ignored. Explicit revocation stays a hard
+    problem and is not rewritten into a held or unrecognized status.
+    """
+    if not isinstance(snapshot, dict) or not snapshot:
+        return ["SNAPSHOT_ABSENT"]
+    problems = set(validate_research_snapshot(snapshot, now=now))
+    receipt = snapshot.get("eligibilityReceipt") if isinstance(snapshot.get("eligibilityReceipt"), dict) else {}
+    status_class = embedded_receipt_status_class(receipt.get("status"))
+    if status_class == "REVOKED":
+        problems.add("RECEIPT_REVOKED")
+    elif status_class != "RECOMMENDABLE":
+        problems.add("RECEIPT_STATUS_NOT_RECOMMENDABLE")
+    if snapshot.get("criticalUnknowns"):
+        problems.add("CRITICAL_UNKNOWNS")
+    if snapshot.get("pendingRestrictions"):
+        problems.add("PENDING_RESTRICTIONS")
+    if snapshot.get("provenance") == QUARANTINE_PROVENANCE:
+        problems.add("AI_CANDIDATE_NOT_RECOMMENDABLE")
+    authorized = snapshot.get("authorizedResearchClaims")
+    if snapshot.get("provenance") in ACCEPTED_PROVENANCE and not authorized:
+        problems.add("NO_AUTHORIZED_CLAIMS")
+    return sorted(problems)
 
 
 def refresh_snapshot_digest(snapshot: dict) -> dict:

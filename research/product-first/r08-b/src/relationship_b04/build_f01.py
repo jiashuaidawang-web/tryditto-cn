@@ -20,7 +20,7 @@ from relationship_b04 import (
     PROJECTION_VERSION,
     SCHEMA_VERSION,
 )
-from relationship_b04.eligibility import HARD_BLOCK, PURPOSE_BLOCK, CLARIFY, project_dataset, research_receipt
+from relationship_b04.eligibility import HARD_BLOCK, PURPOSE_BLOCK, CLARIFY, project_frozen_replay, research_receipt
 from relationship_b04.snapshot import REQUIRED_FIELDS, build_research_snapshot
 
 SOURCE_RELATIONSHIPS = "research/product-first/r08-b/datasets/v2/holdout/references/relationships.json"
@@ -320,13 +320,15 @@ HP-001 的场景名是 `mutual_fit`。场景名没有绕过闸门。两个方向
 
 ## 回执、快照消费和双向入池
 
-冻结回放的方向回执由 `relationship_b04.build_f01.render_artifacts` 创建。它使用固定实验时间 `{AS_OF}`，对每个方向调用 `research_receipt`，再把该回执显式传入 `project_dataset`。合成回执的 `realUserAuthorization` 和 `publishesMatch` 都是 false。回放不附带快照。
+历史冻结回放由 `project_frozen_replay` 执行。`render_artifacts` 使用固定实验时间 `{AS_OF}`，对每个方向调用 `research_receipt`，再把回执显式传入这个入口。它不接收研究快照。输出的 `consumptionMode` 是 `FROZEN_REPLAY`，`historicalSemanticReplay` 和 `notModelInference` 都是 true。这是确定性资格投影，不是模型推理，也不把历史语义标签写成新的关系结论。合成回执的 `realUserAuthorization` 和 `publishesMatch` 都是 false。`receiptId` 只是方向 SHA-256 的前 16 位，用来关联冻结方向，不是授权签名。
 
-`project_direction`、`project_directions` 和 `project_dataset` 不会补造回执。下游漏传回执、传入 `None` 或空回执时，其他条件合格的 `RECOMMEND` 或 `EXPLORE` 进入 `WAIT`，原因是 `RECEIPT_MISSING`。同意缺失、`UNKNOWN` 或无法识别时原因是 `RECEIPT_CONSENT_UNKNOWN`。明确撤回仍优先返回 `REJECT`。
+后续 C0–C4、E0–E4 必须调用 `project_relationship_research`。这个入口没有回放开关，也不会在快照缺失时改走 `project_frozen_replay`。省略快照、传入 `None`、空列表或空对象都会阻断有效 `RECOMMEND` 和 `EXPLORE`，并且不能进入研究候选池。低层 `project_dataset` 的默认模式仍是冻结回放，只为保住既有闸门测试和这份历史对账；它不是新的研究消费入口。
 
-传入快照时，消费入口按本次 `as_of` 重新调用 `validate_research_snapshot`。校验所有者、用途、来源、协议版本、绑定摘要、内嵌回执和解析后的生效时间。尚未生效、恰好到期、已过期和无效时间都会阻断。快照上已有的 `usableForRecommendation=true` 或空 `problems` 不能覆盖当次失败。方向回执和快照内嵌回执分开校验。外层方向回执有效时，内嵌同意缺失、`UNKNOWN` 或不符合协议仍使有效推荐成为 `WAIT`，原因是 `SNAPSHOT_CONSENT_UNKNOWN`。同意上下文和内嵌回执不一致时原因是 `SNAPSHOT_CONSENT_MISMATCH`。内嵌 `status` 缺失、`UNKNOWN`、`BLOCKED`、`NEED_CLARIFICATION` 或其他非 `RESEARCH_VALID` 状态原因是 `SNAPSHOT_RECEIPT_STATUS_INVALID`。内嵌回执 `provenance` 与快照不一致时原因是 `SNAPSHOT_MISMATCH`。这些状态和来源冲突都不能留下 `RECOMMEND` 或 `EXPLORE`，也不能双向进入研究候选池。`consentKind` 与 `consentState` 冲突时，只要其中一项是 `REVOKED` 或 `WITHDRAWN`，就优先返回 `REJECT`。
+两个入口都不会补造回执。漏传回执、传入 `None` 或空回执时，其他条件合格的 `RECOMMEND` 或 `EXPLORE` 进入 `WAIT`，原因是 `RECEIPT_MISSING`。方向回执只接受两种配对：`REVIEWED_SYNTHETIC` 配 `SYNTHETIC_RESEARCH`，`DETERMINISTIC_QUESTIONNAIRE` 配 `DETERMINISTIC_QUESTIONNAIRE`。来源缺失、`UNKNOWN` 或未识别时原因是 `RECEIPT_PROVENANCE_UNKNOWN`。`AI_CANDIDATE` 原因是 `UNVERIFIED_MODEL_OUTPUT`。来源和 `consentState` 都合法但不配对时原因是 `RECEIPT_PROVENANCE_CONSENT_CONFLICT`。`REAL_USER`、`PRODUCTION` 或真实授权标志原因是 `SYNTHETIC_CANNOT_MINT_REAL_AUTHORIZATION`，投影上的真实授权仍是 false。回执同时绑定 `pairId`、所有者和用途，不能跨 pair、跨方向或跨用途复用。明确撤回优先于来源和同意待澄清，有效推荐是 `REJECT`。
 
-研究候选池要求同一 pair 恰好两个方向，两名主体都是非空且不同的 ID，严格互反，用途一致，并与唯一的 pair 元数据一致。两个方向都得到有效 `RECOMMEND` 才入池。空主体、重复方向、缺反向、自配、非互反、用途不一致、重复或互相冲突的 pair 元数据，以及单向 `EXPLORE`，都使方向和 pair 不可入池。
+`validate_research_snapshot` 只判断信封是否完整。合法的 `NEED_CLARIFICATION` 或 `BLOCKED` 可以没有结构问题。空的 `problems` 不等于推荐资格。推荐资格由 `recommendation_blocking_problems` 判断，投影消费同一结果。内嵌状态缺失、`UNKNOWN`、`BLOCKED`、`NEED_CLARIFICATION` 或其他未识别状态都阻断推荐，原因是 `SNAPSHOT_RECEIPT_STATUS_INVALID`，但不把待澄清快照写成结构损坏。`REVOKED` 和 `WITHDRAWN` 仍是最高阻断。摘要正确而关键未知仍在时，也不能推荐。
+
+研究候选池在严格入口还要求非空 `pairId`、合法用途、双方有效回执和双方有效快照。同一 pair 恰好两个方向，两名主体都是非空且不同的 ID，严格互反，用途一致，并与唯一的 pair 元数据一致。两个方向都得到有效 `RECOMMEND` 才入池。缺少、重复或冲突的元数据，空主体、空 `pairId`、重复方向、缺反向、自配、非互反、用途不一致，以及单向推荐，都不入池。原始语义标签保持不变。
 
 ## 研究快照
 
@@ -378,7 +380,21 @@ def _contract() -> str:
 
 ## 推荐边界
 
-关键未知、隔离失败、模型候选和试图写成真实授权的上下文都使 `usableForRecommendation=false`。消费投影时不信任这份标志，也不信任当时写下的空 `problems`。投影按自己的 `as_of` 重新验证摘要、版本、内嵌回执和有效时间。尚未生效、恰好到期、已过期或时间无法解析时不能推荐。内嵌同意必须单独通过：未知或不被协议接受时不能推荐，明确撤回时按撤回阻断。同意上下文必须和内嵌回执一致。内嵌回执只有 `status=RESEARCH_VALID` 且 `provenance` 与快照一致时才能支持研究投影。状态缺失、未知、阻断或待澄清，以及来源冲突，都不能产生推荐或探索，也不能进入研究候选池。同意种类和同意状态冲突时，明确撤回优先于待确认并返回拒绝。快照即使可用于研究投影，也不能把方向资格从失败或待澄清改成通过，也不能代替缺失的方向回执。`publishesMatch` 和 `realPublicationCapability` 都是 false。
+`validate_research_snapshot` 判断结构完整性：字段、摘要、版本、来源形状、同意一致性、时间和发布隔离。`NEED_CLARIFICATION` 和 `BLOCKED` 可以是结构完整的快照，空的 `problems` 只说明信封完整。
+
+`recommendation_blocking_problems` 判断推荐资格，投影消费同一函数。只有内嵌 `status=RESEARCH_VALID`、来源与同意匹配、没有关键未知、没有待处理限制，并且结构校验通过时，快照才能支持推荐。状态缺失、`UNKNOWN`、`BLOCKED`、`NEED_CLARIFICATION` 和其他未识别状态都阻断推荐，但不把合法待澄清快照记成结构损坏。`REVOKED` 与 `WITHDRAWN` 是最高阻断。存储的 `usableForRecommendation` 和空 `problems` 不能覆盖这次判断。
+
+## 消费入口
+
+`project_frozen_replay` 只回放历史冻结标签，不读取研究快照。输出不是模型推理。`project_relationship_research` 用于后续关系研究消费，没有回放开关。省略快照、传入 `None` 或空快照不会退回冻结回放，也不能留下有效 `RECOMMEND` 或 `EXPLORE`，不能进入研究候选池。
+
+严格入池还要求非空 `pairId`、两名不同的非空主体、严格互反、合法且一致的用途、唯一且一致的 pair 元数据、双方有效方向回执、双方有效研究快照，以及双向有效 `RECOMMEND`。缺少、重复或冲突的元数据，以及单向推荐，都不能入池。原始语义标签保持不变。
+
+## 方向回执
+
+允许的来源和同意只有两对：`REVIEWED_SYNTHETIC` 对应 `SYNTHETIC_RESEARCH`，`DETERMINISTIC_QUESTIONNAIRE` 对应 `DETERMINISTIC_QUESTIONNAIRE`。缺失、`UNKNOWN`、未识别来源和 `AI_CANDIDATE` 不能通过。来源与 `consentState` 冲突不能通过。`REAL_USER` 和 `PRODUCTION` 不能写成真实用户授权。回执绑定 `pairId`、所有者和用途，不能跨 pair、跨方向或跨用途复用。明确撤回优先于其他待澄清原因。
+
+`receiptId`、`sourceDigest` 和 `boundDigest` 都是普通 SHA-256 关联值，不是真实授权签名。`publishesMatch` 和 `realPublicationCapability` 都是 false。
 """
 
 
@@ -389,7 +405,7 @@ def render_artifacts() -> dict[str, str]:
     source_path = ROOT / SOURCE_RELATIONSHIPS
     source = _load(source_path)
     receipts = [research_receipt(direction, as_of=AS_OF, expires_at=EXPIRES_AT) for direction in source["directions"]]
-    projection = project_dataset(source, receipts=receipts, as_of=AS_OF)
+    projection = project_frozen_replay(source, receipts=receipts, as_of=AS_OF)
     projection["receiptsCreatedBy"] = "relationship_b04.build_f01.render_artifacts"
     projection["source"] = {
         "version": source["version"],
@@ -416,6 +432,9 @@ def render_artifacts() -> dict[str, str]:
         "historicalFreezeFailures": len(failures),
         "externalModelCalls": EXTERNAL_MODEL_CALLS,
         "notIndependentHumanRelationshipGold": True,
+        "consumptionMode": projection["consumptionMode"],
+        "historicalSemanticReplay": projection["historicalSemanticReplay"],
+        "notModelInference": projection["notModelInference"],
     }
     matrix = {
         "projectionVersion": PROJECTION_VERSION,
@@ -437,9 +456,12 @@ def render_artifacts() -> dict[str, str]:
             "one RECOMMEND direction never sets mayEnterCandidatePool",
             "publishesMatch and publishableCandidate stay false",
             "a research receipt cannot set realUserAuthorization",
-            "the general entry blocks when a direction receipt is missing",
-            "snapshot consumption revalidates the digest, versions, time window, embedded consent, embedded receipt status, and embedded provenance",
-            "research pool entry requires two non-empty reciprocal subjects and one pair metadata record",
+            "SHA-256 receipt and snapshot digests are correlation values, not authorization signatures",
+            "FROZEN_REPLAY reads historical labels and does not consume research snapshots",
+            "RELATIONSHIP_RESEARCH requires both receipts and both snapshots and cannot fall back to FROZEN_REPLAY",
+            "an empty structural problem list is not recommendation eligibility",
+            "explicit revocation outranks provenance and consent clarification",
+            "research pool entry requires two non-empty reciprocal subjects, one legal pair id, and one pair metadata record",
         ],
         "observed": {
             "effectiveRecommendation": dict(sorted(Counter(row["effectiveRecommendation"] for row in projection["directions"]).items())),

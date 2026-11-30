@@ -36,6 +36,7 @@
     "semanticPreserved": true,
     "unilateralInPool": 0
   },
+  "consumptionMode": "FROZEN_REPLAY",
   "effectiveByEligibility": {
     "EXPLORE": {
       "ELIGIBLE": 40
@@ -70,6 +71,7 @@
   },
   "externalModelCalls": 0,
   "historicalFreezeFailures": 0,
+  "historicalSemanticReplay": true,
   "issues": [
     {
       "count": 49,
@@ -128,6 +130,7 @@
     }
   ],
   "notIndependentHumanRelationshipGold": true,
+  "notModelInference": true,
   "originalSemanticByEffectiveRecommendation": {
     "EXPLORE": {
       "EXPLORE": 40,
