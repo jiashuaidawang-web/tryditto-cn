@@ -1,0 +1,163 @@
+{
+  "runId": "b04-c022-l21-20261130T162718Z",
+  "counts": {
+    "L1": {
+      "localModelRemoteHttpRequests": 1,
+      "realEmbeddingRequests": 1,
+      "encodedTexts": 1,
+      "healthChecks": 0,
+      "authNegativeRequests": 0,
+      "identityReads": 0,
+      "thirdPartyCloudModelRequests": 0,
+      "maxEmbeddingRequests": 12,
+      "maxEncodedTexts": 32
+    },
+    "L2": {
+      "localModelRemoteHttpRequests": 8,
+      "realEmbeddingRequests": 5,
+      "encodedTexts": 16,
+      "healthChecks": 1,
+      "authNegativeRequests": 2,
+      "identityReads": 1,
+      "thirdPartyCloudModelRequests": 0,
+      "maxEmbeddingRequests": 12,
+      "maxEncodedTexts": 32
+    },
+    "combinedEmbeddingRequests": 6,
+    "combinedEncodedTexts": 17,
+    "thirdPartyCloudModelRequests": 0
+  },
+  "health": {
+    "httpStatus": 200,
+    "elapsedMs": 2333.6899999999996,
+    "requestedAt": "2026-11-30T16:27:18.092327+00:00",
+    "body": {
+      "status": "ok",
+      "device": "cuda",
+      "models": [
+        "qwen3-embedding-0.6b",
+        "bge-m3"
+      ],
+      "uptime_sec": 2684,
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 3070",
+        "memory_allocated_gb": 2.175,
+        "memory_reserved_gb": 2.201
+      }
+    },
+    "countsAsRealCall": false,
+    "httpFixture": false,
+    "publishesMatch": false
+  },
+  "modelInfo": {
+    "httpStatus": 404,
+    "present": false,
+    "elapsedMs": 1701.299,
+    "requestedAt": "2026-11-30T16:27:20.426150+00:00",
+    "body": "not found",
+    "countsAsRealCall": false,
+    "publishesMatch": false
+  },
+  "auth": {
+    "missing": {
+      "mode": "missing",
+      "httpStatus": 401,
+      "elapsedMs": 1973.4,
+      "requestedAt": "2026-11-30T16:27:22.127528+00:00",
+      "bodySnippet": "{\"detail\":\"Invalid or missing API key\"}",
+      "vectorRetained": false,
+      "countsAsRealCall": false,
+      "httpFixture": false,
+      "publishesMatch": false
+    },
+    "wrong": {
+      "mode": "wrong",
+      "httpStatus": 401,
+      "elapsedMs": 1907.231,
+      "requestedAt": "2026-11-30T16:27:24.101000+00:00",
+      "bodySnippet": "{\"detail\":\"Invalid or missing API key\"}",
+      "vectorRetained": false,
+      "countsAsRealCall": false,
+      "httpFixture": false,
+      "publishesMatch": false
+    }
+  },
+  "steps": [
+    {
+      "id": "L1-T03",
+      "slot": "L2",
+      "model": "bge-m3",
+      "httpStatus": 200,
+      "elapsedMs": 1798.978,
+      "responseModel": "bge-m3"
+    },
+    {
+      "id": "L1-T04-A",
+      "slot": "L2",
+      "model": "bge-m3",
+      "httpStatus": 200,
+      "elapsedMs": 1834.4759999999999,
+      "responseModel": "bge-m3"
+    },
+    {
+      "id": "L1-T04-B",
+      "slot": "L2",
+      "model": "bge-m3",
+      "httpStatus": 200,
+      "elapsedMs": 1386.58,
+      "responseModel": "bge-m3"
+    },
+    {
+      "id": "L1-T05",
+      "slot": "L2",
+      "model": "bge-m3",
+      "httpStatus": 200,
+      "elapsedMs": 2375.9579999999996,
+      "responseModel": "bge-m3"
+    },
+    {
+      "id": "L1-T06",
+      "slot": "L2",
+      "model": "bge-m3",
+      "httpStatus": 200,
+      "elapsedMs": 2529.525,
+      "responseModel": "bge-m3"
+    },
+    {
+      "id": "L1-CONTINUITY",
+      "slot": "L1",
+      "model": "qwen3-embedding-0.6b",
+      "httpStatus": 200,
+      "elapsedMs": 1752.134,
+      "responseModel": "qwen3-embedding-0.6b"
+    }
+  ],
+  "stopped": null,
+  "gates": {
+    "l1Connectivity": "PASS",
+    "l1ModelIdentity": "UNVERIFIED",
+    "l1Embedding": "OUTPUT_MATCHES_FROZEN_DIGEST",
+    "l1Normalization": "PASS",
+    "l1Stability": "NOT_RERUN",
+    "l2Connectivity": "PASS",
+    "l2ModelIdentity": "UNVERIFIED",
+    "l2Embedding": "PASS",
+    "l2Normalization": "PASS",
+    "l2Stability": "PASS",
+    "knowledgeProjection": "UNIT_TEST",
+    "modelIsolation": "PASS",
+    "semanticSmoke": "COMPLETED_NOT_ACCEPTANCE",
+    "formalC2": "NOT_RUN",
+    "overall": "PARTIAL"
+  },
+  "l1Continuity": {
+    "requested": true,
+    "observed": true,
+    "outputDigestMatchesFrozenL11": true,
+    "frozenDigest": "05c6ac14a6817785fa9fb25c34373b30b582083ddc2addda7c1f6bb37b6bdfaa",
+    "observedDigest": "05c6ac14a6817785fa9fb25c34373b30b582083ddc2addda7c1f6bb37b6bdfaa",
+    "identityStatus": "UNVERIFIED",
+    "historicalVectorsReassigned": false
+  },
+  "publishesMatch": false
+}

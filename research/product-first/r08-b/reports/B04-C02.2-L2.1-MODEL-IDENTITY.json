@@ -1,0 +1,74 @@
+{
+  "L1": {
+    "slotId": "L1",
+    "repositoryId": "Qwen/Qwen3-Embedding-0.6B",
+    "apiModelId": "qwen3-embedding-0.6b",
+    "modelRevision": "UNVERIFIED",
+    "targetRevision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "tokenizerDigest": "UNVERIFIED",
+    "targetTokenizerSha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a",
+    "weightManifestDigest": "UNVERIFIED",
+    "targetWeightSha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+    "expectedDimension": 1024,
+    "outputType": "DENSE",
+    "normalizationPolicy": "OBSERVE_RETURNED_VECTOR",
+    "modelIdentityStatus": "UNVERIFIED",
+    "allowedExperimentStage": "L1_SMOKE",
+    "enabled": false,
+    "targetsAreNotServerObservations": true
+  },
+  "L2": {
+    "slotId": "L2",
+    "repositoryId": "BAAI/bge-m3",
+    "apiModelId": "bge-m3",
+    "modelRevision": "UNVERIFIED",
+    "targetRevision": "UNVERIFIED",
+    "tokenizerDigest": "UNVERIFIED",
+    "targetTokenizerSha256": "UNVERIFIED",
+    "weightManifestDigest": "UNVERIFIED",
+    "targetWeightSha256": "UNVERIFIED",
+    "expectedDimension": 1024,
+    "outputType": "DENSE",
+    "normalizationPolicy": "OBSERVE_RETURNED_VECTOR",
+    "modelIdentityStatus": "UNVERIFIED",
+    "allowedExperimentStage": "L2_SMOKE",
+    "enabled": false,
+    "sparseAllowed": false,
+    "colbertAllowed": false,
+    "targetsAreNotServerObservations": true
+  },
+  "healthObservation": {
+    "httpStatus": 200,
+    "elapsedMs": 2333.6899999999996,
+    "requestedAt": "2026-11-30T16:27:18.092327+00:00",
+    "body": {
+      "status": "ok",
+      "device": "cuda",
+      "models": [
+        "qwen3-embedding-0.6b",
+        "bge-m3"
+      ],
+      "uptime_sec": 2684,
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 3070",
+        "memory_allocated_gb": 2.175,
+        "memory_reserved_gb": 2.201
+      }
+    },
+    "countsAsRealCall": false,
+    "httpFixture": false,
+    "publishesMatch": false
+  },
+  "modelInfoObservation": {
+    "httpStatus": 404,
+    "present": false,
+    "elapsedMs": 1701.299,
+    "requestedAt": "2026-11-30T16:27:20.426150+00:00",
+    "body": "not found",
+    "countsAsRealCall": false,
+    "publishesMatch": false
+  },
+  "responseModelIsNotWeightProof": true,
+  "windowsLocalHashes": "UNVERIFIED",
+  "publishesMatch": false
+}

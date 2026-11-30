@@ -154,6 +154,8 @@ def _owner(pairs: list[tuple[dict, dict]] | None = None) -> dict:
         "knowledgeView": {"claims": claims, "evidence": evidence, "ok": True},
         "snapshot": snapshot,
         "eligibilityReceipt": receipt,
+        "candidateId": "c022-formal-other",
+        "pairId": "c022-formal-pair",
         "account": {"ownerId": OWNER, "adult": True, "status": "ACTIVE", "consent": "ACTIVE", "blocklist": []},
         "asOf": AS_OF,
         "expiresAt": EXPIRES_AT,
@@ -241,11 +243,11 @@ class FormalProjectionTests(unittest.TestCase):
         future = _owner()
         with self.assertRaises(ProjectionRejected) as not_yet:
             project_documents(future, evaluated_at="2026-11-01T00:00:00")
-        self.assertEqual(not_yet.exception.code, "NOT_YET_EFFECTIVE")
+        self.assertEqual(not_yet.exception.code, "RECEIPT_NOT_YET_EFFECTIVE")
         expired = _owner()
         with self.assertRaises(ProjectionRejected) as ended:
             project_documents(expired, evaluated_at="2027-01-01T00:00:00")
-        self.assertEqual(ended.exception.code, "EXPIRED")
+        self.assertEqual(ended.exception.code, "RECEIPT_EXPIRED")
         revised = _owner()
         revised["snapshotRevision"] = "other-revision"
         with self.assertRaises(ProjectionRejected) as mismatch:
@@ -281,6 +283,30 @@ class FormalProjectionTests(unittest.TestCase):
         with self.assertRaises(ProjectionRejected) as version_error:
             project_documents(version, evaluated_at=EVALUATED_AT)
         self.assertEqual(version_error.exception.code, "KNOWLEDGE_VERSION_MISMATCH")
+
+    def test_outer_direction_receipt_is_bound_to_the_snapshot(self) -> None:
+        cases = {
+            "candidate": ("candidateId", "other-candidate", "RECEIPT_INVALID"),
+            "pair": ("pairId", "other-pair", "RECEIPT_INVALID"),
+            "not-yet": ("asOf", "2026-12-01T00:00:00", "RECEIPT_NOT_YET_EFFECTIVE"),
+            "expired": ("expiresAt", "2026-11-01T00:00:00", "RECEIPT_EXPIRED"),
+            "revision": ("snapshotRevision", "other-revision", "RECEIPT_SNAPSHOT_REVISION_MISMATCH"),
+            "digest": ("boundSnapshotDigest", "0" * 64, "RECEIPT_SNAPSHOT_DIGEST_MISMATCH"),
+            "version": ("policyVersion", "other-policy", "RECEIPT_VERSION_MISMATCH"),
+            "provenance": ("provenance", "UNKNOWN", "RECEIPT_PROVENANCE_UNKNOWN"),
+        }
+        for name, (field, value, code) in cases.items():
+            owner = _owner()
+            owner["eligibilityReceipt"][field] = value
+            with self.assertRaises(ProjectionRejected) as rejected:
+                project_documents(owner, evaluated_at=EVALUATED_AT)
+            self.assertIn(code, rejected.exception.problems, name)
+        disagreed = _owner()
+        disagreed["eligibilityReceipt"]["provenance"] = "DETERMINISTIC_QUESTIONNAIRE"
+        disagreed["eligibilityReceipt"]["consentState"] = "DETERMINISTIC_QUESTIONNAIRE"
+        with self.assertRaises(ProjectionRejected) as conflict:
+            project_documents(disagreed, evaluated_at=EVALUATED_AT)
+        self.assertIn("RECEIPT_SNAPSHOT_PROVENANCE_CONFLICT", conflict.exception.problems)
 
     def test_smoke_fixtures_remain_isolated(self) -> None:
         stored = json.loads((ROOT / "datasets/b04-c022/projection-fixtures.json").read_text(encoding="utf-8"))
@@ -516,3 +542,79 @@ class TransportTests(unittest.TestCase):
         self.assertEqual(budget.embedding_requests, 0)
         parsed = parse_embedding_response(_body([SINGLE_TEXT]), [SINGLE_TEXT])
         self.assertEqual(parsed["modelIdentityStatus"], "UNVERIFIED")
+
+
+class RegistryTests(unittest.TestCase):
+    def test_slots_do_not_share_a_model_or_a_budget(self) -> None:
+        from relationship_b04.embedding_openai_adapter import (
+            L2_API_MODEL,
+            MODEL_REGISTRY,
+            execute_l21_smoke,
+            l21_request_plan,
+            within_model_cosine,
+        )
+        from relationship_b04.evaluation import end_to_end_known_positive_recall, judged_at_k
+
+        self.assertFalse(MODEL_REGISTRY["L1"]["enabled"])
+        self.assertFalse(MODEL_REGISTRY["L2"]["enabled"])
+        self.assertNotEqual(MODEL_REGISTRY["L1"]["apiModelId"], MODEL_REGISTRY["L2"]["apiModelId"])
+        plan = l21_request_plan()
+        self.assertEqual(sum(1 for step in plan if step["slot"] == "L2"), 5)
+        self.assertEqual(sum(len(step["texts"]) for step in plan if step["slot"] == "L2"), 16)
+        self.assertEqual([step["id"] for step in plan if step["slot"] == "L1"], ["L1-CONTINUITY"])
+        calls, _, result = TransportTests()._post([SINGLE_TEXT], model=L2_API_MODEL, slot="L1")
+        self.assertEqual(calls, [])
+        self.assertIsNone(result)
+
+        def transport(method, url, payload, headers, timeout):
+            if method == "GET" and url.endswith("/health"):
+                return 200, b'{"status":"ok","models":["qwen3-embedding-0.6b","bge-m3"]}'
+            if method == "GET" and url.endswith("/research/model-info"):
+                return 404, b'{"error":"not found"}'
+            if "Authorization" not in headers or headers["Authorization"] != "Bearer test-token":
+                return 401, b'{"error":"unauthorized"}'
+            body = json.loads(payload)
+            self.assertIn(body["model"], {"qwen3-embedding-0.6b", "bge-m3"})
+            self.assertEqual(set(body), {"model", "input"})
+            data = []
+            for index, text in enumerate(body["input"]):
+                data.append({"index": index, "embedding": _unit(sum(ord(char) for char in body["model"] + text) % 1024)})
+            return 200, json.dumps({"model": body["model"], "data": data}).encode("utf-8")
+
+        l1_budget = CallBudget()
+        l2_budget = CallBudget()
+        smoke = execute_l21_smoke(
+            transport=transport,
+            endpoint=APPROVED_ENDPOINT,
+            token="test-token",
+            l1_send_enabled=True,
+            l2_send_enabled=True,
+            l1_budget=l1_budget,
+            l2_budget=l2_budget,
+        )
+        self.assertIsNone(smoke["stopped"])
+        self.assertEqual(l2_budget.embedding_requests, 5)
+        self.assertEqual(l2_budget.encoded_texts, 16)
+        self.assertEqual(l1_budget.embedding_requests, 1)
+        self.assertEqual(l1_budget.encoded_texts, 1)
+        self.assertEqual(smoke["counts"]["thirdPartyCloudModelRequests"], 0)
+        self.assertEqual(smoke["gates"]["l2ModelIdentity"], "UNVERIFIED")
+        self.assertEqual(smoke["gates"]["formalC2"], "NOT_RUN")
+        self.assertTrue(smoke["similarity"]["notCrossModel"])
+        self.assertFalse(smoke["l1Continuity"]["historicalVectorsReassigned"])
+        left = smoke["vectors"][0]
+        right = next(row for row in smoke["vectors"] if row["slot"] != left["slot"])
+        with self.assertRaises(AdapterError) as mixed:
+            within_model_cosine(left, right)
+        self.assertEqual(mixed.exception.code, "CROSS_MODEL_COSINE_FORBIDDEN")
+        dense = _body([SINGLE_TEXT])
+        parsed = json.loads(dense)
+        parsed["colbert_vecs"] = [[0.1]]
+        with self.assertRaises(AdapterError) as nondense:
+            parse_embedding_response(json.dumps(parsed).encode("utf-8"), [SINGLE_TEXT])
+        self.assertEqual(nondense.exception.code, "NON_DENSE_OUTPUT")
+        empty = judged_at_k([], {"a": "POSITIVE"}, 5)
+        self.assertEqual(empty["reason"], "empty ranking")
+        ended = end_to_end_known_positive_recall([], {"a": "POSITIVE"}, 5)
+        self.assertEqual(ended["status"], "OK")
+        self.assertEqual(ended["value"], 0.0)

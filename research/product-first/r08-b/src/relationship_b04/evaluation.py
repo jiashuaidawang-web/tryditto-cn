@@ -147,6 +147,29 @@ def cost_report() -> dict:
     }
 
 
+def end_to_end_known_positive_recall(ranked: list | None, judgments: dict | None, k: int) -> dict:
+    """Empty rankings count as recall zero when a known positive exists.
+
+    judged_at_k and the frozen C02.1 macro stay unchanged. This is the
+    next-stage denominator, not a replacement for the historical one.
+    """
+    metric = judged_at_k(ranked, judgments, k)
+    positives = [item for item, value in (judgments or {}).items() if value == "POSITIVE"]
+    if metric.get("reason") == "empty ranking" and positives:
+        return _result(
+            "OK",
+            0.0,
+            reason="empty ranking counts as a miss",
+            hits=0,
+            relevant=len(positives),
+            misses=len(positives),
+        )
+    recall = metric.get("knownPositiveRecall")
+    if isinstance(recall, dict):
+        return recall
+    return metric
+
+
 def macro_average(metrics: list[dict]) -> dict:
     usable = [item["value"] for item in metrics if item.get("status") == "OK" and item.get("value") is not None]
     unresolved = sum(1 for item in metrics if item.get("status") == "UNRESOLVED")

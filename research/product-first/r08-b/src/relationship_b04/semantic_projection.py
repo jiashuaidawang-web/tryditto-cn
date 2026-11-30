@@ -13,7 +13,9 @@ from __future__ import annotations
 import hashlib
 import json
 
+from relationship_b04 import DICTIONARY_VERSION, POLICY_VERSION, SCHEMA_VERSION
 from relationship_b04.discovery import ACCOUNT_CONSENT
+from relationship_b04.eligibility import receipt_reasons
 from relationship_b04.knowledge import public_retrieval_view, verify_discovery_knowledge
 from relationship_b04.snapshot import parse_research_time, recommendation_blocking_problems, time_window_problems
 
@@ -365,6 +367,43 @@ def _authorization_problems(owner_input: dict) -> list[str]:
     return unique
 
 
+def _outer_receipt_problems(owner_input: dict, evaluated_at: str) -> list[str]:
+    """Bind the direction receipt to the snapshot. This does not invent a pair."""
+    if not owner_input.get("candidateId") or not owner_input.get("pairId"):
+        return ["RECEIPT_INVALID"]
+    snapshot = owner_input.get("snapshot") if isinstance(owner_input.get("snapshot"), dict) else {}
+    expected = {
+        "ownerId": owner_input.get("ownerId"),
+        "candidateId": owner_input.get("candidateId"),
+        "purpose": owner_input.get("purpose"),
+        "pairId": owner_input.get("pairId"),
+        "policyVersion": POLICY_VERSION,
+        "schemaVersion": SCHEMA_VERSION,
+        "dictionaryVersion": DICTIONARY_VERSION,
+        "snapshotRevision": snapshot.get("snapshotRevision"),
+        "snapshotDigest": snapshot.get("sourceDigest"),
+        "asOf": evaluated_at,
+    }
+    reasons = receipt_reasons(owner_input.get("eligibilityReceipt"), expected)
+    receipt = owner_input.get("eligibilityReceipt") if isinstance(owner_input.get("eligibilityReceipt"), dict) else {}
+    embedded = snapshot.get("eligibilityReceipt") if isinstance(snapshot.get("eligibilityReceipt"), dict) else {}
+    if receipt and embedded:
+        embedded_consent = embedded.get("consentState", embedded.get("consentKind"))
+        if receipt.get("provenance") != snapshot.get("provenance"):
+            reasons.append("RECEIPT_SNAPSHOT_PROVENANCE_CONFLICT")
+        if receipt.get("status") != embedded.get("status"):
+            reasons.append("RECEIPT_STATUS_MISMATCH")
+        if receipt.get("consentState") != embedded_consent:
+            reasons.append("RECEIPT_CONSENT_MISMATCH")
+        if receipt.get("ownerId") != snapshot.get("ownerId") or receipt.get("purpose") != snapshot.get("purpose"):
+            reasons.append("RECEIPT_INVALID")
+    unique = []
+    for reason in reasons:
+        if reason not in unique:
+            unique.append(reason)
+    return unique
+
+
 def _formal_line(kind: str, claim: dict, excluded: list[dict]) -> str | None:
     """Render one claim, or record why it stays out of the model text."""
     predicate = claim.get("predicate")
@@ -462,6 +501,7 @@ def project_documents(owner_input: dict, *, evaluated_at: str) -> list[dict]:
     if owner_input.get("sourceDigest") != snapshot.get("sourceDigest"):
         raise ProjectionRejected("SNAPSHOT_DIGEST_MISMATCH")
     authorization = _authorization_problems(owner_input)
+    authorization.extend(problem for problem in _outer_receipt_problems(owner_input, evaluated_at) if problem not in authorization)
     if authorization:
         raise ProjectionRejected(authorization[0], authorization)
     window = time_window_problems(snapshot.get("asOf"), snapshot.get("expiresAt"), evaluated_at)

@@ -35,9 +35,16 @@ APPROVED_ENDPOINT = APPROVED_ORIGIN + "/v1"
 APPROVED_HEALTH_URL = APPROVED_ORIGIN + "/health"
 APPROVED_EMBEDDINGS_URL = APPROVED_ENDPOINT + "/embeddings"
 API_MODEL = "qwen3-embedding-0.6b"
+L2_API_MODEL = "bge-m3"
+L2_REPOSITORY_ID = "BAAI/bge-m3"
 ENDPOINT_ENV = "DITTO_L1_EMBEDDING_ENDPOINT"
+L2_ENDPOINT_ENV = "DITTO_L2_EMBEDDING_ENDPOINT"
 API_KEY_ENV = "DITTO_L1_EMBEDDING_API_KEY"
+L2_API_KEY_ENV = "DITTO_L2_EMBEDDING_API_KEY"
 SEND_ENV = "DITTO_L1_EMBEDDING_SEND_ENABLED"
+L2_SEND_ENV = "DITTO_L2_EMBEDDING_SEND_ENABLED"
+FROZEN_L11_SINGLE_DIGEST = "05c6ac14a6817785fa9fb25c34373b30b582083ddc2addda7c1f6bb37b6bdfaa"
+MODEL_INFO_URL = APPROVED_ORIGIN + "/research/model-info"
 MAX_EMBEDDING_REQUESTS = 12
 MAX_ENCODED_TEXTS = 32
 NORMALIZATION_TOLERANCE = 1e-3
@@ -54,6 +61,46 @@ SEMANTIC_TEXTS = (
     ("D1", "我正在研究数据库事务和并发控制。"),
 )
 INSTRUCTION_MODE = "Q0"
+MODEL_REGISTRY = {
+    "L1": {
+        "slotId": "L1",
+        "repositoryId": L1_MODEL_ID,
+        "apiModelId": API_MODEL,
+        "modelRevision": "UNVERIFIED",
+        "targetRevision": L1_REVISION,
+        "tokenizerDigest": "UNVERIFIED",
+        "targetTokenizerSha256": L1_TOKENIZER_SHA256,
+        "weightManifestDigest": "UNVERIFIED",
+        "targetWeightSha256": L1_WEIGHT_SHA256,
+        "expectedDimension": L1_DIMENSION,
+        "outputType": "DENSE",
+        "normalizationPolicy": "OBSERVE_RETURNED_VECTOR",
+        "modelIdentityStatus": "UNVERIFIED",
+        "allowedExperimentStage": "L1_SMOKE",
+        "enabled": False,
+        "targetsAreNotServerObservations": True,
+    },
+    "L2": {
+        "slotId": "L2",
+        "repositoryId": L2_REPOSITORY_ID,
+        "apiModelId": L2_API_MODEL,
+        "modelRevision": "UNVERIFIED",
+        "targetRevision": "UNVERIFIED",
+        "tokenizerDigest": "UNVERIFIED",
+        "targetTokenizerSha256": "UNVERIFIED",
+        "weightManifestDigest": "UNVERIFIED",
+        "targetWeightSha256": "UNVERIFIED",
+        "expectedDimension": L1_DIMENSION,
+        "outputType": "DENSE",
+        "normalizationPolicy": "OBSERVE_RETURNED_VECTOR",
+        "modelIdentityStatus": "UNVERIFIED",
+        "allowedExperimentStage": "L2_SMOKE",
+        "enabled": False,
+        "sparseAllowed": False,
+        "colbertAllowed": False,
+        "targetsAreNotServerObservations": True,
+    },
+}
 _SECRET_KEY = re.compile(r"emb_[A-Za-z0-9_-]{8,}")
 _SECRET_FIELDS = {"authorization", "api_key", "apikey", "token", "secret", "password", "bearer"}
 
@@ -74,6 +121,7 @@ class CallBudget:
         self.encoded_texts = 0
         self.health_checks = 0
         self.auth_negative_requests = 0
+        self.identity_reads = 0
         self.third_party_cloud_requests = 0
 
     def reserve_embedding(self, count: int) -> None:
@@ -91,6 +139,7 @@ class CallBudget:
             "encodedTexts": self.encoded_texts,
             "healthChecks": self.health_checks,
             "authNegativeRequests": self.auth_negative_requests,
+            "identityReads": self.identity_reads,
             "thirdPartyCloudModelRequests": self.third_party_cloud_requests,
             "maxEmbeddingRequests": self.max_requests,
             "maxEncodedTexts": self.max_texts,
@@ -170,6 +219,13 @@ def l2_is_blocked() -> bool:
     return False
 
 
+def registry_entry(slot: str) -> dict:
+    entry = MODEL_REGISTRY.get(slot)
+    if entry is None:
+        raise AdapterError("MODEL_NOT_APPROVED")
+    return entry
+
+
 def embedding_block_reason(
     texts: list[str],
     *,
@@ -180,15 +236,19 @@ def embedding_block_reason(
     phase_a_enabled: bool,
     l2_blocked: bool,
     budget: CallBudget,
+    slot: str = "L1",
 ) -> str | None:
+    entry = MODEL_REGISTRY.get(slot)
+    if entry is None or model != entry["apiModelId"] or entry["outputType"] != "DENSE":
+        return "MODEL_NOT_APPROVED"
+    if entry["allowedExperimentStage"] not in {"L1_SMOKE", "L2_SMOKE"}:
+        return "MODEL_NOT_APPROVED"
     if send_enabled is not True:
         return "SEND_DISABLED"
     if endpoint.rstrip("/") != APPROVED_ENDPOINT:
         return "ENDPOINT_NOT_APPROVED"
     if not isinstance(token, str) or token.strip() == "":
         return "API_KEY_MISSING"
-    if model != API_MODEL:
-        return "MODEL_NOT_APPROVED"
     if phase_a_enabled is not False:
         return "PHASE_A_ENABLED"
     if l2_blocked is not True:
@@ -322,10 +382,12 @@ def _check_vector(vector: object) -> tuple[list[float], str, float]:
     return numbers, status, norm
 
 
-def parse_embedding_response(payload: bytes, texts: list[str]) -> dict:
-    """Validate one embedding response. A bad response does not create a fill-in vector."""
+def parse_embedding_response(payload: bytes, texts: list[str], *, expected_model: str = API_MODEL) -> dict:
+    """Validate one dense embedding response. A bad response does not create a fill-in vector."""
     parsed = _load_json(payload)
-    if parsed.get("model") != API_MODEL:
+    if any(key in parsed for key in ("sparse", "sparse_embedding", "colbert", "colbert_vecs")):
+        raise AdapterError("NON_DENSE_OUTPUT")
+    if parsed.get("model") != expected_model:
         raise AdapterError("RESPONSE_MODEL_MISMATCH")
     data = parsed.get("data")
     if not isinstance(data, list):
@@ -336,6 +398,8 @@ def parse_embedding_response(payload: bytes, texts: list[str]) -> dict:
     for item in data:
         if not isinstance(item, dict) or "index" not in item:
             raise AdapterError("INDEX_MISSING")
+        if any(key in item for key in ("sparse", "sparse_embedding", "colbert", "colbert_vecs")):
+            raise AdapterError("NON_DENSE_OUTPUT")
         if not isinstance(item.get("index"), int) or isinstance(item.get("index"), bool):
             raise AdapterError("INDEX_MISSING")
         indexes.append(item["index"])
@@ -392,6 +456,7 @@ def post_embeddings(
     allow_network: bool = False,
     timeout: float = 90,
     model: str = API_MODEL,
+    slot: str = "L1",
 ) -> dict:
     if l2_blocked is None:
         l2_blocked = l2_is_blocked()
@@ -404,13 +469,14 @@ def post_embeddings(
         phase_a_enabled=phase_a_enabled,
         l2_blocked=l2_blocked,
         budget=budget,
+        slot=slot,
     )
     if reason is not None:
         raise AdapterError(reason)
     if transport is None and allow_network is not True:
         raise AdapterError("NETWORK_NOT_AUTHORIZED")
     budget.reserve_embedding(len(texts))
-    body = json.dumps({"model": API_MODEL, "input": list(texts)}, ensure_ascii=False).encode("utf-8")
+    body = json.dumps({"model": model, "input": list(texts)}, ensure_ascii=False).encode("utf-8")
     headers = {"Authorization": "Bearer " + token, "Content-Type": "application/json"}
     sender = transport or _default_transport
     started = datetime.now(timezone.utc)
@@ -427,7 +493,7 @@ def post_embeddings(
         raise AdapterError("HTTP_500")
     if status != 200:
         raise AdapterError("HTTP_" + str(status))
-    parsed = parse_embedding_response(payload, texts)
+    parsed = parse_embedding_response(payload, texts, expected_model=model)
     parsed.update({
         "httpStatus": status,
         "elapsedMs": elapsed_ms,
@@ -437,6 +503,8 @@ def post_embeddings(
         "httpFixture": transport is not None,
         "optionalParametersSent": [],
         "authorization": "present",
+        "slot": slot,
+        "apiModel": model,
         "publishesMatch": False,
     })
     return parsed
@@ -488,6 +556,7 @@ def auth_probe(
     transport=None,
     allow_network: bool = False,
     timeout: float = 90,
+    model: str = API_MODEL,
 ) -> dict:
     if mode not in {"missing", "wrong"}:
         raise AdapterError("AUTH_PROBE_MODE")
@@ -501,7 +570,7 @@ def auth_probe(
     headers = {"Content-Type": "application/json"}
     if mode == "wrong":
         headers["Authorization"] = "Bearer " + WRONG_PROBE_TOKEN
-    body = json.dumps({"model": API_MODEL, "input": [SINGLE_TEXT]}, ensure_ascii=False).encode("utf-8")
+    body = json.dumps({"model": model, "input": [SINGLE_TEXT]}, ensure_ascii=False).encode("utf-8")
     sender = transport or _default_transport
     started = datetime.now(timezone.utc)
     try:
@@ -825,6 +894,285 @@ def write_assets(result: dict, *, dataset_dir: Path, report_dir: Path) -> None:
     }
     for path, payload in files.items():
         path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def l21_request_plan() -> list[dict]:
+    """Frozen L2 smoke plus one L1 continuity request. Nothing is added after results."""
+    steps = []
+    for step in frozen_embedding_plan():
+        copied = {key: value for key, value in step.items()}
+        copied["slot"] = "L2"
+        copied["model"] = L2_API_MODEL
+        steps.append(copied)
+    steps.append({
+        "id": "L1-CONTINUITY",
+        "slot": "L1",
+        "model": API_MODEL,
+        "texts": [SINGLE_TEXT],
+        "roles": [{"label": "L1-CONTINUITY", "role": "CONTINUITY", "projectionDigest": None, "projectionType": None}],
+    })
+    return steps
+
+
+def within_model_cosine(left: dict, right: dict) -> float:
+    if left.get("apiModel") != right.get("apiModel") or not left.get("apiModel"):
+        raise AdapterError("CROSS_MODEL_COSINE_FORBIDDEN")
+    return cosine_similarity(left["embedding"], right["embedding"])
+
+
+def get_model_info(*, endpoint: str, token: str, send_enabled: bool, budget: CallBudget, transport=None, allow_network: bool = False, timeout: float = 30) -> dict:
+    if send_enabled is not True:
+        raise AdapterError("SEND_DISABLED")
+    if endpoint.rstrip("/") != APPROVED_ENDPOINT:
+        raise AdapterError("ENDPOINT_NOT_APPROVED")
+    if transport is None and allow_network is not True:
+        raise AdapterError("NETWORK_NOT_AUTHORIZED")
+    budget.identity_reads += 1
+    headers = {"Authorization": "Bearer " + token} if token else {}
+    sender = transport or _default_transport
+    started = datetime.now(timezone.utc)
+    try:
+        status, payload = sender("GET", MODEL_INFO_URL, None, headers, timeout)
+    except AdapterError:
+        raise
+    except TimeoutError:
+        raise AdapterError("REQUEST_TIMEOUT") from None
+    text = _redact(payload.decode("utf-8", errors="replace")[:4000])
+    parsed = None
+    try:
+        loaded = json.loads(text)
+        if isinstance(loaded, dict):
+            parsed = _redact(loaded)
+    except json.JSONDecodeError:
+        parsed = None
+    return {
+        "httpStatus": status,
+        "present": status == 200 and isinstance(parsed, dict),
+        "elapsedMs": (datetime.now(timezone.utc) - started).total_seconds() * 1000,
+        "requestedAt": started.isoformat(),
+        "body": parsed if parsed is not None else text,
+        "countsAsRealCall": False,
+        "publishesMatch": False,
+    }
+
+
+def _slot_rows(result: dict, slot: str) -> list[dict]:
+    return [row for row in result["vectors"] if row.get("slot") == slot]
+
+
+def execute_l21_smoke(
+    *,
+    allow_network: bool = False,
+    transport=None,
+    endpoint: str | None = None,
+    token: str | None = None,
+    l1_send_enabled: bool | None = None,
+    l2_send_enabled: bool | None = None,
+    l1_budget: CallBudget | None = None,
+    l2_budget: CallBudget | None = None,
+) -> dict:
+    """Run the frozen L2.1 list once. A failure stops the list."""
+    if allow_network is True and transport is not None:
+        raise AdapterError("NETWORK_AND_FIXTURE_MIXED")
+    if allow_network is not True and transport is None:
+        raise AdapterError("NETWORK_NOT_AUTHORIZED")
+    if endpoint is None:
+        endpoint = os.environ.get(L2_ENDPOINT_ENV) or os.environ.get(ENDPOINT_ENV, "")
+    if token is None:
+        token = os.environ.get(L2_API_KEY_ENV) or os.environ.get(API_KEY_ENV, "")
+    if l2_send_enabled is None:
+        l2_send_enabled = os.environ.get(L2_SEND_ENV) == "true"
+    if l1_send_enabled is None:
+        l1_send_enabled = os.environ.get(SEND_ENV) == "true"
+    l1_budget = l1_budget or CallBudget()
+    l2_budget = l2_budget or CallBudget()
+    run_id = "b04-c022-l21-" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    result = {
+        "runId": run_id,
+        "instructionMode": INSTRUCTION_MODE,
+        "q1Executed": False,
+        "plan": l21_request_plan(),
+        "health": None,
+        "modelInfo": None,
+        "auth": {},
+        "steps": [],
+        "vectors": [],
+        "stopped": None,
+        "httpFixture": transport is not None,
+        "publishesMatch": False,
+        "phaseA": PHASE_A_ENABLED,
+        "registryEnabled": {slot: entry["enabled"] for slot, entry in MODEL_REGISTRY.items()},
+    }
+    try:
+        result["health"] = get_health(
+            endpoint=endpoint,
+            send_enabled=l2_send_enabled,
+            budget=l2_budget,
+            transport=transport,
+            allow_network=allow_network,
+        )
+        if result["health"]["httpStatus"] != 200:
+            result["stopped"] = "HEALTH_NOT_OK"
+            return _finish_l21(result, l1_budget, l2_budget)
+        result["modelInfo"] = get_model_info(
+            endpoint=endpoint,
+            token=token,
+            send_enabled=l2_send_enabled,
+            budget=l2_budget,
+            transport=transport,
+            allow_network=allow_network,
+        )
+        for mode in ("missing", "wrong"):
+            result["auth"][mode] = auth_probe(
+                mode=mode,
+                endpoint=endpoint,
+                token=token,
+                send_enabled=l2_send_enabled,
+                budget=l2_budget,
+                transport=transport,
+                allow_network=allow_network,
+                model=L2_API_MODEL,
+            )
+            if result["auth"][mode]["httpStatus"] != 401:
+                result["stopped"] = "AUTH_NEGATIVE_UNEXPECTED"
+                return _finish_l21(result, l1_budget, l2_budget)
+        for step in result["plan"]:
+            budget = l2_budget if step["slot"] == "L2" else l1_budget
+            send_enabled = l2_send_enabled if step["slot"] == "L2" else l1_send_enabled
+            response = post_embeddings(
+                step["texts"],
+                endpoint=endpoint,
+                token=token,
+                send_enabled=send_enabled,
+                budget=budget,
+                transport=transport,
+                allow_network=allow_network,
+                model=step["model"],
+                slot=step["slot"],
+            )
+            result["steps"].append({
+                "id": step["id"],
+                "slot": step["slot"],
+                "model": step["model"],
+                "httpStatus": response["httpStatus"],
+                "elapsedMs": response["elapsedMs"],
+                "responseModel": response["responseModel"],
+            })
+            for role, vector in zip(step["roles"], response["vectors"]):
+                result["vectors"].append({
+                    "runId": run_id,
+                    "requestId": run_id + "-" + step["id"],
+                    "stepId": step["id"],
+                    "slot": step["slot"],
+                    "label": role["label"],
+                    "role": role["role"],
+                    "text": step["texts"][vector["responseIndex"]],
+                    "projectionDigest": role.get("projectionDigest"),
+                    "projectionType": role.get("projectionType"),
+                    "ownerId": role.get("ownerId"),
+                    "modelId": registry_entry(step["slot"])["repositoryId"],
+                    "apiModel": step["model"],
+                    "responseModel": response["responseModel"],
+                    "modelRevision": "UNVERIFIED",
+                    "embeddingDimension": vector["embeddingDimension"],
+                    "embedding": vector["embedding"],
+                    "rawVectorDigest": vector["rawVectorDigest"],
+                    "normalizationStatus": vector["normalizationStatus"],
+                    "l2Norm": vector["l2Norm"],
+                    "tokenCount": response["tokenCount"],
+                    "elapsedMs": response["elapsedMs"],
+                    "requestedAt": response["requestedAt"],
+                    "responseIndex": vector["responseIndex"],
+                    "modelIdentityStatus": "UNVERIFIED",
+                    "outputType": "DENSE",
+                    "numericStatus": "VALID",
+                    "countsAsRealCall": response["countsAsRealCall"],
+                    "historicalL11Vector": False,
+                    "publishesMatch": False,
+                })
+    except AdapterError as exc:
+        result["stopped"] = exc.code
+    return _finish_l21(result, l1_budget, l2_budget)
+
+
+def _matrix_for(rows: list[dict]) -> dict | None:
+    if len(rows) != 6:
+        return None
+    return {
+        "labels": [row["label"] for row in rows],
+        "apiModel": rows[0]["apiModel"],
+        "cosine": [[within_model_cosine(left, right) for right in rows] for left in rows],
+        "kind": "DIAGNOSTIC_SMOKE",
+        "notRelationshipGold": True,
+        "notCrossModel": True,
+        "notRetrievalAcceptance": True,
+        "publishesMatch": False,
+    }
+
+
+def _finish_l21(result: dict, l1_budget: CallBudget, l2_budget: CallBudget) -> dict:
+    l2_rows = _slot_rows(result, "L2")
+    l1_rows = _slot_rows(result, "L1")
+    l2_repeats = [row for row in l2_rows if row["stepId"] in {"L1-T03", "L1-T04-A", "L1-T04-B"}]
+    l2_semantic = [row for row in l2_rows if row["stepId"] == "L1-T05"]
+    result["stability"] = _pair_stability(l2_repeats) if len(l2_repeats) >= 2 else {"pairs": [], "passed": False}
+    result["similarity"] = _matrix_for(l2_semantic)
+    continuity = next((row for row in l1_rows if row["stepId"] == "L1-CONTINUITY"), None)
+    result["l1Continuity"] = {
+        "requested": True,
+        "observed": continuity is not None,
+        "outputDigestMatchesFrozenL11": bool(continuity and continuity["rawVectorDigest"] == FROZEN_L11_SINGLE_DIGEST),
+        "frozenDigest": FROZEN_L11_SINGLE_DIGEST,
+        "observedDigest": None if continuity is None else continuity["rawVectorDigest"],
+        "identityStatus": "UNVERIFIED",
+        "historicalVectorsReassigned": False,
+    }
+    fixtures = [row for row in l2_rows if row["stepId"] == "L1-T06"]
+    result["fixtureCheck"] = {
+        "count": len(fixtures),
+        "emptyTextSent": any(row["text"] == "" for row in fixtures),
+        "indexes": [row["responseIndex"] for row in fixtures],
+        "projectionTypes": sorted({row["projectionType"] for row in fixtures if row.get("projectionType")}),
+        "publishesMatch": False,
+    }
+    result["counts"] = {
+        "L1": l1_budget.snapshot(),
+        "L2": l2_budget.snapshot(),
+        "combinedEmbeddingRequests": l1_budget.embedding_requests + l2_budget.embedding_requests,
+        "combinedEncodedTexts": l1_budget.encoded_texts + l2_budget.encoded_texts,
+        "thirdPartyCloudModelRequests": 0,
+    }
+    l2_norms_ok = bool(l2_rows) and all(row["normalizationStatus"] == "NATIVE_UNIT" for row in l2_rows)
+    l2_numeric_ok = bool(l2_rows) and all(row["numericStatus"] == "VALID" and row["embeddingDimension"] == 1024 for row in l2_rows)
+    result["gates"] = {
+        "l1Connectivity": "PASS" if result.get("health", {}) and result["health"].get("httpStatus") == 200 else "BLOCKED",
+        "l1ModelIdentity": "UNVERIFIED",
+        "l1Embedding": "OUTPUT_MATCHES_FROZEN_DIGEST" if result["l1Continuity"]["outputDigestMatchesFrozenL11"] else ("BLOCKED" if continuity is None else "OUTPUT_DIFFERS_FROM_FROZEN"),
+        "l1Normalization": "BLOCKED" if continuity is None else ("PASS" if continuity["normalizationStatus"] == "NATIVE_UNIT" else "FAIL"),
+        "l1Stability": "NOT_RERUN",
+        "l2Connectivity": "PASS" if result.get("health", {}) and result["health"].get("httpStatus") == 200 else "BLOCKED",
+        "l2ModelIdentity": "UNVERIFIED",
+        "l2Embedding": "PASS" if l2_numeric_ok else ("BLOCKED" if not l2_rows else "FAIL"),
+        "l2Normalization": "PASS" if l2_norms_ok else ("BLOCKED" if not l2_rows else "FAIL"),
+        "l2Stability": "PASS" if result["stability"].get("passed") is True else ("BLOCKED" if not result["stability"].get("pairs") else "FAIL"),
+        "knowledgeProjection": "UNIT_TEST",
+        "modelIsolation": "PASS" if result["similarity"] and result["similarity"].get("notCrossModel") is True else "BLOCKED",
+        "semanticSmoke": "COMPLETED_NOT_ACCEPTANCE" if result["similarity"] else "BLOCKED",
+        "formalC2": "NOT_RUN",
+        "overall": "PARTIAL",
+    }
+    if any(result["gates"][name] == "FAIL" for name in ("l2Embedding", "l2Normalization", "l2Stability")):
+        result["gates"]["overall"] = "FAIL"
+    result["modelIdentity"] = {
+        "L1": registry_entry("L1"),
+        "L2": registry_entry("L2"),
+        "healthObservation": result.get("health"),
+        "modelInfoObservation": result.get("modelInfo"),
+        "responseModelIsNotWeightProof": True,
+        "windowsLocalHashes": "UNVERIFIED",
+        "publishesMatch": False,
+    }
+    return result
 
 
 def main() -> int:
