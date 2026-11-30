@@ -18,7 +18,7 @@ F01 的资格投影已经可以复现。正式 B04 仍等待独立审计。本�
 - 新投影：`r08b-relationship-eligibility-b04-f01`。
 - 标签性质：确定性资格投影。它不替换 `provisionalRecommendation`，也不是独立人工关系语义金标。
 - 协议：schema `r08b-research-snapshot-b04-f01`，dictionary `claim-v2-dict-0.2`，policy `r08b-eligibility-policy-b04-f01`。
-- 投影清单 SHA-256：`ba37e412feebeb0dcfa3111629d6dfb5933d19b204f042e0eb016bc0e62d5bc7`。
+- 投影清单 SHA-256：`52e47c31c11a8a25761fab9db5ddd2387911d2f81a5f85bd07cb99de9f72a5cb`。
 
 原始 holdout inputs、references、relationship labels、历史 manifest 和历史 SHA-256 都没有改写。Holdout 没有用来调整 Prompt 或训练关系模型。
 
@@ -84,7 +84,7 @@ HP-001 的场景名是 `mutual_fit`。场景名没有绕过闸门。两个方向
 
 后续 C0–C4、E0–E4 必须调用 `project_relationship_research`。这个入口没有回放开关，也不会在快照缺失时改走 `project_frozen_replay`。省略快照、传入 `None`、空列表或空对象都会阻断有效 `RECOMMEND` 和 `EXPLORE`，并且不能进入研究候选池。低层 `project_dataset` 的默认模式仍是冻结回放，只为保住既有闸门测试和这份历史对账；它不是新的研究消费入口。
 
-两个入口都不会补造回执。漏传回执、传入 `None` 或空回执时，其他条件合格的 `RECOMMEND` 或 `EXPLORE` 进入 `WAIT`，原因是 `RECEIPT_MISSING`。方向回执只接受两种配对：`REVIEWED_SYNTHETIC` 配 `SYNTHETIC_RESEARCH`，`DETERMINISTIC_QUESTIONNAIRE` 配 `DETERMINISTIC_QUESTIONNAIRE`。来源缺失、`UNKNOWN` 或未识别时原因是 `RECEIPT_PROVENANCE_UNKNOWN`。`AI_CANDIDATE` 原因是 `UNVERIFIED_MODEL_OUTPUT`。来源和 `consentState` 都合法但不配对时原因是 `RECEIPT_PROVENANCE_CONSENT_CONFLICT`。`REAL_USER`、`PRODUCTION` 或真实授权标志原因是 `SYNTHETIC_CANNOT_MINT_REAL_AUTHORIZATION`，投影上的真实授权仍是 false。回执同时绑定 `pairId`、所有者和用途，不能跨 pair、跨方向或跨用途复用。明确撤回优先于来源和同意待澄清，有效推荐是 `REJECT`。
+两个入口都不会补造回执。漏传回执、传入 `None` 或空回执时，其他条件合格的 `RECOMMEND` 或 `EXPLORE` 进入 `WAIT`，原因是 `RECEIPT_MISSING`。方向回执只接受两种配对：`REVIEWED_SYNTHETIC` 配 `SYNTHETIC_RESEARCH`，`DETERMINISTIC_QUESTIONNAIRE` 配 `DETERMINISTIC_QUESTIONNAIRE`。来源缺失、`UNKNOWN` 或未识别时原因是 `RECEIPT_PROVENANCE_UNKNOWN`。`AI_CANDIDATE` 原因是 `UNVERIFIED_MODEL_OUTPUT`。来源和 `consentState` 都合法但不配对时原因是 `RECEIPT_PROVENANCE_CONSENT_CONFLICT`。`REAL_USER`、`PRODUCTION` 或真实授权标志原因是 `SYNTHETIC_CANNOT_MINT_REAL_AUTHORIZATION`，投影上的真实授权仍是 false。回执同时绑定 `pairId`、所有者和用途，不能跨 pair、跨方向或跨用途复用。回执如果写了 `snapshotRevision` 或 `boundSnapshotDigest`，严格研究入口就用当前快照的修订和摘要做比对，不一致则不能通过。历史冻结回放的回执没有这两个字段，因此对账口径不变。明确撤回优先于来源和同意待澄清，有效推荐是 `REJECT`。
 
 `validate_research_snapshot` 只判断信封是否完整。合法的 `NEED_CLARIFICATION` 或 `BLOCKED` 可以没有结构问题。空的 `problems` 不等于推荐资格。推荐资格由 `recommendation_blocking_problems` 判断，投影消费同一结果。内嵌状态缺失、`UNKNOWN`、`BLOCKED`、`NEED_CLARIFICATION` 或其他未识别状态都阻断推荐，原因是 `SNAPSHOT_RECEIPT_STATUS_INVALID`，但不把待澄清快照写成结构损坏。`REVOKED` 和 `WITHDRAWN` 仍是最高阻断。摘要正确而关键未知仍在时，也不能推荐。
 

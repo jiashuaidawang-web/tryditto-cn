@@ -105,3 +105,7 @@ PYTHONPATH=src python3 -m relationship_b04.build_f01
 - 两份 pair 元数据只要同时存在，就按既有规则记为 `PAIR_METADATA_DUPLICATE`，没有再拆一个单独的冲突码。入池结果已经阻断。
 
 本轮在此停止，等待独立审计。
+
+## C01 最小衔接
+
+B04-C01 没有重开 F01 重构。发现回执如果写了 `snapshotRevision` 或 `boundSnapshotDigest`，`project_relationship_research` 现在用当前快照比对；历史回执没有这两个字段，240 个方向的回放口径不变。澄清原因集合因此多了两个代码，闸门矩阵和投影清单被重新生成。投影清单 SHA-256 从本报告上文的 `ba37e412feebeb0dcfa3111629d6dfb5933d19b204f042e0eb016bc0e62d5bc7` 变为 `52e47c31c11a8a25761fab9db5ddd2387911d2f81a5f85bd07cb99de9f72a5cb`。历史对账仍是 240 个方向、120 对、原始 RECOMMEND 99、有效 RECOMMEND 28、RECOMMEND 转 WAIT 49、RECOMMEND 转 REJECT 22，研究候选池仍是 HP-055、HP-084、HP-101。上文的审计结论保持原样。

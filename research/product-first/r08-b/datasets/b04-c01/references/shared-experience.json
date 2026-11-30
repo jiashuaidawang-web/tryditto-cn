@@ -1,0 +1,38 @@
+{
+  "cases": [
+    {
+      "id": "c01-u01__c01-u02__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "type": "SHARED",
+      "users": [
+        "c01-u01",
+        "c01-u02"
+      ]
+    },
+    {
+      "id": "c01-u11__c01-u12__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "type": "UNKNOWN",
+      "users": [
+        "c01-u11",
+        "c01-u12"
+      ]
+    },
+    {
+      "id": "c01-u13__c01-u14__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "type": "DECLINED",
+      "users": [
+        "c01-u13",
+        "c01-u14"
+      ]
+    }
+  ],
+  "datasetVersion": "b04-c01-dev-0.1",
+  "generationMethod": "DESIGNED_SYNTHETIC_CASE",
+  "kind": "sharedExperienceReference",
+  "notIndependentHumanGold": true,
+  "notRetrievalInput": true,
+  "publishesMatch": false,
+  "reviewMethod": "RESEARCH_DESIGN_REVIEW"
+}

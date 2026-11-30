@@ -1,0 +1,38 @@
+{
+  "cases": [
+    {
+      "id": "c01-u01__c01-u02__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "type": "BIDIRECTIONAL",
+      "users": [
+        "c01-u01",
+        "c01-u02"
+      ]
+    },
+    {
+      "id": "c01-u03__c01-u04__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "type": "UNILATERAL",
+      "users": [
+        "c01-u03",
+        "c01-u04"
+      ]
+    },
+    {
+      "id": "c01-u21__c01-u22__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "type": "PREFERENCE_SATISFIED_LOW_SIMILARITY",
+      "users": [
+        "c01-u21",
+        "c01-u22"
+      ]
+    }
+  ],
+  "datasetVersion": "b04-c01-dev-0.1",
+  "generationMethod": "DESIGNED_SYNTHETIC_CASE",
+  "kind": "directionalPreferenceReference",
+  "notIndependentHumanGold": true,
+  "notRetrievalInput": true,
+  "publishesMatch": false,
+  "reviewMethod": "RESEARCH_DESIGN_REVIEW"
+}

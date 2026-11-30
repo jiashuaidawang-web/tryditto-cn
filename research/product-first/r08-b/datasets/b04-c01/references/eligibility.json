@@ -1,0 +1,181 @@
+{
+  "cases": [
+    {
+      "id": "c01-u01__c01-u02__ROMANTIC_MATCH",
+      "mayEnterDiscoveryPool": true,
+      "purpose": "ROMANTIC_MATCH",
+      "type": "MUTUAL_PREFERENCE",
+      "users": [
+        "c01-u01",
+        "c01-u02"
+      ]
+    },
+    {
+      "id": "c01-u01__c01-u02__FRIENDSHIP_MATCH",
+      "mayEnterDiscoveryPool": false,
+      "purpose": "FRIENDSHIP_MATCH",
+      "type": "PURPOSE_DIFFERS",
+      "users": [
+        "c01-u01",
+        "c01-u02"
+      ]
+    },
+    {
+      "id": "c01-u03__c01-u04__ROMANTIC_MATCH",
+      "mayEnterDiscoveryPool": true,
+      "purpose": "ROMANTIC_MATCH",
+      "type": "UNILATERAL_PREFERENCE",
+      "users": [
+        "c01-u03",
+        "c01-u04"
+      ]
+    },
+    {
+      "id": "c01-u05__c01-u06__ROMANTIC_MATCH",
+      "mayEnterDiscoveryPool": false,
+      "purpose": "ROMANTIC_MATCH",
+      "type": "GOAL_INCOMPATIBLE",
+      "users": [
+        "c01-u05",
+        "c01-u06"
+      ]
+    },
+    {
+      "id": "c01-u05__c01-u06__FRIENDSHIP_MATCH",
+      "mayEnterDiscoveryPool": true,
+      "purpose": "FRIENDSHIP_MATCH",
+      "type": "FRIENDSHIP_COMPATIBLE",
+      "users": [
+        "c01-u05",
+        "c01-u06"
+      ]
+    },
+    {
+      "id": "c01-u07__c01-u08__ROMANTIC_MATCH",
+      "mayEnterDiscoveryPool": false,
+      "purpose": "ROMANTIC_MATCH",
+      "type": "HARD_BOUNDARY",
+      "users": [
+        "c01-u07",
+        "c01-u08"
+      ]
+    },
+    {
+      "id": "c01-u09__c01-u10__ROMANTIC_MATCH",
+      "mayEnterDiscoveryPool": true,
+      "purpose": "ROMANTIC_MATCH",
+      "type": "COMPLEMENTARY",
+      "users": [
+        "c01-u09",
+        "c01-u10"
+      ]
+    },
+    {
+      "id": "c01-u11__c01-u12__ROMANTIC_MATCH",
+      "mayEnterDiscoveryPool": true,
+      "purpose": "ROMANTIC_MATCH",
+      "type": "SHARED_WILLINGNESS_UNKNOWN",
+      "users": [
+        "c01-u11",
+        "c01-u12"
+      ]
+    },
+    {
+      "id": "c01-u13__c01-u14__ROMANTIC_MATCH",
+      "mayEnterDiscoveryPool": true,
+      "purpose": "ROMANTIC_MATCH",
+      "type": "SHARED_DECLINED",
+      "users": [
+        "c01-u13",
+        "c01-u14"
+      ]
+    },
+    {
+      "id": "c01-u15__c01-u16__ROMANTIC_MATCH",
+      "mayEnterDiscoveryPool": false,
+      "purpose": "ROMANTIC_MATCH",
+      "type": "CRITICAL_UNKNOWN",
+      "users": [
+        "c01-u15",
+        "c01-u16"
+      ]
+    },
+    {
+      "id": "c01-u17__c01-u18__ROMANTIC_MATCH",
+      "mayEnterDiscoveryPool": true,
+      "purpose": "ROMANTIC_MATCH",
+      "type": "NONCRITICAL_WITHHELD",
+      "users": [
+        "c01-u17",
+        "c01-u18"
+      ]
+    },
+    {
+      "id": "c01-u19__c01-u20__ROMANTIC_MATCH",
+      "mayEnterDiscoveryPool": true,
+      "purpose": "ROMANTIC_MATCH",
+      "type": "NO_PREFERENCE",
+      "users": [
+        "c01-u19",
+        "c01-u20"
+      ]
+    },
+    {
+      "id": "c01-u19__c01-u20__FRIENDSHIP_MATCH",
+      "mayEnterDiscoveryPool": true,
+      "purpose": "FRIENDSHIP_MATCH",
+      "type": "NO_PREFERENCE_FRIENDSHIP",
+      "users": [
+        "c01-u19",
+        "c01-u20"
+      ]
+    },
+    {
+      "id": "c01-u21__c01-u22__ROMANTIC_MATCH",
+      "mayEnterDiscoveryPool": true,
+      "purpose": "ROMANTIC_MATCH",
+      "type": "LOW_SIMILARITY_PREFERENCE",
+      "users": [
+        "c01-u21",
+        "c01-u22"
+      ]
+    },
+    {
+      "id": "c01-u23__c01-u24__ROMANTIC_MATCH",
+      "mayEnterDiscoveryPool": true,
+      "purpose": "ROMANTIC_MATCH",
+      "type": "HIGH_SIMILARITY_LOW_OPPORTUNITY",
+      "users": [
+        "c01-u23",
+        "c01-u24"
+      ]
+    },
+    {
+      "id": "c01-u27__c01-u28__ROMANTIC_MATCH",
+      "mayEnterDiscoveryPool": false,
+      "purpose": "ROMANTIC_MATCH",
+      "type": "BLOCKLIST",
+      "users": [
+        "c01-u27",
+        "c01-u28"
+      ]
+    },
+    {
+      "id": "c01-u01__c01-u27__ROMANTIC_MATCH",
+      "mayEnterDiscoveryPool": true,
+      "purpose": "ROMANTIC_MATCH",
+      "type": "BLOCKLIST_IS_PAIR_LOCAL",
+      "users": [
+        "c01-u27",
+        "c01-u01"
+      ]
+    }
+  ],
+  "datasetVersion": "b04-c01-dev-0.1",
+  "generationMethod": "DESIGNED_SYNTHETIC_CASE",
+  "kind": "eligibilityReference",
+  "notIndependentHumanGold": true,
+  "notRetrievalInput": true,
+  "publishesMatch": false,
+  "reviewMethod": "RESEARCH_DESIGN_REVIEW"
+}

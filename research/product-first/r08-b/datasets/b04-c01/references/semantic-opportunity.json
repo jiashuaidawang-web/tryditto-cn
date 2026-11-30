@@ -1,0 +1,47 @@
+{
+  "cases": [
+    {
+      "id": "c01-u01__c01-u02__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "type": "MUTUAL_FIT",
+      "users": [
+        "c01-u01",
+        "c01-u02"
+      ]
+    },
+    {
+      "id": "c01-u09__c01-u10__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "type": "COMPLEMENTARY_UNVERIFIED",
+      "users": [
+        "c01-u09",
+        "c01-u10"
+      ]
+    },
+    {
+      "id": "c01-u23__c01-u24__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "type": "INSUFFICIENT_OPPORTUNITY",
+      "users": [
+        "c01-u23",
+        "c01-u24"
+      ]
+    },
+    {
+      "id": "c01-u05__c01-u06__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "type": "GOAL_INCOMPATIBLE",
+      "users": [
+        "c01-u05",
+        "c01-u06"
+      ]
+    }
+  ],
+  "datasetVersion": "b04-c01-dev-0.1",
+  "generationMethod": "DESIGNED_SYNTHETIC_CASE",
+  "kind": "semanticOpportunityReference",
+  "notIndependentHumanGold": true,
+  "notRetrievalInput": true,
+  "publishesMatch": false,
+  "reviewMethod": "RESEARCH_DESIGN_REVIEW"
+}

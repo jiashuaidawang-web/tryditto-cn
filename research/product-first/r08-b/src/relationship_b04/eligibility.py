@@ -81,6 +81,8 @@ CLARIFY = frozenset({
     "SNAPSHOT_MISSING",
     "RECEIPT_PROVENANCE_UNKNOWN",
     "RECEIPT_PROVENANCE_CONSENT_CONFLICT",
+    "RECEIPT_SNAPSHOT_REVISION_MISMATCH",
+    "RECEIPT_SNAPSHOT_DIGEST_MISMATCH",
 })
 PURPOSE_CLARIFY = frozenset({
     "INTENT_UNCERTAIN",
@@ -204,6 +206,12 @@ def receipt_reasons(receipt: dict | None, expected: dict) -> list[str]:
     for key in ("policyVersion", "schemaVersion", "dictionaryVersion"):
         if receipt.get(key) != expected.get(key):
             reasons.add("RECEIPT_VERSION_MISMATCH")
+    if "snapshotRevision" in expected or receipt.get("snapshotRevision") is not None:
+        if receipt.get("snapshotRevision") != expected.get("snapshotRevision"):
+            reasons.add("RECEIPT_SNAPSHOT_REVISION_MISMATCH")
+    if "snapshotDigest" in expected or receipt.get("boundSnapshotDigest") is not None:
+        if receipt.get("boundSnapshotDigest") != expected.get("snapshotDigest"):
+            reasons.add("RECEIPT_SNAPSHOT_DIGEST_MISMATCH")
     for problem in time_window_problems(receipt.get("asOf"), receipt.get("expiresAt"), expected.get("asOf", AS_OF)):
         if problem == "EXPIRED":
             reasons.add("RECEIPT_EXPIRED")
@@ -242,6 +250,8 @@ def receipt_reasons(receipt: dict | None, expected: dict) -> list[str]:
         "RECEIPT_TIME_INVALID",
         "RECEIPT_PROVENANCE_UNKNOWN",
         "RECEIPT_PROVENANCE_CONSENT_CONFLICT",
+        "RECEIPT_SNAPSHOT_REVISION_MISMATCH",
+        "RECEIPT_SNAPSHOT_DIGEST_MISMATCH",
         "UNVERIFIED_MODEL_OUTPUT",
         "SYNTHETIC_CANNOT_MINT_REAL_AUTHORIZATION",
     }
@@ -429,6 +439,11 @@ def project_direction(
         "pairId": direction.get("pairId"),
         "asOf": as_of,
     }
+    if isinstance(snapshot, dict) and isinstance(receipt, dict):
+        if receipt.get("snapshotRevision") is not None:
+            expected["snapshotRevision"] = snapshot.get("snapshotRevision")
+        if receipt.get("boundSnapshotDigest") is not None:
+            expected["snapshotDigest"] = snapshot.get("sourceDigest")
     active.update(receipt_reasons(receipt, expected))
     active.update(_snapshot_reasons(snapshot, direction, as_of, require_snapshot=mode == RELATIONSHIP_RESEARCH))
     eligibility = _eligibility_decision(profile, active)

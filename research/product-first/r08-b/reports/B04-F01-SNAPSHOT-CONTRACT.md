@@ -36,6 +36,6 @@
 
 ## 方向回执
 
-允许的来源和同意只有两对：`REVIEWED_SYNTHETIC` 对应 `SYNTHETIC_RESEARCH`，`DETERMINISTIC_QUESTIONNAIRE` 对应 `DETERMINISTIC_QUESTIONNAIRE`。缺失、`UNKNOWN`、未识别来源和 `AI_CANDIDATE` 不能通过。来源与 `consentState` 冲突不能通过。`REAL_USER` 和 `PRODUCTION` 不能写成真实用户授权。回执绑定 `pairId`、所有者和用途，不能跨 pair、跨方向或跨用途复用。明确撤回优先于其他待澄清原因。
+允许的来源和同意只有两对：`REVIEWED_SYNTHETIC` 对应 `SYNTHETIC_RESEARCH`，`DETERMINISTIC_QUESTIONNAIRE` 对应 `DETERMINISTIC_QUESTIONNAIRE`。缺失、`UNKNOWN`、未识别来源和 `AI_CANDIDATE` 不能通过。来源与 `consentState` 冲突不能通过。`REAL_USER` 和 `PRODUCTION` 不能写成真实用户授权。回执绑定 `pairId`、所有者和用途，不能跨 pair、跨方向或跨用途复用。带有 `snapshotRevision` 或 `boundSnapshotDigest` 的回执必须绑定本次快照；严格研究入口只在回执写了这些字段时用当前快照比对。省略这两个字段的历史回执保持原来的校验。明确撤回优先于其他待澄清原因。
 
 `receiptId`、`sourceDigest` 和 `boundDigest` 都是普通 SHA-256 关联值，不是真实授权签名。`publishesMatch` 和 `realPublicationCapability` 都是 false。

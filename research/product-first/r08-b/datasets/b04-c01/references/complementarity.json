@@ -1,0 +1,20 @@
+{
+  "cases": [
+    {
+      "id": "c01-u09__c01-u10__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "type": "COMPLEMENTARY",
+      "users": [
+        "c01-u09",
+        "c01-u10"
+      ]
+    }
+  ],
+  "datasetVersion": "b04-c01-dev-0.1",
+  "generationMethod": "DESIGNED_SYNTHETIC_CASE",
+  "kind": "complementarityReference",
+  "notIndependentHumanGold": true,
+  "notRetrievalInput": true,
+  "publishesMatch": false,
+  "reviewMethod": "RESEARCH_DESIGN_REVIEW"
+}

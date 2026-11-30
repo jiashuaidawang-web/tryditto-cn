@@ -18,12 +18,12 @@
     {
       "path": "research/product-first/r08-b/reports/B04-F01-GATE-MATRIX.json",
       "role": "gateMatrix",
-      "sha256": "1589675b93305fd78b33415a40266f9858a5ec484bf492bbf38eda02dbedf911"
+      "sha256": "87ddde890df62e551a60061915f2fb4c732e1592329a2052eb235e255eb7c3c1"
     },
     {
       "path": "research/product-first/r08-b/reports/B04-F01-SNAPSHOT-CONTRACT.md",
       "role": "snapshotContract",
-      "sha256": "75a384f7cd2826558601fd60b531646ba33f478308c33d4026b94133b9ef7d23"
+      "sha256": "fe75aca0323be70f9f75cfeb1c3952ca9352dabf061abc32c00bb3ee25837da6"
     }
   ],
   "dictionaryVersion": "claim-v2-dict-0.2",
