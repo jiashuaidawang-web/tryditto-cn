@@ -1,0 +1,42 @@
+{
+  "tolerances": {
+    "normalizationAbsoluteErrorMax": 0.001,
+    "repeatCosineMin": 0.9999,
+    "repeatMaxAbsoluteError": 0.001,
+    "declaredBeforeRequests": true,
+    "semanticQualityMetric": false
+  },
+  "pairs": [
+    {
+      "elementwiseEqual": true,
+      "maxAbsoluteError": 0.0,
+      "meanAbsoluteError": 0.0,
+      "cosine": 1.0,
+      "digestEqual": true,
+      "left": "T03",
+      "right": "T04-A",
+      "withinPredeclaredTolerance": true
+    },
+    {
+      "elementwiseEqual": true,
+      "maxAbsoluteError": 0.0,
+      "meanAbsoluteError": 0.0,
+      "cosine": 1.0,
+      "digestEqual": true,
+      "left": "T03",
+      "right": "T04-B",
+      "withinPredeclaredTolerance": true
+    },
+    {
+      "elementwiseEqual": true,
+      "maxAbsoluteError": 0.0,
+      "meanAbsoluteError": 0.0,
+      "cosine": 1.0,
+      "digestEqual": true,
+      "left": "T04-A",
+      "right": "T04-B",
+      "withinPredeclaredTolerance": true
+    }
+  ],
+  "passed": true
+}

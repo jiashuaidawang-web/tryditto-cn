@@ -792,7 +792,11 @@ class FreezeTests(unittest.TestCase):
                     names.extend(alias.name for alias in node.names)
                 else:
                     names.append(node.module or "")
-            self.assertFalse(any(name.split(".")[0] in {"openai", "requests", "urllib", "httpx"} for name in names))
+            # urllib is confined to the audited L1 adapter. Sending defaults off.
+            banned = {"openai", "requests", "httpx"}
+            if path.name != "embedding_openai_adapter.py":
+                banned.add("urllib")
+            self.assertFalse(any(name.split(".")[0] in banned for name in names), path.name)
 
     def test_historical_manifest_paths_are_the_ones_verified(self) -> None:
         self.assertIn("research/product-first/r08-b/datasets/v2/manifests/holdout.freeze.json", ARTIFACT_MANIFESTS)

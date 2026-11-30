@@ -71,34 +71,18 @@ class ProjectionTests(unittest.TestCase):
         self.assertFalse(empty["embedAllowed"])
         self.assertNotIn("reading", empty["text"])
 
-    def test_version_revocation_and_boundary_fail_closed(self) -> None:
+    def test_fixture_view_is_not_a_formal_projection(self) -> None:
         from relationship_b04.semantic_projection import fixed_bundles
         bundle = fixed_bundles()[0]
+        with self.assertRaises(ProjectionRejected) as forged:
+            project_documents(bundle, evaluated_at="2026-11-30T12:00:00")
+        self.assertEqual(forged.exception.code, "FORGED_VERIFICATION_VIEW")
         changed = json.loads(json.dumps(bundle))
-        changed["knowledgeVersion"] = "other"
-        with self.assertRaises(ProjectionRejected) as mismatch:
-            project_documents(changed)
-        self.assertEqual(mismatch.exception.code, "KNOWLEDGE_VERSION_MISMATCH")
-        changed = json.loads(json.dumps(bundle))
-        changed["snapshotRevision"] = ""
-        with self.assertRaises(ProjectionRejected) as missing:
-            project_documents(changed)
-        self.assertEqual(missing.exception.code, "SNAPSHOT_REVISION_MISSING")
-        changed = json.loads(json.dumps(bundle))
-        changed["consentState"] = "REVOKED"
-        with self.assertRaises(ProjectionRejected) as revoked:
-            project_documents(changed)
-        self.assertEqual(revoked.exception.code, "REVOKED_OR_WITHDRAWN")
-        changed = json.loads(json.dumps(bundle))
-        changed["expiresAt"] = "2026-11-30T12:00:00"
-        with self.assertRaises(ProjectionRejected) as expired:
-            project_documents(changed)
-        self.assertEqual(expired.exception.code, "EXPIRED_OR_INVALID_WINDOW")
-        changed = json.loads(json.dumps(bundle))
-        changed["view"]["claims"].append({"predicate": "HARD_BOUNDARY", "object": "SMOKING"})
-        with self.assertRaises(ProjectionRejected) as boundary:
-            project_documents(changed)
-        self.assertEqual(boundary.exception.code, "HARD_BOUNDARY_EXPOSED")
+        changed["view"]["ok"] = True
+        changed["consentState"] = "UNKNOWN"
+        with self.assertRaises(ProjectionRejected) as still_forged:
+            project_documents(changed, evaluated_at="2026-11-30T12:00:00")
+        self.assertEqual(still_forged.exception.code, "FORGED_VERIFICATION_VIEW")
 
     def test_text_preflight_rejects_empty_long_and_illegal(self) -> None:
         with self.assertRaises(ProjectionRejected):

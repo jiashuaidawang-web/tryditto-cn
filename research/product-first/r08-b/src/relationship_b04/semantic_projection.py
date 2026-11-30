@@ -2,6 +2,10 @@
 
 Persona, preference, and experience documents are built separately.
 No model rewrites them. Reference labels are not an input.
+
+Formal projection calls the C02.1 knowledge verifier and the snapshot
+eligibility check. The fixed smoke bundles stay on a separate path so the
+frozen fixture file does not change, and that path cannot authorize a request.
 """
 
 from __future__ import annotations
@@ -9,12 +13,20 @@ from __future__ import annotations
 import hashlib
 import json
 
-from relationship_b04.snapshot import parse_research_time
+from relationship_b04.discovery import ACCOUNT_CONSENT
+from relationship_b04.knowledge import public_retrieval_view, verify_discovery_knowledge
+from relationship_b04.snapshot import parse_research_time, recommendation_blocking_problems, time_window_problems
 
 TEMPLATE_VERSION = "b04-c022-projection-0.1"
 KNOWLEDGE_VERSION = "b04-c02.1"
 MAX_TEXT_CHARS = 8000
 PROJECTION_TYPES = ("PERSONA_DOCUMENT", "PREFERENCE_QUERY", "EXPERIENCE_DOCUMENT")
+PERSONA_SCOPE = "R1-P0 ACTIVITY_BASED_PERSONA_BASELINE"
+ACCEPTED_RESEARCH_CONSENT = frozenset({"SYNTHETIC_RESEARCH", "DETERMINISTIC_QUESTIONNAIRE"})
+ACCEPTED_ACCOUNT_CONSENT = ACCOUNT_CONSENT - {"REVOKED", "WITHDRAWN"}
+REVOCATION_STATES = frozenset({"REVOKED", "WITHDRAWN"})
+NEGATIVE_POLARITY = frozenset({"MUST_NOT", "AVOIDS", "DISLIKES", "NOT", "NEGATIVE"})
+POSITIVE_PREFERENCE_POLARITY = frozenset({"PREFERS"})
 
 
 def _digest(payload) -> str:
@@ -31,9 +43,10 @@ def _confirmed_fact(claim: dict) -> bool:
 
 
 class ProjectionRejected(ValueError):
-    def __init__(self, code: str):
+    def __init__(self, code: str, problems: list[str] | None = None):
         super().__init__(code)
         self.code = code
+        self.problems = list(problems) if problems is not None else [code]
 
 
 def _guard(bundle: dict) -> None:
@@ -136,8 +149,8 @@ def _select(kind: str, claims: list[dict]) -> tuple[list[str], list[str], list[s
     return sorted(set(lines)), sorted(set(claim_refs)), sorted(set(evidence_refs)), excluded
 
 
-def project_documents(bundle: dict) -> list[dict]:
-    """Return three documents. Empty text is retained and marked not embeddable."""
+def _project_smoke_documents(bundle: dict) -> list[dict]:
+    """Approved smoke fixtures only. This path is not a formal authorization."""
     _guard(bundle)
     claims = bundle["view"].get("claims") or []
     documents = []
@@ -255,7 +268,7 @@ def fixed_bundles() -> list[dict]:
 def fixed_projections() -> dict:
     documents = []
     for bundle in fixed_bundles():
-        documents.extend(project_documents(bundle))
+        documents.extend(_project_smoke_documents(bundle))
     return {
         "templateVersion": TEMPLATE_VERSION,
         "knowledgeVersion": KNOWLEDGE_VERSION,
@@ -265,3 +278,237 @@ def fixed_projections() -> dict:
         "publishesMatch": False,
         "documents": documents,
     }
+
+
+def _state_code(value: object, *, present: bool, kind: str) -> str | None:
+    """Classify one authorization field. None means the field may proceed."""
+    prefix = "CONSENT_STATE" if kind == "consent" else "RECEIPT_STATUS"
+    if not present:
+        return prefix + "_MISSING"
+    if value in REVOCATION_STATES:
+        return "REVOKED_OR_WITHDRAWN"
+    if value == "UNKNOWN":
+        return prefix + "_UNKNOWN"
+    if value == "BLOCKED":
+        return prefix + "_BLOCKED"
+    if kind == "consent":
+        return None if value in ACCEPTED_RESEARCH_CONSENT else prefix + "_UNRECOGNIZED"
+    return None if value == "RESEARCH_VALID" else prefix + "_UNRECOGNIZED"
+
+
+def _account_consent_code(account: object) -> str | None:
+    if not isinstance(account, dict) or "consent" not in account:
+        return "CONSENT_STATE_MISSING"
+    consent = account.get("consent")
+    if consent in REVOCATION_STATES:
+        return "REVOKED_OR_WITHDRAWN"
+    if consent == "UNKNOWN":
+        return "CONSENT_STATE_UNKNOWN"
+    if consent == "BLOCKED":
+        return "CONSENT_STATE_BLOCKED"
+    if consent not in ACCEPTED_ACCOUNT_CONSENT:
+        return "CONSENT_STATE_UNRECOGNIZED"
+    if account.get("adult") is not True or account.get("status") != "ACTIVE":
+        return "ACCOUNT_NOT_USABLE"
+    if account.get("ownerId") is None:
+        return "ACCOUNT_NOT_USABLE"
+    return None
+
+
+def _receipt_authorization_codes(receipt: object) -> list[str]:
+    if not isinstance(receipt, dict):
+        return ["CONSENT_STATE_MISSING", "RECEIPT_STATUS_MISSING"]
+    found = []
+    consent_code = _state_code(receipt.get("consentState"), present="consentState" in receipt, kind="consent")
+    # Direction receipts carry consentState. Snapshot receipts carry consentKind.
+    if consent_code is not None and "consentState" not in receipt and "consentKind" in receipt:
+        consent_code = _state_code(receipt.get("consentKind"), present=True, kind="consent")
+    status_code = _state_code(receipt.get("status"), present="status" in receipt, kind="receipt")
+    if "consentState" in receipt and "consentKind" in receipt and receipt.get("consentState") != receipt.get("consentKind"):
+        consent_code = "CONSENT_STATE_UNRECOGNIZED"
+    if consent_code is not None:
+        found.append(consent_code)
+    if status_code is not None:
+        found.append(status_code)
+    return found
+
+
+def _authorization_problems(owner_input: dict) -> list[str]:
+    problems = []
+    receipt = owner_input.get("eligibilityReceipt")
+    if isinstance(receipt, dict):
+        if receipt.get("ownerId") != owner_input.get("ownerId"):
+            problems.append("CROSS_USER_EVIDENCE")
+        if receipt.get("purpose") != owner_input.get("purpose"):
+            problems.append("PURPOSE_MISMATCH")
+    problems.extend(_receipt_authorization_codes(receipt))
+    snapshot = owner_input.get("snapshot") if isinstance(owner_input.get("snapshot"), dict) else {}
+    problems.extend(_receipt_authorization_codes(snapshot.get("eligibilityReceipt")))
+    context = snapshot.get("consentContext") if isinstance(snapshot.get("consentContext"), dict) else {}
+    context_code = _state_code(context.get("kind"), present="kind" in context, kind="consent")
+    if context_code is not None:
+        problems.append(context_code)
+    account = owner_input.get("account")
+    account_code = _account_consent_code(account)
+    if account_code is not None:
+        problems.append(account_code)
+    if (
+        isinstance(account, dict)
+        and isinstance(account.get("ownerId"), str)
+        and account.get("ownerId") != owner_input.get("ownerId")
+    ):
+        problems.append("CROSS_USER_EVIDENCE")
+    unique = []
+    for problem in problems:
+        if problem not in unique:
+            unique.append(problem)
+    return unique
+
+
+def _formal_line(kind: str, claim: dict, excluded: list[dict]) -> str | None:
+    """Render one claim, or record why it stays out of the model text."""
+    predicate = claim.get("predicate")
+    subject = claim.get("subject")
+    polarity = claim.get("polarity")
+    if kind == "PREFERENCE_QUERY" and predicate == "PREFERS":
+        if polarity in NEGATIVE_POLARITY:
+            excluded.append({"claimId": claim.get("claimId"), "reason": "NEGATIVE_PREFERENCE_NOT_RENDERED"})
+            return None
+        if subject != "PARTNER":
+            excluded.append({"claimId": claim.get("claimId"), "reason": "SUBJECT_NOT_PARTNER"})
+            return None
+        if polarity not in POSITIVE_PREFERENCE_POLARITY:
+            excluded.append({"claimId": claim.get("claimId"), "reason": "POLARITY_NOT_POSITIVE"})
+            return None
+        if claim.get("object") == "NO_PREFERENCE":
+            excluded.append({"claimId": claim.get("claimId"), "reason": "NO_PREFERENCE_NOT_A_QUERY"})
+            return None
+        line = _line(kind, claim)
+        if line is None:
+            excluded.append({"claimId": claim.get("claimId"), "reason": "UNKNOWN_NOT_NEGATED"})
+        return line
+    if kind == "PERSONA_DOCUMENT":
+        if predicate != "ACTIVITY":
+            return None
+        if subject != "SELF":
+            excluded.append({"claimId": claim.get("claimId"), "reason": "PERSONA_REQUIRES_SELF_ACTIVITY"})
+            return None
+        if polarity in NEGATIVE_POLARITY:
+            excluded.append({"claimId": claim.get("claimId"), "reason": "NEGATIVE_ACTIVITY_NOT_RENDERED"})
+            return None
+        return _line(kind, claim)
+    if kind == "EXPERIENCE_DOCUMENT":
+        if subject != "SELF":
+            excluded.append({"claimId": claim.get("claimId"), "reason": "EXPERIENCE_REQUIRES_SELF"})
+            return None
+        return _experience_lines(claim, excluded)
+    return None
+
+
+def _select_formal(kind: str, claims: list[dict], purpose: object) -> tuple[list[str], list[str], list[str], list[dict]]:
+    lines = []
+    claim_refs = []
+    evidence_refs = []
+    excluded = []
+    for claim in claims:
+        predicate = claim.get("predicate")
+        if predicate == "HARD_BOUNDARY":
+            raise ProjectionRejected("HARD_BOUNDARY_EXPOSED")
+        if purpose not in set(claim.get("allowedPurposes") or []):
+            excluded.append({"claimId": claim.get("claimId"), "reason": "PURPOSE_NOT_AUTHORIZED"})
+            continue
+        if claim.get("provenance") == "AI_CANDIDATE":
+            excluded.append({"claimId": claim.get("claimId"), "reason": "AI_CANDIDATE_NOT_A_FACT"})
+            continue
+        if claim.get("epistemicState") in {"UNKNOWN", "WITHHELD"} or claim.get("confirmationState") != "USER_CONFIRMED":
+            reason = "WITHHELD_NOT_RENDERED" if claim.get("epistemicState") == "WITHHELD" else "UNKNOWN_NOT_NEGATED"
+            excluded.append({"claimId": claim.get("claimId"), "reason": reason})
+            continue
+        if predicate == "HABIT":
+            excluded.append({"claimId": claim.get("claimId"), "reason": "HABIT_NOT_IN_MODEL_TEXT"})
+            continue
+        if predicate == "GOAL":
+            excluded.append({"claimId": claim.get("claimId"), "reason": "GOAL_NOT_A_PROJECTION"})
+            continue
+        line = _formal_line(kind, claim, excluded)
+        if line is None:
+            continue
+        lines.append(line)
+        if isinstance(claim.get("claimId"), str):
+            claim_refs.append(claim["claimId"])
+        evidence_refs.extend(ref for ref in claim.get("evidenceRefs") or [] if isinstance(ref, str))
+    return sorted(set(lines)), sorted(set(claim_refs)), sorted(set(evidence_refs)), excluded
+
+
+def project_documents(owner_input: dict, *, evaluated_at: str) -> list[dict]:
+    """Project one verified owner. A forged view.ok flag is not accepted."""
+    if not isinstance(evaluated_at, str) or not evaluated_at.strip():
+        raise ProjectionRejected("EVALUATED_AT_REQUIRED")
+    if not isinstance(owner_input, dict):
+        raise ProjectionRejected("UNVERIFIED_KNOWLEDGE")
+    if "snapshot" not in owner_input or "knowledgeView" not in owner_input:
+        raise ProjectionRejected("FORGED_VERIFICATION_VIEW")
+    if owner_input.get("knowledgeVersion") != KNOWLEDGE_VERSION:
+        raise ProjectionRejected("KNOWLEDGE_VERSION_MISMATCH")
+    snapshot = owner_input.get("snapshot")
+    if not isinstance(snapshot, dict):
+        raise ProjectionRejected("SNAPSHOT_REVISION_MISSING")
+    if not owner_input.get("snapshotRevision"):
+        raise ProjectionRejected("SNAPSHOT_REVISION_MISSING")
+    if owner_input.get("snapshotRevision") != snapshot.get("snapshotRevision"):
+        raise ProjectionRejected("SNAPSHOT_REVISION_MISMATCH")
+    if owner_input.get("purpose") != snapshot.get("purpose"):
+        raise ProjectionRejected("PURPOSE_MISMATCH")
+    if owner_input.get("sourceDigest") != snapshot.get("sourceDigest"):
+        raise ProjectionRejected("SNAPSHOT_DIGEST_MISMATCH")
+    authorization = _authorization_problems(owner_input)
+    if authorization:
+        raise ProjectionRejected(authorization[0], authorization)
+    window = time_window_problems(snapshot.get("asOf"), snapshot.get("expiresAt"), evaluated_at)
+    if window:
+        raise ProjectionRejected(window[0], window)
+    receipt = snapshot.get("eligibilityReceipt") if isinstance(snapshot.get("eligibilityReceipt"), dict) else {}
+    receipt_window = time_window_problems(receipt.get("asOf"), receipt.get("expiresAt"), evaluated_at)
+    if receipt_window:
+        raise ProjectionRejected(receipt_window[0], receipt_window)
+    blocking = recommendation_blocking_problems(snapshot, now=evaluated_at)
+    if blocking:
+        raise ProjectionRejected(blocking[0], blocking)
+    verified = verify_discovery_knowledge(owner_input)
+    if not verified.get("ok"):
+        problems = list(verified.get("problems") or ["UNVERIFIED_KNOWLEDGE"])
+        raise ProjectionRejected(problems[0], problems)
+    view = public_retrieval_view(verified)
+    if view.get("ok") is not True or view.get("kind") != "VERIFIED_DISCOVERY_KNOWLEDGE":
+        raise ProjectionRejected("UNVERIFIED_KNOWLEDGE")
+    if view.get("exposesHardBoundaryText") is not False:
+        raise ProjectionRejected("HARD_BOUNDARY_EXPOSED")
+    if view.get("ownerId") != owner_input.get("ownerId") or view.get("purpose") != owner_input.get("purpose"):
+        raise ProjectionRejected("UNTRUSTED_PROVENANCE")
+    claims = view.get("claims") or []
+    documents = []
+    for kind in PROJECTION_TYPES:
+        lines, claim_refs, evidence_refs, excluded = _select_formal(kind, claims, owner_input.get("purpose"))
+        text = "\n".join(lines)
+        record = {
+            "ownerId": owner_input["ownerId"],
+            "purpose": owner_input["purpose"],
+            "projectionType": kind,
+            "knowledgeVersion": KNOWLEDGE_VERSION,
+            "snapshotRevision": snapshot["snapshotRevision"],
+            "claimRefs": claim_refs,
+            "evidenceRefs": evidence_refs,
+            "templateVersion": TEMPLATE_VERSION,
+            "text": text,
+            "status": "READY" if text else "EMPTY",
+            "embedAllowed": bool(text),
+            "excluded": excluded,
+            "formalProjection": True,
+            "evaluatedAt": evaluated_at,
+            "publishesMatch": False,
+        }
+        if kind == "PERSONA_DOCUMENT":
+            record["personaScope"] = PERSONA_SCOPE
+        record["projectionDigest"] = _digest({key: value for key, value in record.items() if key != "projectionDigest"})
+        documents.append(record)
+    return documents

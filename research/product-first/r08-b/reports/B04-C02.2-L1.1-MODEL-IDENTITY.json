@@ -1,0 +1,50 @@
+{
+  "status": "UNVERIFIED",
+  "apiModelObservedOnlyIfPresent": "qwen3-embedding-0.6b",
+  "repositoryModel": "Qwen/Qwen3-Embedding-0.6B",
+  "targetRevision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "targetWeightSha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+  "targetTokenizerSha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a",
+  "targetsAreNotServerObservations": true,
+  "responseModelProvesWeights": false,
+  "healthObservation": {
+    "httpStatus": 200,
+    "elapsedMs": 1555.173,
+    "requestedAt": "2026-11-30T15:59:55.126391+00:00",
+    "body": {
+      "status": "ok",
+      "device": "cuda",
+      "models": [
+        "qwen3-embedding-0.6b",
+        "bge-m3"
+      ],
+      "uptime_sec": 1040,
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 3070",
+        "memory_allocated_gb": 2.175,
+        "memory_reserved_gb": 2.197
+      }
+    },
+    "countsAsRealCall": false,
+    "httpFixture": false,
+    "publishesMatch": false
+  },
+  "missingOnThisMachine": [
+    "model repository id from the loaded files",
+    "model revision from the loaded files",
+    "local SHA-256 of the weight file",
+    "local SHA-256 of tokenizer.json",
+    "inference framework",
+    "inference dtype",
+    "pooling",
+    "server-reported normalization setting",
+    "maximum input tokens",
+    "silent truncation",
+    "quantization"
+  ],
+  "publishesMatch": false,
+  "healthFieldsAreNotWeightIdentity": true,
+  "advertisedModelNamesAreNotWeightProof": true,
+  "l2AdvertisedByHealthButNotCalled": "bge-m3",
+  "windowsCollectionCommand": "nvidia-smi\nGet-CimInstance Win32_VideoController | Select-Object Name, AdapterRAM\nGet-FileHash -Algorithm SHA256 <path-to-the-loaded-weight-file>\nGet-FileHash -Algorithm SHA256 <path-to-the-loaded-tokenizer.json>"
+}

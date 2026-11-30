@@ -1,0 +1,109 @@
+{
+  "runId": "b04-c022-l11-20261130T155955Z",
+  "counts": {
+    "localModelRemoteHttpRequests": 8,
+    "realEmbeddingRequests": 5,
+    "encodedTexts": 16,
+    "healthChecks": 1,
+    "authNegativeRequests": 2,
+    "thirdPartyCloudModelRequests": 0,
+    "maxEmbeddingRequests": 12,
+    "maxEncodedTexts": 32
+  },
+  "health": {
+    "httpStatus": 200,
+    "elapsedMs": 1555.173,
+    "requestedAt": "2026-11-30T15:59:55.126391+00:00",
+    "body": {
+      "status": "ok",
+      "device": "cuda",
+      "models": [
+        "qwen3-embedding-0.6b",
+        "bge-m3"
+      ],
+      "uptime_sec": 1040,
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 3070",
+        "memory_allocated_gb": 2.175,
+        "memory_reserved_gb": 2.197
+      }
+    },
+    "countsAsRealCall": false,
+    "httpFixture": false,
+    "publishesMatch": false
+  },
+  "auth": {
+    "missing": {
+      "mode": "missing",
+      "httpStatus": 401,
+      "elapsedMs": 1555.299,
+      "requestedAt": "2026-11-30T15:59:56.681705+00:00",
+      "bodySnippet": "{\"detail\":\"Invalid or missing API key\"}",
+      "vectorRetained": false,
+      "countsAsRealCall": false,
+      "httpFixture": false,
+      "publishesMatch": false
+    },
+    "wrong": {
+      "mode": "wrong",
+      "httpStatus": 401,
+      "elapsedMs": 1886.312,
+      "requestedAt": "2026-11-30T15:59:58.237067+00:00",
+      "bodySnippet": "{\"detail\":\"Invalid or missing API key\"}",
+      "vectorRetained": false,
+      "countsAsRealCall": false,
+      "httpFixture": false,
+      "publishesMatch": false
+    }
+  },
+  "steps": [
+    {
+      "id": "L1-T03",
+      "httpStatus": 200,
+      "elapsedMs": 3232.123
+    },
+    {
+      "id": "L1-T04-A",
+      "httpStatus": 200,
+      "elapsedMs": 2082.283
+    },
+    {
+      "id": "L1-T04-B",
+      "httpStatus": 200,
+      "elapsedMs": 1708.492
+    },
+    {
+      "id": "L1-T05",
+      "httpStatus": 200,
+      "elapsedMs": 2205.4629999999997
+    },
+    {
+      "id": "L1-T06",
+      "httpStatus": 200,
+      "elapsedMs": 2088.613
+    }
+  ],
+  "stopped": null,
+  "publishesMatch": false,
+  "transportNotes": {
+    "certificateVerification": true,
+    "systemCaBundle": "/etc/ssl/cert.pem",
+    "pythonDefaultCafile": null,
+    "attemptsBeforeFrozenPlan": [
+      {
+        "kind": "health",
+        "result": "TLS_VERIFICATION_FAILED",
+        "httpCompleted": false,
+        "reason": "This Python build has no default OpenSSL CA file. Certificate verification stayed on."
+      },
+      {
+        "kind": "health",
+        "result": "HTTP_200",
+        "httpCompleted": true,
+        "reason": "Diagnostic GET after selecting /etc/ssl/cert.pem. Not an embedding request."
+      }
+    ],
+    "frozenPlanHttpRequests": 8,
+    "embeddingRequestsOutsideFrozenPlan": 0
+  }
+}
