@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 692 450" width="692" height="450" role="img" aria-labelledby="chart-title chart-description">
+<title id="chart-title">实际输入 Token 对照</title>
+<desc id="chart-description">LongCat，P0 6479，P1 79535。DeepSeek，P0 6724，P1 82948</desc>
+<defs><linearGradient id="series0" x2="0%" y2="100%"><stop stop-color="#4d96f1"/><stop offset="1" stop-color="#65a6f7"/></linearGradient><linearGradient id="series1" x2="0%" y2="100%"><stop stop-color="#69c477"/><stop offset="1" stop-color="#83cf91"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="691" height="449" rx="16" fill="#fdfdfd" stroke="#dedede"/>
+<g fill="#1c1c1c" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="15" y="33" font-size="15" font-weight="700">实际输入 Token 对照</text>
+<path d="M67 380H665" stroke="#e9e9e9" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="58" y="384" font-size="13" text-anchor="end" fill="#707070">0</text>
+<path d="M67 300.5H665" stroke="#e9e9e9" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="58" y="304.5" font-size="13" text-anchor="end" fill="#707070">25000</text>
+<path d="M67 221H665" stroke="#e9e9e9" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="58" y="225" font-size="13" text-anchor="end" fill="#707070">50000</text>
+<path d="M67 141.5H665" stroke="#e9e9e9" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="58" y="145.5" font-size="13" text-anchor="end" fill="#707070">75000</text>
+<path d="M67 62H665" stroke="#e9e9e9" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="58" y="66" font-size="13" text-anchor="end" fill="#707070">100000</text>
+<rect x="121.5" y="359.39678" width="92" height="20.60322000000002" rx="8" fill="url(#series0)"><title>LongCat · P0：6479</title></rect>
+<text x="167.5" y="352.39678" font-size="11" text-anchor="middle" fill="#353535">6479</text>
+<rect x="219.5" y="127.0787" width="92" height="252.9213" rx="8" fill="url(#series1)"><title>LongCat · P1：79535</title></rect>
+<text x="265.5" y="120.0787" font-size="11" text-anchor="middle" fill="#353535">79535</text>
+<text x="216.5" y="402" font-size="13" text-anchor="middle">LongCat</text>
+<rect x="420.5" y="358.61768" width="92" height="21.382319999999993" rx="8" fill="url(#series0)"><title>DeepSeek · P0：6724</title></rect>
+<text x="466.5" y="351.61768" font-size="11" text-anchor="middle" fill="#353535">6724</text>
+<rect x="518.5" y="116.22536000000002" width="92" height="263.77464" rx="8" fill="url(#series1)"><title>DeepSeek · P1：82948</title></rect>
+<text x="564.5" y="109.22536000000002" font-size="11" text-anchor="middle" fill="#353535">82948</text>
+<text x="515.5" y="402" font-size="13" text-anchor="middle">DeepSeek</text>
+<circle cx="314" cy="429" r="4.5" fill="#4d96f1"/><text x="324" y="433" font-size="13">P0</text>
+<circle cx="351" cy="429" r="4.5" fill="#69c477"/><text x="361" y="433" font-size="13">P1</text>
+
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 692 450" width="692" height="450" role="img" aria-labelledby="chart-title chart-description">
+<title id="chart-title">全局匹配求解实验</title>
+<desc id="chart-description">贪心算法，整体决策效用 132。穷举最优解，整体决策效用 171</desc>
+<defs><linearGradient id="series0" x2="0%" y2="100%"><stop stop-color="#4d96f1"/><stop offset="1" stop-color="#65a6f7"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="691" height="449" rx="16" fill="#fdfdfd" stroke="#dedede"/>
+<g fill="#1c1c1c" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="15" y="33" font-size="15" font-weight="700">全局匹配求解实验</text>
+<path d="M67 380H665" stroke="#e9e9e9" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="58" y="384" font-size="13" text-anchor="end" fill="#707070">0</text>
+<path d="M67 300.5H665" stroke="#e9e9e9" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="58" y="304.5" font-size="13" text-anchor="end" fill="#707070">50</text>
+<path d="M67 221H665" stroke="#e9e9e9" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="58" y="225" font-size="13" text-anchor="end" fill="#707070">100</text>
+<path d="M67 141.5H665" stroke="#e9e9e9" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="58" y="145.5" font-size="13" text-anchor="end" fill="#707070">150</text>
+<path d="M67 62H665" stroke="#e9e9e9" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="58" y="66" font-size="13" text-anchor="end" fill="#707070">200</text>
+<rect x="170.5" y="170.11999999999998" width="92" height="209.88000000000002" rx="8" fill="url(#series0)"><title>贪心算法 · 整体决策效用：132</title></rect>
+<text x="216.5" y="163.11999999999998" font-size="11" text-anchor="middle" fill="#353535">132</text>
+<text x="216.5" y="402" font-size="13" text-anchor="middle">贪心算法</text>
+<rect x="469.5" y="108.11000000000001" width="92" height="271.89" rx="8" fill="url(#series0)"><title>穷举最优解 · 整体决策效用：171</title></rect>
+<text x="515.5" y="101.11000000000001" font-size="11" text-anchor="middle" fill="#353535">171</text>
+<text x="515.5" y="402" font-size="13" text-anchor="middle">穷举最优解</text>
+<circle cx="300.5" cy="429" r="4.5" fill="#4d96f1"/><text x="310.5" y="433" font-size="13">整体决策效用</text>
+
+</g>
+</svg>

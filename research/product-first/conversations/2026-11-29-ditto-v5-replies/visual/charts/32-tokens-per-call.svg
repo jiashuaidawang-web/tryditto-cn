@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 692 497" width="692" height="497" role="img" aria-labelledby="chart-title chart-description">
+<title id="chart-title">三个方案单次平均输入 Token</title>
+<desc id="chart-description">LongCat，P0 541，完整 P1 6628，P1-Lite 627。DeepSeek，P0 562，完整 P1 6912，P1-Lite 674</desc>
+<defs><linearGradient id="series0" x2="0%" y2="100%"><stop stop-color="#4d96f1"/><stop offset="1" stop-color="#65a6f7"/></linearGradient><linearGradient id="series1" x2="0%" y2="100%"><stop stop-color="#69c477"/><stop offset="1" stop-color="#83cf91"/></linearGradient><linearGradient id="series2" x2="0%" y2="100%"><stop stop-color="#f08c5c"/><stop offset="1" stop-color="#f59e75"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="691" height="496" rx="16" fill="#fdfdfd" stroke="#dedede"/>
+<g fill="#1c1c1c" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="15" y="33" font-size="15" font-weight="700">三个方案单次平均输入 Token</text>
+<path d="M67 380H665" stroke="#e9e9e9" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="58" y="384" font-size="13" text-anchor="end" fill="#707070">0</text>
+<path d="M67 300.5H665" stroke="#e9e9e9" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="58" y="304.5" font-size="13" text-anchor="end" fill="#707070">2000</text>
+<path d="M67 221H665" stroke="#e9e9e9" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="58" y="225" font-size="13" text-anchor="end" fill="#707070">4000</text>
+<path d="M67 141.5H665" stroke="#e9e9e9" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="58" y="145.5" font-size="13" text-anchor="end" fill="#707070">6000</text>
+<path d="M67 62H665" stroke="#e9e9e9" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="58" y="66" font-size="13" text-anchor="end" fill="#707070">8000</text>
+<rect x="75.5" y="358.49525" width="90" height="21.50475" rx="8" fill="url(#series0)"><title>LongCat · P0：541</title></rect>
+<text x="120.5" y="351.49525" font-size="11" text-anchor="middle" fill="#353535">541</text>
+<rect x="171.5" y="116.53699999999998" width="90" height="263.463" rx="8" fill="url(#series1)"><title>LongCat · 完整 P1：6628</title></rect>
+<text x="216.5" y="109.53699999999998" font-size="11" text-anchor="middle" fill="#353535">6628</text>
+<rect x="267.5" y="355.07675" width="90" height="24.923249999999996" rx="8" fill="url(#series2)"><title>LongCat · P1-Lite：627</title></rect>
+<text x="312.5" y="348.07675" font-size="11" text-anchor="middle" fill="#353535">627</text>
+<text x="216.5" y="402" font-size="13" text-anchor="middle">LongCat</text>
+<rect x="374.5" y="357.6605" width="90" height="22.339499999999987" rx="8" fill="url(#series0)"><title>DeepSeek · P0：562</title></rect>
+<text x="419.5" y="350.6605" font-size="11" text-anchor="middle" fill="#353535">562</text>
+<rect x="470.5" y="105.24799999999999" width="90" height="274.752" rx="8" fill="url(#series1)"><title>DeepSeek · 完整 P1：6912</title></rect>
+<text x="515.5" y="98.24799999999999" font-size="11" text-anchor="middle" fill="#353535">6912</text>
+<rect x="566.5" y="353.2085" width="90" height="26.791499999999985" rx="8" fill="url(#series2)"><title>DeepSeek · P1-Lite：674</title></rect>
+<text x="611.5" y="346.2085" font-size="11" text-anchor="middle" fill="#353535">674</text>
+<text x="515.5" y="402" font-size="13" text-anchor="middle">DeepSeek</text>
+<circle cx="261.5" cy="429" r="4.5" fill="#4d96f1"/><text x="271.5" y="433" font-size="13">P0</text>
+<circle cx="298.5" cy="429" r="4.5" fill="#69c477"/><text x="308.5" y="433" font-size="13">完整 P1</text>
+<circle cx="368.5" cy="429" r="4.5" fill="#f08c5c"/><text x="378.5" y="433" font-size="13">P1-Lite</text>
+<text x="15" y="477" font-size="13" fill="#656565">完整 P1 来自上一轮不同挑战样本，P0 与 P1-Lite 来自本轮相同样本。</text>
+</g>
+</svg>
