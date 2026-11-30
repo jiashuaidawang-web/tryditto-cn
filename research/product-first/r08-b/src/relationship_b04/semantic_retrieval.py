@@ -17,6 +17,7 @@ from relationship_b04.discovery import C021_POOL_VERSION, enumerate_discovery
 from relationship_b04.embedding_openai_adapter import MODEL_REGISTRY
 from relationship_b04.evaluation import end_to_end_known_positive_recall, judged_at_k, macro_average
 from relationship_b04.semantic_projection import (
+    FORMAL_SELECTOR_VERSION,
     KNOWLEDGE_VERSION,
     ProjectionRejected,
     project_documents,
@@ -62,6 +63,7 @@ def physical_key(record: dict) -> tuple:
         record.get("textDigest"),
         record.get("instructionMode"),
         record.get("tokenizerIdentity"),
+        record.get("formalSelectorVersion"),
     )
 
 
@@ -76,6 +78,8 @@ def reuse_problems(logical: dict, physical: dict) -> list[str]:
         problems.append("INSTRUCTION_MODE_MISMATCH")
     if logical.get("tokenizerIdentity") != physical.get("tokenizerIdentity"):
         problems.append("TOKENIZER_MISMATCH")
+    if logical.get("formalSelectorVersion") != physical.get("formalSelectorVersion"):
+        problems.append("SELECTOR_VERSION_MISMATCH")
     if logical.get("projectionType") != physical.get("projectionType") or logical.get("textDigest") != physical.get("textDigest"):
         problems.append("INPUT_MISMATCH")
     purpose = logical.get("purpose")
@@ -214,6 +218,28 @@ def evidence_lookup(root: Path | None = None) -> dict:
         "complete": all(item["present"] for item in found.values()),
         "publishesMatch": False,
     }
+
+
+def token_precheck_status(path: Path | None = None) -> str:
+    """Read the committed tokenizer preflight. A missing file stays unverified."""
+    path = path or (R08B / "reports" / "B04-C02.2-L3-TOKENIZER-PREFLIGHT.json")
+    if not path.is_file():
+        return "TOKENIZER_UNAVAILABLE"
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    rows = payload.get("rows") or []
+    limit = payload.get("limit")
+    if payload.get("status") != "PASS" or payload.get("truncation") is not False or limit != MAX_INPUT_TOKENS or not rows:
+        return "TOKEN_PREFLIGHT_FAILED"
+    for row in rows:
+        count = row.get("tokenCount")
+        if (
+            row.get("preflightStatus") != "PASS"
+            or row.get("truncation") is not False
+            or not isinstance(count, int)
+            or count > limit
+        ):
+            return "TOKEN_PREFLIGHT_FAILED"
+    return "WITHIN_LIMIT"
 
 
 def send_block_reasons(*, evidence_complete: bool, key_present: bool, token_precheck: str) -> list[str]:
@@ -450,6 +476,8 @@ def build_offline_record(stored: dict, *, c0: dict, judgments: list[dict], evide
                     "claimRefs": doc["claimRefs"],
                     "evidenceRefs": doc["evidenceRefs"],
                     "templateVersion": doc["templateVersion"],
+                    "formalSelectorVersion": doc["formalSelectorVersion"],
+                    "selectorConfigDigest": doc["selectorConfigDigest"],
                     "evaluatedAt": doc["evaluatedAt"],
                     "text": doc["text"],
                     "textDigest": digest,
@@ -471,6 +499,9 @@ def build_offline_record(stored: dict, *, c0: dict, judgments: list[dict], evide
     for case in judgments:
         reference_counts[case.get("judgment")] = reference_counts.get(case.get("judgment"), 0) + 1
     purpose_unique = {(row["purpose"], row["projectionType"], row["textDigest"]) for row in logical}
+    precheck = token_precheck_status()
+    for row in logical:
+        row["tokenPrecheck"] = precheck
     outside = [
         row for row in coverage["missing"]
         if (row["ownerId"], row["purpose"]) not in directed or row["candidateId"] not in directed.get((row["ownerId"], row["purpose"]), [])
@@ -493,7 +524,7 @@ def build_offline_record(stored: dict, *, c0: dict, judgments: list[dict], evide
     blocked = send_block_reasons(
         evidence_complete=evidence["complete"],
         key_present=key_present,
-        token_precheck="TOKENIZER_UNAVAILABLE",
+        token_precheck=precheck,
     )
     return {
         "evaluatedAt": EVALUATED_AT,
@@ -516,8 +547,9 @@ def build_offline_record(stored: dict, *, c0: dict, judgments: list[dict], evide
             "uniqueTextTotal": per_model_texts,
             "uniqueByPurposeAndType": len(purpose_unique),
             "maxChars": max_chars,
-            "tokenPrecheck": "TOKENIZER_UNAVAILABLE",
+            "tokenPrecheck": precheck,
             "templateVersion": "b04-c022-projection-0.1",
+            "formalSelectorVersion": FORMAL_SELECTOR_VERSION,
             "templateChange": "UNCHANGED",
         },
         "oneReceiptComparison": comparison,
@@ -555,16 +587,18 @@ def _dump(payload) -> str:
     return json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
 
 
-def write_offline_assets() -> dict:
+def write_offline_assets(*, allow_overwrite: bool = False) -> dict:
     """Write the frozen offline record. This function does not open a socket."""
     root = R08B
+    destination = root / "datasets/b04-c022/l3"
+    if (destination / "manifest.json").is_file() and not allow_overwrite:
+        raise RetrievalRejected("FROZEN_L3_ASSETS_REFUSE_OVERWRITE")
     stored = json.loads((root / "datasets/b04-c02.1/population.json").read_text(encoding="utf-8"))
     c0 = json.loads((root / "reports/B04-C02.1-C0-SUMMARY.json").read_text(encoding="utf-8"))
     judgments = json.loads((root / "datasets/b04-c02.1/references/judgments.json").read_text(encoding="utf-8"))["cases"]
     evidence = evidence_lookup(root / "evidence" / "windows")
     key_present = bool(os.environ.get("DITTO_L1_EMBEDDING_API_KEY") or os.environ.get("DITTO_L2_EMBEDDING_API_KEY"))
     record = build_offline_record(stored, c0=c0, judgments=judgments, evidence=evidence, key_present=key_present)
-    destination = root / "datasets/b04-c022/l3"
     destination.mkdir(parents=True, exist_ok=True)
     observed = json.loads((root / "evidence/windows/WINDOWS-EMBEDDING-MODEL-IDENTITY.json").read_text(encoding="utf-8")) if evidence["complete"] else None
     identity = {

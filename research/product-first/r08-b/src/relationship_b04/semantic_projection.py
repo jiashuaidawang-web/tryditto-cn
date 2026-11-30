@@ -20,6 +20,17 @@ from relationship_b04.knowledge import public_retrieval_view, verify_discovery_k
 from relationship_b04.snapshot import parse_research_time, recommendation_blocking_problems, time_window_problems
 
 TEMPLATE_VERSION = "b04-c022-projection-0.1"
+SMOKE_SELECTOR_ID = "b04-c022-smoke-selector-0.1"
+FORMAL_SELECTOR_VERSION = "b04-c022-formal-selector-0.2"
+FORMAL_SELECTOR_CONFIG = {
+    "id": FORMAL_SELECTOR_VERSION,
+    "templateVersion": TEMPLATE_VERSION,
+    "epistemicAllow": ["OBSERVED"],
+    "negativeActivity": "NOT_RENDERED",
+    "negativePreference": "NOT_RENDERED",
+    "unrecognizedEpistemic": "EXCLUDED",
+    "smokePathSeparate": True,
+}
 KNOWLEDGE_VERSION = "b04-c02.1"
 MAX_TEXT_CHARS = 8000
 PROJECTION_TYPES = ("PERSONA_DOCUMENT", "PREFERENCE_QUERY", "EXPERIENCE_DOCUMENT")
@@ -269,6 +280,28 @@ def fixed_bundles() -> list[dict]:
             ]),
         },
     ]
+
+
+def projection_selector_distinction() -> dict:
+    """Smoke fixtures and the formal selector do not share a cache identity."""
+    return {
+        "templateVersion": TEMPLATE_VERSION,
+        "smokeSelectorId": SMOKE_SELECTOR_ID,
+        "smokeFunction": "_select",
+        "smokeRecordOmitsSelectorField": True,
+        "formalSelectorVersion": FORMAL_SELECTOR_VERSION,
+        "formalFunction": "_select_formal",
+        "formalSelectorConfig": FORMAL_SELECTOR_CONFIG,
+        "formalSelectorConfigDigest": _digest(FORMAL_SELECTOR_CONFIG),
+        "behaviorRecordedOnFormalPath": [
+            "NEGATIVE_ACTIVITY_NOT_RENDERED",
+            "UNRECOGNIZED_EPISTEMIC",
+        ],
+        "frozenProjectionManifest": "datasets/b04-c022/l3/projection-manifest.json",
+        "frozenManifestOmitsSelectorField": True,
+        "cacheRule": "SELECTOR_VERSION_MISMATCH",
+        "publishesMatch": False,
+    }
 
 
 def fixed_projections() -> dict:
@@ -593,6 +626,8 @@ def _project_bound(owner_input: dict, snapshot: dict, evaluated_at: str) -> list
             "claimRefs": claim_refs,
             "evidenceRefs": evidence_refs,
             "templateVersion": TEMPLATE_VERSION,
+            "formalSelectorVersion": FORMAL_SELECTOR_VERSION,
+            "selectorConfigDigest": _digest(FORMAL_SELECTOR_CONFIG),
             "text": text,
             "status": "READY" if text else "EMPTY",
             "embedAllowed": bool(text),

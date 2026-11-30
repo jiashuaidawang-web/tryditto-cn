@@ -17,15 +17,23 @@ sys.path.insert(0, str(ROOT / "src"))
 from relationship_b04.embedding_openai_adapter import MODEL_REGISTRY, within_model_cosine, AdapterError  # noqa: E402
 from relationship_b04.evaluation import judged_at_k  # noqa: E402
 from relationship_b04.semantic_projection import ProjectionRejected, project_documents, project_owner_knowledge  # noqa: E402
+from relationship_b04.semantic_projection import (  # noqa: E402
+    FORMAL_SELECTOR_VERSION,
+    fixed_projections,
+    projection_selector_distinction,
+)
 from relationship_b04.semantic_retrieval import (  # noqa: E402
     RetrievalRejected,
+    build_offline_record,
     common_slice_recall,
     exact_rank,
     intersection_rank,
     pool_violations,
     reuse_problems,
     send_block_reasons,
+    token_precheck_status,
     union_rank,
+    write_offline_assets,
 )
 from tests.test_b04_c022_l11 import EVALUATED_AT, _claim, _owner  # noqa: E402
 
@@ -111,6 +119,8 @@ class RetrievalGateTests(unittest.TestCase):
         self.assertIn("PURPOSE_NOT_AUTHORIZED", reuse_problems(friendship, physical))
         stale = dict(physical, revoked=True)
         self.assertIn("STALE_AUTHORIZATION", reuse_problems(same, stale))
+        stamped = dict(same, formalSelectorVersion="b04-c022-formal-selector-0.2")
+        self.assertIn("SELECTOR_VERSION_MISMATCH", reuse_problems(stamped, physical))
 
     def test_rank_ignores_nothing_but_score_and_candidate_id(self) -> None:
         ranked = exact_rank([
@@ -194,3 +204,76 @@ class RetrievalGateTests(unittest.TestCase):
             path = ROOT.parents[2] / artifact["path"]
             digest = hashlib.sha256(path.read_bytes()).hexdigest()
             self.assertEqual(digest, artifact["sha256"], artifact["path"])
+
+    def test_tokenizer_preflight_measures_the_frozen_texts(self) -> None:
+        report = json.loads((ROOT / "reports/B04-C02.2-L3-TOKENIZER-PREFLIGHT.json").read_text(encoding="utf-8"))
+        plan = json.loads((ROOT / "datasets/b04-c022/l3/request-plan.json").read_text(encoding="utf-8"))
+        self.assertEqual(report["status"], "PASS")
+        self.assertIs(report["truncation"], False)
+        self.assertEqual(report["limit"], 512)
+        self.assertEqual(report["measurement"], "TOKENIZER_ENCODE")
+        self.assertEqual(report["maxTokenCount"], 56)
+        self.assertEqual(report["overLimit"], [])
+        formal = {(row["projectionType"], row["textDigest"]) for row in plan["batchesAreDigests"]}
+        self.assertEqual(len(formal), 43)
+        for slot, identity, continuity in (
+            ("L1", "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a", 9),
+            ("L2", "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08", 10),
+        ):
+            model = report["models"][slot]
+            self.assertEqual(model["tokenizerFileDigest"], identity)
+            self.assertTrue(all(item["match"] for item in model["tokenizerFiles"].values()))
+            self.assertEqual(model["continuityTokenCount"], continuity)
+            rows = [row for row in report["rows"] if row["slot"] == slot]
+            self.assertEqual(len(rows), 44)
+            self.assertEqual(
+                {(row["projectionType"], row["textDigest"]) for row in rows if row["role"] == "FORMAL_TEXT"},
+                formal,
+            )
+            self.assertTrue(all(
+                row["preflightStatus"] == "PASS" and row["truncation"] is False and row["tokenCount"] <= 512 and row["tokenCount"] != row["charLength"]
+                for row in rows
+            ))
+
+    def test_formal_selector_stamp_leaves_fixtures_and_frozen_texts(self) -> None:
+        stored_fixtures = json.loads((ROOT / "datasets/b04-c022/projection-fixtures.json").read_text(encoding="utf-8"))
+        smoke = fixed_projections()
+        self.assertEqual(stored_fixtures, smoke)
+        self.assertTrue(all("formalSelectorVersion" not in document for document in smoke["documents"]))
+        manifest_path = ROOT / "datasets/b04-c022/l3/projection-manifest.json"
+        self.assertEqual(
+            hashlib.sha256(manifest_path.read_bytes()).hexdigest(),
+            "33014dd3733f3c3988a52b8fdc200b6fb048a9df614bd8003e849e7707c3cd40",
+        )
+        frozen = json.loads(manifest_path.read_text(encoding="utf-8"))
+        self.assertTrue(all("formalSelectorVersion" not in document for document in frozen["documents"]))
+        plan_path = ROOT / "datasets/b04-c022/l3/request-plan.json"
+        self.assertEqual(
+            hashlib.sha256(plan_path.read_bytes()).hexdigest(),
+            "1af861d0a22740c0e400fb4510dfb92baa361799b5f8e7c514cb3c15d421db0e",
+        )
+        distinction = json.loads((ROOT / "reports/B04-C02.2-L3-PROJECTION-SELECTOR.json").read_text(encoding="utf-8"))
+        self.assertEqual(distinction["formalSelectorVersion"], projection_selector_distinction()["formalSelectorVersion"])
+        self.assertEqual(distinction["formalSelectorVersion"], FORMAL_SELECTOR_VERSION)
+        self.assertEqual(distinction["frozenProjectionManifestSha256"], "33014dd3733f3c3988a52b8fdc200b6fb048a9df614bd8003e849e7707c3cd40")
+        population = json.loads((ROOT / "datasets/b04-c02.1/population.json").read_text(encoding="utf-8"))
+        c0 = json.loads((ROOT / "reports/B04-C02.1-C0-SUMMARY.json").read_text(encoding="utf-8"))
+        judgments = json.loads((ROOT / "datasets/b04-c02.1/references/judgments.json").read_text(encoding="utf-8"))["cases"]
+        from relationship_b04.semantic_retrieval import evidence_lookup
+
+        record = build_offline_record(
+            population,
+            c0=c0,
+            judgments=judgments,
+            evidence=evidence_lookup(ROOT / "evidence" / "windows"),
+            key_present=False,
+        )
+        frozen_texts = {(row["projectionType"], row["textDigest"]) for row in json.loads(plan_path.read_text(encoding="utf-8"))["batchesAreDigests"]}
+        live_texts = {(row["projectionType"], row["textDigest"]) for row in record["uniqueTexts"]}
+        self.assertEqual(live_texts, frozen_texts)
+        self.assertTrue(all(row["formalSelectorVersion"] == FORMAL_SELECTOR_VERSION for row in record["logical"]))
+        self.assertEqual(record["requestPlan"]["sendBlockedReasons"], ["API_KEY_UNSET"])
+        self.assertEqual(token_precheck_status(), "WITHIN_LIMIT")
+        with self.assertRaises(RetrievalRejected) as rejected:
+            write_offline_assets()
+        self.assertEqual(rejected.exception.code, "FROZEN_L3_ASSETS_REFUSE_OVERWRITE")

@@ -19,3 +19,6 @@ target/
 .idea/
 *.iml
 .jqwik-database
+
+# local tokenizer files and venv for L3 length preflight; weights are not stored here
+research/product-first/r08-b/.cache/

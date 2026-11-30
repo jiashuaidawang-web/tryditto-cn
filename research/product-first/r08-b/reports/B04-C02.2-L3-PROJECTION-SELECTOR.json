@@ -1,0 +1,31 @@
+{
+  "templateVersion": "b04-c022-projection-0.1",
+  "smokeSelectorId": "b04-c022-smoke-selector-0.1",
+  "smokeFunction": "_select",
+  "smokeRecordOmitsSelectorField": true,
+  "formalSelectorVersion": "b04-c022-formal-selector-0.2",
+  "formalFunction": "_select_formal",
+  "formalSelectorConfig": {
+    "id": "b04-c022-formal-selector-0.2",
+    "templateVersion": "b04-c022-projection-0.1",
+    "epistemicAllow": [
+      "OBSERVED"
+    ],
+    "negativeActivity": "NOT_RENDERED",
+    "negativePreference": "NOT_RENDERED",
+    "unrecognizedEpistemic": "EXCLUDED",
+    "smokePathSeparate": true
+  },
+  "formalSelectorConfigDigest": "dda8d0ce24d623d547d8342bf60178017d4b8ee3302666a0e95059124ecac2ce",
+  "behaviorRecordedOnFormalPath": [
+    "NEGATIVE_ACTIVITY_NOT_RENDERED",
+    "UNRECOGNIZED_EPISTEMIC"
+  ],
+  "frozenProjectionManifest": "datasets/b04-c022/l3/projection-manifest.json",
+  "frozenManifestOmitsSelectorField": true,
+  "cacheRule": "SELECTOR_VERSION_MISMATCH",
+  "publishesMatch": false,
+  "frozenProjectionManifestSha256": "33014dd3733f3c3988a52b8fdc200b6fb048a9df614bd8003e849e7707c3cd40",
+  "frozenRequestPlanSha256": "1af861d0a22740c0e400fb4510dfb92baa361799b5f8e7c514cb3c15d421db0e",
+  "textIdentity": "Frozen request-plan texts are the current formal selector output. The selector stamp changes new projection digests and is absent from the frozen manifest."
+}

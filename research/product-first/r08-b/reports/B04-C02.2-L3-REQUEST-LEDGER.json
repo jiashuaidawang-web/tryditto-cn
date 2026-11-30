@@ -15,8 +15,19 @@
     "combinedEncodedTexts": 89
   },
   "sendBlockedReasons": [
+    "API_KEY_UNSET"
+  ],
+  "historicalStopAt92649302": [
     "API_KEY_UNSET",
     "TOKEN_LENGTH_UNVERIFIED"
   ],
+  "tokenizerPreflight": {
+    "status": "PASS",
+    "report": "reports/B04-C02.2-L3-TOKENIZER-PREFLIGHT.json",
+    "limit": 512,
+    "truncation": false,
+    "maxTokenCount": 56
+  },
+  "retrieval": "NOT_RUN",
   "publishesMatch": false
 }
