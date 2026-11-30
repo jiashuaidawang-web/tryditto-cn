@@ -18,7 +18,7 @@ F01 的资格投影已经可以复现。正式 B04 仍等待独立审计。本�
 - 新投影：`r08b-relationship-eligibility-b04-f01`。
 - 标签性质：确定性资格投影。它不替换 `provisionalRecommendation`，也不是独立人工关系语义金标。
 - 协议：schema `r08b-research-snapshot-b04-f01`，dictionary `claim-v2-dict-0.2`，policy `r08b-eligibility-policy-b04-f01`。
-- 投影清单 SHA-256：`c3af425bce46503020025e22acaf5af72f71d9cbfb5fa143fa3aad9d508238ca`。
+- 投影清单 SHA-256：`dc40aeb02e3cc72d745de0aed5ea15599561150819972f01a107d987fc7713e4`。
 
 原始 holdout inputs、references、relationship labels、历史 manifest 和历史 SHA-256 都没有改写。Holdout 没有用来调整 Prompt 或训练关系模型。
 
@@ -84,7 +84,7 @@ HP-001 的场景名是 `mutual_fit`。场景名没有绕过闸门。两个方向
 
 `project_direction`、`project_directions` 和 `project_dataset` 不会补造回执。下游漏传回执、传入 `None` 或空回执时，其他条件合格的 `RECOMMEND` 或 `EXPLORE` 进入 `WAIT`，原因是 `RECEIPT_MISSING`。同意缺失、`UNKNOWN` 或无法识别时原因是 `RECEIPT_CONSENT_UNKNOWN`。明确撤回仍优先返回 `REJECT`。
 
-传入快照时，消费入口按本次 `as_of` 重新调用 `validate_research_snapshot`。校验所有者、用途、来源、协议版本、绑定摘要、内嵌回执和解析后的生效时间。尚未生效、恰好到期、已过期和无效时间都会阻断。快照上已有的 `usableForRecommendation=true` 或空 `problems` 不能覆盖当次失败。方向回执和快照内嵌回执分开校验。外层方向回执有效时，内嵌同意缺失、`UNKNOWN` 或不符合协议仍使有效推荐成为 `WAIT`，原因是 `SNAPSHOT_CONSENT_UNKNOWN`。同意上下文和内嵌回执不一致时原因是 `SNAPSHOT_CONSENT_MISMATCH`。内嵌回执明确撤回时返回 `REJECT`。
+传入快照时，消费入口按本次 `as_of` 重新调用 `validate_research_snapshot`。校验所有者、用途、来源、协议版本、绑定摘要、内嵌回执和解析后的生效时间。尚未生效、恰好到期、已过期和无效时间都会阻断。快照上已有的 `usableForRecommendation=true` 或空 `problems` 不能覆盖当次失败。方向回执和快照内嵌回执分开校验。外层方向回执有效时，内嵌同意缺失、`UNKNOWN` 或不符合协议仍使有效推荐成为 `WAIT`，原因是 `SNAPSHOT_CONSENT_UNKNOWN`。同意上下文和内嵌回执不一致时原因是 `SNAPSHOT_CONSENT_MISMATCH`。内嵌 `status` 缺失、`UNKNOWN`、`BLOCKED`、`NEED_CLARIFICATION` 或其他非 `RESEARCH_VALID` 状态原因是 `SNAPSHOT_RECEIPT_STATUS_INVALID`。内嵌回执 `provenance` 与快照不一致时原因是 `SNAPSHOT_MISMATCH`。这些状态和来源冲突都不能留下 `RECOMMEND` 或 `EXPLORE`，也不能双向进入研究候选池。`consentKind` 与 `consentState` 冲突时，只要其中一项是 `REVOKED` 或 `WITHDRAWN`，就优先返回 `REJECT`。
 
 研究候选池要求同一 pair 恰好两个方向，两名主体都是非空且不同的 ID，严格互反，用途一致，并与唯一的 pair 元数据一致。两个方向都得到有效 `RECOMMEND` 才入池。空主体、重复方向、缺反向、自配、非互反、用途不一致、重复或互相冲突的 pair 元数据，以及单向 `EXPLORE`，都使方向和 pair 不可入池。
 

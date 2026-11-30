@@ -27,6 +27,7 @@
     "SNAPSHOT_OWNER_MISMATCH",
     "SNAPSHOT_PENDING_RESTRICTION",
     "SNAPSHOT_PURPOSE_MISMATCH",
+    "SNAPSHOT_RECEIPT_STATUS_INVALID",
     "SNAPSHOT_TIME_INVALID",
     "SNAPSHOT_VERSION_MISMATCH",
     "TARGET_UNKNOWN",
@@ -56,7 +57,7 @@
     "publishesMatch and publishableCandidate stay false",
     "a research receipt cannot set realUserAuthorization",
     "the general entry blocks when a direction receipt is missing",
-    "snapshot consumption revalidates the digest, versions, time window, and embedded consent",
+    "snapshot consumption revalidates the digest, versions, time window, embedded consent, embedded receipt status, and embedded provenance",
     "research pool entry requires two non-empty reciprocal subjects and one pair metadata record"
   ],
   "observed": {

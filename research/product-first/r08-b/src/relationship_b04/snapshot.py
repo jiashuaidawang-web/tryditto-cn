@@ -264,13 +264,20 @@ def _consent_problems(provenance: object, consent: dict, receipt: dict) -> list[
     """The embedded receipt must pass authorization on its own."""
     found = []
     context_kind = consent.get("kind")
+    kind = receipt.get("consentKind")
+    state = receipt.get("consentState")
+    status = receipt.get("status")
+    if (
+        status in REVOCATION_CONSENT
+        or kind in REVOCATION_CONSENT
+        or state in REVOCATION_CONSENT
+        or context_kind in REVOCATION_CONSENT
+    ):
+        found.append("RECEIPT_REVOKED")
+        return found
     embedded = _embedded_consent(receipt)
     embedded_conflict = isinstance(embedded, tuple)
     embedded_consent = None if embedded_conflict else embedded
-    status = receipt.get("status")
-    if status in REVOCATION_CONSENT or embedded_consent in REVOCATION_CONSENT or context_kind in REVOCATION_CONSENT:
-        found.append("RECEIPT_REVOKED")
-        return found
     if embedded_conflict:
         found.append("CONSENT_MISMATCH")
     if context_kind not in ACCEPTED_CONSENT:

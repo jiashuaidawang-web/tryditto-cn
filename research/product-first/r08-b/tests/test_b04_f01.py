@@ -602,6 +602,151 @@ class SnapshotTests(unittest.TestCase):
         self.assertNotIn("SNAPSHOT_DIGEST_MISMATCH", mismatch_result["reasonCodes"])
         self.assertNotIn("SNAPSHOT_VERSION_MISMATCH", mismatch_result["reasonCodes"])
 
+    def _research_snapshot(self, owner: str, provenance: str = "REVIEWED_SYNTHETIC") -> dict:
+        verification = "OPTION_SELECTED" if provenance == "DETERMINISTIC_QUESTIONNAIRE" else "REVIEWED"
+        snapshot = self._snapshot(
+            owner_id=owner,
+            provenance=provenance,
+            claims=[_claim(owner, provenance, verification)],
+        )
+        snapshot["usableForRecommendation"] = True
+        snapshot["problems"] = []
+        return snapshot
+
+    def _with_receipt(self, snapshot: dict, **changes) -> dict:
+        edited = copy.deepcopy(snapshot)
+        for key, value in changes.items():
+            if value is None:
+                edited["eligibilityReceipt"].pop(key, None)
+            else:
+                edited["eligibilityReceipt"][key] = value
+        refresh_snapshot_digest(edited)
+        edited["usableForRecommendation"] = True
+        edited["problems"] = []
+        return edited
+
+    def _projected_pair(self, snapshots: list[dict], recommendation: str = "RECOMMEND") -> dict:
+        left = _direction(pairId="T-embed", provisionalRecommendation=recommendation)
+        right = _direction(
+            ownerId="owner-b",
+            candidateId="owner-a",
+            pairId="T-embed",
+            provisionalRecommendation=recommendation,
+        )
+        return project_dataset(
+            {
+                "directions": [left, right],
+                "pairs": [{
+                    "pairId": "T-embed",
+                    "leftId": "owner-a",
+                    "rightId": "owner-b",
+                    "purpose": "ROMANTIC_MATCH",
+                }],
+            },
+            receipts=[research_receipt(left), research_receipt(right)],
+            snapshots=snapshots,
+        )
+
+    def _assert_closed(self, dataset: dict, effective: str, reason: str) -> None:
+        self.assertEqual(dataset["externalModelCalls"], 0)
+        self.assertFalse(dataset["publishesMatch"])
+        pair = dataset["pairs"][0]
+        self.assertNotEqual(pair["poolDecision"], "ENTER_RESEARCH_POOL")
+        self.assertFalse(pair["mayEnterCandidatePool"])
+        self.assertFalse(pair["publishesMatch"])
+        self.assertEqual(len(dataset["directions"]), 2)
+        for row in dataset["directions"]:
+            self.assertEqual(row["semanticRelationshipAssessment"], row["originalSemanticRecommendation"])
+            self.assertEqual(row["effectiveRecommendation"], effective)
+            self.assertNotIn(row["effectiveRecommendation"], {"RECOMMEND", "EXPLORE"})
+            self.assertIn(reason, row["reasonCodes"])
+            self.assertFalse(row["mayEnterCandidatePool"])
+            self.assertNotEqual(row["poolDecision"], "ENTER_RESEARCH_POOL")
+            self.assertFalse(row["publishesMatch"])
+            self.assertFalse(row["publishableCandidate"])
+            if effective != "REJECT":
+                self.assertNotIn("CONSENT_REVOKED", row["reasonCodes"])
+
+    def test_embedded_receipt_status_provenance_and_revocation_conflict(self) -> None:
+        synthetic = [
+            self._research_snapshot("owner-a"),
+            self._research_snapshot("owner-b"),
+        ]
+        accepted = self._projected_pair(synthetic)
+        self.assertEqual(accepted["pairs"][0]["poolDecision"], "ENTER_RESEARCH_POOL")
+        self.assertTrue(all(
+            row["effectiveRecommendation"] == "RECOMMEND" and row["reasonCodes"] == [] and row["mayEnterCandidatePool"]
+            for row in accepted["directions"]
+        ))
+        questionnaire = [
+            self._research_snapshot("owner-a", "DETERMINISTIC_QUESTIONNAIRE"),
+            self._research_snapshot("owner-b", "DETERMINISTIC_QUESTIONNAIRE"),
+        ]
+        questionnaire_result = self._projected_pair(questionnaire)
+        self.assertEqual(questionnaire_result["pairs"][0]["poolDecision"], "ENTER_RESEARCH_POOL")
+        self.assertTrue(all(
+            row["effectiveRecommendation"] == "RECOMMEND"
+            and row["reasonCodes"] == []
+            and row["mayEnterCandidatePool"]
+            and snapshots["eligibilityReceipt"]["status"] == "RESEARCH_VALID"
+            and snapshots["eligibilityReceipt"]["consentKind"] == "DETERMINISTIC_QUESTIONNAIRE"
+            for row, snapshots in zip(questionnaire_result["directions"], questionnaire)
+        ))
+
+        for status in (None, "UNKNOWN", "BLOCKED", "NEED_CLARIFICATION"):
+            broken = [
+                self._with_receipt(synthetic[0], status=status),
+                self._with_receipt(synthetic[1], status=status),
+            ]
+            for snapshot in broken:
+                self.assertTrue(snapshot["usableForRecommendation"])
+                self.assertEqual(snapshot["problems"], [])
+                self.assertNotEqual(snapshot["eligibilityReceipt"].get("status"), "RESEARCH_VALID")
+            self._assert_closed(self._projected_pair(broken), "WAIT", "SNAPSHOT_RECEIPT_STATUS_INVALID")
+            self._assert_closed(
+                self._projected_pair(broken, recommendation="EXPLORE"),
+                "WAIT",
+                "SNAPSHOT_RECEIPT_STATUS_INVALID",
+            )
+
+        mismatched = [
+            self._with_receipt(synthetic[0], provenance="DETERMINISTIC_QUESTIONNAIRE"),
+            self._with_receipt(synthetic[1], provenance="DETERMINISTIC_QUESTIONNAIRE"),
+        ]
+        for snapshot in mismatched:
+            self.assertEqual(snapshot["provenance"], "REVIEWED_SYNTHETIC")
+            self.assertEqual(snapshot["eligibilityReceipt"]["provenance"], "DETERMINISTIC_QUESTIONNAIRE")
+            self.assertEqual(snapshot["eligibilityReceipt"]["status"], "RESEARCH_VALID")
+        provenance_result = self._projected_pair(mismatched)
+        self._assert_closed(provenance_result, "WAIT", "SNAPSHOT_MISMATCH")
+        for row in provenance_result["directions"]:
+            self.assertNotIn("SNAPSHOT_DIGEST_MISMATCH", row["reasonCodes"])
+            self.assertNotIn("SNAPSHOT_CONSENT_MISMATCH", row["reasonCodes"])
+            self.assertNotIn("SNAPSHOT_RECEIPT_STATUS_INVALID", row["reasonCodes"])
+        self._assert_closed(self._projected_pair(mismatched, recommendation="EXPLORE"), "WAIT", "SNAPSHOT_MISMATCH")
+
+        conflicts = (
+            {"consentKind": "REVOKED", "consentState": "SYNTHETIC_RESEARCH"},
+            {"consentKind": "SYNTHETIC_RESEARCH", "consentState": "WITHDRAWN"},
+        )
+        for changes in conflicts:
+            revoked = [self._with_receipt(synthetic[0], **changes), self._with_receipt(synthetic[1], **changes)]
+            for snapshot in revoked:
+                self.assertEqual(snapshot["eligibilityReceipt"]["status"], "RESEARCH_VALID")
+                self.assertNotEqual(snapshot["eligibilityReceipt"]["consentKind"], snapshot["eligibilityReceipt"]["consentState"])
+                self.assertEqual(validate_research_snapshot(snapshot), ["RECEIPT_REVOKED"])
+            revoked_result = self._projected_pair(revoked)
+            self._assert_closed(revoked_result, "REJECT", "CONSENT_REVOKED")
+            for row in revoked_result["directions"]:
+                self.assertNotIn("SNAPSHOT_CONSENT_MISMATCH", row["reasonCodes"])
+                self.assertNotIn("SNAPSHOT_CONSENT_UNKNOWN", row["reasonCodes"])
+                self.assertNotIn("SNAPSHOT_RECEIPT_STATUS_INVALID", row["reasonCodes"])
+            self._assert_closed(
+                self._projected_pair(revoked, recommendation="EXPLORE"),
+                "REJECT",
+                "CONSENT_REVOKED",
+            )
+
     def test_hp001_example_cannot_clear_the_unknown(self) -> None:
         document = json.loads((ROOT / "datasets/b04-f01/hp001-research-snapshots.json").read_text(encoding="utf-8"))
         self.assertEqual(document["pairId"], "HP-001")

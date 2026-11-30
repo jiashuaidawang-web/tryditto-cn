@@ -74,6 +74,7 @@ CLARIFY = frozenset({
     "SNAPSHOT_VERSION_MISMATCH",
     "SNAPSHOT_CONSENT_UNKNOWN",
     "SNAPSHOT_CONSENT_MISMATCH",
+    "SNAPSHOT_RECEIPT_STATUS_INVALID",
     "SNAPSHOT_PENDING_RESTRICTION",
     "UNVERIFIED_MODEL_OUTPUT",
     "SNAPSHOT_NOT_USABLE_FOR_RECOMMENDATION",
@@ -145,6 +146,7 @@ PASS_RECEIPTS = {
     ("RESEARCH_VALID", "SYNTHETIC_RESEARCH"),
     ("RESEARCH_VALID", "DETERMINISTIC_QUESTIONNAIRE"),
 }
+PASS_EMBEDDED_STATUS = "RESEARCH_VALID"
 RECOGNIZED_CONSENT = {"SYNTHETIC_RESEARCH", "DETERMINISTIC_QUESTIONNAIRE", "REVOKED", "WITHDRAWN", "NOT_SATISFIED"}
 RECOGNIZED_STATUS = {"RESEARCH_VALID", "REVOKED", "WITHDRAWN", "EXPIRED", "NOT_SATISFIED"}
 SNAPSHOT_VERSION_PROBLEMS = {
@@ -257,6 +259,7 @@ def _snapshot_reasons(snapshot: dict | None, direction: dict, as_of: str) -> lis
         return []
     reasons = set()
     problems = set(validate_research_snapshot(snapshot, now=as_of))
+    receipt = snapshot.get("eligibilityReceipt") if isinstance(snapshot.get("eligibilityReceipt"), dict) else {}
     if "EXPIRED" in problems:
         reasons.add("SNAPSHOT_EXPIRED")
     if "NOT_YET_EFFECTIVE" in problems:
@@ -271,6 +274,11 @@ def _snapshot_reasons(snapshot: dict | None, direction: dict, as_of: str) -> lis
         reasons.add("SNAPSHOT_CONSENT_UNKNOWN")
     if "CONSENT_MISMATCH" in problems:
         reasons.add("SNAPSHOT_CONSENT_MISMATCH")
+    if receipt.get("provenance") != snapshot.get("provenance"):
+        reasons.add("SNAPSHOT_MISMATCH")
+    status = receipt.get("status")
+    if status not in {PASS_EMBEDDED_STATUS, "REVOKED", "WITHDRAWN"}:
+        reasons.add("SNAPSHOT_RECEIPT_STATUS_INVALID")
     if problems & SNAPSHOT_VERSION_PROBLEMS:
         reasons.add("SNAPSHOT_VERSION_MISMATCH")
     if "RECEIPT_ownerId" in problems or snapshot.get("ownerId") != direction.get("ownerId"):
