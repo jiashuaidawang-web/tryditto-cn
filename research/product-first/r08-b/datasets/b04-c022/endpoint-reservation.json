@@ -1,0 +1,32 @@
+{
+  "protocol": "b04-c022-dense-embed-0.1",
+  "phaseA": {
+    "enabled": false,
+    "endpoint": null,
+    "reason": "云端 API 等待本地阶段通过独立审计后才能打开。"
+  },
+  "slots": {
+    "L1": {
+      "modelId": "Qwen/Qwen3-Embedding-0.6B",
+      "modelRevision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "endpointEnv": "DITTO_L1_EMBEDDING_ENDPOINT",
+      "weightsEnv": "DITTO_L1_MODEL_DIR",
+      "endpoint": null,
+      "denseOnly": true,
+      "networkSendEnabled": false,
+      "expectedDimension": 1024
+    },
+    "L2": {
+      "modelId": "BAAI/bge-m3",
+      "endpointEnv": "DITTO_L2_EMBEDDING_ENDPOINT",
+      "weightsEnv": "DITTO_L2_MODEL_DIR",
+      "endpoint": null,
+      "enabled": false,
+      "blockedUntil": "L1_PASS",
+      "sparse": false,
+      "colbert": false
+    }
+  },
+  "publishesMatch": false,
+  "realEmbeddingCalls": 0
+}

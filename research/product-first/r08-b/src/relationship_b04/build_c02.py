@@ -1166,7 +1166,9 @@ def write_c021_assets() -> dict[str, str]:
         "notPartOfConfigHash": True,
         "weightsChanged": False,
     }
-    (R08B / "reports/B04-C02.1-TIMING.json").write_text(_dump(timing), encoding="utf-8")
+    timing_path = R08B / "reports/B04-C02.1-TIMING.json"
+    if not timing_path.exists():
+        timing_path.write_text(_dump(timing), encoding="utf-8")
     return files
 
 

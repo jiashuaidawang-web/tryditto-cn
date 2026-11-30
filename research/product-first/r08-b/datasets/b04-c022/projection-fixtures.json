@@ -1,0 +1,261 @@
+{
+  "documents": [
+    {
+      "claimRefs": [
+        "c022-fixture-musician-ACTIVITY-guitar"
+      ],
+      "embedAllowed": true,
+      "evidenceRefs": [
+        "c022-fixture-musician-ACTIVITY-guitar-evidence"
+      ],
+      "excluded": [
+        {
+          "claimId": "c022-fixture-musician-ACTIVITY_INTENTION-hiking",
+          "reason": "UNKNOWN_NOT_NEGATED"
+        },
+        {
+          "claimId": "c022-fixture-musician-HABIT-SMOKING",
+          "reason": "HABIT_NOT_IN_MODEL_TEXT"
+        },
+        {
+          "claimId": "c022-fixture-musician-GOAL-ROMANTIC",
+          "reason": "GOAL_NOT_A_PROJECTION"
+        }
+      ],
+      "knowledgeVersion": "b04-c02.1",
+      "ownerId": "c022-fixture-musician",
+      "projectionDigest": "223be65a79dd81f8001b6b9d3ac863421a82288304f0c032e73b9205cc902288",
+      "projectionType": "PERSONA_DOCUMENT",
+      "publishesMatch": false,
+      "purpose": "ROMANTIC_MATCH",
+      "snapshotRevision": "b04-c022-fixture-snapshot",
+      "status": "READY",
+      "templateVersion": "b04-c022-projection-0.1",
+      "text": "activity=guitar; participation=DOES"
+    },
+    {
+      "claimRefs": [
+        "c022-fixture-musician-PREFERS-live_shows"
+      ],
+      "embedAllowed": true,
+      "evidenceRefs": [
+        "c022-fixture-musician-PREFERS-live_shows-evidence"
+      ],
+      "excluded": [
+        {
+          "claimId": "c022-fixture-musician-ACTIVITY_INTENTION-hiking",
+          "reason": "UNKNOWN_NOT_NEGATED"
+        },
+        {
+          "claimId": "c022-fixture-musician-HABIT-SMOKING",
+          "reason": "HABIT_NOT_IN_MODEL_TEXT"
+        },
+        {
+          "claimId": "c022-fixture-musician-GOAL-ROMANTIC",
+          "reason": "GOAL_NOT_A_PROJECTION"
+        }
+      ],
+      "knowledgeVersion": "b04-c02.1",
+      "ownerId": "c022-fixture-musician",
+      "projectionDigest": "bbd27a92196894485ae1defba1e4f1a9e8e7116216c3210961d2ccbccddb1c9c",
+      "projectionType": "PREFERENCE_QUERY",
+      "publishesMatch": false,
+      "purpose": "ROMANTIC_MATCH",
+      "snapshotRevision": "b04-c022-fixture-snapshot",
+      "status": "READY",
+      "templateVersion": "b04-c022-projection-0.1",
+      "text": "prefers=live_shows; strength=SOFT"
+    },
+    {
+      "claimRefs": [
+        "c022-fixture-musician-ACTIVITY-guitar",
+        "c022-fixture-musician-ACTIVITY_INTENTION-guitar"
+      ],
+      "embedAllowed": true,
+      "evidenceRefs": [
+        "c022-fixture-musician-ACTIVITY-guitar-evidence",
+        "c022-fixture-musician-ACTIVITY_INTENTION-guitar-evidence"
+      ],
+      "excluded": [
+        {
+          "claimId": "c022-fixture-musician-ACTIVITY_INTENTION-cooking",
+          "reason": "SPECIFIC_DECLINE_NOT_EMBEDDED"
+        },
+        {
+          "claimId": "c022-fixture-musician-ACTIVITY_INTENTION-hiking",
+          "reason": "UNKNOWN_NOT_NEGATED"
+        },
+        {
+          "claimId": "c022-fixture-musician-SHARED_INTENTION-WILLING",
+          "reason": "GLOBAL_WILLINGNESS_DOES_NOT_CONFIRM_ACTIVITY"
+        },
+        {
+          "claimId": "c022-fixture-musician-HABIT-SMOKING",
+          "reason": "HABIT_NOT_IN_MODEL_TEXT"
+        },
+        {
+          "claimId": "c022-fixture-musician-GOAL-ROMANTIC",
+          "reason": "GOAL_NOT_A_PROJECTION"
+        }
+      ],
+      "knowledgeVersion": "b04-c02.1",
+      "ownerId": "c022-fixture-musician",
+      "projectionDigest": "0df7c553f9afe263c903826ac6226d9ca32873366bed64ea06f37de77a451498",
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "publishesMatch": false,
+      "purpose": "ROMANTIC_MATCH",
+      "snapshotRevision": "b04-c022-fixture-snapshot",
+      "status": "READY",
+      "templateVersion": "b04-c022-projection-0.1",
+      "text": "activity=guitar; participation=DOES; motivation=CRAFT\nwilling=guitar"
+    },
+    {
+      "claimRefs": [
+        "c022-fixture-listener-ACTIVITY-live_shows"
+      ],
+      "embedAllowed": true,
+      "evidenceRefs": [
+        "c022-fixture-listener-ACTIVITY-live_shows-evidence"
+      ],
+      "excluded": [],
+      "knowledgeVersion": "b04-c02.1",
+      "ownerId": "c022-fixture-listener",
+      "projectionDigest": "525219b45bb34b26285e4cdf7b5650b46869042d87098a8ff0e030f32a3f657b",
+      "projectionType": "PERSONA_DOCUMENT",
+      "publishesMatch": false,
+      "purpose": "ROMANTIC_MATCH",
+      "snapshotRevision": "b04-c022-fixture-snapshot",
+      "status": "READY",
+      "templateVersion": "b04-c022-projection-0.1",
+      "text": "activity=live_shows; participation=ATTENDS"
+    },
+    {
+      "claimRefs": [
+        "c022-fixture-listener-PREFERS-guitar"
+      ],
+      "embedAllowed": true,
+      "evidenceRefs": [
+        "c022-fixture-listener-PREFERS-guitar-evidence"
+      ],
+      "excluded": [
+        {
+          "claimId": "c022-fixture-listener-PREFERS-NO_PREFERENCE",
+          "reason": "NO_PREFERENCE_NOT_A_QUERY"
+        }
+      ],
+      "knowledgeVersion": "b04-c02.1",
+      "ownerId": "c022-fixture-listener",
+      "projectionDigest": "5ffdd4a67e44c1bb0b05b77e5d0408ad2e5f024536919cadbe30af525e3d0261",
+      "projectionType": "PREFERENCE_QUERY",
+      "publishesMatch": false,
+      "purpose": "ROMANTIC_MATCH",
+      "snapshotRevision": "b04-c022-fixture-snapshot",
+      "status": "READY",
+      "templateVersion": "b04-c022-projection-0.1",
+      "text": "prefers=guitar; strength=SOFT"
+    },
+    {
+      "claimRefs": [
+        "c022-fixture-listener-ACTIVITY-live_shows",
+        "c022-fixture-listener-ACTIVITY_INTENTION-live_shows"
+      ],
+      "embedAllowed": true,
+      "evidenceRefs": [
+        "c022-fixture-listener-ACTIVITY-live_shows-evidence",
+        "c022-fixture-listener-ACTIVITY_INTENTION-live_shows-evidence"
+      ],
+      "excluded": [],
+      "knowledgeVersion": "b04-c02.1",
+      "ownerId": "c022-fixture-listener",
+      "projectionDigest": "e2f545c93d919562211b022cbc5511ab8077a0996fb063dc04f4fa6a226a5e8a",
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "publishesMatch": false,
+      "purpose": "ROMANTIC_MATCH",
+      "snapshotRevision": "b04-c022-fixture-snapshot",
+      "status": "READY",
+      "templateVersion": "b04-c022-projection-0.1",
+      "text": "activity=live_shows; participation=ATTENDS; motivation=SOCIAL\nwilling=live_shows"
+    },
+    {
+      "claimRefs": [],
+      "embedAllowed": false,
+      "evidenceRefs": [],
+      "excluded": [
+        {
+          "claimId": "c022-fixture-empty-ACTIVITY-reading",
+          "reason": "UNKNOWN_NOT_NEGATED"
+        },
+        {
+          "claimId": "c022-fixture-empty-UNKNOWN_FACT-career",
+          "reason": "WITHHELD_NOT_RENDERED"
+        }
+      ],
+      "knowledgeVersion": "b04-c02.1",
+      "ownerId": "c022-fixture-empty",
+      "projectionDigest": "c2453b57e8b3896b4f3b5c9adf9eb0fe5bf1aa32a6bd10d4722b837594323a56",
+      "projectionType": "PERSONA_DOCUMENT",
+      "publishesMatch": false,
+      "purpose": "ROMANTIC_MATCH",
+      "snapshotRevision": "b04-c022-fixture-snapshot",
+      "status": "EMPTY",
+      "templateVersion": "b04-c022-projection-0.1",
+      "text": ""
+    },
+    {
+      "claimRefs": [],
+      "embedAllowed": false,
+      "evidenceRefs": [],
+      "excluded": [
+        {
+          "claimId": "c022-fixture-empty-ACTIVITY-reading",
+          "reason": "UNKNOWN_NOT_NEGATED"
+        },
+        {
+          "claimId": "c022-fixture-empty-UNKNOWN_FACT-career",
+          "reason": "WITHHELD_NOT_RENDERED"
+        }
+      ],
+      "knowledgeVersion": "b04-c02.1",
+      "ownerId": "c022-fixture-empty",
+      "projectionDigest": "025567bf1f2c049e5d669af7765ab53bc1b450347017280dcfc275c49bbb1520",
+      "projectionType": "PREFERENCE_QUERY",
+      "publishesMatch": false,
+      "purpose": "ROMANTIC_MATCH",
+      "snapshotRevision": "b04-c022-fixture-snapshot",
+      "status": "EMPTY",
+      "templateVersion": "b04-c022-projection-0.1",
+      "text": ""
+    },
+    {
+      "claimRefs": [],
+      "embedAllowed": false,
+      "evidenceRefs": [],
+      "excluded": [
+        {
+          "claimId": "c022-fixture-empty-ACTIVITY-reading",
+          "reason": "UNKNOWN_NOT_NEGATED"
+        },
+        {
+          "claimId": "c022-fixture-empty-UNKNOWN_FACT-career",
+          "reason": "WITHHELD_NOT_RENDERED"
+        }
+      ],
+      "knowledgeVersion": "b04-c02.1",
+      "ownerId": "c022-fixture-empty",
+      "projectionDigest": "67c44035ee3c4cf6990263aeba869b24c4666b2966cee24b977b78092c6b9d31",
+      "projectionType": "EXPERIENCE_DOCUMENT",
+      "publishesMatch": false,
+      "purpose": "ROMANTIC_MATCH",
+      "snapshotRevision": "b04-c022-fixture-snapshot",
+      "status": "EMPTY",
+      "templateVersion": "b04-c022-projection-0.1",
+      "text": ""
+    }
+  ],
+  "knowledgeVersion": "b04-c02.1",
+  "notModelRewrite": true,
+  "notReferenceLabels": true,
+  "notRetrievalInput": false,
+  "publishesMatch": false,
+  "templateVersion": "b04-c022-projection-0.1"
+}
