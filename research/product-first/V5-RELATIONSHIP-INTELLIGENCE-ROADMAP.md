@@ -21,4 +21,6 @@ Java21 + Spring Boot 核心领域服务；模块化单体优先，独立智能�
 ChatGPT负责产品研究、协议、实验设计、独立AI辅助语义审查与决策建议；Cursor负责可复现工程、回归、冻结、获批调用、归档；用户决定预算和产品方向。每阶段固定commit/run/config/hash/真实失败，禁止无限重试、未授权付费、holdout调参、伪造金标、真实用户发布或部署。开发门不等于正式模型门；正式 B03-B 需独立标注与预注册标准，未执行保持阻塞；F01未解决前正式B04不放行。当前 Engineering PARTIAL / Model Intelligence PARTIAL / Product Effectiveness NOT_RUN / Production NO-GO。下一步 B03-A4.1，零新增外部模型调用直到预算明确批准。
 ## 6. 2026-12-01 当前阶段
 C2 开发研究收尾，见 `research/product-first/r08-b/reports/B04-C02.2-CLOSE.md`。等量信息下没有观察到 C2 相对 C1 的独立召回增益。开放原文找回 16 个已知正例并引入 8 个明确冲突，收益记为知识覆盖。C2 只做候选发现。设计参考不是独立人工金标。C3 与 Oracle 的规则同源保留。Q1、商用补跑、新模型和正式 Holdout 仍未完成。
-C4 开发融合已用冻结等权 RRF 离线完成，runId `b04-c04-20261201T050252Z`。决策 K 没有扩大。C02.1 上 C1 已覆盖已知正例，加入 C2 会在固定 K 内挤掉 L1 的 1 个已知正例。L4-B 等量信息下 C1+C2 仍为 0.333，召回上升来自 C3 规则通道。E0–E4 尚未执行。生产放行仍是 NO-GO。`publishesMatch=false`。
+C4 开发融合已用冻结等权 RRF 离线完成，runId `b04-c04-20261201T050252Z`。决策 K 没有扩大。C02.1 上 C1 已覆盖已知正例，加入 C2 会在固定 K 内挤掉 L1 的 1 个已知正例。L4-B 等量信息下 C1+C2 仍为 0.333，召回上升来自 C3 规则通道。写这段时 E0–E4 尚未执行。生产放行仍是 NO-GO。`publishesMatch=false`。
+## 7. 2026-12-01 关系推理
+C0–C4 候选发现开发研究已经收口。当前阶段是 Relationship Reasoning。E0 确定性基线已实际执行，runId `b04-e0-20261201T054641Z`。C02.1 解析出 909 对可信研究上下文，178 对因撤回、过期、未生效或模型候选来源而 NOT_READY。L4-B 的 288 个候选没有可绑定的双方授权快照。F01 的 HP-001 可以解析，但在 C02.1 时钟下已经过期，有效推荐仍是 false。E1–E4 冻结 24 对开发样本，单模型复用后预算 120 次，本轮调用 0，模型未选定。正式 Holdout、B05 和 B06 未执行。生产放行仍是 NO-GO。`publishesMatch=false`。

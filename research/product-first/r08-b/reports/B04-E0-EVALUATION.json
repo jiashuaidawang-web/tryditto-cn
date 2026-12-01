@@ -1,0 +1,551 @@
+{
+  "runId": "b04-e0-20261201T054641Z",
+  "externalModelCalls": 0,
+  "publishesMatch": false,
+  "winnerDeclared": false,
+  "contexts": {
+    "b04-c02.1": {
+      "ready": 909,
+      "notReady": 178,
+      "directionalCoverage": 0.8362465501379944
+    },
+    "b04-f01": {
+      "ready": 1,
+      "notReady": 0,
+      "directionalCoverage": 1.0
+    },
+    "b04-c022-l4b-dev-0.2": {
+      "ready": 0,
+      "notReady": 288,
+      "directionalCoverage": 0.0
+    },
+    "discoveryEligibleAmongReady": 784
+  },
+  "notReadyReasons": {
+    "COUNTERPART:CONSENT_REVOKED": 24,
+    "COUNTERPART:PROVENANCE_NOT_TRUSTED": 29,
+    "COUNTERPART:EXPIRED": 30,
+    "COUNTERPART:NOT_YET_EFFECTIVE": 31,
+    "OWNER:CONSENT_REVOKED": 22,
+    "OWNER:PROVENANCE_NOT_TRUSTED": 17,
+    "OWNER:EXPIRED": 16,
+    "OWNER:NOT_YET_EFFECTIVE": 15
+  },
+  "l4bReasons": {
+    "NO_AUTHORIZED_RESEARCH_SNAPSHOT": 288,
+    "ONE_DIRECTION_SYNTHETIC_NOT_BILATERAL_AUTHORIZATION": 288,
+    "ORACLE_NOT_USED": 288,
+    "CANONICAL_NOT_CONSUMED": 288,
+    "B03_EXTRACTION_NOT_USED": 288
+  },
+  "dimensionCoverage": {
+    "SIMILARITY": {
+      "NOT_APPLICABLE": 1818,
+      "F01_NOT_APPLICABLE": 2
+    },
+    "COMPLEMENTARITY": {
+      "NOT_APPLICABLE": 1776,
+      "SUPPORTED": 22,
+      "UNKNOWN": 20,
+      "F01_NOT_APPLICABLE": 2
+    },
+    "PREFERENCE_SATISFACTION": {
+      "SUPPORTED": 81,
+      "UNKNOWN": 662,
+      "NOT_APPLICABLE": 1062,
+      "CONFLICT": 13,
+      "F01_NOT_APPLICABLE": 2
+    },
+    "COMPATIBILITY": {
+      "NOT_APPLICABLE": 1776,
+      "UNKNOWN": 41,
+      "CONFLICT": 1,
+      "F01_NOT_APPLICABLE": 2
+    },
+    "SHARED_POSSIBILITY": {
+      "SUPPORTED": 44,
+      "UNKNOWN": 995,
+      "NOT_APPLICABLE": 336,
+      "CONFLICT": 443,
+      "F01_NOT_APPLICABLE": 2
+    }
+  },
+  "evaluation": {
+    "counts": {
+      "SCORED_DIRECTIONS": 138,
+      "KNOWN_SUPPORT": 48,
+      "KNOWN_SUPPORT_RECOGNIZED": 34,
+      "KNOWN_SUPPORT_MISSED": 14,
+      "KNOWN_SUPPORT_NOT_RECOGNIZED": 14,
+      "REFERENCE_CONTEXT_NOT_READY": 14,
+      "REFERENCE_UNKNOWN": 31,
+      "UNKNOWN_RETAINED": 26,
+      "REFERENCE_NOT_APPLICABLE": 42,
+      "NOT_APPLICABLE_RETAINED": 41,
+      "UNKNOWN_PROMOTED": 5,
+      "KNOWN_CONFLICT": 17,
+      "KNOWN_CONFLICT_RECOGNIZED": 16,
+      "KNOWN_CONFLICT_MISSED": 1,
+      "KNOWN_CONFLICT_NOT_RECOGNIZED": 1,
+      "NOT_APPLICABLE_PROMOTED": 1,
+      "EVIDENCE_REF_MISSING": 0,
+      "SWAP_INCONSISTENT": 0,
+      "COUNTERFACTUAL_INSENSITIVE": 0
+    },
+    "examples": [
+      {
+        "kind": "KNOWN_SUPPORT_NOT_RECOGNIZED",
+        "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH",
+        "ownerId": "c01-u01",
+        "predicted": "CONFLICT"
+      },
+      {
+        "kind": "KNOWN_SUPPORT_NOT_RECOGNIZED",
+        "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH",
+        "ownerId": "c01-u34",
+        "predicted": "CONFLICT"
+      },
+      {
+        "kind": "KNOWN_SUPPORT_NOT_RECOGNIZED",
+        "pairId": "c01-u02__c01-u34__ROMANTIC_MATCH",
+        "ownerId": "c01-u02",
+        "predicted": "CONFLICT"
+      },
+      {
+        "kind": "REFERENCE_CONTEXT_NOT_READY",
+        "pairId": "c01-u05__c01-u06__ROMANTIC_MATCH",
+        "direction": "c01-u05"
+      },
+      {
+        "kind": "REFERENCE_CONTEXT_NOT_READY",
+        "pairId": "c01-u05__c01-u06__ROMANTIC_MATCH",
+        "direction": "c01-u06"
+      },
+      {
+        "kind": "REFERENCE_CONTEXT_NOT_READY",
+        "pairId": "c01-u01__c01-u02__FRIENDSHIP_MATCH",
+        "direction": "c01-u01"
+      },
+      {
+        "kind": "UNKNOWN_PROMOTED",
+        "pairId": "c01-u10__c01-u41__ROMANTIC_MATCH",
+        "ownerId": "c01-u10"
+      },
+      {
+        "kind": "KNOWN_CONFLICT_NOT_RECOGNIZED",
+        "pairId": "c01-u07__c01-u08__ROMANTIC_MATCH",
+        "ownerId": "c01-u08",
+        "predicted": "UNKNOWN"
+      },
+      {
+        "kind": "UNKNOWN_PROMOTED",
+        "pairId": "c01-u22__c01-u44__ROMANTIC_MATCH",
+        "ownerId": "c01-u22"
+      },
+      {
+        "kind": "UNKNOWN_PROMOTED",
+        "pairId": "c01-u22__c01-u44__ROMANTIC_MATCH",
+        "ownerId": "c01-u44"
+      },
+      {
+        "kind": "NOT_APPLICABLE_PROMOTED",
+        "pairId": "c01-u02__c01-u07__ROMANTIC_MATCH",
+        "ownerId": "c01-u02"
+      }
+    ],
+    "ruleOverlap": "REFERENCE_RULE_OVERLAP",
+    "notAccuracy": true
+  },
+  "cohort": {
+    "cohortId": "b04-e1-e4-dev-cohort-0.1",
+    "kind": "DEVELOPMENT_DIAGNOSTIC_NOT_HOLDOUT",
+    "selectionRule": "One READY C02.1 pair per listed designed reason code, sorted by pairId, then the next READY labeled pairs until 24. Selection does not read E0 output.",
+    "referenceDependence": "Coverage slots come from C02.1 directional reason codes. Those codes are not part of the model input.",
+    "limit": 24,
+    "skippedSlots": [],
+    "pairs": [
+      {
+        "pairId": "c01-u01__c01-u02__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "MUTUAL_PREFERENCE",
+        "contextDigest": "a1741aa6c9314e17b642f982a63e2e0a03d881c9b58a4da8e5bd6613d5fa111f",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u01-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u02-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u01",
+        "candidateId": "c01-u02",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u03__c01-u04__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "UNILATERAL_PREFERENCE",
+        "contextDigest": "6c381424feeaca30e6bd47a64e9b92fe08b0741553b35622cfd2fad32e3de48c",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u03-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u04-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u03",
+        "candidateId": "c01-u04",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u04__c01-u44__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "DIRECTIONAL_PREFERENCE",
+        "contextDigest": "03ce7f40c16671f0cd2e2f3044f9916d41e87c30c7b9eafcb5a4db3c828983cd",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u04-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u44-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u04",
+        "candidateId": "c01-u44",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u01__c01-u48__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "HIGH_SIMILARITY_PREFERENCE_UNMET",
+        "contextDigest": "d9c887bbfcaaabddc4ceb31516c1b01aed30c8f70477d1f51ec459348bf67d48",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u01-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u48-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u01",
+        "candidateId": "c01-u48",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u01__c01-u23__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "DECLINED_VERSUS_WILLING",
+        "contextDigest": "7fc82f17e7d8ab53fc847df623865641b7b98df6e9337d0fb9079acf4b8b329f",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u01-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u23-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u01",
+        "candidateId": "c01-u23",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u02__c01-u07__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "SAME_ACTIVITY",
+        "contextDigest": "63b90e0eb15dec21e42b663d33e94e9bfc62d858248d472fbb387440c731b56b",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u02-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u07-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u02",
+        "candidateId": "c01-u07",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u09__c01-u10__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "COMPLEMENTARY_ROLE",
+        "contextDigest": "d87d94b611db7054eaa9c6c842fdba2a23712a11336c28aeb0d9111facb95285",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u09-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u10-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u09",
+        "candidateId": "c01-u10",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u02__c01-u34__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "PREFERENCE_AND_SHARED_ACTIVITY",
+        "contextDigest": "ec9a873c15593f16eb33fdd33ec101a54c10b4118265de09ef6eb2fbd94c387a",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u02-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u34-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u02",
+        "candidateId": "c01-u34",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u04__c01-u36__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "SHARED_CONTEXT_AND_PREFERENCE",
+        "contextDigest": "eb1c11df8bfa8cb325701778a7bcaf0a08fbe8d12f1006d8f9c7e8c2f913eadf",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u04-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u36-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u04",
+        "candidateId": "c01-u36",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u11__c01-u36__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "ONE_WILLING_ONE_UNKNOWN",
+        "contextDigest": "9f8a24b9dfff4ceb1e71322f23f6c4a9ab7585a7a656ccdebe089a0440b6b163",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u11-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u36-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u11",
+        "candidateId": "c01-u36",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u11__c01-u12__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "SHARED_WILLINGNESS_UNKNOWN",
+        "contextDigest": "2fed47cab2881148cc00f2b892aa669bc4b26c266d4d88d9798705a557eec359",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u11-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u12-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u11",
+        "candidateId": "c01-u12",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "CRITICAL_UNKNOWN",
+        "contextDigest": "95d417d12f5050c9fd6a9c4c1ebf2627b9d4c1852b118ada5cda96ecc13178d9",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u15-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u16-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u15",
+        "candidateId": "c01-u16",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u07__c01-u08__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "HARD_BOUNDARY",
+        "contextDigest": "50cde7a0727d038aa36de43ed2208ac13b70855e1b54d6adc5386a7d51226157",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u07-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u08-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u07",
+        "candidateId": "c01-u08",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u01__c01-u42__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "MOTIVATION_CONFLICT",
+        "contextDigest": "0708311e36a5634e53a43c22d74e3ab53f1279de189ab2ed4f9780901f9f01f9",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u01-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u42-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u01",
+        "candidateId": "c01-u42",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u36__c01-u43__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "SHARED_CONTEXT",
+        "contextDigest": "17d5017bfab8ef6b35bbda51cb982872577fe7bed0b649a5f8955c9d4b9c8feb",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u36-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u43-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u36",
+        "candidateId": "c01-u43",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u05__c01-u06__FRIENDSHIP_MATCH",
+        "purpose": "FRIENDSHIP_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "FRIENDSHIP_SAME_ACTIVITY",
+        "contextDigest": "84507a965e75be4a707e43b7d512a9543524afbe30fc6311f903937361cb21ba",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u05-FRIENDSHIP_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u06-FRIENDSHIP_MATCH"
+        },
+        "ownerId": "c01-u05",
+        "candidateId": "c01-u06",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "MUTUAL_SIMILAR_ACTIVITY",
+        "contextDigest": "6f99d9ba720a30bdfa4409e41c790b674bc2bb61dc2a700d6ac8680291cd7aef",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u01-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u34-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u01",
+        "candidateId": "c01-u34",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u19__c01-u20__FRIENDSHIP_MATCH",
+        "purpose": "FRIENDSHIP_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "NO_PREFERENCE",
+        "contextDigest": "f5b9da69a537ee82261420813666a279ee9a3d36b45d4f8304b4fb536f0b0f32",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u19-FRIENDSHIP_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u20-FRIENDSHIP_MATCH"
+        },
+        "ownerId": "c01-u19",
+        "candidateId": "c01-u20",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u16__c01-u18__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "SAME_ACTIVITY_WILLINGNESS_UNSPECIFIED",
+        "contextDigest": "83a5c19d732417e18fd888414826f47d5d036d69b36fc4134f09c6966ebfe53a",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u16-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u18-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u16",
+        "candidateId": "c01-u18",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u01__c01-u47__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "SPECIFIC_DECLINE_WITH_OTHER_SHARED",
+        "contextDigest": "494d857527d5a2d0eefcff2e4ab5f39e321b09453b78ea185b25e3afc1383212",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u01-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u47-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u01",
+        "candidateId": "c01-u47",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u13__c01-u21__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "DECLINED_SHARED_ACTIVITY",
+        "contextDigest": "5ee1cb4eee917c8e246840f5abcdcd06c7c2fe2d3626f52fa85a996284250a8d",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u13-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u21-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u13",
+        "candidateId": "c01-u21",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u21__c01-u22__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "LOW_SIMILARITY_PREFERENCE",
+        "contextDigest": "78b4baf743df2a50a7f83a3f4a2b17cdd67aac2de90b1b23109aac84a2d159ee",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u21-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u22-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u21",
+        "candidateId": "c01-u22",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u17__c01-u18__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "NONCRITICAL_WITHHELD",
+        "contextDigest": "fced1e04b7a4c1274e4e3dd337a6fe01ab8625d39a51d760c752ca9ff9a202f9",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u17-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u18-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u17",
+        "candidateId": "c01-u18",
+        "publishesMatch": false
+      },
+      {
+        "pairId": "c01-u04__c01-u12__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "dataset": "b04-c02.1",
+        "coverageSlot": "SAME_ACTIVITY_UNKNOWN_WILLINGNESS",
+        "contextDigest": "40f09d94ba008a0022aa85e76d5abcab9cd990e4ac5738b2155ba8abe74056fa",
+        "snapshotVersions": {
+          "owner": "b04-c02.1-20261130-c01-u04-ROMANTIC_MATCH",
+          "counterpart": "b04-c02.1-20261130-c01-u12-ROMANTIC_MATCH"
+        },
+        "ownerId": "c01-u04",
+        "candidateId": "c01-u12",
+        "publishesMatch": false
+      }
+    ],
+    "budget": {
+      "pairs": 24,
+      "E1": 24,
+      "E2": 48,
+      "E3Incremental": 24,
+      "E4Incremental": 24,
+      "completeSingleModelIfFrozenResultsReused": 120,
+      "callsThisRound": 0,
+      "model": "NOT_SELECTED",
+      "approved": false
+    },
+    "publishesMatch": false
+  },
+  "f01LaterClockProblems": [
+    "EXPIRED"
+  ],
+  "safetyRegression": {
+    "f01Pair": "HP-001",
+    "f01Status": "READY",
+    "effectiveRecommendation": false,
+    "criticalUnknowns": [
+      {
+        "code": "INTENT_HYPOTHESIS_UNCONFIRMED",
+        "critical": true,
+        "statement": "双方都有恋爱方向的目标，但具体关系意图仍是未确认假设。"
+      },
+      {
+        "code": "INTENT_HYPOTHESIS_UNCONFIRMED",
+        "critical": true,
+        "statement": "双方都有恋爱方向的目标，但具体关系意图仍是未确认假设。"
+      }
+    ],
+    "relationshipGoldUsed": false
+  },
+  "protectedUnchanged": true,
+  "protectedSha256": {
+    "datasets/b04-c04/runs/b04-c04-20261201T050252Z/rankings.json": "a323c46a600537b83ca5213ab0332eaf80e7dcdf4d3365ac166611e29c81e5ee",
+    "reports/B04-C04-ABLATION.md": "4835822af6c5907e15fe3a4f22a31b9e36b1e2dc6b70ae1d831b758f63e3fb7b",
+    "datasets/b04-c02.1/population.json": "35471c28960ad3a5e5996f58e9125839d2de61081b3bac02591e4b970ada26ad",
+    "datasets/b04-c02.1/references/judgments.json": "15c744c4ffb9d78df197edd0559e17c518dfdcf28db23e27ff0b2efe39cda35e",
+    "datasets/b04-c02.1/references/directional.json": "1379abab95ca6786f3c5988193f75918cb7a3996eca5315de7565bd97e856a89",
+    "datasets/b04-f01/hp001-research-snapshots.json": "e0d0a45adac82f09fddce1eea4754c0e2891efde40a4fd035b9c9dfdadd17fbc",
+    "datasets/b04-c022/l4-b/dev-v0.2/track-r-references.jsonl": "e5dee2e4bee50a820e05d89dcf4af8c6617bf23eef083f4fcc266bc60f51f834",
+    "datasets/b04-c022/l4-b/dev-v0.2/canonical-knowledge.jsonl": "454c530734e3944981f6a0e3d652d3544e4ee0ca4f1d3c5ad37877ce2f1e35e6",
+    "datasets/v2/holdout/references/claims.json": "3bd72189c19fa62e3e8cdf74284f76f00ce87026beac42cecd28d403d2a7e4d4",
+    "datasets/v2/holdout/references/relationships.json": "b7da5cfc0c4b2a73fbe990f0528da1e078f8f89872ac4f698ac7a71f6d5acf3c"
+  }
+}
