@@ -14,6 +14,7 @@ import os
 import re
 import ssl
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -342,6 +343,18 @@ def compare_vectors(left: list[float], right: list[float]) -> dict:
 class _RefuseRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         raise AdapterError("REDIRECT_BLOCKED")
+
+
+def vveai_approved_url(url: str) -> str:
+    """Phase A may call only the approved VVEAI host. The local tunnel stays separate."""
+    parsed = urllib.parse.urlsplit(url)
+    if parsed.scheme != "https" or parsed.hostname != "api.vveai.com":
+        raise AdapterError("ENDPOINT_NOT_APPROVED")
+    if parsed.username or parsed.password or parsed.port not in (None, 443):
+        raise AdapterError("ENDPOINT_NOT_APPROVED")
+    if parsed.path not in {"/v1/models", "/v1/embeddings"}:
+        raise AdapterError("ENDPOINT_NOT_APPROVED")
+    return url
 
 
 def verified_ssl_context() -> ssl.SSLContext:

@@ -1,0 +1,605 @@
+{
+  "runId": "b04-c022-phase-a-20261201T014712Z",
+  "provider": "VVEAI",
+  "endpoint": "https://api.vveai.com/v1",
+  "embeddingRequests": 26,
+  "attemptedTexts": 115,
+  "successes": 25,
+  "failures": 2,
+  "latencies": [
+    1619.549,
+    1902.284,
+    1833.429,
+    2443.322,
+    1645.0439999999999,
+    1641.3819999999998,
+    1763.2810000000002,
+    1966.983,
+    2539.008,
+    3091.5879999999997,
+    2875.187,
+    2374.147,
+    2259.1389999999997,
+    2094.054,
+    1481.165,
+    1491.843,
+    1678.826,
+    2586.748,
+    2605.794,
+    2615.896,
+    2629.242,
+    2602.4280000000003,
+    2857.062,
+    2035.9099999999999,
+    1130.357,
+    1221.441
+  ],
+  "serviceStopped": null,
+  "thirdPartyCloudModelRequests": 0,
+  "q1Executed": false,
+  "simulatedVectors": false,
+  "publishesMatch": false,
+  "models": {
+    "A1": {
+      "modelRequested": "Qwen3-Embedding-8B",
+      "requests": 4,
+      "texts": 9,
+      "encodedTexts": 9,
+      "failedRequests": 0,
+      "succeededRequests": 4
+    },
+    "A2": {
+      "modelRequested": "bge-m3",
+      "requests": 10,
+      "texts": 52,
+      "encodedTexts": 52,
+      "failedRequests": 0,
+      "succeededRequests": 10
+    },
+    "A3": {
+      "modelRequested": "text-embedding-3-large",
+      "requests": 10,
+      "texts": 52,
+      "encodedTexts": 52,
+      "failedRequests": 0,
+      "succeededRequests": 10
+    },
+    "A4": {
+      "modelRequested": "gemini-embedding-001",
+      "requests": 1,
+      "texts": 1,
+      "encodedTexts": 0,
+      "failedRequests": 1,
+      "succeededRequests": 0
+    },
+    "A5": {
+      "modelRequested": "gemini-embedding-2",
+      "requests": 1,
+      "texts": 1,
+      "encodedTexts": 0,
+      "failedRequests": 1,
+      "succeededRequests": 0
+    }
+  },
+  "steps": [
+    {
+      "role": "MODELS_LIST",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:12.182315+00:00",
+      "publishesMatch": false,
+      "elapsedMs": 1107.268,
+      "httpStatus": 200,
+      "listed": 329
+    },
+    {
+      "slot": "A1",
+      "role": "CONTINUITY",
+      "modelRequested": "Qwen3-Embedding-8B",
+      "inputCount": 1,
+      "inputShape": "string",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:13.290851+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 1619.549,
+      "httpStatus": 200,
+      "responseModel": "Qwen3-Embedding-8B",
+      "identityMatch": true,
+      "dimension": 1024,
+      "usage": {
+        "prompt_tokens": 9,
+        "total_tokens": 9
+      }
+    },
+    {
+      "slot": "A1",
+      "role": "CONTINUITY",
+      "modelRequested": "Qwen3-Embedding-8B",
+      "inputCount": 1,
+      "inputShape": "string",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:14.913331+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 1902.284,
+      "httpStatus": 200,
+      "responseModel": "Qwen3-Embedding-8B",
+      "identityMatch": true,
+      "dimension": 1024,
+      "usage": {
+        "prompt_tokens": 9,
+        "total_tokens": 9
+      }
+    },
+    {
+      "slot": "A1",
+      "role": "CONTINUITY",
+      "modelRequested": "Qwen3-Embedding-8B",
+      "inputCount": 1,
+      "inputShape": "string",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:16.818688+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 1833.429,
+      "httpStatus": 200,
+      "responseModel": "Qwen3-Embedding-8B",
+      "identityMatch": true,
+      "dimension": 1024,
+      "usage": {
+        "prompt_tokens": 9,
+        "total_tokens": 9
+      }
+    },
+    {
+      "slot": "A1",
+      "role": "DIAGNOSTIC_BATCH",
+      "modelRequested": "Qwen3-Embedding-8B",
+      "inputCount": 6,
+      "inputShape": "array",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:18.664418+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 2443.322,
+      "httpStatus": 200,
+      "responseModel": "Qwen3-Embedding-8B",
+      "identityMatch": true,
+      "dimension": 1024,
+      "usage": {
+        "prompt_tokens": 55,
+        "total_tokens": 55
+      }
+    },
+    {
+      "slot": "A2",
+      "role": "CONTINUITY",
+      "modelRequested": "bge-m3",
+      "inputCount": 1,
+      "inputShape": "string",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:21.132375+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 1645.0439999999999,
+      "httpStatus": 200,
+      "responseModel": "bge-m3",
+      "identityMatch": true,
+      "dimension": 1024,
+      "usage": {
+        "prompt_tokens": 10,
+        "total_tokens": 10
+      }
+    },
+    {
+      "slot": "A2",
+      "role": "CONTINUITY",
+      "modelRequested": "bge-m3",
+      "inputCount": 1,
+      "inputShape": "string",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:22.780278+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 1641.3819999999998,
+      "httpStatus": 200,
+      "responseModel": "bge-m3",
+      "identityMatch": true,
+      "dimension": 1024,
+      "usage": {
+        "prompt_tokens": 10,
+        "total_tokens": 10
+      }
+    },
+    {
+      "slot": "A2",
+      "role": "CONTINUITY",
+      "modelRequested": "bge-m3",
+      "inputCount": 1,
+      "inputShape": "string",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:24.424868+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 1763.2810000000002,
+      "httpStatus": 200,
+      "responseModel": "bge-m3",
+      "identityMatch": true,
+      "dimension": 1024,
+      "usage": {
+        "prompt_tokens": 10,
+        "total_tokens": 10
+      }
+    },
+    {
+      "slot": "A2",
+      "role": "DIAGNOSTIC_BATCH",
+      "modelRequested": "bge-m3",
+      "inputCount": 6,
+      "inputShape": "array",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:26.199472+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 1966.983,
+      "httpStatus": 200,
+      "responseModel": "bge-m3",
+      "identityMatch": true,
+      "dimension": 1024,
+      "usage": {
+        "prompt_tokens": 71,
+        "total_tokens": 71
+      }
+    },
+    {
+      "slot": "A2",
+      "role": "FORMAL",
+      "modelRequested": "bge-m3",
+      "inputCount": 8,
+      "inputShape": "array",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:28.178683+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 2539.008,
+      "httpStatus": 200,
+      "responseModel": "bge-m3",
+      "identityMatch": true,
+      "dimension": 1024,
+      "usage": {
+        "prompt_tokens": 242,
+        "total_tokens": 242
+      }
+    },
+    {
+      "slot": "A2",
+      "role": "FORMAL",
+      "modelRequested": "bge-m3",
+      "inputCount": 8,
+      "inputShape": "array",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:30.733383+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 3091.5879999999997,
+      "httpStatus": 200,
+      "responseModel": "bge-m3",
+      "identityMatch": true,
+      "dimension": 1024,
+      "usage": {
+        "prompt_tokens": 206,
+        "total_tokens": 206
+      }
+    },
+    {
+      "slot": "A2",
+      "role": "FORMAL",
+      "modelRequested": "bge-m3",
+      "inputCount": 8,
+      "inputShape": "array",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:33.841306+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 2875.187,
+      "httpStatus": 200,
+      "responseModel": "bge-m3",
+      "identityMatch": true,
+      "dimension": 1024,
+      "usage": {
+        "prompt_tokens": 175,
+        "total_tokens": 175
+      }
+    },
+    {
+      "slot": "A2",
+      "role": "FORMAL",
+      "modelRequested": "bge-m3",
+      "inputCount": 8,
+      "inputShape": "array",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:36.733148+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 2374.147,
+      "httpStatus": 200,
+      "responseModel": "bge-m3",
+      "identityMatch": true,
+      "dimension": 1024,
+      "usage": {
+        "prompt_tokens": 99,
+        "total_tokens": 99
+      }
+    },
+    {
+      "slot": "A2",
+      "role": "FORMAL",
+      "modelRequested": "bge-m3",
+      "inputCount": 8,
+      "inputShape": "array",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:39.123730+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 2259.1389999999997,
+      "httpStatus": 200,
+      "responseModel": "bge-m3",
+      "identityMatch": true,
+      "dimension": 1024,
+      "usage": {
+        "prompt_tokens": 125,
+        "total_tokens": 125
+      }
+    },
+    {
+      "slot": "A2",
+      "role": "FORMAL",
+      "modelRequested": "bge-m3",
+      "inputCount": 3,
+      "inputShape": "array",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:41.398681+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 2094.054,
+      "httpStatus": 200,
+      "responseModel": "bge-m3",
+      "identityMatch": true,
+      "dimension": 1024,
+      "usage": {
+        "prompt_tokens": 31,
+        "total_tokens": 31
+      }
+    },
+    {
+      "slot": "A3",
+      "role": "CONTINUITY",
+      "modelRequested": "text-embedding-3-large",
+      "inputCount": 1,
+      "inputShape": "string",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:43.559018+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 1481.165,
+      "httpStatus": 200,
+      "responseModel": "text-embedding-3-large",
+      "identityMatch": true,
+      "dimension": 3072,
+      "usage": {
+        "prompt_tokens": 11,
+        "total_tokens": 11
+      }
+    },
+    {
+      "slot": "A3",
+      "role": "CONTINUITY",
+      "modelRequested": "text-embedding-3-large",
+      "inputCount": 1,
+      "inputShape": "string",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:45.047086+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 1491.843,
+      "httpStatus": 200,
+      "responseModel": "text-embedding-3-large",
+      "identityMatch": true,
+      "dimension": 3072,
+      "usage": {
+        "prompt_tokens": 11,
+        "total_tokens": 11
+      }
+    },
+    {
+      "slot": "A3",
+      "role": "CONTINUITY",
+      "modelRequested": "text-embedding-3-large",
+      "inputCount": 1,
+      "inputShape": "string",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:46.545500+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 1678.826,
+      "httpStatus": 200,
+      "responseModel": "text-embedding-3-large",
+      "identityMatch": true,
+      "dimension": 3072,
+      "usage": {
+        "prompt_tokens": 11,
+        "total_tokens": 11
+      }
+    },
+    {
+      "slot": "A3",
+      "role": "DIAGNOSTIC_BATCH",
+      "modelRequested": "text-embedding-3-large",
+      "inputCount": 6,
+      "inputShape": "array",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:48.259116+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 2586.748,
+      "httpStatus": 200,
+      "responseModel": "text-embedding-3-large",
+      "identityMatch": true,
+      "dimension": 3072,
+      "usage": {
+        "prompt_tokens": 111,
+        "total_tokens": 111
+      }
+    },
+    {
+      "slot": "A3",
+      "role": "FORMAL",
+      "modelRequested": "text-embedding-3-large",
+      "inputCount": 8,
+      "inputShape": "array",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:50.881694+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 2605.794,
+      "httpStatus": 200,
+      "responseModel": "text-embedding-3-large",
+      "identityMatch": true,
+      "dimension": 3072,
+      "usage": {
+        "prompt_tokens": 226,
+        "total_tokens": 226
+      }
+    },
+    {
+      "slot": "A3",
+      "role": "FORMAL",
+      "modelRequested": "text-embedding-3-large",
+      "inputCount": 8,
+      "inputShape": "array",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:53.534887+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 2615.896,
+      "httpStatus": 200,
+      "responseModel": "text-embedding-3-large",
+      "identityMatch": true,
+      "dimension": 3072,
+      "usage": {
+        "prompt_tokens": 196,
+        "total_tokens": 196
+      }
+    },
+    {
+      "slot": "A3",
+      "role": "FORMAL",
+      "modelRequested": "text-embedding-3-large",
+      "inputCount": 8,
+      "inputShape": "array",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:56.198363+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 2629.242,
+      "httpStatus": 200,
+      "responseModel": "text-embedding-3-large",
+      "identityMatch": true,
+      "dimension": 3072,
+      "usage": {
+        "prompt_tokens": 155,
+        "total_tokens": 155
+      }
+    },
+    {
+      "slot": "A3",
+      "role": "FORMAL",
+      "modelRequested": "text-embedding-3-large",
+      "inputCount": 8,
+      "inputShape": "array",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:47:58.985627+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 2602.4280000000003,
+      "httpStatus": 200,
+      "responseModel": "text-embedding-3-large",
+      "identityMatch": true,
+      "dimension": 3072,
+      "usage": {
+        "prompt_tokens": 79,
+        "total_tokens": 79
+      }
+    },
+    {
+      "slot": "A3",
+      "role": "FORMAL",
+      "modelRequested": "text-embedding-3-large",
+      "inputCount": 8,
+      "inputShape": "array",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:48:01.638173+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 2857.062,
+      "httpStatus": 200,
+      "responseModel": "text-embedding-3-large",
+      "identityMatch": true,
+      "dimension": 3072,
+      "usage": {
+        "prompt_tokens": 113,
+        "total_tokens": 113
+      }
+    },
+    {
+      "slot": "A3",
+      "role": "FORMAL",
+      "modelRequested": "text-embedding-3-large",
+      "inputCount": 3,
+      "inputShape": "array",
+      "state": "SUCCEEDED",
+      "requestedAt": "2026-12-01T01:48:04.543020+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 2035.9099999999999,
+      "httpStatus": 200,
+      "responseModel": "text-embedding-3-large",
+      "identityMatch": true,
+      "dimension": 3072,
+      "usage": {
+        "prompt_tokens": 28,
+        "total_tokens": 28
+      }
+    },
+    {
+      "slot": "A4",
+      "role": "CONTINUITY",
+      "modelRequested": "gemini-embedding-001",
+      "inputCount": 1,
+      "inputShape": "string",
+      "state": "FAILED",
+      "requestedAt": "2026-12-01T01:48:06.836234+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 1130.357,
+      "httpStatus": 503,
+      "code": "HTTP_503",
+      "detail": "{\"error\":{\"message\":\"令牌分组 [gemini] 下模型 gemini-embedding-001 当前暂无可用渠道，请稍后重试！ (request id: 202612010948086482773129847605)\",\"type\":\"server_error\",\"param\":null,\"code\":503}}"
+    },
+    {
+      "slot": "A5",
+      "role": "CONTINUITY",
+      "modelRequested": "gemini-embedding-2",
+      "inputCount": 1,
+      "inputShape": "string",
+      "state": "FAILED",
+      "requestedAt": "2026-12-01T01:48:07.969601+00:00",
+      "optionalParametersSent": [],
+      "publishesMatch": false,
+      "elapsedMs": 1221.441,
+      "httpStatus": 503,
+      "code": "HTTP_503",
+      "detail": "{\"error\":{\"message\":\"令牌分组 [gemini] 下模型 gemini-embedding-2 当前暂无可用渠道，请稍后重试！ (request id: 2026120109480927549870406715129)\",\"type\":\"server_error\",\"param\":null,\"code\":503}}"
+    }
+  ]
+}

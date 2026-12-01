@@ -1,0 +1,15 @@
+{
+  "runId": "b04-c022-phase-a-20261201T014712Z",
+  "sourceRun": "b04-c022-l3-20261201T005218Z",
+  "localVectorsReencoded": false,
+  "frozenHashes": {
+    "request-plan.json": "1af861d0a22740c0e400fb4510dfb92baa361799b5f8e7c514cb3c15d421db0e",
+    "projection-manifest.json": "33014dd3733f3c3988a52b8fdc200b6fb048a9df614bd8003e849e7707c3cd40",
+    "l3-rankings.json": "d5cf4c93180c20b6eb131e6b7ad5480eacd0d134a6bc22fc7d19b63cff3f7306",
+    "l3-qwen.json": "8db7a26c7487499d8a23359908699123f73b8c1579b0443659c459d68a3eca81",
+    "l3-bge.json": "819b790bbf9a0d687d3651fcd7b7d351303cc789034a8698034bc288d9ac21bc",
+    "c021-retrieval.json": "8e581475a6470aaf41495882c4a72dbd10d26aff98a3280703cce68e46ecc7f9"
+  },
+  "publishesMatch": false,
+  "keyWritten": false
+}

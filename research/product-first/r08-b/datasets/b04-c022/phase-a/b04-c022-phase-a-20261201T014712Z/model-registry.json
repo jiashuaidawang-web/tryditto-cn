@@ -1,0 +1,190 @@
+{
+  "runId": "b04-c022-phase-a-20261201T014712Z",
+  "provider": "VVEAI",
+  "endpoint": "https://api.vveai.com/v1",
+  "models": [
+    {
+      "slot": "A1",
+      "modelRequested": "Qwen3-Embedding-8B",
+      "provider": "VVEAI",
+      "endpoint": "https://api.vveai.com/v1",
+      "listedByProvider": true,
+      "providerDeclaredModel": "Qwen3-Embedding-8B",
+      "modelReturned": "Qwen3-Embedding-8B",
+      "actualBackendRevision": "BACKEND_UNVERIFIED",
+      "modelIdentityStatus": "PROVIDER_DECLARED",
+      "taskType": "UNKNOWN",
+      "instructionMode": "Q0",
+      "actualDimension": 1024,
+      "normalizationStatus": "CLIENT_NORMALIZED",
+      "stability": "FAIL",
+      "arrayInput": true,
+      "status": "STABILITY_FAILED",
+      "publishesMatch": false,
+      "stabilityDetail": {
+        "pairs": [
+          {
+            "rawCosine": 0.9998859347692036,
+            "rawMaxAbsoluteError": 0.0012035805266350508,
+            "normalizedMaxAbsoluteError": 0.0023872143758762844,
+            "passed": false,
+            "publishesMatch": false
+          },
+          {
+            "rawCosine": 0.9998252695858644,
+            "rawMaxAbsoluteError": 0.001835063099861145,
+            "normalizedMaxAbsoluteError": 0.0035829201236427244,
+            "passed": false,
+            "publishesMatch": false
+          },
+          {
+            "rawCosine": 0.9998340058236472,
+            "rawMaxAbsoluteError": 0.0020664967596530914,
+            "normalizedMaxAbsoluteError": 0.004077959924550137,
+            "passed": false,
+            "publishesMatch": false
+          }
+        ],
+        "passed": false,
+        "toleranceRelaxed": false,
+        "publishesMatch": false
+      }
+    },
+    {
+      "slot": "A2",
+      "modelRequested": "bge-m3",
+      "provider": "VVEAI",
+      "endpoint": "https://api.vveai.com/v1",
+      "listedByProvider": true,
+      "providerDeclaredModel": "bge-m3",
+      "modelReturned": "bge-m3",
+      "actualBackendRevision": "BACKEND_UNVERIFIED",
+      "modelIdentityStatus": "PROVIDER_DECLARED",
+      "taskType": "UNKNOWN",
+      "instructionMode": "Q0",
+      "actualDimension": 1024,
+      "normalizationStatus": "NATIVE_UNIT",
+      "stability": "PASS",
+      "arrayInput": true,
+      "status": "RAN",
+      "publishesMatch": false,
+      "stabilityDetail": {
+        "pairs": [
+          {
+            "rawCosine": 0.9999999999999998,
+            "rawMaxAbsoluteError": 0.0,
+            "normalizedMaxAbsoluteError": 0.0,
+            "passed": true,
+            "publishesMatch": false
+          },
+          {
+            "rawCosine": 0.9999999999999998,
+            "rawMaxAbsoluteError": 0.0,
+            "normalizedMaxAbsoluteError": 0.0,
+            "passed": true,
+            "publishesMatch": false
+          },
+          {
+            "rawCosine": 0.9999999999999998,
+            "rawMaxAbsoluteError": 0.0,
+            "normalizedMaxAbsoluteError": 0.0,
+            "passed": true,
+            "publishesMatch": false
+          }
+        ],
+        "passed": true,
+        "toleranceRelaxed": false,
+        "publishesMatch": false
+      }
+    },
+    {
+      "slot": "A3",
+      "modelRequested": "text-embedding-3-large",
+      "provider": "VVEAI",
+      "endpoint": "https://api.vveai.com/v1",
+      "listedByProvider": true,
+      "providerDeclaredModel": "text-embedding-3-large",
+      "modelReturned": "text-embedding-3-large",
+      "actualBackendRevision": "BACKEND_UNVERIFIED",
+      "modelIdentityStatus": "PROVIDER_DECLARED",
+      "taskType": "UNKNOWN",
+      "instructionMode": "Q0",
+      "actualDimension": 3072,
+      "normalizationStatus": "NATIVE_UNIT",
+      "stability": "PASS",
+      "arrayInput": true,
+      "status": "RAN",
+      "publishesMatch": false,
+      "stabilityDetail": {
+        "pairs": [
+          {
+            "rawCosine": 1.0000000000000002,
+            "rawMaxAbsoluteError": 0.0,
+            "normalizedMaxAbsoluteError": 0.0,
+            "passed": true,
+            "publishesMatch": false
+          },
+          {
+            "rawCosine": 1.0000000000000002,
+            "rawMaxAbsoluteError": 0.0,
+            "normalizedMaxAbsoluteError": 0.0,
+            "passed": true,
+            "publishesMatch": false
+          },
+          {
+            "rawCosine": 1.0000000000000002,
+            "rawMaxAbsoluteError": 0.0,
+            "normalizedMaxAbsoluteError": 0.0,
+            "passed": true,
+            "publishesMatch": false
+          }
+        ],
+        "passed": true,
+        "toleranceRelaxed": false,
+        "publishesMatch": false
+      }
+    },
+    {
+      "slot": "A4",
+      "modelRequested": "gemini-embedding-001",
+      "provider": "VVEAI",
+      "endpoint": "https://api.vveai.com/v1",
+      "listedByProvider": true,
+      "providerDeclaredModel": null,
+      "modelReturned": null,
+      "actualBackendRevision": "BACKEND_UNVERIFIED",
+      "modelIdentityStatus": "PROVIDER_DECLARED",
+      "taskType": "UNKNOWN",
+      "instructionMode": "Q0",
+      "actualDimension": null,
+      "normalizationStatus": null,
+      "stability": "NOT_RUN",
+      "arrayInput": "NOT_RUN",
+      "status": "HTTP_503",
+      "publishesMatch": false,
+      "normalizationObserved": false
+    },
+    {
+      "slot": "A5",
+      "modelRequested": "gemini-embedding-2",
+      "provider": "VVEAI",
+      "endpoint": "https://api.vveai.com/v1",
+      "listedByProvider": true,
+      "providerDeclaredModel": null,
+      "modelReturned": null,
+      "actualBackendRevision": "BACKEND_UNVERIFIED",
+      "modelIdentityStatus": "PROVIDER_DECLARED",
+      "taskType": "UNKNOWN",
+      "instructionMode": "Q0",
+      "actualDimension": null,
+      "normalizationStatus": null,
+      "stability": "NOT_RUN",
+      "arrayInput": "NOT_RUN",
+      "status": "HTTP_503",
+      "publishesMatch": false,
+      "normalizationObserved": false
+    }
+  ],
+  "officialDirectClaim": false,
+  "publishesMatch": false
+}

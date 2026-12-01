@@ -1,0 +1,11 @@
+{
+  "runId": "b04-c022-phase-a-20261201T014712Z",
+  "formalTexts": 43,
+  "diagnosticTexts": 6,
+  "continuityRepeats": 3,
+  "batchSize": 8,
+  "optionalParameters": [],
+  "instructionMode": "Q0",
+  "taskType": "UNKNOWN",
+  "publishesMatch": false
+}
