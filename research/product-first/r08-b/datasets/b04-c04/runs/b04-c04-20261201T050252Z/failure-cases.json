@@ -1,0 +1,314 @@
+{
+  "failures": [
+    {
+      "dataset": "b04-c02.1-L1",
+      "kind": "EXPLICIT_CONFLICT_IN_TOP_K",
+      "slice": "c01-u01|ROMANTIC_MATCH",
+      "candidateIds": [
+        "c01-u42"
+      ],
+      "k": 10
+    },
+    {
+      "dataset": "b04-c02.1-L1",
+      "kind": "EXPLICIT_CONFLICT_IN_TOP_K",
+      "slice": "c01-u02|ROMANTIC_MATCH",
+      "candidateIds": [
+        "c01-u42"
+      ],
+      "k": 10
+    },
+    {
+      "dataset": "b04-c02.1-L1",
+      "kind": "FUSION_DROPPED_KNOWN_POSITIVE",
+      "slice": "c01-u22|ROMANTIC_MATCH",
+      "candidateIds": [
+        "c01-u21"
+      ],
+      "k": 10
+    },
+    {
+      "dataset": "b04-c02.1-L2",
+      "kind": "EXPLICIT_CONFLICT_IN_TOP_K",
+      "slice": "c01-u01|ROMANTIC_MATCH",
+      "candidateIds": [
+        "c01-u42"
+      ],
+      "k": 10
+    },
+    {
+      "dataset": "b04-c02.1-L2",
+      "kind": "EXPLICIT_CONFLICT_IN_TOP_K",
+      "slice": "c01-u02|ROMANTIC_MATCH",
+      "candidateIds": [
+        "c01-u42"
+      ],
+      "k": 10
+    },
+    {
+      "dataset": "b04-c02.1-A3",
+      "kind": "EXPLICIT_CONFLICT_IN_TOP_K",
+      "slice": "c01-u01|ROMANTIC_MATCH",
+      "candidateIds": [
+        "c01-u42"
+      ],
+      "k": 10
+    },
+    {
+      "dataset": "b04-c02.1-A3",
+      "kind": "EXPLICIT_CONFLICT_IN_TOP_K",
+      "slice": "c01-u02|ROMANTIC_MATCH",
+      "candidateIds": [
+        "c01-u42"
+      ],
+      "k": 10
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "rcbf8947628b863e89872",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r04e1883deebdeacf6d53",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r280a77b20c9a4f1429ed",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r21d120bc3aed3b4a99fb",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "rf858cb7411a1b214a475",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r5efd4e8dd48067c83015",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "rde4677d4167ba4404b1b",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r49455c668da32239027a",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "EXPLICIT_CONFLICT_IN_TOP_K",
+      "slice": "r629b6b8f43b6238cef3c",
+      "candidateIds": [
+        "bce8ba1b2ffb8017a4c30"
+      ],
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r77899f2093301e21045e",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "rb2e2c3090dcf53627439",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "rc02d78ecb29c7851466d",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r29ce044df929310463be",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r31b008e66a963ce007de",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r71d9e79344646358ce88",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "rf65888199195cf2ad94d",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L1",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r88402781256dfa02121e",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EXPANDED-L1",
+      "kind": "EXPLICIT_CONFLICT_IN_TOP_K",
+      "slice": "r629b6b8f43b6238cef3c",
+      "candidateIds": [
+        "bce8ba1b2ffb8017a4c30"
+      ],
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EXPANDED-L1",
+      "kind": "EXPLICIT_CONFLICT_IN_TOP_K",
+      "slice": "r77899f2093301e21045e",
+      "candidateIds": [
+        "b57c84ab0e664bd8258d4"
+      ],
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "rcbf8947628b863e89872",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r04e1883deebdeacf6d53",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r280a77b20c9a4f1429ed",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r21d120bc3aed3b4a99fb",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "rf858cb7411a1b214a475",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r5efd4e8dd48067c83015",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "rde4677d4167ba4404b1b",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r49455c668da32239027a",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "EXPLICIT_CONFLICT_IN_TOP_K",
+      "slice": "r629b6b8f43b6238cef3c",
+      "candidateIds": [
+        "bce8ba1b2ffb8017a4c30"
+      ],
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r77899f2093301e21045e",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "rb2e2c3090dcf53627439",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "rc02d78ecb29c7851466d",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r29ce044df929310463be",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r31b008e66a963ce007de",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r71d9e79344646358ce88",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "rf65888199195cf2ad94d",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EQUAL-L2",
+      "kind": "C2_EMPTY_WITH_KNOWN_POSITIVE",
+      "slice": "r88402781256dfa02121e",
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EXPANDED-L2",
+      "kind": "EXPLICIT_CONFLICT_IN_TOP_K",
+      "slice": "r629b6b8f43b6238cef3c",
+      "candidateIds": [
+        "bce8ba1b2ffb8017a4c30"
+      ],
+      "k": 5
+    },
+    {
+      "dataset": "l4b-EXPANDED-L2",
+      "kind": "EXPLICIT_CONFLICT_IN_TOP_K",
+      "slice": "r77899f2093301e21045e",
+      "candidateIds": [
+        "b57c84ab0e664bd8258d4"
+      ],
+      "k": 5
+    }
+  ],
+  "publishesMatch": false
+}
