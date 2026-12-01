@@ -1,0 +1,29 @@
+{
+  "written": true,
+  "doesNotReplaceDevV02": true,
+  "items": [
+    {
+      "caseId": "r12436d5c7ebb60ec4b5b",
+      "candidateId": "b0cec0522ce714318a980",
+      "dimensions": [
+        "preferenceSatisfaction:A_TO_B",
+        "preferenceSatisfaction:B_TO_A",
+        "experienceOpportunity",
+        "relationshipHypothesis"
+      ],
+      "status": "REVIEWED_BY_CHATGPT",
+      "notHumanGold": true,
+      "note": "双向偏好、一次作品交流和限定关系假设有文本支持。"
+    },
+    {
+      "caseId": "s3c16d274e9e086901788",
+      "comparisonId": "q8f79e3b23c3fd81c9f71",
+      "dimension": "semanticEquivalence",
+      "status": "REVIEW_DISPUTED",
+      "designedValueUnchanged": "EQUIVALENT",
+      "note": "英文省略冷爵士，并把不登台与不即兴收成同一个舞台条件。"
+    }
+  ],
+  "remainingReferences": "PENDING_INDEPENDENT_REVIEW",
+  "publishesMatch": false
+}

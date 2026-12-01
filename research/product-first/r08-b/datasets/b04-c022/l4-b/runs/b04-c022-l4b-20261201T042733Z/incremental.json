@@ -1,0 +1,89 @@
+{
+  "byModel": {
+    "L1": {
+      "comparison": "EXPANDED_R_NATURAL_VERSUS_EQUAL_R_NATURAL",
+      "k": 5,
+      "addedKnownPositives": 16,
+      "missedKnownPositives": 0,
+      "addedExplicitConflicts": 8,
+      "meanTop5Overlap": 0.045138888888888895,
+      "addedIds": [
+        "bf6e815e9c3347ea10e52",
+        "bb5289c350a085b7f2b57",
+        "b5e76ec97a0f83ac38562",
+        "b05a14f37692f8b3cda78",
+        "b41a4417d22fc7809c7b0",
+        "bdc7ed86a16355c43991f",
+        "b47a64dfb15aafa8e1162",
+        "b5cde4feee9cf75ec74b2",
+        "b6660c60acb7f955e6257",
+        "b86758e8df10667314bc1",
+        "b874bd9abb2dd34acef46",
+        "b316589e182f7b193a975",
+        "b6c39647c71de0525ba0e",
+        "b5605107261a404d170bd",
+        "b1470da3c907fc547cba9",
+        "bcda7dc11c1165514ef54"
+      ],
+      "missedIds": [],
+      "publishesMatch": false
+    },
+    "L2": {
+      "comparison": "EXPANDED_R_NATURAL_VERSUS_EQUAL_R_NATURAL",
+      "k": 5,
+      "addedKnownPositives": 16,
+      "missedKnownPositives": 0,
+      "addedExplicitConflicts": 8,
+      "meanTop5Overlap": 0.045138888888888895,
+      "addedIds": [
+        "bf6e815e9c3347ea10e52",
+        "bb5289c350a085b7f2b57",
+        "b5e76ec97a0f83ac38562",
+        "b05a14f37692f8b3cda78",
+        "b41a4417d22fc7809c7b0",
+        "bdc7ed86a16355c43991f",
+        "b47a64dfb15aafa8e1162",
+        "b5cde4feee9cf75ec74b2",
+        "b6660c60acb7f955e6257",
+        "b86758e8df10667314bc1",
+        "b874bd9abb2dd34acef46",
+        "b316589e182f7b193a975",
+        "b6c39647c71de0525ba0e",
+        "b5605107261a404d170bd",
+        "b1470da3c907fc547cba9",
+        "bcda7dc11c1165514ef54"
+      ],
+      "missedIds": [],
+      "publishesMatch": false
+    }
+  },
+  "primary": {
+    "comparison": "EXPANDED_R_NATURAL_VERSUS_EQUAL_R_NATURAL",
+    "k": 5,
+    "addedKnownPositives": 16,
+    "missedKnownPositives": 0,
+    "addedExplicitConflicts": 8,
+    "meanTop5Overlap": 0.045138888888888895,
+    "addedIds": [
+      "bf6e815e9c3347ea10e52",
+      "bb5289c350a085b7f2b57",
+      "b5e76ec97a0f83ac38562",
+      "b05a14f37692f8b3cda78",
+      "b41a4417d22fc7809c7b0",
+      "bdc7ed86a16355c43991f",
+      "b47a64dfb15aafa8e1162",
+      "b5cde4feee9cf75ec74b2",
+      "b6660c60acb7f955e6257",
+      "b86758e8df10667314bc1",
+      "b874bd9abb2dd34acef46",
+      "b316589e182f7b193a975",
+      "b6c39647c71de0525ba0e",
+      "b5605107261a404d170bd",
+      "b1470da3c907fc547cba9",
+      "bcda7dc11c1165514ef54"
+    ],
+    "missedIds": [],
+    "publishesMatch": false
+  },
+  "publishesMatch": false
+}

@@ -1,0 +1,79 @@
+{
+  "declaration": "REFERENCE_RULE_OVERLAP",
+  "oracleUses": [
+    "rule consistency",
+    "designed-fact coverage",
+    "structured expression ceiling"
+  ],
+  "oracleIsNotIndependentGold": true,
+  "agreementWithReferenceDoesNotProveUnderstanding": true,
+  "counts": {
+    "WILLINGNESS_MARKED_CONFIRMED": 5,
+    "PREFERENCE_NOT_IN_TEXT": 4,
+    "PARTICIPATION_UPGRADED_TO_PREFERENCE": 4,
+    "COMPOSITE_ACTIVITY_CODE": 16
+  },
+  "examples": [
+    {
+      "ownerId": "b68f56a355d666e485d9d",
+      "kind": "COMPOSITE_ACTIVITY_CODE",
+      "object": "breakfast_and_repair"
+    },
+    {
+      "ownerId": "b6c39647c71de0525ba0e",
+      "kind": "COMPOSITE_ACTIVITY_CODE",
+      "object": "breakfast_and_repair"
+    },
+    {
+      "ownerId": "b6c39647c71de0525ba0e",
+      "kind": "COMPOSITE_ACTIVITY_CODE",
+      "object": "breakfast_and_repair"
+    },
+    {
+      "ownerId": "b6c39647c71de0525ba0e",
+      "kind": "COMPOSITE_ACTIVITY_CODE",
+      "object": "breakfast_and_repair"
+    },
+    {
+      "ownerId": "b36b428aaaef7be607483",
+      "kind": "COMPOSITE_ACTIVITY_CODE",
+      "object": "breakfast_and_repair"
+    },
+    {
+      "ownerId": "bdbeaa8deca6fc8dc9efd",
+      "kind": "COMPOSITE_ACTIVITY_CODE",
+      "object": "breakfast_and_repair"
+    },
+    {
+      "ownerId": "b4a8f96ada9bf5d771bc2",
+      "kind": "COMPOSITE_ACTIVITY_CODE",
+      "object": "breakfast_and_repair"
+    },
+    {
+      "ownerId": "a2074e384506bcd320384",
+      "kind": "COMPOSITE_ACTIVITY_CODE",
+      "object": "breakfast_and_repair"
+    },
+    {
+      "ownerId": "a2074e384506bcd320384",
+      "kind": "COMPOSITE_ACTIVITY_CODE",
+      "object": "breakfast_and_repair"
+    },
+    {
+      "ownerId": "a2074e384506bcd320384",
+      "kind": "COMPOSITE_ACTIVITY_CODE",
+      "object": "breakfast_and_repair"
+    },
+    {
+      "ownerId": "b638098eba9a3541d9663",
+      "kind": "COMPOSITE_ACTIVITY_CODE",
+      "object": "festival_and_silence"
+    },
+    {
+      "ownerId": "b3b992b16af88e1ec207a",
+      "kind": "COMPOSITE_ACTIVITY_CODE",
+      "object": "festival_and_silence"
+    }
+  ],
+  "publishesMatch": false
+}

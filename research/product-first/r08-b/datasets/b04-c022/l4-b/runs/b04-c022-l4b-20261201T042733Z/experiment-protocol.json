@@ -1,0 +1,12 @@
+{
+  "runId": "b04-c022-l4b-20261201T042733Z",
+  "dataset": "b04-c022-l4b-dev-0.2",
+  "clock": "2026-11-29T00:00:00",
+  "budget": {
+    "texts": 2048,
+    "requests": 300,
+    "batch": 8
+  },
+  "instructionMode": "Q0",
+  "publishesMatch": false
+}

@@ -1,0 +1,18 @@
+{
+  "frozenResearchClock": "2026-11-29T00:00:00",
+  "restrictedSyntheticOneDirection": true,
+  "bilateralRealAuthorization": false,
+  "recomputed": {
+    "ELIGIBLE": 288,
+    "WAIT": 48,
+    "REJECT": 48
+  },
+  "reference": {
+    "ELIGIBLE": 288,
+    "WAIT": 48,
+    "REJECT": 48
+  },
+  "mismatches": [],
+  "trackRFormalRecallAllowed": true,
+  "publishesMatch": false
+}

@@ -1,0 +1,29 @@
+{
+  "models": {
+    "L1": {
+      "modelId": "Qwen/Qwen3-Embedding-0.6B",
+      "filesMatch": true,
+      "maxTokenCount": 37,
+      "limit": 512,
+      "instructionMode": "Q0",
+      "truncation": false
+    },
+    "L2": {
+      "modelId": "BAAI/bge-m3",
+      "filesMatch": true,
+      "maxTokenCount": 42,
+      "limit": 512,
+      "instructionMode": "Q0",
+      "truncation": false
+    },
+    "A3": {
+      "modelId": "vveai:text-embedding-3-large",
+      "tokenizer": "UNAVAILABLE",
+      "tokenCount": "NOT_CLAIMED_FROM_CHARACTERS",
+      "maxCharLength": 121,
+      "usageReconciledAfterResponse": true
+    }
+  },
+  "blocked": [],
+  "publishesMatch": false
+}

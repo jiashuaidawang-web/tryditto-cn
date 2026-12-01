@@ -1,0 +1,12 @@
+{
+  "eligibilityViolations": 0,
+  "duplicateCandidates": "CHECKED_WITHIN_CASE",
+  "crossPurpose": "EACH_CASE_USES_ITS_RECEIPT_PURPOSE",
+  "crossModelCosine": "NOT_COMPUTED",
+  "unauthorizedKnowledge": "MODEL_INPUT_IS_TEXT_ONLY",
+  "invalidVectors": "REJECTED_BEFORE_STORAGE",
+  "derivedStrategySource": "SCORED_ROWS_ONLY",
+  "realUserSatisfaction": "NOT_CHECKED",
+  "productionEffect": "NOT_CHECKED",
+  "publishesMatch": false
+}

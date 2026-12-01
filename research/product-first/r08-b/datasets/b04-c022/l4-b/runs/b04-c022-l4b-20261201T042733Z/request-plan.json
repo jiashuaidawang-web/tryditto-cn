@@ -1,0 +1,10 @@
+{
+  "instructionMode": "Q0",
+  "uniqueTexts": 1223,
+  "logicalUses": 1296,
+  "batchesPerModel": 153,
+  "withinBudget": true,
+  "scope": "FULL",
+  "hypothesisLeakDigests": [],
+  "publishesMatch": false
+}
