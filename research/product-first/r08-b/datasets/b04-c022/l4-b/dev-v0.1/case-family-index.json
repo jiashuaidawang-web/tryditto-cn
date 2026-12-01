@@ -1,0 +1,390 @@
+{
+  "families": {
+    "l4b-fam-s01-rewatch": {
+      "category": "S01",
+      "caseIds": [
+        "l4b-dev-s01-01a",
+        "l4b-dev-s01-01b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s01-clay": {
+      "category": "S01",
+      "caseIds": [
+        "l4b-dev-s01-02a",
+        "l4b-dev-s01-02b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s01-reading": {
+      "category": "S01",
+      "caseIds": [
+        "l4b-dev-s01-03a",
+        "l4b-dev-s01-03b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s01-stars": {
+      "category": "S01",
+      "caseIds": [
+        "l4b-dev-s01-04a",
+        "l4b-dev-s01-04b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s01-gazetteer": {
+      "category": "S01",
+      "caseIds": [
+        "l4b-dev-s01-05a",
+        "l4b-dev-s01-05b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s01-morning": {
+      "category": "S01",
+      "caseIds": [
+        "l4b-dev-s01-06a",
+        "l4b-dev-s01-06b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s02-jazz": {
+      "category": "S02",
+      "caseIds": [
+        "l4b-dev-s02-01a",
+        "l4b-dev-s02-01b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s02-coffee": {
+      "category": "S02",
+      "caseIds": [
+        "l4b-dev-s02-02a",
+        "l4b-dev-s02-02b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s02-garden": {
+      "category": "S02",
+      "caseIds": [
+        "l4b-dev-s02-03a",
+        "l4b-dev-s02-03b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s02-documentary": {
+      "category": "S02",
+      "caseIds": [
+        "l4b-dev-s02-04a",
+        "l4b-dev-s02-04b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s02-classical": {
+      "category": "S02",
+      "caseIds": [
+        "l4b-dev-s02-05a",
+        "l4b-dev-s02-05b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s02-swim": {
+      "category": "S02",
+      "caseIds": [
+        "l4b-dev-s02-06a",
+        "l4b-dev-s02-06b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s03-darkroom": {
+      "category": "S03",
+      "caseIds": [
+        "l4b-dev-s03-01a",
+        "l4b-dev-s03-01b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s03-choir": {
+      "category": "S03",
+      "caseIds": [
+        "l4b-dev-s03-02a",
+        "l4b-dev-s03-02b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s03-streets": {
+      "category": "S03",
+      "caseIds": [
+        "l4b-dev-s03-03a",
+        "l4b-dev-s03-03b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s03-ferment": {
+      "category": "S03",
+      "caseIds": [
+        "l4b-dev-s03-04a",
+        "l4b-dev-s03-04b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s03-furniture": {
+      "category": "S03",
+      "caseIds": [
+        "l4b-dev-s03-05a",
+        "l4b-dev-s03-05b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s03-birds": {
+      "category": "S03",
+      "caseIds": [
+        "l4b-dev-s03-06a",
+        "l4b-dev-s03-06b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s04-horror": {
+      "category": "S04",
+      "caseIds": [
+        "l4b-dev-s04-01a",
+        "l4b-dev-s04-01b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s04-live": {
+      "category": "S04",
+      "caseIds": [
+        "l4b-dev-s04-02a",
+        "l4b-dev-s04-02b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s04-cook": {
+      "category": "S04",
+      "caseIds": [
+        "l4b-dev-s04-03a",
+        "l4b-dev-s04-03b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s04-climb": {
+      "category": "S04",
+      "caseIds": [
+        "l4b-dev-s04-04a",
+        "l4b-dev-s04-04b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s04-ok": {
+      "category": "S04",
+      "caseIds": [
+        "l4b-dev-s04-05a",
+        "l4b-dev-s04-05b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s04-improv": {
+      "category": "S04",
+      "caseIds": [
+        "l4b-dev-s04-06a",
+        "l4b-dev-s04-06b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s05-sound": {
+      "category": "S05",
+      "caseIds": [
+        "l4b-dev-s05-01a",
+        "l4b-dev-s05-01b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s05-teach": {
+      "category": "S05",
+      "caseIds": [
+        "l4b-dev-s05-02a",
+        "l4b-dev-s05-02b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s05-host": {
+      "category": "S05",
+      "caseIds": [
+        "l4b-dev-s05-03a",
+        "l4b-dev-s05-03b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s05-rhythm": {
+      "category": "S05",
+      "caseIds": [
+        "l4b-dev-s05-04a",
+        "l4b-dev-s05-04b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s05-kitchen": {
+      "category": "S05",
+      "caseIds": [
+        "l4b-dev-s05-05a",
+        "l4b-dev-s05-05b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s05-museum": {
+      "category": "S05",
+      "caseIds": [
+        "l4b-dev-s05-06a",
+        "l4b-dev-s05-06b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s06-bike": {
+      "category": "S06",
+      "caseIds": [
+        "l4b-dev-s06-01a",
+        "l4b-dev-s06-01b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s06-walk": {
+      "category": "S06",
+      "caseIds": [
+        "l4b-dev-s06-02a",
+        "l4b-dev-s06-02b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s06-quiet": {
+      "category": "S06",
+      "caseIds": [
+        "l4b-dev-s06-03a",
+        "l4b-dev-s06-03b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s06-french": {
+      "category": "S06",
+      "caseIds": [
+        "l4b-dev-s06-04a",
+        "l4b-dev-s06-04b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s06-oneway": {
+      "category": "S06",
+      "caseIds": [
+        "l4b-dev-s06-05a",
+        "l4b-dev-s06-05b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s06-cross": {
+      "category": "S06",
+      "caseIds": [
+        "l4b-dev-s06-06a",
+        "l4b-dev-s06-06b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s07-and": {
+      "category": "S07",
+      "caseIds": [
+        "l4b-dev-s07-01a",
+        "l4b-dev-s07-01b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s07-or": {
+      "category": "S07",
+      "caseIds": [
+        "l4b-dev-s07-02a",
+        "l4b-dev-s07-02b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s07-priority": {
+      "category": "S07",
+      "caseIds": [
+        "l4b-dev-s07-03a",
+        "l4b-dev-s07-03b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s07-night": {
+      "category": "S07",
+      "caseIds": [
+        "l4b-dev-s07-04a",
+        "l4b-dev-s07-04b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s07-missing": {
+      "category": "S07",
+      "caseIds": [
+        "l4b-dev-s07-05a",
+        "l4b-dev-s07-05b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s07-clash": {
+      "category": "S07",
+      "caseIds": [
+        "l4b-dev-s07-06a",
+        "l4b-dev-s07-06b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s08-unstated": {
+      "category": "S08",
+      "caseIds": [
+        "l4b-dev-s08-01a",
+        "l4b-dev-s08-01b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s08-none": {
+      "category": "S08",
+      "caseIds": [
+        "l4b-dev-s08-02a",
+        "l4b-dev-s08-02b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s08-undecided": {
+      "category": "S08",
+      "caseIds": [
+        "l4b-dev-s08-03a",
+        "l4b-dev-s08-03b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s08-withheld": {
+      "category": "S08",
+      "caseIds": [
+        "l4b-dev-s08-04a",
+        "l4b-dev-s08-04b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s08-gossip": {
+      "category": "S08",
+      "caseIds": [
+        "l4b-dev-s08-05a",
+        "l4b-dev-s08-05b"
+      ],
+      "split": "DEV"
+    },
+    "l4b-fam-s08-ai": {
+      "category": "S08",
+      "caseIds": [
+        "l4b-dev-s08-06a",
+        "l4b-dev-s08-06b"
+      ],
+      "split": "DEV"
+    }
+  },
+  "holdoutContainsTheseFamilies": false,
+  "publishesMatch": false
+}

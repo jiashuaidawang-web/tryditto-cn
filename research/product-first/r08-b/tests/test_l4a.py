@@ -9,10 +9,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from relationship_b04.l3_reconcile import _scope_c, inspect_consumption  # noqa: E402
+from relationship_b04.l3_reconcile import _scope_b, _scope_c, inspect_consumption, ranking_structure  # noqa: E402
 from relationship_b04.representation_l4a import (  # noqa: E402
     RepresentationRejected,
+    bind_field_authorization,
     compile_documents,
+    consume_authorized,
     render_rep1,
 )
 
@@ -106,3 +108,70 @@ class RepresentationTests(unittest.TestCase):
         with self.assertRaises(RepresentationRejected) as raised:
             compile_documents(documents)
         self.assertEqual(raised.exception.code, "ACTIVITY_FIELD_CONFLICT")
+
+
+class AuthorizationTests(unittest.TestCase):
+    def test_ranking_purpose_is_not_authorization_evidence(self):
+        bound = bind_field_authorization({
+            "activity": "guitar",
+            "authorizedPurposes": ["FRIENDSHIP_MATCH"],
+            "sourceClaimRefs": ["c01-u09-ROMANTIC_MATCH-ACTIVITY-guitar-1"],
+        })
+        self.assertEqual(bound["authorizationStatus"], "EVIDENCE")
+        self.assertEqual(bound["authorizedPurposes"], ["ROMANTIC_MATCH"])
+        self.assertEqual(consume_authorized(bound, bound, "FRIENDSHIP_MATCH"), "UNAUTHORIZED")
+
+    def test_missing_claim_refs_stay_unchecked(self):
+        bound = bind_field_authorization({"activity": "guitar", "authorizedPurposes": ["ROMANTIC_MATCH"]})
+        self.assertEqual(bound["authorizationStatus"], "NOT_CHECKED")
+        self.assertIsNone(bound["authorizedPurposes"])
+        other = bind_field_authorization({"sourceClaimRefs": ["c01-u09-ROMANTIC_MATCH-ACTIVITY-guitar-1"]})
+        self.assertEqual(consume_authorized(bound, other, "ROMANTIC_MATCH"), "NOT_CHECKED")
+        inspected = inspect_consumption([{"unauthorized": "NOT_CHECKED", "crossPurpose": False, "crossModel": False}])
+        self.assertEqual(inspected["unauthorizedKnowledge"], "NOT_CHECKED")
+        self.assertEqual(inspected["uncheckedAuthorization"], 1)
+
+
+class ScopeBStructureTests(unittest.TestCase):
+    def test_flat_r3_is_not_read_as_an_empty_per_k_map(self):
+        owners = {"a|ROMANTIC_MATCH": {"ranked": ["b"]}}
+        eligible = {("a", "ROMANTIC_MATCH"): ["b"]}
+        labels = {("a", "b", "ROMANTIC_MATCH"): "POSITIVE"}
+        self.assertEqual(ranking_structure(owners), "FLAT")
+        corrected = _scope_b(owners, eligible, labels, mutual=True)
+        self.assertEqual(corrected["5"]["rankingStructure"], "FLAT")
+        self.assertTrue(corrected["5"]["structureMismatch"])
+        self.assertEqual(corrected["5"]["emptyRankings"], 0)
+        self.assertEqual(corrected["5"]["positiveCount"], 1)
+
+    def test_per_k_strategy_is_not_read_as_a_flat_list(self):
+        owners = {"a|ROMANTIC_MATCH": {"5": {"ranked": ["b"]}, "10": {"ranked": ["b"]}, "20": {"ranked": []}}}
+        eligible = {("a", "ROMANTIC_MATCH"): ["b"]}
+        labels = {("a", "b", "ROMANTIC_MATCH"): "NEGATIVE"}
+        self.assertEqual(ranking_structure(owners), "PER_K")
+        corrected = _scope_b(owners, eligible, labels, mutual=False)
+        self.assertEqual(corrected["5"]["rankingStructure"], "PER_K")
+        self.assertTrue(corrected["5"]["structureMismatch"])
+        self.assertEqual(corrected["5"]["negativeCount"], 1)
+        self.assertEqual(corrected["20"]["emptyRankings"], 1)
+
+    def test_mixed_structure_stays_unchecked(self):
+        owners = {"a|ROMANTIC_MATCH": {"ranked": ["b"], "5": {"ranked": ["b"]}, "10": {"ranked": ["b"]}, "20": {"ranked": ["b"]}}}
+        result = _scope_b(owners, {("a", "ROMANTIC_MATCH"): ["b"]}, {}, mutual=False)
+        self.assertEqual(result["5"]["status"], "NOT_CHECKED")
+
+    def test_saved_union_is_flat_and_not_rewritten(self):
+        import json
+        from questionnaire.paths import R08B
+        from relationship_b04.phase_a import _context
+        run = R08B / "datasets/b04-c022/l4-a/runs/b04-c022-l4a-20261201T021653Z"
+        stored = json.loads((run / "scope-b.json").read_text(encoding="utf-8"))
+        owners = json.loads((run / "rankings.json").read_text(encoding="utf-8"))["L2"]["REP1"]["R3-UNION"]
+        self.assertEqual(ranking_structure(owners), "FLAT")
+        self.assertEqual(stored["L2"]["REP1"]["R3-UNION"]["10"]["emptyRankings"], 44)
+        corrected = _scope_b(owners, _context()["eligible"], _context()["pair_label"], mutual=True)
+        self.assertEqual(corrected["10"]["emptyRankings"], 4)
+        self.assertEqual(corrected["10"]["userCoverage"]["usersWithResults"], 40)
+        self.assertTrue(corrected["10"]["structureMismatch"])
+        report = (R08B / "reports/B04-C02.2-L4-A-REPORT.md").read_text(encoding="utf-8")
+        self.assertIn("`PASS`，记录 `REUSED_PRIOR_PASS`", report)

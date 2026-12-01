@@ -57,6 +57,8 @@ from relationship_b04.representation_l4a import (
     motivation_relation,
     participation_relation,
     text_digest,
+    bind_field_authorization,
+    consume_authorized,
     willingness_exact,
 )
 from relationship_b04.semantic_retrieval import EVALUATED_AT, exact_rank, reciprocal_owner_top_k
@@ -212,6 +214,7 @@ def _rep2_rank(records: list[dict], vectors: dict, eligible: dict, *, identity: 
             for right in right_items:
                 left_vector = vectors.get(left["textDigest"])
                 right_vector = vectors.get(right["textDigest"])
+                decision = consume_authorized(left, right, purpose)
                 row = {
                     "ownerId": owner_id,
                     "candidateId": candidate_id,
@@ -219,11 +222,14 @@ def _rep2_rank(records: list[dict], vectors: dict, eligible: dict, *, identity: 
                     "strategy": strategy,
                     "crossPurpose": left.get("purpose") not in (None, purpose) or right.get("purpose") not in (None, purpose),
                     "crossModel": False,
-                    "unauthorized": purpose not in set(left.get("authorizedPurposes") or []) or purpose not in set(right.get("authorizedPurposes") or []),
+                    "unauthorized": {"NOT_CHECKED": "NOT_CHECKED", "UNAUTHORIZED": True, "AUTHORIZED": False}[decision],
                     "vectorProblem": None,
                     "publishesMatch": False,
                 }
                 score = None
+                if decision != "AUTHORIZED":
+                    consumption.append(row)
+                    continue
                 if left_vector is None or right_vector is None or not left_vector.get("embedding") or not right_vector.get("embedding"):
                     row["vectorProblem"] = "MISSING_VECTOR"
                 else:
@@ -249,8 +255,8 @@ def _rep2_rank(records: list[dict], vectors: dict, eligible: dict, *, identity: 
         reverse_rows = []
         for candidate_id in candidates:
             right = by_key.get((candidate_id, purpose))
-            left_acts = [] if left is None else [{**item, "purpose": purpose, "authorizedPurposes": [purpose]} for item in left["activities"]]
-            right_acts = [] if right is None else [{**item, "purpose": purpose, "authorizedPurposes": [purpose]} for item in right["activities"]]
+            left_acts = [] if left is None else [bind_field_authorization(item) for item in left["activities"]]
+            right_acts = [] if right is None else [bind_field_authorization(item) for item in right["activities"]]
             chosen = best(left_acts, right_acts, owner_id, candidate_id, purpose, "REP2-A") if left_acts and right_acts else None
             if chosen is None:
                 status = "NOT_APPLICABLE" if left is None or right is None else "MISSING_VECTOR"
@@ -279,8 +285,8 @@ def _rep2_rank(records: list[dict], vectors: dict, eligible: dict, *, identity: 
                     return {"candidateId": candidate_id, "status": "MISSING_VECTOR" if document_items else "NOT_APPLICABLE", "score": None, "publishesMatch": False}
                 return {"candidateId": candidate_id, "status": "SCORED", "score": picked[0], "activityPair": [picked[1]["activity"], picked[2]["activity"]], "publishesMatch": False}
 
-            left_pref = [] if left is None else [{**item, "purpose": purpose, "authorizedPurposes": [purpose]} for item in left["preferences"]]
-            right_pref = [] if right is None else [{**item, "purpose": purpose, "authorizedPurposes": [purpose]} for item in right["preferences"]]
+            left_pref = [] if left is None else [bind_field_authorization(item) for item in left["preferences"]]
+            right_pref = [] if right is None else [bind_field_authorization(item) for item in right["preferences"]]
             forward_rows.append(directional(left_pref, right_acts, "REP2-B-FORWARD"))
             reverse_rows.append(directional(right_pref, left_acts, "REP2-B-REVERSE"))
         owners["REP2-A"][key] = {"ranked": [row["candidateId"] for row in exact_rank(activity_rows)], "rows": activity_rows, "publishesMatch": False}
@@ -878,9 +884,11 @@ def _summarize(run_id, contract, equivalence, ledger, continuity, evaluation, sc
         "",
     ]
     for slot, item in continuity.items():
-        state = "PASS" if item.get("passed") else item.get("code", "FAIL")
-        extra = f"，记录 `{item['code']}`" if item.get("passed") and item.get("code") else ""
-        lines.append(f"- {slot}：`{state}`{extra}。")
+        if item.get("code") == "REUSED_PRIOR_PASS":
+            lines.append(f"- {slot}：`REUSED_PRIOR_PASS`。本次运行没有重新发送连续性请求，不能写成重新验证通过。")
+        else:
+            state = "PASS" if item.get("passed") else item.get("code", "FAIL")
+            lines.append(f"- {slot}：`{state}`。")
     if ledger.get("a3Continuation"):
         lines.append("- A3 两次连续性请求都返回 HTTP 401 Invalid API key。第一次还受到本地命令把 PYTHONPATH 拼进密钥的影响；第二次使用完整分开的密钥，服务仍拒绝。REP1 和 REP2 因此保持 NOT_RUN。这次认证失败不是模型语义失败。L1、L2 和 REP0 没有重编码。")
     lines.extend(["", "## R1 / REP2-A 端到端召回", ""])

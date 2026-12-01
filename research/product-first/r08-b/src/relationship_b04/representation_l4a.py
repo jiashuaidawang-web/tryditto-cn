@@ -75,6 +75,45 @@ def _strength(code: str) -> str:
     return code
 
 
+_CLAIM_PURPOSE = re.compile(r"^c01-u\d+-(?P<purpose>[A-Z_]+)-(?:ACTIVITY|PREFERS|WILLING)-")
+
+
+def authorization_from_claim_refs(refs: list[str] | None) -> dict:
+    """Read purpose from frozen claim ids. A caller-supplied purpose is not evidence."""
+    if not refs:
+        return {"status": "NOT_CHECKED", "authorizedPurposes": None, "reason": "NO_CLAIM_REFS"}
+    purposes = []
+    for ref in refs:
+        match = _CLAIM_PURPOSE.match(ref)
+        if not match:
+            return {"status": "NOT_CHECKED", "authorizedPurposes": None, "reason": "UNPARSEABLE_CLAIM_REF"}
+        purposes.append(match.group("purpose"))
+    return {"status": "EVIDENCE", "authorizedPurposes": sorted(set(purposes)), "reason": None}
+
+
+def bind_field_authorization(item: dict) -> dict:
+    refs = list(item.get("sourceClaimRefs") or [])
+    refs.extend(item.get("experienceClaimRefs") or [])
+    decision = authorization_from_claim_refs(refs)
+    bound = dict(item)
+    bound["authorizationStatus"] = decision["status"]
+    bound["authorizedPurposes"] = decision["authorizedPurposes"]
+    bound["authorizationReason"] = decision["reason"]
+    if decision["status"] == "EVIDENCE" and len(decision["authorizedPurposes"]) == 1:
+        bound["purpose"] = decision["authorizedPurposes"][0]
+    else:
+        bound.pop("purpose", None)
+    return bound
+
+
+def consume_authorized(left: dict, right: dict, purpose: str) -> str:
+    if left.get("authorizationStatus") != "EVIDENCE" or right.get("authorizationStatus") != "EVIDENCE":
+        return "NOT_CHECKED"
+    if purpose not in set(left.get("authorizedPurposes") or []) or purpose not in set(right.get("authorizedPurposes") or []):
+        return "UNAUTHORIZED"
+    return "AUTHORIZED"
+
+
 def _claim_refs_for(refs: list[str], predicate: str, activity: str) -> list[str]:
     needle = f"-{predicate}-{activity}"
     return sorted(ref for ref in refs if needle in ref)

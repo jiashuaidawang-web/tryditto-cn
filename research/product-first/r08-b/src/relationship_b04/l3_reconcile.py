@@ -104,7 +104,50 @@ def _scope_a(evaluation: dict) -> dict:
     }
 
 
+def ranking_structure(owners: dict) -> str:
+    """Tell a direct ranked list from a per-K map. A name is not evidence."""
+    if not owners:
+        return "ABSENT"
+    kinds = set()
+    for payload in owners.values():
+        if not isinstance(payload, dict):
+            kinds.add("INVALID")
+            continue
+        flat = isinstance(payload.get("ranked"), list)
+        per_k = all(
+            isinstance(payload.get(str(k)), dict) and isinstance(payload[str(k)].get("ranked"), list)
+            for k in KS
+        )
+        if flat and per_k:
+            kinds.add("MIXED")
+        elif flat:
+            kinds.add("FLAT")
+        elif per_k:
+            kinds.add("PER_K")
+        else:
+            kinds.add("ABSENT")
+    if kinds == {"FLAT"}:
+        return "FLAT"
+    if kinds == {"PER_K"}:
+        return "PER_K"
+    return "MIXED"
+
+
 def _scope_b(owners: dict, eligible: dict, pair_label: dict, *, mutual: bool = False) -> dict:
+    detected = ranking_structure(owners)
+    requested = "PER_K" if mutual else "FLAT"
+    if detected not in {"FLAT", "PER_K"}:
+        return {
+            str(k): {
+                "status": "NOT_CHECKED",
+                "reason": "RANKING_STRUCTURE_" + detected,
+                "rankingStructure": detected,
+                "structureMismatch": True,
+                "publishesMatch": False,
+            }
+            for k in KS
+        }
+    use_per_k = detected == "PER_K"
     found = {}
     keys = list(owners)
     for k in KS:
@@ -113,7 +156,7 @@ def _scope_b(owners: dict, eligible: dict, pair_label: dict, *, mutual: bool = F
         users_with_results = 0
         for (owner_id, purpose), candidates in sorted(eligible.items()):
             key = f"{owner_id}|{purpose}"
-            if mutual:
+            if use_per_k:
                 ranked = owners.get(key, {}).get(str(k), {}).get("ranked", [])
             else:
                 ranked = owners.get(key, {}).get("ranked", [])
@@ -145,6 +188,8 @@ def _scope_b(owners: dict, eligible: dict, pair_label: dict, *, mutual: bool = F
             "value": None if not keys else users_with_results / len(keys),
         }
         precision["slices"] = len(slices)
+        precision["rankingStructure"] = detected
+        precision["structureMismatch"] = requested != detected
         found[str(k)] = precision
     return found
 
@@ -166,26 +211,32 @@ def inspect_consumption(consumption: list[dict] | None) -> dict:
             "crossPurpose": "NOT_CHECKED",
             "crossModelVectors": "NOT_CHECKED",
             "unauthorizedKnowledge": "NOT_CHECKED",
+            "uncheckedAuthorization": "NOT_CHECKED",
             "invalidVectors": "NOT_CHECKED",
             "checkedRows": 0,
         }
     cross_purpose = 0
     cross_model = 0
     unauthorized = 0
+    unchecked_authorization = 0
     invalid = 0
     for row in consumption:
         if row.get("crossPurpose") is True:
             cross_purpose += 1
         if row.get("crossModel") is True:
             cross_model += 1
-        if row.get("unauthorized") is True:
+        flag = row.get("unauthorized")
+        if flag is True:
             unauthorized += 1
+        elif flag == "NOT_CHECKED":
+            unchecked_authorization += 1
         if row.get("vectorProblem"):
             invalid += 1
     return {
         "crossPurpose": cross_purpose,
         "crossModelVectors": cross_model,
-        "unauthorizedKnowledge": unauthorized,
+        "unauthorizedKnowledge": "NOT_CHECKED" if unauthorized == 0 and unchecked_authorization else unauthorized,
+        "uncheckedAuthorization": unchecked_authorization,
         "invalidVectors": invalid,
         "checkedRows": len(consumption),
     }

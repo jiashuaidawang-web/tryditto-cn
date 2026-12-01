@@ -1,0 +1,115 @@
+{
+  "datasetVersion": "b04-c022-l4b-dev-0.1",
+  "referenceClass": "DESIGNED_SYNTHETIC_REFERENCE",
+  "reviewStatus": "PENDING_INDEPENDENT_REVIEW",
+  "independentGold": false,
+  "modelInputFiles": [
+    "cases.jsonl",
+    "candidates.jsonl",
+    "source-evidence.jsonl",
+    "canonical-knowledge.jsonl",
+    "oracle-knowledge.jsonl"
+  ],
+  "referenceFiles": [
+    "semantic-references.jsonl",
+    "relationship-references.jsonl",
+    "eligibility-references.jsonl"
+  ],
+  "referenceLabelsEnterModelInput": false,
+  "embeddingRequests": 0,
+  "holdoutLabelsGenerated": false,
+  "digests": {
+    "cases.jsonl": "3a3926ded335f2c04a0aac5769d5c1bffd097169f7f5ec4b5b9bbaa95db2aa16",
+    "candidates.jsonl": "d0f61db9fe919c14dea7a6e0724c2287f4fd2334d2370f5648c5b0cefecd5051",
+    "source-evidence.jsonl": "96edec5f7c834fe8f7b647589eab117bc8c51991b858d7ac9dcc608c292be84c",
+    "semantic-references.jsonl": "6dfaac1d271cff9367bb69766ad233a1b01f99e1620ba041ec0986139376c9d4",
+    "relationship-references.jsonl": "4312e00f5c05cf6b270dd1789d1766a6c2f8192891e014df813244e914dcc51f",
+    "eligibility-references.jsonl": "81b6a96776ed1ee99e95f87e8b3f0bc03638395de1c5d30bc01d4dfac0d31a19",
+    "canonical-knowledge.jsonl": "81a0873ce6f498af37ecc038c3f64d7fe51cceb37b39b77ff8e9390f3a3e6c5b",
+    "oracle-knowledge.jsonl": "59303f738567e15411199682ba3af4a18ada70fdfd4e85b44cef84bd616539f2",
+    "review-queue.jsonl": "2f03c147886387fef907ae0281d9afed71f804a072ff3919e43d4f4e9bfeeff1",
+    "case-family-index.json": "d9459918eba4db1204db6e3c108432a9cd6ba5fa0e9068467228c727a28fb249"
+  },
+  "summary": {
+    "cases": 96,
+    "families": 48,
+    "candidates": 768,
+    "legalCandidates": 672,
+    "diagnosticCandidates": 96,
+    "hardDistractors": 384,
+    "hardDistractorsByCategory": {
+      "S01": 48,
+      "S02": 48,
+      "S03": 48,
+      "S04": 48,
+      "S05": 48,
+      "S06": 48,
+      "S07": 48,
+      "S08": 48
+    },
+    "unknownOrUnresolvedReferences": 1322,
+    "unresolvedReferences": 673,
+    "ambiguousReferences": 756,
+    "preferenceByDirection": {
+      "A_TO_B": {
+        "NOT_APPLICABLE": 592,
+        "UNKNOWN": 162,
+        "SUPPORTED": 10,
+        "CONFLICT": 4
+      },
+      "B_TO_A": {
+        "NOT_APPLICABLE": 601,
+        "UNKNOWN": 160,
+        "CONFLICT": 2,
+        "SUPPORTED": 5
+      }
+    },
+    "dimensions": {
+      "semanticEquivalence": {
+        "EQUIVALENT": 96,
+        "DIFFERENT": 576,
+        "UNRESOLVED": 96
+      },
+      "semanticRelatedness": {
+        "RELATED": 576,
+        "UNRELATED": 192
+      },
+      "preferenceSatisfaction": {
+        "NOT_APPLICABLE": 1193,
+        "UNKNOWN": 322,
+        "SUPPORTED": 15,
+        "CONFLICT": 6
+      },
+      "experienceOpportunity": {
+        "UNKNOWN": 327,
+        "CONFLICT": 192,
+        "NOT_APPLICABLE": 192,
+        "SUPPORTED": 57
+      },
+      "relationshipHypothesis": {
+        "UNRESOLVED": 577,
+        "CONFLICT": 191
+      },
+      "eligibility": {
+        "ELIGIBLE": 672,
+        "REJECT": 48,
+        "WAIT": 48
+      }
+    },
+    "categories": {
+      "S01": 12,
+      "S02": 12,
+      "S03": 12,
+      "S04": 12,
+      "S05": 12,
+      "S06": 12,
+      "S07": 12,
+      "S08": 12
+    },
+    "reviewStatus": "PENDING_INDEPENDENT_REVIEW",
+    "referenceClass": "DESIGNED_SYNTHETIC_REFERENCE",
+    "embeddingRequests": 0,
+    "publishesMatch": false
+  },
+  "publishesMatch": false
+}
