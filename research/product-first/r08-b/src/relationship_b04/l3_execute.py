@@ -193,6 +193,48 @@ def _cosine_or_none(left: dict | None, right: dict | None, vectors: dict) -> flo
     return cosine_similarity(left_vector["embedding"], right_vector["embedding"])
 
 
+def _consumption_row(left, right, vectors, *, purpose, strategy, owner_id, candidate_id, representation) -> dict:
+    """One attempted vector use. Flags are computed from the records, not filled in."""
+    row = {
+        "ownerId": owner_id,
+        "candidateId": candidate_id,
+        "purpose": purpose,
+        "strategy": strategy,
+        "crossPurpose": False,
+        "crossModel": False,
+        "unauthorized": False,
+        "vectorProblem": None,
+        "publishesMatch": False,
+    }
+    for side in (left, right):
+        if not side or side.get("status") == "EMPTY":
+            continue
+        if side.get("purpose") not in (None, purpose):
+            row["crossPurpose"] = True
+        authorized = side.get("authorizedPurposes")
+        if authorized is not None and purpose not in set(authorized):
+            row["unauthorized"] = True
+        if side.get("sourceDigest") and side.get("boundSourceDigest") and side.get("sourceDigest") != side.get("boundSourceDigest"):
+            row["unauthorized"] = True
+    if left and right and left.get("status") == "READY" and right.get("status") == "READY":
+        left_vector = vectors.get(left.get("textDigest"))
+        right_vector = vectors.get(right.get("textDigest"))
+        if left_vector is None or right_vector is None or not left_vector.get("embedding") or not right_vector.get("embedding"):
+            row["vectorProblem"] = "MISSING_VECTOR"
+        else:
+            if left_vector.get("problem") or right_vector.get("problem"):
+                row["vectorProblem"] = left_vector.get("problem") or right_vector.get("problem")
+            identities = {left_vector.get("modelContentIdentity"), right_vector.get("modelContentIdentity")}
+            representations = {left_vector.get("representation"), right_vector.get("representation")}
+            if None in identities or len(identities) != 1:
+                row["crossModel"] = True
+            if representation is not None and representations != {representation}:
+                row["crossModel"] = True
+            if left_vector.get("embeddingDimension") != right_vector.get("embeddingDimension"):
+                row["vectorProblem"] = row["vectorProblem"] or "DIMENSION_MISMATCH"
+    return row
+
+
 def _scored_row(owner_id: str, candidate_id: str, purpose: str, query: dict | None, document: dict | None, score: float | None) -> dict:
     if query is None or query.get("status") != "READY":
         status = "EMPTY" if query is not None and query.get("status") == "EMPTY" else "NOT_APPLICABLE"
@@ -337,9 +379,18 @@ def _increment(semantic: dict, baseline: dict, judgments: dict, k: int) -> dict:
     }
 
 
-def _rank_model(slot: str, docs: dict, vectors: dict, eligible: dict) -> dict:
+def _rank_model(slot: str, docs: dict, vectors: dict, eligible: dict, consumption: list | None = None, representation: str | None = None) -> dict:
     owners = {name: {} for name in STRATEGIES}
     details = {}
+
+    def score(left, right, strategy, owner_id, candidate_id, purpose):
+        if consumption is not None:
+            consumption.append(_consumption_row(
+                left, right, vectors,
+                purpose=purpose, strategy=strategy, owner_id=owner_id, candidate_id=candidate_id, representation=representation,
+            ))
+        return _cosine_or_none(left, right, vectors)
+
     for (owner_id, purpose), candidates in sorted(eligible.items()):
         persona = docs.get((owner_id, purpose, "PERSONA_DOCUMENT"))
         preference = docs.get((owner_id, purpose, "PREFERENCE_QUERY"))
@@ -356,10 +407,10 @@ def _rank_model(slot: str, docs: dict, vectors: dict, eligible: dict) -> dict:
             if other_preference is None and other_persona is not None:
                 other_preference = {"status": "EMPTY", "publishesMatch": False}
             other_experience = docs.get((candidate_id, purpose, "EXPERIENCE_DOCUMENT"))
-            persona_rows.append(_scored_row(owner_id, candidate_id, purpose, persona, other_persona, _cosine_or_none(persona, other_persona, vectors)))
-            forward_rows.append(_scored_row(owner_id, candidate_id, purpose, preference, other_persona, _cosine_or_none(preference, other_persona, vectors)))
-            reverse_rows.append(_scored_row(owner_id, candidate_id, purpose, other_preference, persona, _cosine_or_none(other_preference, persona, vectors)))
-            experience_rows.append(_scored_row(owner_id, candidate_id, purpose, experience, other_experience, _cosine_or_none(experience, other_experience, vectors)))
+            persona_rows.append(_scored_row(owner_id, candidate_id, purpose, persona, other_persona, score(persona, other_persona, "R1-P0", owner_id, candidate_id, purpose)))
+            forward_rows.append(_scored_row(owner_id, candidate_id, purpose, preference, other_persona, score(preference, other_persona, "R2-FORWARD", owner_id, candidate_id, purpose)))
+            reverse_rows.append(_scored_row(owner_id, candidate_id, purpose, other_preference, persona, score(other_preference, persona, "R2-REVERSE", owner_id, candidate_id, purpose)))
+            experience_rows.append(_scored_row(owner_id, candidate_id, purpose, experience, other_experience, score(experience, other_experience, "R4", owner_id, candidate_id, purpose)))
         packed = _strategy_lists(forward_rows, reverse_rows, persona_rows, experience_rows)
         key = f"{owner_id}|{purpose}"
         for name in ("R1-P0", "R2-FORWARD", "R2-REVERSE", "R3-UNION", "R3-INTERSECTION", "R3-DUAL", "R4"):

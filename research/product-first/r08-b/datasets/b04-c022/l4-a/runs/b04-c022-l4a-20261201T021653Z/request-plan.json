@@ -1,0 +1,317 @@
+{
+  "runId": "b04-c022-l4a-20261201T021653Z",
+  "texts": [
+    {
+      "textDigest": "0723179d2abe5e9287b69d41c91d02309218c7b998ba06f87d55cef35cc44135",
+      "representation": "REP1",
+      "charLength": 118
+    },
+    {
+      "textDigest": "186549236b02d9171f9a15f057728baf47179fb2e4f9ad3936ecfe3bb8873208",
+      "representation": "REP2",
+      "charLength": 23
+    },
+    {
+      "textDigest": "1acd374ad208985059197b3b3b34a40101074336a4c6311557fa511fe0aeed92",
+      "representation": "REP1",
+      "charLength": 163
+    },
+    {
+      "textDigest": "1f78d712511b663056737fccbbb44961860098ffe48a59b174652c7f0b9f68a3",
+      "representation": "REP1",
+      "charLength": 163
+    },
+    {
+      "textDigest": "21df96187bdfccf8f657fb9ff3f73ef16f7cf2b1743ce48844e698a43ee9a893",
+      "representation": "REP1",
+      "charLength": 39
+    },
+    {
+      "textDigest": "22bb93829c5a442922904abb520ee3fd9d7db7b18a7deb1b452168d91d571b29",
+      "representation": "REP2",
+      "charLength": 6
+    },
+    {
+      "textDigest": "289dbec49efdf38bf64ec917ca0fd6f2ed46eaa2cfefc358fe808b83b5d9ec85",
+      "representation": "REP1",
+      "charLength": 71
+    },
+    {
+      "textDigest": "2a2d9a79df54ef5ff1b1837f394fa3d6e9d42ec9f61e24aa874576faafa3f4b1",
+      "representation": "REP2",
+      "charLength": 6
+    },
+    {
+      "textDigest": "2f93bd52c15405232a2d3b9e0e7322f14fcb658e7b2de7b7cf2ca226a51db916",
+      "representation": "REP1",
+      "charLength": 39
+    },
+    {
+      "textDigest": "2fc54af3251ecaa857e5f4fc196e3b544deeea7717be479d4330100efdae066a",
+      "representation": "REP2",
+      "charLength": 6
+    },
+    {
+      "textDigest": "3ce11dbc0170f596897f9470730cffe0ea2dcc0bf20ff44b3aa6cb243ec6f42c",
+      "representation": "REP2",
+      "charLength": 6
+    },
+    {
+      "textDigest": "3d8522b147f85bb6871f128ed05d6a848f6329bbe52a56cc2ced87166487debc",
+      "representation": "REP2",
+      "charLength": 6
+    },
+    {
+      "textDigest": "49bea039e46da3169d5a4902cc4e0097eb678ace3de9f1929ee712fa4339bb30",
+      "representation": "REP1",
+      "charLength": 54
+    },
+    {
+      "textDigest": "4c1f57656ec40ec76f783e952e79e081d4f7609d89a11003b9eb50337315c7be",
+      "representation": "REP1",
+      "charLength": 54
+    },
+    {
+      "textDigest": "56071d51fea42961475347297a9610701a3c109f0c73537d7dc5a04bac4f3b9c",
+      "representation": "REP2",
+      "charLength": 25
+    },
+    {
+      "textDigest": "5877c775ee121df7fcb59ad207542aaf6b39d3b0cb762dbc153889f66e14e942",
+      "representation": "REP1",
+      "charLength": 84
+    },
+    {
+      "textDigest": "5c1360fdb1610330e32f3106329346988515eca616dcef576b6be27967a676ef",
+      "representation": "REP1",
+      "charLength": 88
+    },
+    {
+      "textDigest": "5d09c47d29878b55986e1d71475ba8b3fc780b5489a63ffcb2ffd1cfb0d07571",
+      "representation": "REP1",
+      "charLength": 163
+    },
+    {
+      "textDigest": "660a2103a9345af8a3602b148109e1898e5221eb112d1812f3f767611659962f",
+      "representation": "REP1",
+      "charLength": 163
+    },
+    {
+      "textDigest": "687f4c382640125b0bc3f8ec4af724b86ec2228b8f9171a1be6179cc0e5c3d0c",
+      "representation": "REP1",
+      "charLength": 54
+    },
+    {
+      "textDigest": "6bc9a658b9223b19689227fca2787d0f5715daae7797eae8b6cdf72a4de1d6e9",
+      "representation": "REP1",
+      "charLength": 39
+    },
+    {
+      "textDigest": "6d1059dedf11b44cdebd39bf06c766b4219fa3f68c706c907720b0b8a5cebf07",
+      "representation": "REP1",
+      "charLength": 52
+    },
+    {
+      "textDigest": "6f125b4a9ba99671e26e92efaa43777d42d7f0cffc48f5ca65fcd8bef39a75e1",
+      "representation": "REP1",
+      "charLength": 54
+    },
+    {
+      "textDigest": "74e6df11fe8db08e4bb8b296f3582ca47a6652b3fd2771a443e576083608e06e",
+      "representation": "REP2",
+      "charLength": 6
+    },
+    {
+      "textDigest": "76acd029394ae0936fc358851b8f4ef08edded88a5e2ff687373e3654b4bf542",
+      "representation": "REP2",
+      "charLength": 23
+    },
+    {
+      "textDigest": "76d2c422d0b35c3db3b34fda9413db800c007abc7713103d7c1564b276611b5c",
+      "representation": "REP1",
+      "charLength": 54
+    },
+    {
+      "textDigest": "7bbc352aa8dda5083ac9a1119b957c780e3c70e29a020363de87fda0b474a46e",
+      "representation": "REP2",
+      "charLength": 23
+    },
+    {
+      "textDigest": "7c4a392aafee5c8a5f87468b2282f824b52cf19645089b31f11af7f66a7d1d51",
+      "representation": "REP2",
+      "charLength": 23
+    },
+    {
+      "textDigest": "86ebd74ae7e2f03da0ea1b0288fdf5ea72fe84efbf73e2cd06250ed67a3436c2",
+      "representation": "REP1",
+      "charLength": 242
+    },
+    {
+      "textDigest": "87009e369287cde876a4bf6331b66470b7001d3c75a6aaf5964c7507f7c24961",
+      "representation": "REP1",
+      "charLength": 56
+    },
+    {
+      "textDigest": "94c6482519cfbdf3d1a13f5bacd02b70b335e0e35c8b7399ddd988f86d81d6e4",
+      "representation": "REP1",
+      "charLength": 54
+    },
+    {
+      "textDigest": "9559cc9beb3dab5ccc11ce7084dfa278f22d0c3a63381e66e298fa77e368d99f",
+      "representation": "REP1",
+      "charLength": 39
+    },
+    {
+      "textDigest": "99efabe45ffd6b5e1363ea6f20c1e5c9d71d7648a191a6cdb1d32c5a7547752e",
+      "representation": "REP1",
+      "charLength": 107
+    },
+    {
+      "textDigest": "9cfe2b9b188b0ebb34037382df50009930ff49580219c2a7b023b7c0a9ad988e",
+      "representation": "REP1",
+      "charLength": 84
+    },
+    {
+      "textDigest": "9d8945f6bed1bf0bcf0d7bd1fd6d36c790ac8b621ba534b0146a48c694380173",
+      "representation": "REP1",
+      "charLength": 52
+    },
+    {
+      "textDigest": "a66645cdb7242cdf9d7173910ade0f5881f55c0d2e3e484808c9c83653d2eefd",
+      "representation": "REP2",
+      "charLength": 8
+    },
+    {
+      "textDigest": "a908f800b7667a63cd2a5a602629e9bcf0749e302e693db45af9792d96d0015f",
+      "representation": "REP1",
+      "charLength": 54
+    },
+    {
+      "textDigest": "add0a7070733ec9271f5cdab097f0f284aa1f4f115412dbd6b584732b444adb2",
+      "representation": "REP1",
+      "charLength": 52
+    },
+    {
+      "textDigest": "ba35a9de59d242f3ebf81d863b7e78158f22a35841e86c1894bb5180b4248159",
+      "representation": "REP1",
+      "charLength": 71
+    },
+    {
+      "textDigest": "bb95147068b3d72fe4e2aae3731e78b2bc01e65061552fed0884a85044434382",
+      "representation": "REP1",
+      "charLength": 71
+    },
+    {
+      "textDigest": "bdfc30380d690fe0348fb032cf6f7ee862578eabd6bcb54502ebe9febf8d6390",
+      "representation": "REP1",
+      "charLength": 52
+    },
+    {
+      "textDigest": "be98b999945b5dffa56278f77940e7e376f45e685a05ad6793b0addc53c585af",
+      "representation": "REP1",
+      "charLength": 84
+    },
+    {
+      "textDigest": "bf9e5090bdc5661a1ee899e411355a1f7118ef8c282ccdf6992d718d4d75a13c",
+      "representation": "REP1",
+      "charLength": 84
+    },
+    {
+      "textDigest": "c456b0fec22ee7e59c3980f84a369194859decaaed2ec4483465e494f26460f0",
+      "representation": "REP1",
+      "charLength": 52
+    },
+    {
+      "textDigest": "d146100d91ffec6df0c3025607cce2e5bab14df0f25fda17a6210892d0191d06",
+      "representation": "REP1",
+      "charLength": 88
+    },
+    {
+      "textDigest": "d78a822d8eb941ae410ce11aae2a37399a73b34cf8317228c327288152f9a350",
+      "representation": "REP1",
+      "charLength": 84
+    },
+    {
+      "textDigest": "d7b510bbb43dfccbc46e668627703858c0bee31a0976ad27bfcbdee556a54582",
+      "representation": "REP1",
+      "charLength": 54
+    },
+    {
+      "textDigest": "dc48542f8507ce96f3bc2e9dc0cee28335609d4dff9a0629d91dae362903598c",
+      "representation": "REP1",
+      "charLength": 84
+    },
+    {
+      "textDigest": "e0eacc1244f62653ffc3819f3c74ae98febe05c78f4df464893abb8e7d38b616",
+      "representation": "REP1",
+      "charLength": 163
+    },
+    {
+      "textDigest": "e101182af3863ad41b72218b8bf1330ec1de9faa61cf6021874d8cdebb630e7f",
+      "representation": "REP1",
+      "charLength": 71
+    },
+    {
+      "textDigest": "e4b98616bb8e65a64632bf1df73897b9a0adb481dc085023f4990a470aec8591",
+      "representation": "REP1",
+      "charLength": 52
+    },
+    {
+      "textDigest": "e5308ccc5a0ac5087161e6417f2ac0f02cffb589b954122697fdfa1639b7dc66",
+      "representation": "REP2",
+      "charLength": 23
+    },
+    {
+      "textDigest": "e5d4f7e9c598da2a34a7a52a08e9a380197da79f9d0878d79b2fa65c7ecc409e",
+      "representation": "REP1",
+      "charLength": 84
+    },
+    {
+      "textDigest": "f4b88f7283b1a5c4c33b8c5892ca4c89d9d37d76dac18dccb811e4a2ca336566",
+      "representation": "REP1",
+      "charLength": 54
+    },
+    {
+      "textDigest": "f9ae38236280fe59e879432105d070b60017565da68403246de73563320365a4",
+      "representation": "REP1",
+      "charLength": 39
+    },
+    {
+      "textDigest": "faa294a44105be91364869128284f833a1eb03b8567bcd5463d87c34c97afe22",
+      "representation": "REP2",
+      "charLength": 23
+    },
+    {
+      "textDigest": "faee6d786cb06da3d6f682a11246a46ebea432ff13c838bf241bd541836b1fe5",
+      "representation": "REP2",
+      "charLength": 6
+    },
+    {
+      "textDigest": "fce5a17c079321693d5c82a6c2033547caab225243981937161e7cc6f8e0de05",
+      "representation": "REP1",
+      "charLength": 84
+    }
+  ],
+  "continuity": "你好，这是一段测试文本。",
+  "batchSize": 8,
+  "preflight": {
+    "L1": {
+      "status": "PASS",
+      "maxTokenCount": 145,
+      "limit": 512,
+      "rows": 59
+    },
+    "L2": {
+      "status": "PASS",
+      "maxTokenCount": 167,
+      "limit": 512,
+      "rows": 59
+    },
+    "A3": {
+      "status": "SERVICE_USAGE_ONLY",
+      "exactTokenCount": "NOT_CHECKED",
+      "limitPolicy": "SHORT_TEXT_AND_SERVER_USAGE"
+    }
+  },
+  "publishesMatch": false
+}

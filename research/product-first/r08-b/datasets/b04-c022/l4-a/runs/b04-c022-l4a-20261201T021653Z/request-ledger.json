@@ -1,0 +1,314 @@
+{
+  "runId": "b04-c022-l4a-20261201T021653Z",
+  "requests": 20,
+  "texts": 120,
+  "successes": 18,
+  "failures": 2,
+  "latencies": [
+    2059.11,
+    2405.382,
+    1949.306,
+    1948.088,
+    1785.124,
+    1765.549,
+    1959.274,
+    2103.332,
+    1797.126,
+    1506.5900000000001,
+    2292.17,
+    1712.1779999999999,
+    2542.532,
+    1928.145,
+    2006.513,
+    2063.886,
+    1822.3210000000001,
+    1749.236,
+    1512.392,
+    1124.1319999999998
+  ],
+  "localKeySource": "LOCAL_SESSION",
+  "commercialKey": "ENV",
+  "models": {
+    "L1": {
+      "requests": 9,
+      "texts": 59,
+      "encoded": 58
+    },
+    "L2": {
+      "requests": 9,
+      "texts": 59,
+      "encoded": 58
+    },
+    "A3": {
+      "requests": 2,
+      "texts": 2,
+      "encoded": 0
+    }
+  },
+  "steps": [
+    {
+      "slot": "L1",
+      "role": "CONTINUITY",
+      "state": "SUCCEEDED",
+      "elapsedMs": 2059.11,
+      "usage": {
+        "prompt_tokens": 9,
+        "total_tokens": 9
+      },
+      "passed": true,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L1",
+      "role": "ENCODE",
+      "state": "SUCCEEDED",
+      "httpStatus": 200,
+      "elapsedMs": 2405.382,
+      "inputCount": 8,
+      "usage": {
+        "prompt_tokens": 361,
+        "total_tokens": 361
+      },
+      "dimension": 1024,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L1",
+      "role": "ENCODE",
+      "state": "SUCCEEDED",
+      "httpStatus": 200,
+      "elapsedMs": 1949.306,
+      "inputCount": 8,
+      "usage": {
+        "prompt_tokens": 173,
+        "total_tokens": 173
+      },
+      "dimension": 1024,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L1",
+      "role": "ENCODE",
+      "state": "SUCCEEDED",
+      "httpStatus": 200,
+      "elapsedMs": 1948.088,
+      "inputCount": 8,
+      "usage": {
+        "prompt_tokens": 378,
+        "total_tokens": 378
+      },
+      "dimension": 1024,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L1",
+      "role": "ENCODE",
+      "state": "SUCCEEDED",
+      "httpStatus": 200,
+      "elapsedMs": 1785.124,
+      "inputCount": 8,
+      "usage": {
+        "prompt_tokens": 315,
+        "total_tokens": 315
+      },
+      "dimension": 1024,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L1",
+      "role": "ENCODE",
+      "state": "SUCCEEDED",
+      "httpStatus": 200,
+      "elapsedMs": 1765.549,
+      "inputCount": 8,
+      "usage": {
+        "prompt_tokens": 310,
+        "total_tokens": 310
+      },
+      "dimension": 1024,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L1",
+      "role": "ENCODE",
+      "state": "SUCCEEDED",
+      "httpStatus": 200,
+      "elapsedMs": 1959.274,
+      "inputCount": 8,
+      "usage": {
+        "prompt_tokens": 357,
+        "total_tokens": 357
+      },
+      "dimension": 1024,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L1",
+      "role": "ENCODE",
+      "state": "SUCCEEDED",
+      "httpStatus": 200,
+      "elapsedMs": 2103.332,
+      "inputCount": 8,
+      "usage": {
+        "prompt_tokens": 313,
+        "total_tokens": 313
+      },
+      "dimension": 1024,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L1",
+      "role": "ENCODE",
+      "state": "SUCCEEDED",
+      "httpStatus": 200,
+      "elapsedMs": 1797.126,
+      "inputCount": 2,
+      "usage": {
+        "prompt_tokens": 56,
+        "total_tokens": 56
+      },
+      "dimension": 1024,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L2",
+      "role": "CONTINUITY",
+      "state": "SUCCEEDED",
+      "elapsedMs": 1506.5900000000001,
+      "usage": {
+        "prompt_tokens": 10,
+        "total_tokens": 10
+      },
+      "passed": true,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L2",
+      "role": "ENCODE",
+      "state": "SUCCEEDED",
+      "httpStatus": 200,
+      "elapsedMs": 2292.17,
+      "inputCount": 8,
+      "usage": {
+        "prompt_tokens": 421,
+        "total_tokens": 421
+      },
+      "dimension": 1024,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L2",
+      "role": "ENCODE",
+      "state": "SUCCEEDED",
+      "httpStatus": 200,
+      "elapsedMs": 1712.1779999999999,
+      "inputCount": 8,
+      "usage": {
+        "prompt_tokens": 206,
+        "total_tokens": 206
+      },
+      "dimension": 1024,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L2",
+      "role": "ENCODE",
+      "state": "SUCCEEDED",
+      "httpStatus": 200,
+      "elapsedMs": 2542.532,
+      "inputCount": 8,
+      "usage": {
+        "prompt_tokens": 440,
+        "total_tokens": 440
+      },
+      "dimension": 1024,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L2",
+      "role": "ENCODE",
+      "state": "SUCCEEDED",
+      "httpStatus": 200,
+      "elapsedMs": 1928.145,
+      "inputCount": 8,
+      "usage": {
+        "prompt_tokens": 364,
+        "total_tokens": 364
+      },
+      "dimension": 1024,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L2",
+      "role": "ENCODE",
+      "state": "SUCCEEDED",
+      "httpStatus": 200,
+      "elapsedMs": 2006.513,
+      "inputCount": 8,
+      "usage": {
+        "prompt_tokens": 357,
+        "total_tokens": 357
+      },
+      "dimension": 1024,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L2",
+      "role": "ENCODE",
+      "state": "SUCCEEDED",
+      "httpStatus": 200,
+      "elapsedMs": 2063.886,
+      "inputCount": 8,
+      "usage": {
+        "prompt_tokens": 413,
+        "total_tokens": 413
+      },
+      "dimension": 1024,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L2",
+      "role": "ENCODE",
+      "state": "SUCCEEDED",
+      "httpStatus": 200,
+      "elapsedMs": 1822.3210000000001,
+      "inputCount": 8,
+      "usage": {
+        "prompt_tokens": 365,
+        "total_tokens": 365
+      },
+      "dimension": 1024,
+      "publishesMatch": false
+    },
+    {
+      "slot": "L2",
+      "role": "ENCODE",
+      "state": "SUCCEEDED",
+      "httpStatus": 200,
+      "elapsedMs": 1749.236,
+      "inputCount": 2,
+      "usage": {
+        "prompt_tokens": 67,
+        "total_tokens": 67
+      },
+      "dimension": 1024,
+      "publishesMatch": false
+    },
+    {
+      "slot": "A3",
+      "role": "CONTINUITY",
+      "state": "FAILED",
+      "httpStatus": 401,
+      "detail": "{\"error\":{\"message\":\"Invalid API key (request id: 2026120110173327108689269074506)\",\"type\":\"authentication_error\",\"param\":null,\"code\":null}}"
+    },
+    {
+      "slot": "A3",
+      "role": "CONTINUITY",
+      "state": "FAILED",
+      "httpStatus": 401,
+      "detail": "{\"error\":{\"message\":\"Invalid API key (request id: 2026120110272931750625409812961)\",\"type\":\"authentication_error\",\"param\":null,\"code\":null}}"
+    }
+  ],
+  "publishesMatch": false,
+  "a3Continuation": "PRIOR_HTTP_401_WAS_LOCAL_SHELL_CONCATENATION"
+}

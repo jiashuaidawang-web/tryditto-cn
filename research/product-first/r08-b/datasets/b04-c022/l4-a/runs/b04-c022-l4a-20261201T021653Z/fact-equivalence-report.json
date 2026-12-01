@@ -1,0 +1,12 @@
+{
+  "unsupportedFactCount": 0,
+  "polarityChanges": 0,
+  "unconfirmedUpgrades": 0,
+  "crossPurposeLeaks": 0,
+  "uniqueRep1Texts": 43,
+  "uniqueRep2Texts": 15,
+  "rep1Documents": 106,
+  "personaOmitsMotivation": "Persona keeps the REP0 split: motivation and willingness stay on the experience record and are not copied into the persona sentence.",
+  "newFacts": 0,
+  "publishesMatch": false
+}

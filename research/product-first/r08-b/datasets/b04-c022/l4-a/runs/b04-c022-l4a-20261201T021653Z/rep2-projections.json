@@ -1,0 +1,1466 @@
+{
+  "owners": [
+    {
+      "ownerId": "c01-u01",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "11ad73bfd028c2d60a78e24ffb88a797747d59c6d56337c8c46bf2ec089319b2",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u01-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "cooking",
+          "participation": "DOES",
+          "motivation": "SOCIAL",
+          "text": "活动是烹饪。",
+          "sourceClaimRefs": [
+            "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "textDigest": "2fc54af3251ecaa857e5f4fc196e3b544deeea7717be479d4330100efdae066a"
+        },
+        {
+          "activity": "music",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是音乐。",
+          "sourceClaimRefs": [
+            "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3"
+          ],
+          "experienceClaimRefs": [
+            "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3"
+          ],
+          "textDigest": "3ce11dbc0170f596897f9470730cffe0ea2dcc0bf20ff44b3aa6cb243ec6f42c"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "music",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是音乐。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u01-ROMANTIC_MATCH-PREFERS-music-5"
+          ],
+          "textDigest": "76acd029394ae0936fc358851b8f4ef08edded88a5e2ff687373e3654b4bf542"
+        }
+      ],
+      "willing": [
+        "cooking",
+        "music"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u02",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "859f911de0f2fa75922da279e3ad2a0cd5b5759e985c68433afa17d488e9d6ba",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u02-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "cooking",
+          "participation": "DOES",
+          "motivation": "SOCIAL",
+          "text": "活动是烹饪。",
+          "sourceClaimRefs": [
+            "c01-u02-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u02-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "textDigest": "2fc54af3251ecaa857e5f4fc196e3b544deeea7717be479d4330100efdae066a"
+        },
+        {
+          "activity": "music",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是音乐。",
+          "sourceClaimRefs": [
+            "c01-u02-ROMANTIC_MATCH-ACTIVITY-music-3"
+          ],
+          "experienceClaimRefs": [
+            "c01-u02-ROMANTIC_MATCH-ACTIVITY-music-3"
+          ],
+          "textDigest": "3ce11dbc0170f596897f9470730cffe0ea2dcc0bf20ff44b3aa6cb243ec6f42c"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "cooking",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是烹饪。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u02-ROMANTIC_MATCH-PREFERS-cooking-5"
+          ],
+          "textDigest": "186549236b02d9171f9a15f057728baf47179fb2e4f9ad3936ecfe3bb8873208"
+        }
+      ],
+      "willing": [
+        "cooking",
+        "music"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u03",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "29d38bfc424d2c01fd3a3a2b8bb2aeddcf0e6605b4e80c76736e51a13c834d6e",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u03-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "reading",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是阅读。",
+          "sourceClaimRefs": [
+            "c01-u03-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u03-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "textDigest": "2a2d9a79df54ef5ff1b1837f394fa3d6e9d42ec9f61e24aa874576faafa3f4b1"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "hiking",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是徒步。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u03-ROMANTIC_MATCH-PREFERS-hiking-4"
+          ],
+          "textDigest": "7bbc352aa8dda5083ac9a1119b957c780e3c70e29a020363de87fda0b474a46e"
+        }
+      ],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u04",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "f2db7fa0066c5a6e86f4fc563588fd645b878f2e9764f0c28feef866595f0e73",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u04-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "hiking",
+          "participation": "DOES",
+          "motivation": "SOCIAL",
+          "text": "活动是徒步。",
+          "sourceClaimRefs": [
+            "c01-u04-ROMANTIC_MATCH-ACTIVITY-hiking-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u04-ROMANTIC_MATCH-ACTIVITY-hiking-2"
+          ],
+          "textDigest": "3d8522b147f85bb6871f128ed05d6a848f6329bbe52a56cc2ced87166487debc"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "photography",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是摄影。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u04-ROMANTIC_MATCH-PREFERS-photography-4"
+          ],
+          "textDigest": "faa294a44105be91364869128284f833a1eb03b8567bcd5463d87c34c97afe22"
+        }
+      ],
+      "willing": [
+        "hiking"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u05",
+      "purpose": "FRIENDSHIP_MATCH",
+      "sourceDigest": "9374544554afbfe9b1b470b009e0b4ec0311adb33a9d336795e23a3c691f2376",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u05-FRIENDSHIP_MATCH",
+      "activities": [
+        {
+          "activity": "music",
+          "participation": "DOES",
+          "motivation": "SOCIAL",
+          "text": "活动是音乐。",
+          "sourceClaimRefs": [
+            "c01-u05-FRIENDSHIP_MATCH-ACTIVITY-music-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u05-FRIENDSHIP_MATCH-ACTIVITY-music-2"
+          ],
+          "textDigest": "3ce11dbc0170f596897f9470730cffe0ea2dcc0bf20ff44b3aa6cb243ec6f42c"
+        }
+      ],
+      "preferences": [],
+      "willing": [
+        "music"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u05",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "b790c9b0b2e7b9347f0a4259e5d30030fa90c2cc14c5a45cf440abcd11d3873c",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u05-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "music",
+          "participation": "DOES",
+          "motivation": "SOCIAL",
+          "text": "活动是音乐。",
+          "sourceClaimRefs": [
+            "c01-u05-ROMANTIC_MATCH-ACTIVITY-music-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u05-ROMANTIC_MATCH-ACTIVITY-music-2"
+          ],
+          "textDigest": "3ce11dbc0170f596897f9470730cffe0ea2dcc0bf20ff44b3aa6cb243ec6f42c"
+        }
+      ],
+      "preferences": [],
+      "willing": [
+        "music"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u06",
+      "purpose": "FRIENDSHIP_MATCH",
+      "sourceDigest": "0cfc70f5c86934d6d3dbe896d39794cb40312ea505138f6a214a415bf8826e0d",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u06-FRIENDSHIP_MATCH",
+      "activities": [
+        {
+          "activity": "music",
+          "participation": "DOES",
+          "motivation": "SOCIAL",
+          "text": "活动是音乐。",
+          "sourceClaimRefs": [
+            "c01-u06-FRIENDSHIP_MATCH-ACTIVITY-music-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u06-FRIENDSHIP_MATCH-ACTIVITY-music-2"
+          ],
+          "textDigest": "3ce11dbc0170f596897f9470730cffe0ea2dcc0bf20ff44b3aa6cb243ec6f42c"
+        }
+      ],
+      "preferences": [],
+      "willing": [
+        "music"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u07",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "91a3587789fd41a9b4a5cb44755a1a3b608b90bfc01edba5878b235a72c0bc00",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u07-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "cooking",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是烹饪。",
+          "sourceClaimRefs": [
+            "c01-u07-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u07-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "textDigest": "2fc54af3251ecaa857e5f4fc196e3b544deeea7717be479d4330100efdae066a"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u08",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "e95d742e98b581d3c803957a28cdf6f99598f625945f0e8a7314ba7fd58a3102",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u08-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "cooking",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是烹饪。",
+          "sourceClaimRefs": [
+            "c01-u08-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u08-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "textDigest": "2fc54af3251ecaa857e5f4fc196e3b544deeea7717be479d4330100efdae066a"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u09",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "d7500a1d9cf01e6aebc71120138e752608da509e3edb6f2b2312cf83d0df04d8",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u09-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "guitar",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是吉他。",
+          "sourceClaimRefs": [
+            "c01-u09-ROMANTIC_MATCH-ACTIVITY-guitar-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u09-ROMANTIC_MATCH-ACTIVITY-guitar-2"
+          ],
+          "textDigest": "faee6d786cb06da3d6f682a11246a46ebea432ff13c838bf241bd541836b1fe5"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "live_shows",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是现场演出。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u09-ROMANTIC_MATCH-PREFERS-live_shows-4"
+          ],
+          "textDigest": "56071d51fea42961475347297a9610701a3c109f0c73537d7dc5a04bac4f3b9c"
+        }
+      ],
+      "willing": [
+        "guitar"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u10",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "79aa2cca01010063051ec239f2107f0995980f06a25b03f5873834f86f4ac04d",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u10-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "live_shows",
+          "participation": "ATTENDS",
+          "motivation": "SOCIAL",
+          "text": "活动是现场演出。",
+          "sourceClaimRefs": [
+            "c01-u10-ROMANTIC_MATCH-ACTIVITY-live_shows-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u10-ROMANTIC_MATCH-ACTIVITY-live_shows-2"
+          ],
+          "textDigest": "a66645cdb7242cdf9d7173910ade0f5881f55c0d2e3e484808c9c83653d2eefd"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "guitar",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是吉他。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u10-ROMANTIC_MATCH-PREFERS-guitar-4"
+          ],
+          "textDigest": "e5308ccc5a0ac5087161e6417f2ac0f02cffb589b954122697fdfa1639b7dc66"
+        }
+      ],
+      "willing": [
+        "live_shows"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u11",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "d47f86a940bac6de5214680641779d5b14a1d6b24c4f6d8f6904506e8353b3ef",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u11-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "hiking",
+          "participation": "DOES",
+          "motivation": "SOCIAL",
+          "text": "活动是徒步。",
+          "sourceClaimRefs": [
+            "c01-u11-ROMANTIC_MATCH-ACTIVITY-hiking-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u11-ROMANTIC_MATCH-ACTIVITY-hiking-2"
+          ],
+          "textDigest": "3d8522b147f85bb6871f128ed05d6a848f6329bbe52a56cc2ced87166487debc"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u12",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "5257a46e623a5093d8b78027ab01623e97e6e160bd30cce50e8783ddb79026c1",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u12-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "hiking",
+          "participation": "DOES",
+          "motivation": "SOCIAL",
+          "text": "活动是徒步。",
+          "sourceClaimRefs": [
+            "c01-u12-ROMANTIC_MATCH-ACTIVITY-hiking-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u12-ROMANTIC_MATCH-ACTIVITY-hiking-2"
+          ],
+          "textDigest": "3d8522b147f85bb6871f128ed05d6a848f6329bbe52a56cc2ced87166487debc"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u13",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "ad5acce44ddaed3f574fee0cebf99733d6cd93240082bd4dcc2d0113309205e8",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u13-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "games",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是游戏。",
+          "sourceClaimRefs": [
+            "c01-u13-ROMANTIC_MATCH-ACTIVITY-games-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u13-ROMANTIC_MATCH-ACTIVITY-games-2"
+          ],
+          "textDigest": "22bb93829c5a442922904abb520ee3fd9d7db7b18a7deb1b452168d91d571b29"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u14",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "5c314fa0ae0077e80a4c957588af9ea6fe4186176b3dd539dbb095f95c1cc638",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u14-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "games",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是游戏。",
+          "sourceClaimRefs": [
+            "c01-u14-ROMANTIC_MATCH-ACTIVITY-games-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u14-ROMANTIC_MATCH-ACTIVITY-games-2"
+          ],
+          "textDigest": "22bb93829c5a442922904abb520ee3fd9d7db7b18a7deb1b452168d91d571b29"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u16",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "fc56ec2637ef6ea46bc75be210db1dae982f418b88fa7bc33f8946c1c4967de7",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u16-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "reading",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是阅读。",
+          "sourceClaimRefs": [
+            "c01-u16-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u16-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "textDigest": "2a2d9a79df54ef5ff1b1837f394fa3d6e9d42ec9f61e24aa874576faafa3f4b1"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u17",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "8083471edd449369baf8120b95dce58f31029173f13a3b103f2a3c3b92c90603",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u17-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "reading",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是阅读。",
+          "sourceClaimRefs": [
+            "c01-u17-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u17-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "textDigest": "2a2d9a79df54ef5ff1b1837f394fa3d6e9d42ec9f61e24aa874576faafa3f4b1"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u18",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "fcf2b9035e18778f6d59a342ff66bd9cb9f95111be077c40f1f7c44babd07c2c",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u18-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "reading",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是阅读。",
+          "sourceClaimRefs": [
+            "c01-u18-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u18-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "textDigest": "2a2d9a79df54ef5ff1b1837f394fa3d6e9d42ec9f61e24aa874576faafa3f4b1"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u19",
+      "purpose": "FRIENDSHIP_MATCH",
+      "sourceDigest": "5f1dc59d8a2d20339142769855e450072268d991ec76e6ead070d7633eb421c3",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u19-FRIENDSHIP_MATCH",
+      "activities": [
+        {
+          "activity": "reading",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是阅读。",
+          "sourceClaimRefs": [
+            "c01-u19-FRIENDSHIP_MATCH-ACTIVITY-reading-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u19-FRIENDSHIP_MATCH-ACTIVITY-reading-2"
+          ],
+          "textDigest": "2a2d9a79df54ef5ff1b1837f394fa3d6e9d42ec9f61e24aa874576faafa3f4b1"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u19",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "922650d293c9ee73578c91cc0d5020e925872e9e547a74ec5515bb7cab4f147e",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u19-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "reading",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是阅读。",
+          "sourceClaimRefs": [
+            "c01-u19-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u19-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "textDigest": "2a2d9a79df54ef5ff1b1837f394fa3d6e9d42ec9f61e24aa874576faafa3f4b1"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u20",
+      "purpose": "FRIENDSHIP_MATCH",
+      "sourceDigest": "a99a4ac382ed2064b723fb4b36469e28391d81dc4c3602e20e1015d4c192c165",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u20-FRIENDSHIP_MATCH",
+      "activities": [
+        {
+          "activity": "games",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是游戏。",
+          "sourceClaimRefs": [
+            "c01-u20-FRIENDSHIP_MATCH-ACTIVITY-games-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u20-FRIENDSHIP_MATCH-ACTIVITY-games-2"
+          ],
+          "textDigest": "22bb93829c5a442922904abb520ee3fd9d7db7b18a7deb1b452168d91d571b29"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u20",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "fe67b9b892e566a5d072618e7543e08fb3dcfc8b0945f1b335ecee184be1c1a1",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u20-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "games",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是游戏。",
+          "sourceClaimRefs": [
+            "c01-u20-ROMANTIC_MATCH-ACTIVITY-games-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u20-ROMANTIC_MATCH-ACTIVITY-games-2"
+          ],
+          "textDigest": "22bb93829c5a442922904abb520ee3fd9d7db7b18a7deb1b452168d91d571b29"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u21",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "242d1f3cd564a6eefbd39d0376ed006e103b3418aa681671f115ede711c654be",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u21-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "games",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是游戏。",
+          "sourceClaimRefs": [
+            "c01-u21-ROMANTIC_MATCH-ACTIVITY-games-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u21-ROMANTIC_MATCH-ACTIVITY-games-2"
+          ],
+          "textDigest": "22bb93829c5a442922904abb520ee3fd9d7db7b18a7deb1b452168d91d571b29"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "photography",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是摄影。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u21-ROMANTIC_MATCH-PREFERS-photography-4"
+          ],
+          "textDigest": "faa294a44105be91364869128284f833a1eb03b8567bcd5463d87c34c97afe22"
+        }
+      ],
+      "willing": [
+        "games"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u22",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "81a4499f855549eeed1b0c36f473de4386d436c26125e5dd69e40f838de01baa",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u22-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "photography",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是摄影。",
+          "sourceClaimRefs": [
+            "c01-u22-ROMANTIC_MATCH-ACTIVITY-photography-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u22-ROMANTIC_MATCH-ACTIVITY-photography-2"
+          ],
+          "textDigest": "74e6df11fe8db08e4bb8b296f3582ca47a6652b3fd2771a443e576083608e06e"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "games",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是游戏。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u22-ROMANTIC_MATCH-PREFERS-games-4"
+          ],
+          "textDigest": "7c4a392aafee5c8a5f87468b2282f824b52cf19645089b31f11af7f66a7d1d51"
+        }
+      ],
+      "willing": [
+        "photography"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u23",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "10c9f9910107ab77cc20130bb4fc56de56c7c0aff89e66e6dcdc6f7278828c18",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u23-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "cooking",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是烹饪。",
+          "sourceClaimRefs": [
+            "c01-u23-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u23-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "textDigest": "2fc54af3251ecaa857e5f4fc196e3b544deeea7717be479d4330100efdae066a"
+        },
+        {
+          "activity": "music",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是音乐。",
+          "sourceClaimRefs": [
+            "c01-u23-ROMANTIC_MATCH-ACTIVITY-music-3"
+          ],
+          "experienceClaimRefs": [
+            "c01-u23-ROMANTIC_MATCH-ACTIVITY-music-3"
+          ],
+          "textDigest": "3ce11dbc0170f596897f9470730cffe0ea2dcc0bf20ff44b3aa6cb243ec6f42c"
+        },
+        {
+          "activity": "reading",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是阅读。",
+          "sourceClaimRefs": [
+            "c01-u23-ROMANTIC_MATCH-ACTIVITY-reading-4"
+          ],
+          "experienceClaimRefs": [
+            "c01-u23-ROMANTIC_MATCH-ACTIVITY-reading-4"
+          ],
+          "textDigest": "2a2d9a79df54ef5ff1b1837f394fa3d6e9d42ec9f61e24aa874576faafa3f4b1"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u24",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "e5f949189673f1a781a5c06e2331889fc6eed36c10c426c2ee5848a0d813a030",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u24-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "cooking",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是烹饪。",
+          "sourceClaimRefs": [
+            "c01-u24-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u24-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "textDigest": "2fc54af3251ecaa857e5f4fc196e3b544deeea7717be479d4330100efdae066a"
+        },
+        {
+          "activity": "music",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是音乐。",
+          "sourceClaimRefs": [
+            "c01-u24-ROMANTIC_MATCH-ACTIVITY-music-3"
+          ],
+          "experienceClaimRefs": [
+            "c01-u24-ROMANTIC_MATCH-ACTIVITY-music-3"
+          ],
+          "textDigest": "3ce11dbc0170f596897f9470730cffe0ea2dcc0bf20ff44b3aa6cb243ec6f42c"
+        },
+        {
+          "activity": "reading",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是阅读。",
+          "sourceClaimRefs": [
+            "c01-u24-ROMANTIC_MATCH-ACTIVITY-reading-4"
+          ],
+          "experienceClaimRefs": [
+            "c01-u24-ROMANTIC_MATCH-ACTIVITY-reading-4"
+          ],
+          "textDigest": "2a2d9a79df54ef5ff1b1837f394fa3d6e9d42ec9f61e24aa874576faafa3f4b1"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u27",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "c96f8f58c2080be69dcde4b4473d11feb2dbe64e5b73294337f46c9703343968",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u27-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "reading",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是阅读。",
+          "sourceClaimRefs": [
+            "c01-u27-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u27-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "textDigest": "2a2d9a79df54ef5ff1b1837f394fa3d6e9d42ec9f61e24aa874576faafa3f4b1"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u28",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "13940103285eb1dcca6485af500fd71675d84419e1d91ca42c7731e02d1663d8",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u28-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "reading",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是阅读。",
+          "sourceClaimRefs": [
+            "c01-u28-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u28-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "textDigest": "2a2d9a79df54ef5ff1b1837f394fa3d6e9d42ec9f61e24aa874576faafa3f4b1"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u30",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "d544b39eb1085f959f674f56be0efea1a757d0d8de0efa39d5044d8bd37b11e1",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u30-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "reading",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是阅读。",
+          "sourceClaimRefs": [
+            "c01-u30-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u30-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "textDigest": "2a2d9a79df54ef5ff1b1837f394fa3d6e9d42ec9f61e24aa874576faafa3f4b1"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u34",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "d5c80a3c4a98c547e9896572945076efda2bf2704590dd6061c6d745cf2faee6",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u34-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "cooking",
+          "participation": "DOES",
+          "motivation": "SOCIAL",
+          "text": "活动是烹饪。",
+          "sourceClaimRefs": [
+            "c01-u34-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u34-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "textDigest": "2fc54af3251ecaa857e5f4fc196e3b544deeea7717be479d4330100efdae066a"
+        },
+        {
+          "activity": "music",
+          "participation": "DOES",
+          "motivation": "SOCIAL",
+          "text": "活动是音乐。",
+          "sourceClaimRefs": [
+            "c01-u34-ROMANTIC_MATCH-ACTIVITY-music-3"
+          ],
+          "experienceClaimRefs": [
+            "c01-u34-ROMANTIC_MATCH-ACTIVITY-music-3"
+          ],
+          "textDigest": "3ce11dbc0170f596897f9470730cffe0ea2dcc0bf20ff44b3aa6cb243ec6f42c"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "music",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是音乐。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u34-ROMANTIC_MATCH-PREFERS-music-5"
+          ],
+          "textDigest": "76acd029394ae0936fc358851b8f4ef08edded88a5e2ff687373e3654b4bf542"
+        }
+      ],
+      "willing": [
+        "cooking",
+        "music"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u35",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "191e6a6b49889696c925d34b9d73da7e3808dbc885ffb5bf48d7bdc212d02518",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u35-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "live_shows",
+          "participation": "ATTENDS",
+          "motivation": "SOCIAL",
+          "text": "活动是现场演出。",
+          "sourceClaimRefs": [
+            "c01-u35-ROMANTIC_MATCH-ACTIVITY-live_shows-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u35-ROMANTIC_MATCH-ACTIVITY-live_shows-2"
+          ],
+          "textDigest": "a66645cdb7242cdf9d7173910ade0f5881f55c0d2e3e484808c9c83653d2eefd"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "guitar",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是吉他。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u35-ROMANTIC_MATCH-PREFERS-guitar-4"
+          ],
+          "textDigest": "e5308ccc5a0ac5087161e6417f2ac0f02cffb589b954122697fdfa1639b7dc66"
+        }
+      ],
+      "willing": [
+        "live_shows"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u36",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "2e9c81e198352b1822effb325c772f5834cb4167e3a9fe7427dead33c24b20ef",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u36-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "hiking",
+          "participation": "DOES",
+          "motivation": "SOCIAL",
+          "text": "活动是徒步。",
+          "sourceClaimRefs": [
+            "c01-u36-ROMANTIC_MATCH-ACTIVITY-hiking-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u36-ROMANTIC_MATCH-ACTIVITY-hiking-2"
+          ],
+          "textDigest": "3d8522b147f85bb6871f128ed05d6a848f6329bbe52a56cc2ced87166487debc"
+        },
+        {
+          "activity": "photography",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是摄影。",
+          "sourceClaimRefs": [
+            "c01-u36-ROMANTIC_MATCH-ACTIVITY-photography-3"
+          ],
+          "experienceClaimRefs": [
+            "c01-u36-ROMANTIC_MATCH-ACTIVITY-photography-3"
+          ],
+          "textDigest": "74e6df11fe8db08e4bb8b296f3582ca47a6652b3fd2771a443e576083608e06e"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "hiking",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是徒步。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u36-ROMANTIC_MATCH-PREFERS-hiking-5"
+          ],
+          "textDigest": "7bbc352aa8dda5083ac9a1119b957c780e3c70e29a020363de87fda0b474a46e"
+        }
+      ],
+      "willing": [
+        "hiking",
+        "photography"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u37",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "3a2c8f2fb79aa4d861192bb50a9dab66873e53b1f2d0ca375c77e119a7bb7f74",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u37-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "games",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是游戏。",
+          "sourceClaimRefs": [
+            "c01-u37-ROMANTIC_MATCH-ACTIVITY-games-3"
+          ],
+          "experienceClaimRefs": [
+            "c01-u37-ROMANTIC_MATCH-ACTIVITY-games-3"
+          ],
+          "textDigest": "22bb93829c5a442922904abb520ee3fd9d7db7b18a7deb1b452168d91d571b29"
+        },
+        {
+          "activity": "photography",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是摄影。",
+          "sourceClaimRefs": [
+            "c01-u37-ROMANTIC_MATCH-ACTIVITY-photography-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u37-ROMANTIC_MATCH-ACTIVITY-photography-2"
+          ],
+          "textDigest": "74e6df11fe8db08e4bb8b296f3582ca47a6652b3fd2771a443e576083608e06e"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "games",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是游戏。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u37-ROMANTIC_MATCH-PREFERS-games-5"
+          ],
+          "textDigest": "7c4a392aafee5c8a5f87468b2282f824b52cf19645089b31f11af7f66a7d1d51"
+        }
+      ],
+      "willing": [
+        "games",
+        "photography"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u38",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "4405bab40812edac8dd48d20be9c82ab6adb1059eaaf00193295bbc0c67f4702",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u38-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "live_shows",
+          "participation": "ATTENDS",
+          "motivation": "SOCIAL",
+          "text": "活动是现场演出。",
+          "sourceClaimRefs": [
+            "c01-u38-ROMANTIC_MATCH-ACTIVITY-live_shows-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u38-ROMANTIC_MATCH-ACTIVITY-live_shows-2"
+          ],
+          "textDigest": "a66645cdb7242cdf9d7173910ade0f5881f55c0d2e3e484808c9c83653d2eefd"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "guitar",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是吉他。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u38-ROMANTIC_MATCH-PREFERS-guitar-4"
+          ],
+          "textDigest": "e5308ccc5a0ac5087161e6417f2ac0f02cffb589b954122697fdfa1639b7dc66"
+        }
+      ],
+      "willing": [
+        "live_shows"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u39",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "54ba63aad10b7a1bb362ae54c6ecb568273d496a3e9c13dceb554e8dad1499c8",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u39-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "guitar",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是吉他。",
+          "sourceClaimRefs": [
+            "c01-u39-ROMANTIC_MATCH-ACTIVITY-guitar-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u39-ROMANTIC_MATCH-ACTIVITY-guitar-2"
+          ],
+          "textDigest": "faee6d786cb06da3d6f682a11246a46ebea432ff13c838bf241bd541836b1fe5"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "live_shows",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是现场演出。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u39-ROMANTIC_MATCH-PREFERS-live_shows-4"
+          ],
+          "textDigest": "56071d51fea42961475347297a9610701a3c109f0c73537d7dc5a04bac4f3b9c"
+        }
+      ],
+      "willing": [
+        "guitar"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u40",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "0b3a370a56f018c275648aaf935f2d8fb631f99cab1cef54e51d73d499259c92",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u40-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "reading",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是阅读。",
+          "sourceClaimRefs": [
+            "c01-u40-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u40-ROMANTIC_MATCH-ACTIVITY-reading-2"
+          ],
+          "textDigest": "2a2d9a79df54ef5ff1b1837f394fa3d6e9d42ec9f61e24aa874576faafa3f4b1"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "hiking",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是徒步。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u40-ROMANTIC_MATCH-PREFERS-hiking-4"
+          ],
+          "textDigest": "7bbc352aa8dda5083ac9a1119b957c780e3c70e29a020363de87fda0b474a46e"
+        }
+      ],
+      "willing": [
+        "reading"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u41",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "f1d2aa2fa0011f90b68fd50e3981de550deef20b639dbecd09a6e7aff8212b56",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u41-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "guitar",
+          "participation": "ATTENDS",
+          "motivation": "SOCIAL",
+          "text": "活动是吉他。",
+          "sourceClaimRefs": [
+            "c01-u41-ROMANTIC_MATCH-ACTIVITY-guitar-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u41-ROMANTIC_MATCH-ACTIVITY-guitar-2"
+          ],
+          "textDigest": "faee6d786cb06da3d6f682a11246a46ebea432ff13c838bf241bd541836b1fe5"
+        }
+      ],
+      "preferences": [],
+      "willing": [
+        "guitar"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u42",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "74bb85ffe8c1bc857db5382641cbef5b6cd883bb4fcfdb556fdaa6dad31e1263",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u42-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "cooking",
+          "participation": "DOES",
+          "motivation": "SOLITUDE",
+          "text": "活动是烹饪。",
+          "sourceClaimRefs": [
+            "c01-u42-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u42-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "textDigest": "2fc54af3251ecaa857e5f4fc196e3b544deeea7717be479d4330100efdae066a"
+        }
+      ],
+      "preferences": [],
+      "willing": [
+        "cooking"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u43",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "250047df61cb0e20108bb0303510d480a126cd6d68610d650179c620f6856119",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u43-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "hiking",
+          "participation": "ATTENDS",
+          "motivation": "SOCIAL",
+          "text": "活动是徒步。",
+          "sourceClaimRefs": [
+            "c01-u43-ROMANTIC_MATCH-ACTIVITY-hiking-3"
+          ],
+          "experienceClaimRefs": [
+            "c01-u43-ROMANTIC_MATCH-ACTIVITY-hiking-3"
+          ],
+          "textDigest": "3d8522b147f85bb6871f128ed05d6a848f6329bbe52a56cc2ced87166487debc"
+        },
+        {
+          "activity": "photography",
+          "participation": "ATTENDS",
+          "motivation": "SOCIAL",
+          "text": "活动是摄影。",
+          "sourceClaimRefs": [
+            "c01-u43-ROMANTIC_MATCH-ACTIVITY-photography-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u43-ROMANTIC_MATCH-ACTIVITY-photography-2"
+          ],
+          "textDigest": "74e6df11fe8db08e4bb8b296f3582ca47a6652b3fd2771a443e576083608e06e"
+        }
+      ],
+      "preferences": [],
+      "willing": [
+        "hiking",
+        "photography"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u44",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "183f755121fe5e4ae36c4f0aa8386d2f86096c4ee880a8a3a69908b3119a2e68",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u44-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "photography",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是摄影。",
+          "sourceClaimRefs": [
+            "c01-u44-ROMANTIC_MATCH-ACTIVITY-photography-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u44-ROMANTIC_MATCH-ACTIVITY-photography-2"
+          ],
+          "textDigest": "74e6df11fe8db08e4bb8b296f3582ca47a6652b3fd2771a443e576083608e06e"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "hiking",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是徒步。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u44-ROMANTIC_MATCH-PREFERS-hiking-4"
+          ],
+          "textDigest": "7bbc352aa8dda5083ac9a1119b957c780e3c70e29a020363de87fda0b474a46e"
+        }
+      ],
+      "willing": [
+        "photography"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u45",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "31f3efac496e7eff943d99ad50f5df13354faa64edbfa86eeca42473492ec696",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u45-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "music",
+          "participation": "DOES",
+          "motivation": "SOCIAL",
+          "text": "活动是音乐。",
+          "sourceClaimRefs": [
+            "c01-u45-ROMANTIC_MATCH-ACTIVITY-music-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u45-ROMANTIC_MATCH-ACTIVITY-music-2"
+          ],
+          "textDigest": "3ce11dbc0170f596897f9470730cffe0ea2dcc0bf20ff44b3aa6cb243ec6f42c"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "music",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是音乐。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u45-ROMANTIC_MATCH-PREFERS-music-4"
+          ],
+          "textDigest": "76acd029394ae0936fc358851b8f4ef08edded88a5e2ff687373e3654b4bf542"
+        }
+      ],
+      "willing": [
+        "music"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u46",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "b97bda2ebb14f8d963dbc02022e0c247e820d4a4b87630ab035568803d5ef8a1",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u46-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "music",
+          "participation": "DOES",
+          "motivation": "SOCIAL",
+          "text": "活动是音乐。",
+          "sourceClaimRefs": [
+            "c01-u46-ROMANTIC_MATCH-ACTIVITY-music-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u46-ROMANTIC_MATCH-ACTIVITY-music-2"
+          ],
+          "textDigest": "3ce11dbc0170f596897f9470730cffe0ea2dcc0bf20ff44b3aa6cb243ec6f42c"
+        }
+      ],
+      "preferences": [],
+      "willing": [],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u47",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "de8cbfccceb48477005d0858741f6ecec983e456f2fae9cc07be3292683589d0",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u47-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "cooking",
+          "participation": "DOES",
+          "motivation": "SOCIAL",
+          "text": "活动是烹饪。",
+          "sourceClaimRefs": [
+            "c01-u47-ROMANTIC_MATCH-ACTIVITY-cooking-3"
+          ],
+          "experienceClaimRefs": [
+            "c01-u47-ROMANTIC_MATCH-ACTIVITY-cooking-3"
+          ],
+          "textDigest": "2fc54af3251ecaa857e5f4fc196e3b544deeea7717be479d4330100efdae066a"
+        },
+        {
+          "activity": "music",
+          "participation": "DOES",
+          "motivation": "SOCIAL",
+          "text": "活动是音乐。",
+          "sourceClaimRefs": [
+            "c01-u47-ROMANTIC_MATCH-ACTIVITY-music-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u47-ROMANTIC_MATCH-ACTIVITY-music-2"
+          ],
+          "textDigest": "3ce11dbc0170f596897f9470730cffe0ea2dcc0bf20ff44b3aa6cb243ec6f42c"
+        }
+      ],
+      "preferences": [],
+      "willing": [
+        "music"
+      ],
+      "publishesMatch": false
+    },
+    {
+      "ownerId": "c01-u48",
+      "purpose": "ROMANTIC_MATCH",
+      "sourceDigest": "0c6faf331d250e8f4906ba1b604cba83e9e086a66d168e085089d3f407abb5a9",
+      "snapshotRevision": "b04-c02.1-20261130-c01-u48-ROMANTIC_MATCH",
+      "activities": [
+        {
+          "activity": "cooking",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是烹饪。",
+          "sourceClaimRefs": [
+            "c01-u48-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "experienceClaimRefs": [
+            "c01-u48-ROMANTIC_MATCH-ACTIVITY-cooking-2"
+          ],
+          "textDigest": "2fc54af3251ecaa857e5f4fc196e3b544deeea7717be479d4330100efdae066a"
+        },
+        {
+          "activity": "music",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是音乐。",
+          "sourceClaimRefs": [
+            "c01-u48-ROMANTIC_MATCH-ACTIVITY-music-3"
+          ],
+          "experienceClaimRefs": [
+            "c01-u48-ROMANTIC_MATCH-ACTIVITY-music-3"
+          ],
+          "textDigest": "3ce11dbc0170f596897f9470730cffe0ea2dcc0bf20ff44b3aa6cb243ec6f42c"
+        },
+        {
+          "activity": "reading",
+          "participation": "DOES",
+          "motivation": "CRAFT",
+          "text": "活动是阅读。",
+          "sourceClaimRefs": [
+            "c01-u48-ROMANTIC_MATCH-ACTIVITY-reading-4"
+          ],
+          "experienceClaimRefs": [
+            "c01-u48-ROMANTIC_MATCH-ACTIVITY-reading-4"
+          ],
+          "textDigest": "2a2d9a79df54ef5ff1b1837f394fa3d6e9d42ec9f61e24aa874576faafa3f4b1"
+        }
+      ],
+      "preferences": [
+        {
+          "activity": "photography",
+          "strength": "SOFT",
+          "text": "希望对方具备的活动是摄影。记录强度是SOFT。",
+          "sourceClaimRefs": [
+            "c01-u48-ROMANTIC_MATCH-PREFERS-photography-6"
+          ],
+          "textDigest": "faa294a44105be91364869128284f833a1eb03b8567bcd5463d87c34c97afe22"
+        }
+      ],
+      "willing": [
+        "cooking",
+        "music",
+        "reading"
+      ],
+      "publishesMatch": false
+    }
+  ],
+  "publishesMatch": false
+}

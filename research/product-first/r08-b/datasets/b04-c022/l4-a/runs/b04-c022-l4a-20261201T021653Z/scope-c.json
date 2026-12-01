@@ -1,0 +1,1066 @@
+{
+  "L1": {
+    "REP0": {
+      "R1-P0": {
+        "rankedEdges": 1568,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R2-FORWARD": {
+        "rankedEdges": 702,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R2-REVERSE": {
+        "rankedEdges": 702,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R3-UNION": {
+        "rankedEdges": 1098,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-INTERSECTION": {
+        "rankedEdges": 306,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-DUAL": {
+        "rankedEdges": 306,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-MUTUAL-TOP-K": {
+        "rankedEdges": 284,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R4": {
+        "rankedEdges": 1568,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R3-RECIPROCAL-OWNER-TOP-K/FORWARD": {
+        "rankedEdges": 170,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-RECIPROCAL-OWNER-TOP-K/UNION": {
+        "rankedEdges": 730,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-LOCAL-DIRECTION-PREFIX-INTERSECTION": {
+        "rankedEdges": 284,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      }
+    },
+    "REP1": {
+      "R1-P0": {
+        "rankedEdges": 1568,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R2-FORWARD": {
+        "rankedEdges": 702,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R2-REVERSE": {
+        "rankedEdges": 702,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R3-UNION": {
+        "rankedEdges": 1098,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-INTERSECTION": {
+        "rankedEdges": 306,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-DUAL": {
+        "rankedEdges": 306,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-MUTUAL-TOP-K": {
+        "rankedEdges": 304,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R4": {
+        "rankedEdges": 1568,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R3-RECIPROCAL-OWNER-TOP-K/FORWARD": {
+        "rankedEdges": 200,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-RECIPROCAL-OWNER-TOP-K/UNION": {
+        "rankedEdges": 758,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-LOCAL-DIRECTION-PREFIX-INTERSECTION": {
+        "rankedEdges": 304,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      }
+    },
+    "REP2": {
+      "REP2-A": {
+        "rankedEdges": 1568,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 2732,
+        "publishesMatch": false
+      },
+      "REP2-B-FORWARD": {
+        "rankedEdges": 702,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 929,
+        "publishesMatch": false
+      },
+      "REP2-B-REVERSE": {
+        "rankedEdges": 702,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 929,
+        "publishesMatch": false
+      },
+      "REP2-C": {
+        "rankedEdges": 1568,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 2732,
+        "publishesMatch": false
+      },
+      "R3-RECIPROCAL-OWNER-TOP-K/REP2-A": {
+        "rankedEdges": 950,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived from the frozen base strategy. Vector use is checked on that base."
+      },
+      "R3-RECIPROCAL-OWNER-TOP-K/REP2-B-FORWARD": {
+        "rankedEdges": 142,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived from the frozen base strategy. Vector use is checked on that base."
+      }
+    }
+  },
+  "L2": {
+    "REP0": {
+      "R1-P0": {
+        "rankedEdges": 1568,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R2-FORWARD": {
+        "rankedEdges": 702,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R2-REVERSE": {
+        "rankedEdges": 702,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R3-UNION": {
+        "rankedEdges": 1098,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-INTERSECTION": {
+        "rankedEdges": 306,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-DUAL": {
+        "rankedEdges": 306,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-MUTUAL-TOP-K": {
+        "rankedEdges": 246,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R4": {
+        "rankedEdges": 1568,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R3-RECIPROCAL-OWNER-TOP-K/FORWARD": {
+        "rankedEdges": 138,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-RECIPROCAL-OWNER-TOP-K/UNION": {
+        "rankedEdges": 770,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-LOCAL-DIRECTION-PREFIX-INTERSECTION": {
+        "rankedEdges": 246,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      }
+    },
+    "REP1": {
+      "R1-P0": {
+        "rankedEdges": 1568,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R2-FORWARD": {
+        "rankedEdges": 702,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R2-REVERSE": {
+        "rankedEdges": 702,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R3-UNION": {
+        "rankedEdges": 1098,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-INTERSECTION": {
+        "rankedEdges": 306,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-DUAL": {
+        "rankedEdges": 306,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-MUTUAL-TOP-K": {
+        "rankedEdges": 300,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R4": {
+        "rankedEdges": 1568,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R3-RECIPROCAL-OWNER-TOP-K/FORWARD": {
+        "rankedEdges": 206,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-RECIPROCAL-OWNER-TOP-K/UNION": {
+        "rankedEdges": 762,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-LOCAL-DIRECTION-PREFIX-INTERSECTION": {
+        "rankedEdges": 300,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      }
+    },
+    "REP2": {
+      "REP2-A": {
+        "rankedEdges": 1568,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 2732,
+        "publishesMatch": false
+      },
+      "REP2-B-FORWARD": {
+        "rankedEdges": 702,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 929,
+        "publishesMatch": false
+      },
+      "REP2-B-REVERSE": {
+        "rankedEdges": 702,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 929,
+        "publishesMatch": false
+      },
+      "REP2-C": {
+        "rankedEdges": 1568,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 2732,
+        "publishesMatch": false
+      },
+      "R3-RECIPROCAL-OWNER-TOP-K/REP2-A": {
+        "rankedEdges": 918,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived from the frozen base strategy. Vector use is checked on that base."
+      },
+      "R3-RECIPROCAL-OWNER-TOP-K/REP2-B-FORWARD": {
+        "rankedEdges": 200,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived from the frozen base strategy. Vector use is checked on that base."
+      }
+    }
+  },
+  "A3": {
+    "REP0": {
+      "R1-P0": {
+        "rankedEdges": 1568,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R2-FORWARD": {
+        "rankedEdges": 702,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R2-REVERSE": {
+        "rankedEdges": 702,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R3-UNION": {
+        "rankedEdges": 1098,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-INTERSECTION": {
+        "rankedEdges": 306,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-DUAL": {
+        "rankedEdges": 306,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-MUTUAL-TOP-K": {
+        "rankedEdges": 294,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R4": {
+        "rankedEdges": 1568,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": 0,
+        "crossModelVectors": 0,
+        "invalidVectors": 0,
+        "unauthorizedKnowledge": 0,
+        "checkedConsumptionRows": 1568,
+        "publishesMatch": false
+      },
+      "R3-RECIPROCAL-OWNER-TOP-K/FORWARD": {
+        "rankedEdges": 192,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-RECIPROCAL-OWNER-TOP-K/UNION": {
+        "rankedEdges": 826,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      },
+      "R3-LOCAL-DIRECTION-PREFIX-INTERSECTION": {
+        "rankedEdges": 294,
+        "eligibilityViolations": 0,
+        "duplicateCandidates": 0,
+        "purposes": [
+          "FRIENDSHIP_MATCH",
+          "ROMANTIC_MATCH"
+        ],
+        "crossPurpose": "NOT_CHECKED",
+        "crossModelVectors": "NOT_CHECKED",
+        "invalidVectors": "NOT_CHECKED",
+        "unauthorizedKnowledge": "NOT_CHECKED",
+        "checkedConsumptionRows": 0,
+        "publishesMatch": false,
+        "vectorUseNote": "Derived strategy. Eligibility and duplicates use emitted ids. Vector use is checked on R1, R2, and R4."
+      }
+    }
+  }
+}

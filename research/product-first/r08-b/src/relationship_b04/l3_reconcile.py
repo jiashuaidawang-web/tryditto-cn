@@ -149,34 +149,79 @@ def _scope_b(owners: dict, eligible: dict, pair_label: dict, *, mutual: bool = F
     return found
 
 
-def _scope_c(owners: dict, eligible: dict, vectors: dict) -> dict:
+def _ranked_lists(payload: dict) -> list[list]:
+    if "ranked" in payload:
+        return [payload.get("ranked") or []]
+    found = []
+    for value in payload.values():
+        if isinstance(value, dict) and "ranked" in value:
+            found.append(value.get("ranked") or [])
+    return found
+
+
+def inspect_consumption(consumption: list[dict] | None) -> dict:
+    """Count actual vector-use failures. Missing evidence stays unchecked."""
+    if consumption is None:
+        return {
+            "crossPurpose": "NOT_CHECKED",
+            "crossModelVectors": "NOT_CHECKED",
+            "unauthorizedKnowledge": "NOT_CHECKED",
+            "invalidVectors": "NOT_CHECKED",
+            "checkedRows": 0,
+        }
+    cross_purpose = 0
+    cross_model = 0
+    unauthorized = 0
+    invalid = 0
+    for row in consumption:
+        if row.get("crossPurpose") is True:
+            cross_purpose += 1
+        if row.get("crossModel") is True:
+            cross_model += 1
+        if row.get("unauthorized") is True:
+            unauthorized += 1
+        if row.get("vectorProblem"):
+            invalid += 1
+    return {
+        "crossPurpose": cross_purpose,
+        "crossModelVectors": cross_model,
+        "unauthorizedKnowledge": unauthorized,
+        "invalidVectors": invalid,
+        "checkedRows": len(consumption),
+    }
+
+
+def _scope_c(owners: dict, eligible: dict, vectors: dict, *, consumption: list[dict] | None = None) -> dict:
     violations = []
     duplicates = 0
     ranked_edges = 0
     purposes = set()
     for key, payload in owners.items():
-        if "ranked" not in payload:
+        if not isinstance(payload, dict):
             continue
-        owner_id, purpose = key.split("|")
+        owner_id, purpose = key.split("|", 1)
         purposes.add(purpose)
         allowed = set(eligible.get((owner_id, purpose), []))
-        seen = []
-        for candidate_id in payload["ranked"]:
-            ranked_edges += 1
-            if candidate_id in seen:
-                duplicates += 1
-            seen.append(candidate_id)
-            if candidate_id not in allowed:
-                violations.append(f"{key}|{candidate_id}")
+        for ranked in _ranked_lists(payload):
+            seen = []
+            for candidate_id in ranked:
+                ranked_edges += 1
+                if candidate_id in seen:
+                    duplicates += 1
+                seen.append(candidate_id)
+                if candidate_id not in allowed:
+                    violations.append(f"{key}|{candidate_id}")
+    inspected = inspect_consumption(consumption)
     return {
         "rankedEdges": ranked_edges,
         "eligibilityViolations": len(violations),
         "duplicateCandidates": duplicates,
         "purposes": sorted(purposes),
-        "crossPurpose": 0,
-        "crossModelVectors": 0,
-        "invalidVectors": sum(1 for row in vectors.values() if row.get("problem")),
-        "unauthorizedKnowledge": 0,
+        "crossPurpose": inspected["crossPurpose"],
+        "crossModelVectors": inspected["crossModelVectors"],
+        "invalidVectors": inspected["invalidVectors"],
+        "unauthorizedKnowledge": inspected["unauthorizedKnowledge"],
+        "checkedConsumptionRows": inspected["checkedRows"],
         "publishesMatch": False,
     }
 
