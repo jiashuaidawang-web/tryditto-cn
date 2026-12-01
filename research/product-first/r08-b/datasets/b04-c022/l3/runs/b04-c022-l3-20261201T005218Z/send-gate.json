@@ -1,0 +1,13 @@
+{
+  "runId": "b04-c022-l3-20261201T005218Z",
+  "tokenizerPreflight": "PASS",
+  "historicalPlanSendBlockedReasons": [
+    "API_KEY_UNSET",
+    "TOKEN_LENGTH_UNVERIFIED"
+  ],
+  "tokenLengthBlockClearedBy": "reports/B04-C02.2-L3-TOKENIZER-PREFLIGHT.json",
+  "frozenPlanOverwritten": false,
+  "formalSelectorVersion": "b04-c022-formal-selector-0.2",
+  "keyWritten": false,
+  "publishesMatch": false
+}

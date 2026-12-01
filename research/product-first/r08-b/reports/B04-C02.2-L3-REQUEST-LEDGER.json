@@ -1,33 +1,148 @@
 {
-  "status": "NOT_SENT",
-  "attempts": 0,
-  "successes": 0,
-  "encodedTexts": 0,
-  "vectors": 0,
+  "runId": "b04-c022-l3-20261201T005218Z",
+  "status": "COMPLETE",
+  "attempts": 15,
+  "successes": 15,
   "failures": 0,
+  "encodedTexts": 89,
+  "vectors": {
+    "L1": 45,
+    "L2": 44
+  },
+  "healthChecks": 1,
+  "continuityChecks": 3,
   "thirdPartyCloudModelRequests": 0,
-  "healthChecks": 0,
-  "continuityChecks": 0,
-  "planned": {
-    "L1": {"embeddingRequests": 8, "encodedTexts": 45},
-    "L2": {"embeddingRequests": 7, "encodedTexts": 44},
-    "combinedEmbeddingRequests": 15,
-    "combinedEncodedTexts": 89
-  },
-  "sendBlockedReasons": [
-    "API_KEY_UNSET"
+  "q1Executed": false,
+  "simulatedVectors": false,
+  "publishesMatch": false,
+  "steps": [
+    {
+      "slot": "L1",
+      "role": "CONTINUITY",
+      "ok": true,
+      "httpStatus": 200,
+      "digest": "05c6ac14a6817785fa9fb25c34373b30b582083ddc2addda7c1f6bb37b6bdfaa"
+    },
+    {
+      "slot": "L1",
+      "role": "CONTINUITY",
+      "ok": true,
+      "httpStatus": 200,
+      "digest": "05c6ac14a6817785fa9fb25c34373b30b582083ddc2addda7c1f6bb37b6bdfaa"
+    },
+    {
+      "slot": "L2",
+      "role": "CONTINUITY",
+      "ok": true,
+      "httpStatus": 200,
+      "digest": "c721aee3e7eaaf2d9b2590d3ea43eef08f10d0094f6bfbf9f34b5c3000507588"
+    },
+    {
+      "slot": "L1",
+      "role": "FORMAL",
+      "batch": 1,
+      "ok": true,
+      "texts": 8
+    },
+    {
+      "slot": "L1",
+      "role": "FORMAL",
+      "batch": 2,
+      "ok": true,
+      "texts": 8
+    },
+    {
+      "slot": "L1",
+      "role": "FORMAL",
+      "batch": 3,
+      "ok": true,
+      "texts": 8
+    },
+    {
+      "slot": "L1",
+      "role": "FORMAL",
+      "batch": 4,
+      "ok": true,
+      "texts": 8
+    },
+    {
+      "slot": "L1",
+      "role": "FORMAL",
+      "batch": 5,
+      "ok": true,
+      "texts": 8
+    },
+    {
+      "slot": "L1",
+      "role": "FORMAL",
+      "batch": 6,
+      "ok": true,
+      "texts": 3
+    },
+    {
+      "slot": "L2",
+      "role": "FORMAL",
+      "batch": 1,
+      "ok": true,
+      "texts": 8
+    },
+    {
+      "slot": "L2",
+      "role": "FORMAL",
+      "batch": 2,
+      "ok": true,
+      "texts": 8
+    },
+    {
+      "slot": "L2",
+      "role": "FORMAL",
+      "batch": 3,
+      "ok": true,
+      "texts": 8
+    },
+    {
+      "slot": "L2",
+      "role": "FORMAL",
+      "batch": 4,
+      "ok": true,
+      "texts": 8
+    },
+    {
+      "slot": "L2",
+      "role": "FORMAL",
+      "batch": 5,
+      "ok": true,
+      "texts": 8
+    },
+    {
+      "slot": "L2",
+      "role": "FORMAL",
+      "batch": 6,
+      "ok": true,
+      "texts": 3
+    }
   ],
-  "historicalStopAt92649302": [
-    "API_KEY_UNSET",
-    "TOKEN_LENGTH_UNVERIFIED"
-  ],
-  "tokenizerPreflight": {
-    "status": "PASS",
-    "report": "reports/B04-C02.2-L3-TOKENIZER-PREFLIGHT.json",
-    "limit": 512,
-    "truncation": false,
-    "maxTokenCount": 56
+  "health": {
+    "httpStatus": 200,
+    "elapsedMs": 1949.1419999999998,
+    "requestedAt": "2026-12-01T00:52:18.348990+00:00",
+    "body": {
+      "status": "ok",
+      "device": "cuda",
+      "models": [
+        "qwen3-embedding-0.6b",
+        "bge-m3"
+      ],
+      "uptime_sec": 32984,
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 3070",
+        "memory_allocated_gb": 2.175,
+        "memory_reserved_gb": 2.201
+      }
+    },
+    "countsAsRealCall": false,
+    "httpFixture": false,
+    "publishesMatch": false
   },
-  "retrieval": "NOT_RUN",
-  "publishesMatch": false
+  "stopped": null
 }

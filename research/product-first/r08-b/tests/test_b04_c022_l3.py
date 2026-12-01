@@ -14,7 +14,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from relationship_b04.embedding_openai_adapter import MODEL_REGISTRY, within_model_cosine, AdapterError  # noqa: E402
+from relationship_b04.embedding_openai_adapter import (  # noqa: E402
+    APPROVED_ENDPOINT,
+    MODEL_REGISTRY,
+    AdapterError,
+    CallBudget,
+    post_l3_embeddings,
+    within_model_cosine,
+)
+from relationship_b04.l3_execute import batches, continuity_passes  # noqa: E402
 from relationship_b04.evaluation import judged_at_k  # noqa: E402
 from relationship_b04.semantic_projection import ProjectionRejected, project_documents, project_owner_knowledge  # noqa: E402
 from relationship_b04.semantic_projection import (  # noqa: E402
@@ -26,8 +34,10 @@ from relationship_b04.semantic_retrieval import (  # noqa: E402
     RetrievalRejected,
     build_offline_record,
     common_slice_recall,
+    dual_score_rank,
     exact_rank,
     intersection_rank,
+    mutual_top_k,
     pool_violations,
     reuse_problems,
     send_block_reasons,
@@ -149,6 +159,13 @@ class RetrievalGateTests(unittest.TestCase):
         self.assertEqual(intersection["untruncatedSize"], 1)
         self.assertEqual(intersection["shortfall"], 4)
         self.assertFalse(intersection["padded"])
+        dual = dual_score_rank(forward, reverse, k=5)
+        self.assertEqual(dual["untruncatedSize"], 1)
+        self.assertEqual(dual["ranked"][0]["score"], 0.65)
+        self.assertFalse(dual["zeroFilled"])
+        mutual = mutual_top_k(forward, reverse, k=5)
+        self.assertEqual([row["candidateId"] for row in mutual["ranked"]], ["a"])
+        self.assertFalse(mutual["padded"])
 
     def test_pool_and_cross_model_are_rejected(self) -> None:
         self.assertEqual(pool_violations([{"candidateId": "outside"}], {"inside"}), ["outside"])
@@ -277,3 +294,34 @@ class RetrievalGateTests(unittest.TestCase):
         with self.assertRaises(RetrievalRejected) as rejected:
             write_offline_assets()
         self.assertEqual(rejected.exception.code, "FROZEN_L3_ASSETS_REFUSE_OVERWRITE")
+
+    def test_l3_plan_batches_and_send_allowlist(self) -> None:
+        self.assertEqual(sum(len(batch) for batch in batches(list(range(43)))), 43)
+        self.assertEqual(len(batches(list(range(43)))) + 2, 8)
+        self.assertEqual(len(batches(list(range(43)))) + 1, 7)
+
+        def transport(*args):
+            raise AssertionError("network")
+
+        with self.assertRaises(AdapterError) as rejected:
+            post_l3_embeddings(
+                ["outside-the-frozen-plan"],
+                endpoint=APPROVED_ENDPOINT,
+                token="test-token",
+                send_enabled=True,
+                budget=CallBudget(max_requests=12, max_texts=64),
+                model="qwen3-embedding-0.6b",
+                slot="L1",
+                transport=transport,
+                allow_network=False,
+            )
+        self.assertEqual(rejected.exception.code, "TEXT_NOT_IN_FROZEN_PLAN")
+        observed = {
+            "embedding": [1.0, 0.0],
+            "embeddingDimension": 1024,
+            "l2Norm": 1.0,
+            "rawVectorDigest": "observed",
+            "apiModel": "qwen3-embedding-0.6b",
+        }
+        historical = dict(observed, embedding=[0.0, 1.0], rawVectorDigest="historical")
+        self.assertFalse(continuity_passes(observed, historical)["passed"])

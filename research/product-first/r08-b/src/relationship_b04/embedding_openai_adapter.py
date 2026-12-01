@@ -535,6 +535,88 @@ def post_embeddings(
     return parsed
 
 
+def frozen_l3_allowlist() -> set[str]:
+    """Texts the frozen L3 plan may send. The smoke allowlist stays separate."""
+    plan = json.loads((_root() / "datasets/b04-c022/l3/request-plan.json").read_text(encoding="utf-8"))
+    texts = {row["text"] for row in plan["batchesAreDigests"] if isinstance(row.get("text"), str) and row["text"]}
+    continuity = plan.get("continuityText")
+    if isinstance(continuity, str) and continuity:
+        texts.add(continuity)
+    return texts
+
+
+def post_l3_embeddings(
+    texts: list[str],
+    *,
+    endpoint: str,
+    token: str,
+    send_enabled: bool,
+    budget: CallBudget,
+    model: str,
+    slot: str,
+    transport=None,
+    allow_network: bool = False,
+    timeout: float = 90,
+) -> dict:
+    """Send one frozen L3 batch. No retry, no redirect, no text outside the plan."""
+    entry = MODEL_REGISTRY.get(slot)
+    if entry is None or model != entry["apiModelId"] or entry["outputType"] != "DENSE":
+        raise AdapterError("MODEL_NOT_APPROVED")
+    if send_enabled is not True:
+        raise AdapterError("SEND_DISABLED")
+    if endpoint.rstrip("/") != APPROVED_ENDPOINT:
+        raise AdapterError("ENDPOINT_NOT_APPROVED")
+    if not isinstance(token, str) or token.strip() == "":
+        raise AdapterError("API_KEY_MISSING")
+    if PHASE_A_ENABLED is not False:
+        raise AdapterError("PHASE_A_ENABLED")
+    if not isinstance(texts, list) or not texts or len(texts) > 8:
+        raise AdapterError("BATCH_NOT_ALLOWED")
+    allowed = frozen_l3_allowlist()
+    for text in texts:
+        try:
+            preflight_text(text)
+        except Exception:
+            raise AdapterError("TEXT_NOT_IN_FROZEN_PLAN") from None
+        if text not in allowed:
+            raise AdapterError("TEXT_NOT_IN_FROZEN_PLAN")
+    if transport is None and allow_network is not True:
+        raise AdapterError("NETWORK_NOT_AUTHORIZED")
+    budget.reserve_embedding(len(texts))
+    body = json.dumps({"model": model, "input": list(texts)}, ensure_ascii=False).encode("utf-8")
+    headers = {"Authorization": "Bearer " + token, "Content-Type": "application/json"}
+    sender = transport or _default_transport
+    started = datetime.now(timezone.utc)
+    try:
+        status, payload = sender("POST", APPROVED_EMBEDDINGS_URL, body, headers, timeout)
+    except AdapterError:
+        raise
+    except TimeoutError:
+        raise AdapterError("REQUEST_TIMEOUT") from None
+    elapsed_ms = (datetime.now(timezone.utc) - started).total_seconds() * 1000
+    if status == 401:
+        raise AdapterError("HTTP_401")
+    if status == 500:
+        raise AdapterError("HTTP_500")
+    if status != 200:
+        raise AdapterError("HTTP_" + str(status))
+    parsed = parse_embedding_response(payload, texts, expected_model=model)
+    parsed.update({
+        "httpStatus": status,
+        "elapsedMs": elapsed_ms,
+        "requestedAt": started.isoformat(),
+        "tokenCount": _token_count(parsed.get("usage")),
+        "countsAsRealCall": transport is None and allow_network is True,
+        "httpFixture": transport is not None,
+        "optionalParametersSent": [],
+        "authorization": "present",
+        "slot": slot,
+        "apiModel": model,
+        "publishesMatch": False,
+    })
+    return parsed
+
+
 def get_health(*, endpoint: str, send_enabled: bool, budget: CallBudget, transport=None, allow_network: bool = False, timeout: float = 30) -> dict:
     if send_enabled is not True:
         raise AdapterError("SEND_DISABLED")

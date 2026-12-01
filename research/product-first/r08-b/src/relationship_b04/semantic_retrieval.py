@@ -195,6 +195,62 @@ def intersection_rank(forward: list[dict], reverse: list[dict], *, k: int | None
     }
 
 
+def dual_score_rank(forward: list[dict], reverse: list[dict], *, k: int | None) -> dict:
+    """Mean of the two present scores. A missing direction is not filled with zero."""
+    reverse_scores = {row["candidateId"]: float(row["score"]) for row in reverse if row.get("status") == "SCORED"}
+    rows = []
+    for row in forward:
+        if row.get("status") != "SCORED" or row["candidateId"] not in reverse_scores:
+            continue
+        rows.append({
+            "candidateId": row["candidateId"],
+            "status": "SCORED",
+            "score": (float(row["score"]) + reverse_scores[row["candidateId"]]) / 2,
+            "publishesMatch": False,
+        })
+    ranked = exact_rank(rows)
+    return {
+        "untruncatedSize": len(ranked),
+        "budget": k,
+        "ranked": ranked if k is None else ranked[:k],
+        "shortfall": max(0, (k or 0) - len(ranked)) if k is not None else 0,
+        "padded": False,
+        "zeroFilled": False,
+        "publishesMatch": False,
+    }
+
+
+def mutual_top_k(forward: list[dict], reverse: list[dict], *, k: int) -> dict:
+    """Intersection of the two direction prefixes. The prefix is not padded."""
+    forward_ids = [row["candidateId"] for row in exact_rank(forward)]
+    reverse_ids = [row["candidateId"] for row in exact_rank(reverse)]
+    reverse_prefix = set(reverse_ids[:k])
+    forward_rank = {candidate_id: index for index, candidate_id in enumerate(forward_ids, start=1)}
+    reverse_rank = {candidate_id: index for index, candidate_id in enumerate(reverse_ids, start=1)}
+    chosen = [candidate_id for candidate_id in forward_ids[:k] if candidate_id in reverse_prefix]
+    chosen.sort(key=lambda candidate_id: (max(forward_rank[candidate_id], reverse_rank[candidate_id]), candidate_id))
+    ranked = [
+        {
+            "candidateId": candidate_id,
+            "status": "SCORED",
+            "score": None,
+            "forwardRank": forward_rank[candidate_id],
+            "reverseRank": reverse_rank[candidate_id],
+            "rank": index,
+            "publishesMatch": False,
+        }
+        for index, candidate_id in enumerate(chosen, start=1)
+    ]
+    return {
+        "untruncatedSize": len(ranked),
+        "budget": k,
+        "ranked": ranked,
+        "shortfall": max(0, k - len(ranked)),
+        "padded": False,
+        "publishesMatch": False,
+    }
+
+
 def assert_same_model(left: dict, right: dict) -> None:
     if left.get("modelContentIdentity") != right.get("modelContentIdentity") or not left.get("modelContentIdentity"):
         raise RetrievalRejected("CROSS_MODEL_COSINE_FORBIDDEN")

@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "slots": {
+    "L1": {
+      "passed": true,
+      "historicalDigest": "05c6ac14a6817785fa9fb25c34373b30b582083ddc2addda7c1f6bb37b6bdfaa",
+      "comparisons": [
+        {
+          "passed": true,
+          "cosine": 1.0,
+          "maxAbsoluteError": 0.0,
+          "elementwiseEqual": true,
+          "digestEqual": true,
+          "normAbsoluteError": 0.00027362441681688665,
+          "observedDigest": "05c6ac14a6817785fa9fb25c34373b30b582083ddc2addda7c1f6bb37b6bdfaa",
+          "historicalDigest": "05c6ac14a6817785fa9fb25c34373b30b582083ddc2addda7c1f6bb37b6bdfaa",
+          "apiModel": "qwen3-embedding-0.6b",
+          "publishesMatch": false
+        },
+        {
+          "passed": true,
+          "cosine": 1.0,
+          "maxAbsoluteError": 0.0,
+          "elementwiseEqual": true,
+          "digestEqual": true,
+          "normAbsoluteError": 0.00027362441681688665,
+          "observedDigest": "05c6ac14a6817785fa9fb25c34373b30b582083ddc2addda7c1f6bb37b6bdfaa",
+          "historicalDigest": "05c6ac14a6817785fa9fb25c34373b30b582083ddc2addda7c1f6bb37b6bdfaa",
+          "apiModel": "qwen3-embedding-0.6b",
+          "publishesMatch": false
+        }
+      ],
+      "repeatPassed": true,
+      "publishesMatch": false
+    },
+    "L2": {
+      "passed": true,
+      "historicalDigest": "c721aee3e7eaaf2d9b2590d3ea43eef08f10d0094f6bfbf9f34b5c3000507588",
+      "comparisons": [
+        {
+          "passed": true,
+          "cosine": 1.0,
+          "maxAbsoluteError": 0.0,
+          "elementwiseEqual": true,
+          "digestEqual": true,
+          "normAbsoluteError": 2.0218949848382906e-05,
+          "observedDigest": "c721aee3e7eaaf2d9b2590d3ea43eef08f10d0094f6bfbf9f34b5c3000507588",
+          "historicalDigest": "c721aee3e7eaaf2d9b2590d3ea43eef08f10d0094f6bfbf9f34b5c3000507588",
+          "apiModel": "bge-m3",
+          "publishesMatch": false
+        }
+      ],
+      "repeatPassed": true,
+      "publishesMatch": false
+    }
+  },
+  "publishesMatch": false
+}

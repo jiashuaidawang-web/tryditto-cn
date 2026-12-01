@@ -1,0 +1,418 @@
+{
+  "knownPositiveMissesAt10": [
+    {
+      "slot": "L1",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u01",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u45"
+      ]
+    },
+    {
+      "slot": "L2",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u01",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u45"
+      ]
+    },
+    {
+      "slot": "L1",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u09",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u10",
+        "c01-u35"
+      ]
+    },
+    {
+      "slot": "L2",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u09",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u10",
+        "c01-u35"
+      ]
+    },
+    {
+      "slot": "L1",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u10",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u09",
+        "c01-u39"
+      ]
+    },
+    {
+      "slot": "L2",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u10",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u09",
+        "c01-u39"
+      ]
+    },
+    {
+      "slot": "L1",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u21",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u22"
+      ]
+    },
+    {
+      "slot": "L2",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u21",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u22"
+      ]
+    },
+    {
+      "slot": "L1",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u22",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u21"
+      ]
+    },
+    {
+      "slot": "L1",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u35",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u09",
+        "c01-u39"
+      ]
+    },
+    {
+      "slot": "L2",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u35",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u09",
+        "c01-u39"
+      ]
+    },
+    {
+      "slot": "L1",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u38",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u39"
+      ]
+    },
+    {
+      "slot": "L2",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u38",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u39"
+      ]
+    },
+    {
+      "slot": "L1",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u39",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u10",
+        "c01-u35",
+        "c01-u38"
+      ]
+    },
+    {
+      "slot": "L2",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u39",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u10",
+        "c01-u35",
+        "c01-u38"
+      ]
+    },
+    {
+      "slot": "L1",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u44",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u04"
+      ]
+    },
+    {
+      "slot": "L2",
+      "strategy": "R1-P0",
+      "k": 10,
+      "ownerId": "c01-u44",
+      "purpose": "ROMANTIC_MATCH",
+      "missed": [
+        "c01-u04"
+      ]
+    }
+  ],
+  "knownNegativeInTop5": [
+    {
+      "slot": "L1",
+      "strategy": "R1-P0",
+      "ownerId": "c01-u01",
+      "purpose": "ROMANTIC_MATCH",
+      "candidateId": "c01-u23",
+      "score": 0.9443808202265559
+    },
+    {
+      "slot": "L2",
+      "strategy": "R1-P0",
+      "ownerId": "c01-u01",
+      "purpose": "ROMANTIC_MATCH",
+      "candidateId": "c01-u23",
+      "score": 0.9683019615713525
+    },
+    {
+      "slot": "L1",
+      "strategy": "R1-P0",
+      "ownerId": "c01-u21",
+      "purpose": "ROMANTIC_MATCH",
+      "candidateId": "c01-u13",
+      "score": 1.0
+    },
+    {
+      "slot": "L2",
+      "strategy": "R1-P0",
+      "ownerId": "c01-u21",
+      "purpose": "ROMANTIC_MATCH",
+      "candidateId": "c01-u13",
+      "score": 1.0
+    },
+    {
+      "slot": "L1",
+      "strategy": "R1-P0",
+      "ownerId": "c01-u34",
+      "purpose": "ROMANTIC_MATCH",
+      "candidateId": "c01-u24",
+      "score": 0.9443808202265559
+    },
+    {
+      "slot": "L2",
+      "strategy": "R1-P0",
+      "ownerId": "c01-u34",
+      "purpose": "ROMANTIC_MATCH",
+      "candidateId": "c01-u24",
+      "score": 0.9683019615713525
+    },
+    {
+      "slot": "L1",
+      "strategy": "R1-P0",
+      "ownerId": "c01-u37",
+      "purpose": "ROMANTIC_MATCH",
+      "candidateId": "c01-u14",
+      "score": 0.8732990978586046
+    },
+    {
+      "slot": "L2",
+      "strategy": "R1-P0",
+      "ownerId": "c01-u37",
+      "purpose": "ROMANTIC_MATCH",
+      "candidateId": "c01-u14",
+      "score": 0.9149472976316997
+    }
+  ],
+  "modelDisagreementAt10": [
+    {
+      "ownerId": "c01-u22",
+      "purpose": "ROMANTIC_MATCH",
+      "strategy": "R1-P0",
+      "k": 10,
+      "onlyL1": [],
+      "onlyL2": [
+        "c01-u21"
+      ]
+    }
+  ],
+  "emptyPositiveSlices": [],
+  "representativeRankDifferences": [
+    {
+      "ownerId": "c01-u05",
+      "purpose": "ROMANTIC_MATCH",
+      "strategy": "R1-P0",
+      "l1": [
+        "c01-u45",
+        "c01-u46",
+        "c01-u01",
+        "c01-u02",
+        "c01-u34"
+      ],
+      "l2": [
+        "c01-u45",
+        "c01-u46",
+        "c01-u09",
+        "c01-u39",
+        "c01-u01"
+      ]
+    },
+    {
+      "ownerId": "c01-u10",
+      "purpose": "ROMANTIC_MATCH",
+      "strategy": "R1-P0",
+      "l1": [
+        "c01-u35",
+        "c01-u38",
+        "c01-u05",
+        "c01-u45",
+        "c01-u46"
+      ],
+      "l2": [
+        "c01-u35",
+        "c01-u38",
+        "c01-u13",
+        "c01-u14",
+        "c01-u20"
+      ]
+    },
+    {
+      "ownerId": "c01-u22",
+      "purpose": "ROMANTIC_MATCH",
+      "strategy": "R1-P0",
+      "l1": [
+        "c01-u44",
+        "c01-u36",
+        "c01-u37",
+        "c01-u43",
+        "c01-u01"
+      ],
+      "l2": [
+        "c01-u44",
+        "c01-u37",
+        "c01-u36",
+        "c01-u43",
+        "c01-u13"
+      ]
+    },
+    {
+      "ownerId": "c01-u35",
+      "purpose": "ROMANTIC_MATCH",
+      "strategy": "R1-P0",
+      "l1": [
+        "c01-u10",
+        "c01-u38",
+        "c01-u05",
+        "c01-u45",
+        "c01-u46"
+      ],
+      "l2": [
+        "c01-u10",
+        "c01-u38",
+        "c01-u13",
+        "c01-u14",
+        "c01-u20"
+      ]
+    },
+    {
+      "ownerId": "c01-u37",
+      "purpose": "ROMANTIC_MATCH",
+      "strategy": "R1-P0",
+      "l1": [
+        "c01-u13",
+        "c01-u14",
+        "c01-u20",
+        "c01-u21",
+        "c01-u22"
+      ],
+      "l2": [
+        "c01-u22",
+        "c01-u44",
+        "c01-u13",
+        "c01-u14",
+        "c01-u20"
+      ]
+    },
+    {
+      "ownerId": "c01-u38",
+      "purpose": "ROMANTIC_MATCH",
+      "strategy": "R1-P0",
+      "l1": [
+        "c01-u10",
+        "c01-u35",
+        "c01-u05",
+        "c01-u45",
+        "c01-u46"
+      ],
+      "l2": [
+        "c01-u10",
+        "c01-u35",
+        "c01-u13",
+        "c01-u14",
+        "c01-u20"
+      ]
+    },
+    {
+      "ownerId": "c01-u44",
+      "purpose": "ROMANTIC_MATCH",
+      "strategy": "R1-P0",
+      "l1": [
+        "c01-u22",
+        "c01-u36",
+        "c01-u37",
+        "c01-u43",
+        "c01-u01"
+      ],
+      "l2": [
+        "c01-u22",
+        "c01-u37",
+        "c01-u36",
+        "c01-u43",
+        "c01-u13"
+      ]
+    },
+    {
+      "ownerId": "c01-u45",
+      "purpose": "ROMANTIC_MATCH",
+      "strategy": "R1-P0",
+      "l1": [
+        "c01-u05",
+        "c01-u46",
+        "c01-u01",
+        "c01-u02",
+        "c01-u34"
+      ],
+      "l2": [
+        "c01-u05",
+        "c01-u46",
+        "c01-u09",
+        "c01-u39",
+        "c01-u01"
+      ]
+    }
+  ],
+  "publishesMatch": false
+}
