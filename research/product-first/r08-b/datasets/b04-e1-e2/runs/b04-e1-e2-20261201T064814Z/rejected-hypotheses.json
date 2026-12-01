@@ -1,0 +1,31 @@
+{
+  "rejected": [
+    {
+      "pairId": "c01-u11__c01-u36__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "rejected": [
+        {
+          "relationDimension": "SHARED_POSSIBILITY",
+          "direction": "B_TO_A",
+          "hypothesisScope": "B 对信息共享的整体意愿",
+          "status": "SUPPORTED",
+          "subjectEvidenceRefs": [
+            "B5"
+          ],
+          "counterpartEvidenceRefs": [
+            "A3"
+          ],
+          "rationale": "B 确认愿意共享信息，但 A 的共享意愿状态未知，整体共享可能性仅由 B 侧单向支持。",
+          "missingEvidence": [
+            "A 的共享意愿确认"
+          ],
+          "contradictionEvidence": [],
+          "rejectionReasons": [
+            "UNCONFIRMED_USED_AS_FACT"
+          ]
+        }
+      ]
+    }
+  ],
+  "publishesMatch": false
+}

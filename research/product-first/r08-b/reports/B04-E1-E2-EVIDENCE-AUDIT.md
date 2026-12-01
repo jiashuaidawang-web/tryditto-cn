@@ -5,7 +5,9 @@
 被拒绝的假设不进入 comparisonStatus，也不被补写成另一个状态。
 
 ```
-{}
+{
+  "UNCONFIRMED_USED_AS_FACT": 1
+}
 ```
 
 `publishesMatch=false`。

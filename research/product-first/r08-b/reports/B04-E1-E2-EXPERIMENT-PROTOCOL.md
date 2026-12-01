@@ -1,6 +1,6 @@
 # B04-E1/E2 实验协议
 
-运行 `b04-e1-e2-20261201T062754Z`。提示 `b04-e1-e2-prompt-0.1`。输出 `b04-e1-e2-output-0.1`。聚合 `b04-e0-relationship-comparison-0.1`。
+运行 `b04-e1-e2-20261201T064814Z`。提示 `b04-e1-e2-prompt-0.1`。输出 `b04-e1-e2-output-0.1`。聚合 `b04-e0-relationship-comparison-0.1`。
 模型请求名 `claude-sonnet-4-6`。提供方 `api.gpt.ge`。地址 `https://api.gpt.ge/v1/chat/completions`。身份 PROVIDER_DECLARED / BACKEND_UNVERIFIED。
 上一轮 `b04-e1-e2-20261201T061857Z` 打到 api.vveai.com，探针 HTTP 401。本轮改用项目负责人给出的 api.gpt.ge。模型名没有更换。
 冻结队列文件的 approved 字段保持 false。这一轮的发送许可只记在运行清单里。

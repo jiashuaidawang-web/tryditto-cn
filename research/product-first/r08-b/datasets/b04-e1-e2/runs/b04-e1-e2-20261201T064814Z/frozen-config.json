@@ -1,0 +1,22 @@
+{
+  "modelRequested": "claude-sonnet-4-6",
+  "provider": "api.gpt.ge",
+  "endpoint": "https://api.gpt.ge/v1/chat/completions",
+  "temperature": 0,
+  "temperatureRequested": 0,
+  "temperatureGuaranteesDeterminism": false,
+  "thinking": "NOT_REQUESTED_SERVICE_DEFAULT",
+  "maxTokens": {
+    "probe": 32,
+    "E1": 4096,
+    "E2": 2048
+  },
+  "identity": "PROVIDER_DECLARED / BACKEND_UNVERIFIED",
+  "promptVersion": "b04-e1-e2-prompt-0.1",
+  "schemaVersion": "b04-e1-e2-output-0.1",
+  "aggregationVersion": "b04-e0-relationship-comparison-0.1",
+  "cohortFileApprovedField": false,
+  "thisRunApprovedByProjectOwner": true,
+  "continuationOf": "b04-e1-e2-20261201T062754Z",
+  "publishesMatch": false
+}

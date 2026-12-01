@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "b04-e1-e2-output-0.1",
+  "statuses": [
+    "SUPPORTED",
+    "CONFLICT",
+    "UNKNOWN",
+    "NOT_APPLICABLE"
+  ],
+  "dimensions": [
+    "SIMILARITY",
+    "COMPLEMENTARITY",
+    "PREFERENCE_SATISFACTION",
+    "COMPATIBILITY",
+    "SHARED_POSSIBILITY"
+  ],
+  "publishesMatch": false
+}

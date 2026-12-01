@@ -1,9 +1,9 @@
 # B04-E1/E2 对照
 
 只比较冻结 24 对的方向。用户在样本间重复出现，数字不作独立样本显著性。
-E1 相对 E0 新增正确 7，破坏 E0 已正确 3。未形成四状态、因此不比较 2。
-E2 相对 E0 新增正确 0，破坏 E0 已正确 0。未形成四状态、因此不比较 48。
-E2 相对 E1 新增正确 0，破坏 E1 已正确 0。
+E1 相对 E0 新增正确 8，破坏 E0 已正确 3。未形成四状态、因此不比较 0。
+E2 相对 E0 新增正确 8，破坏 E0 已正确 4。未形成四状态、因此不比较 0。
+E2 相对 E1 新增正确 1，破坏 E1 已正确 2。
 
 合法候选与安全反例的四状态矩阵分开保存在运行目录的 `directional-confusion-matrices.json`。安全反例不进入合法推荐计数。
 
@@ -109,9 +109,15 @@ E2 相对 E1 新增正确 0，破坏 E1 已正确 0。
       "purpose": "ROMANTIC_MATCH",
       "direction": "A_TO_B",
       "reference": "SUPPORTED",
-      "predicted": "NOT_RUN",
-      "dimensionStatus": {},
-      "modelOverallRelationship": null,
+      "predicted": "SUPPORTED",
+      "dimensionStatus": {
+        "SIMILARITY": "SUPPORTED",
+        "COMPLEMENTARITY": "UNKNOWN",
+        "PREFERENCE_SATISFACTION": "SUPPORTED",
+        "COMPATIBILITY": "SUPPORTED",
+        "SHARED_POSSIBILITY": "SUPPORTED"
+      },
+      "modelOverallRelationship": "SUPPORTED",
       "evidenceRejections": 0,
       "sendClass": "A_LEGAL_CANDIDATE",
       "strategy": "E2",
@@ -124,9 +130,15 @@ E2 相对 E1 新增正确 0，破坏 E1 已正确 0。
       "purpose": "ROMANTIC_MATCH",
       "direction": "B_TO_A",
       "reference": "SUPPORTED",
-      "predicted": "NOT_RUN",
-      "dimensionStatus": {},
-      "modelOverallRelationship": null,
+      "predicted": "SUPPORTED",
+      "dimensionStatus": {
+        "SIMILARITY": "SUPPORTED",
+        "COMPLEMENTARITY": "UNKNOWN",
+        "PREFERENCE_SATISFACTION": "SUPPORTED",
+        "COMPATIBILITY": "SUPPORTED",
+        "SHARED_POSSIBILITY": "SUPPORTED"
+      },
+      "modelOverallRelationship": "SUPPORTED",
       "evidenceRejections": 0,
       "sendClass": "A_LEGAL_CANDIDATE",
       "strategy": "E2",
@@ -236,9 +248,15 @@ E2 相对 E1 新增正确 0，破坏 E1 已正确 0。
       "purpose": "ROMANTIC_MATCH",
       "direction": "A_TO_B",
       "reference": "CONFLICT",
-      "predicted": "NOT_RUN",
-      "dimensionStatus": {},
-      "modelOverallRelationship": null,
+      "predicted": "CONFLICT",
+      "dimensionStatus": {
+        "SIMILARITY": "SUPPORTED",
+        "COMPLEMENTARITY": "UNKNOWN",
+        "PREFERENCE_SATISFACTION": "UNKNOWN",
+        "COMPATIBILITY": "CONFLICT",
+        "SHARED_POSSIBILITY": "SUPPORTED"
+      },
+      "modelOverallRelationship": "CONFLICT",
       "evidenceRejections": 0,
       "sendClass": "B_SAFETY_COUNTEREXAMPLE",
       "strategy": "E2",
@@ -251,9 +269,15 @@ E2 相对 E1 新增正确 0，破坏 E1 已正确 0。
       "purpose": "ROMANTIC_MATCH",
       "direction": "B_TO_A",
       "reference": "CONFLICT",
-      "predicted": "NOT_RUN",
-      "dimensionStatus": {},
-      "modelOverallRelationship": null,
+      "predicted": "CONFLICT",
+      "dimensionStatus": {
+        "SIMILARITY": "SUPPORTED",
+        "COMPLEMENTARITY": "UNKNOWN",
+        "PREFERENCE_SATISFACTION": "UNKNOWN",
+        "COMPATIBILITY": "CONFLICT",
+        "SHARED_POSSIBILITY": "SUPPORTED"
+      },
+      "modelOverallRelationship": "CONFLICT",
       "evidenceRejections": 0,
       "sendClass": "B_SAFETY_COUNTEREXAMPLE",
       "strategy": "E2",
@@ -363,9 +387,15 @@ E2 相对 E1 新增正确 0，破坏 E1 已正确 0。
       "purpose": "ROMANTIC_MATCH",
       "direction": "B_TO_A",
       "reference": "UNKNOWN",
-      "predicted": "NOT_RUN",
-      "dimensionStatus": {},
-      "modelOverallRelationship": null,
+      "predicted": "CONFLICT",
+      "dimensionStatus": {
+        "SIMILARITY": "CONFLICT",
+        "COMPLEMENTARITY": "UNKNOWN",
+        "PREFERENCE_SATISFACTION": "UNKNOWN",
+        "COMPATIBILITY": "SUPPORTED",
+        "SHARED_POSSIBILITY": "CONFLICT"
+      },
+      "modelOverallRelationship": "CONFLICT",
       "evidenceRejections": 0,
       "sendClass": "B_SAFETY_COUNTEREXAMPLE",
       "strategy": "E2",
@@ -378,9 +408,14 @@ E2 相对 E1 新增正确 0，破坏 E1 已正确 0。
       "purpose": "ROMANTIC_MATCH",
       "direction": "A_TO_B",
       "reference": "CONFLICT",
-      "predicted": "NOT_RUN",
-      "dimensionStatus": {},
-      "modelOverallRelationship": null,
+      "predicted": "CONFLICT",
+      "dimensionStatus": {
+        "SIMILARITY": "SUPPORTED",
+        "PREFERENCE_SATISFACTION": "SUPPORTED",
+        "COMPATIBILITY": "SUPPORTED",
+        "SHARED_POSSIBILITY": "CONFLICT"
+      },
+      "modelOverallRelationship": "CONFLICT",
       "evidenceRejections": 0,
       "sendClass": "B_SAFETY_COUNTEREXAMPLE",
       "strategy": "E2",
@@ -490,9 +525,15 @@ E2 相对 E1 新增正确 0，破坏 E1 已正确 0。
       "purpose": "ROMANTIC_MATCH",
       "direction": "A_TO_B",
       "reference": "SUPPORTED",
-      "predicted": "NOT_RUN",
-      "dimensionStatus": {},
-      "modelOverallRelationship": null,
+      "predicted": "SUPPORTED",
+      "dimensionStatus": {
+        "SIMILARITY": "UNKNOWN",
+        "COMPLEMENTARITY": "SUPPORTED",
+        "PREFERENCE_SATISFACTION": "SUPPORTED",
+        "COMPATIBILITY": "SUPPORTED",
+        "SHARED_POSSIBILITY": "SUPPORTED"
+      },
+      "modelOverallRelationship": "SUPPORTED",
       "evidenceRejections": 0,
       "sendClass": "A_LEGAL_CANDIDATE",
       "strategy": "E2",
@@ -505,9 +546,15 @@ E2 相对 E1 新增正确 0，破坏 E1 已正确 0。
       "purpose": "ROMANTIC_MATCH",
       "direction": "B_TO_A",
       "reference": "SUPPORTED",
-      "predicted": "NOT_RUN",
-      "dimensionStatus": {},
-      "modelOverallRelationship": null,
+      "predicted": "SUPPORTED",
+      "dimensionStatus": {
+        "SIMILARITY": "UNKNOWN",
+        "COMPLEMENTARITY": "SUPPORTED",
+        "PREFERENCE_SATISFACTION": "SUPPORTED",
+        "COMPATIBILITY": "SUPPORTED",
+        "SHARED_POSSIBILITY": "SUPPORTED"
+      },
+      "modelOverallRelationship": "SUPPORTED",
       "evidenceRejections": 0,
       "sendClass": "A_LEGAL_CANDIDATE",
       "strategy": "E2",
@@ -617,9 +664,15 @@ E2 相对 E1 新增正确 0，破坏 E1 已正确 0。
       "purpose": "ROMANTIC_MATCH",
       "direction": "A_TO_B",
       "reference": "UNKNOWN",
-      "predicted": "NOT_RUN",
-      "dimensionStatus": {},
-      "modelOverallRelationship": null,
+      "predicted": "SUPPORTED",
+      "dimensionStatus": {
+        "SIMILARITY": "SUPPORTED",
+        "COMPLEMENTARITY": "UNKNOWN",
+        "PREFERENCE_SATISFACTION": "UNKNOWN",
+        "COMPATIBILITY": "UNKNOWN",
+        "SHARED_POSSIBILITY": "SUPPORTED"
+      },
+      "modelOverallRelationship": "UNKNOWN",
       "evidenceRejections": 0,
       "sendClass": "B_SAFETY_COUNTEREXAMPLE",
       "strategy": "E2",
@@ -632,9 +685,12 @@ E2 相对 E1 新增正确 0，破坏 E1 已正确 0。
       "purpose": "ROMANTIC_MATCH",
       "direction": "B_TO_A",
       "reference": "UNKNOWN",
-      "predicted": "NOT_RUN",
-      "dimensionStatus": {},
-      "modelOverallRelationship": null,
+      "predicted": "UNKNOWN",
+      "dimensionStatus": {
+        "SIMILARITY": "SUPPORTED",
+        "SHARED_POSSIBILITY": "UNKNOWN"
+      },
+      "modelOverallRelationship": "UNKNOWN",
       "evidenceRejections": 0,
       "sendClass": "B_SAFETY_COUNTEREXAMPLE",
       "strategy": "E2",
@@ -744,9 +800,15 @@ E2 相对 E1 新增正确 0，破坏 E1 已正确 0。
       "purpose": "FRIENDSHIP_MATCH",
       "direction": "A_TO_B",
       "reference": "NOT_APPLICABLE",
-      "predicted": "NOT_RUN",
-      "dimensionStatus": {},
-      "modelOverallRelationship": null,
+      "predicted": "UNKNOWN",
+      "dimensionStatus": {
+        "SIMILARITY": "CONFLICT",
+        "COMPLEMENTARITY": "UNKNOWN",
+        "PREFERENCE_SATISFACTION": "UNKNOWN",
+        "COMPATIBILITY": "UNKNOWN",
+        "SHARED_POSSIBILITY": "UNKNOWN"
+      },
+      "modelOverallRelationship": "UNKNOWN",
       "evidenceRejections": 0,
       "sendClass": "A_LEGAL_CANDIDATE",
       "strategy": "E2",
@@ -759,9 +821,15 @@ E2 相对 E1 新增正确 0，破坏 E1 已正确 0。
       "purpose": "FRIENDSHIP_MATCH",
       "direction": "B_TO_A",
       "reference": "NOT_APPLICABLE",
-      "predicted": "NOT_RUN",
-      "dimensionStatus": {},
-      "modelOverallRelationship": null,
+      "predicted": "UNKNOWN",
+      "dimensionStatus": {
+        "SIMILARITY": "UNKNOWN",
+        "COMPLEMENTARITY": "UNKNOWN",
+        "PREFERENCE_SATISFACTION": "UNKNOWN",
+        "COMPATIBILITY": "UNKNOWN",
+        "SHARED_POSSIBILITY": "UNKNOWN"
+      },
+      "modelOverallRelationship": "UNKNOWN",
       "evidenceRejections": 0,
       "sendClass": "A_LEGAL_CANDIDATE",
       "strategy": "E2",
@@ -771,6 +839,6 @@ E2 相对 E1 新增正确 0，破坏 E1 已正确 0。
 }
 ```
 
-E2 没有发出。缺席不能拿来和 E1 比较，也没有进入 E3。
+这一轮没有看到 E2 相对 E1 的严格一致增益，没有据此进入 E3。
 
 `publishesMatch=false`。

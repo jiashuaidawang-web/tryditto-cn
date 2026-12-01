@@ -153,6 +153,21 @@ class SchemaTests(unittest.TestCase):
         self.assertEqual(counts["nonFourState:NOT_RUN"], 1)
         self.assertNotIn("UNKNOWN", {row["predicted"] for row in rows if row["predicted"] == "NOT_RUN"})
 
+    def test_parsed_e1_is_reused_only_when_the_input_digest_matches(self):
+        from relationship_b04.e1_e2_execute import e1_can_reuse
+
+        prior_input = {
+            "modelInputDigest": "abc",
+            "contextDigest": "digest",
+            "promptVersion": "b04-e1-e2-prompt-0.1",
+            "schemaVersion": "b04-e1-e2-output-0.1",
+        }
+        parsed = {"schemaStatus": "PARSED", "parsed": {"directions": []}}
+        failed = {"schemaStatus": "HTTP_ERROR", "parsed": None}
+        self.assertTrue(e1_can_reuse(prior_input, parsed, "abc", "digest"))
+        self.assertFalse(e1_can_reuse(prior_input, parsed, "changed", "digest"))
+        self.assertFalse(e1_can_reuse(prior_input, failed, "abc", "digest"))
+
     def test_not_run_is_not_counted_as_a_model_regression(self):
         row = {
             "pairId": "p",

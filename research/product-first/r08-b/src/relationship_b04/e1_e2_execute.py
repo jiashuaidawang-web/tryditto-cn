@@ -559,10 +559,13 @@ def _fatal(http_status: int | None, body, transport: str) -> str | None:
         return "REDIRECT_BLOCKED"
     text = body if isinstance(body, str) else json.dumps(body, ensure_ascii=False)
     lowered = text.lower()
-    if http_status in {401, 403}:
-        return f"HTTP_{http_status}"
-    if http_status == 402 or any(phrase in lowered for phrase in ("insufficient", "quota", "balance", "no credit", "余额", "欠费")):
+    quota = any(phrase in lowered for phrase in ("insufficient", "quota", "balance", "no credit", "余额", "欠费", "额度"))
+    if http_status == 401:
+        return "HTTP_401"
+    if http_status == 402 or quota:
         return "INSUFFICIENT_BALANCE"
+    if http_status == 403:
+        return "HTTP_403"
     if http_status in {404, 429, 500, 502, 503, 504}:
         return f"HTTP_{http_status}"
     return None
@@ -863,7 +866,54 @@ def _compact(result: dict) -> dict:
     return redact(saved)
 
 
-def execute(*, transport=post_chat, token: str | None = None) -> dict:
+def e1_can_reuse(prior_input: dict | None, prior_response: dict | None, current_input_digest: str | None, current_context_digest: str | None) -> bool:
+    """Reuse a parsed E1 response only when the frozen input is unchanged."""
+    if not prior_input or not prior_response or not current_input_digest:
+        return False
+    parsed = prior_response.get("parsed")
+    return bool(
+        prior_response.get("schemaStatus") == "PARSED"
+        and isinstance(parsed, dict)
+        and prior_input.get("modelInputDigest") == current_input_digest
+        and prior_input.get("contextDigest") == current_context_digest
+        and prior_input.get("promptVersion") == PROMPT_VERSION
+        and prior_input.get("schemaVersion") == SCHEMA_VERSION
+    )
+
+
+def load_prior_e1(run_id: str) -> dict:
+    root = R08B / "datasets/b04-e1-e2/runs" / run_id
+    manifest = _load(root / "model-input-manifest.json")
+    parsed = _load(root / "e1-parsed.json")
+    raw = _load(root / "e1-raw-responses.json")
+    return {
+        "inputs": {item["pairId"]: item for item in manifest["inputs"]},
+        "parsed": {item["pairId"]: item for item in parsed["responses"]},
+        "raw": {item.get("pairId"): item for item in raw["responses"] if item.get("pairId")},
+    }
+
+
+def reused_e1(pair_id: str, prior: dict, source_run: str) -> dict:
+    parsed_row = prior["parsed"][pair_id]
+    raw_row = prior["raw"].get(pair_id) or {}
+    return {
+        "lane": "E1",
+        "pairId": pair_id,
+        "transport": "REUSED_PRIOR_RUN",
+        "reusedFrom": source_run,
+        "httpStatus": raw_row.get("httpStatus"),
+        "modelRequested": MODEL,
+        "modelReturned": raw_row.get("modelReturned"),
+        "schemaStatus": "PARSED",
+        "rawText": raw_row.get("rawText") or "",
+        "parsed": parsed_row.get("parsed"),
+        "usage": {},
+        "identity": "PROVIDER_DECLARED / BACKEND_UNVERIFIED",
+        "publishesMatch": False,
+    }
+
+
+def execute(*, transport=post_chat, token: str | None = None, resume_e1_from: str | None = None) -> dict:
     run_id = "b04-e1-e2-" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     destination = R08B / "datasets/b04-e1-e2/runs" / run_id
     cohort_hash_before = file_sha256(COHORT_PATH)
@@ -874,6 +924,7 @@ def execute(*, transport=post_chat, token: str | None = None) -> dict:
     try:
         budget = Budget()
         temperature = TEMPERATURE
+        prior_e1 = load_prior_e1(resume_e1_from) if resume_e1_from else None
         models = list_models(token)
         near = [item for item in models.get("modelIds") or [] if "claude-sonnet" in item.lower()][:20]
         print(json.dumps({"lane": "models", "http": models.get("httpStatus"), "transport": models.get("transport"), "count": len(models.get("modelIds") or []), "targetListed": models.get("targetListed"), "claudeSonnetIds": near}, ensure_ascii=False), flush=True)
@@ -883,7 +934,7 @@ def execute(*, transport=post_chat, token: str | None = None) -> dict:
             budget.stopped = "MODEL_NOT_LISTED"
         probe_input = {"task": "PROBE", "requestedDirection": None, "text": "只回复 ready。"}
         probes = []
-        if not budget.stopped:
+        if not budget.stopped and not resume_e1_from:
             probes = [_call_model(token, budget, "probe", probe_input, PROBE_MAX_TOKENS, temperature, transport)]
         if probes:
             print(json.dumps({"lane": "probe", "http": probes[-1].get("httpStatus"), "transport": probes[-1].get("transport")}, ensure_ascii=False), flush=True)
@@ -907,6 +958,7 @@ def execute(*, transport=post_chat, token: str | None = None) -> dict:
             "aggregationVersion": AGGREGATION_VERSION,
             "cohortFileApprovedField": False,
             "thisRunApprovedByProjectOwner": True,
+            "continuationOf": resume_e1_from,
             "publishesMatch": False,
         }
         destination.mkdir(parents=True, exist_ok=True)
@@ -917,12 +969,26 @@ def execute(*, transport=post_chat, token: str | None = None) -> dict:
         e1_validated = []
         e2_validated = []
         ledger = [_compact(models), *[_compact(item) for item in probes]]
-        if budget.stopped or probe.get("transport") != "OK":
-            if not budget.stopped:
-                budget.stopped = "PROBE_NOT_USABLE"
+        if budget.stopped:
+            pass
+        elif not resume_e1_from and probe.get("transport") != "OK":
+            budget.stopped = "PROBE_NOT_USABLE"
         else:
             for item in sendable:
-                if budget.stopped or not budget.can("E1"):
+                if budget.stopped:
+                    break
+                pair_id = item["pair"]["pairId"]
+                current_digest = _digest(item["modelInput"]) if item["modelInput"] else None
+                prior_input = prior_e1["inputs"].get(pair_id) if prior_e1 else None
+                prior_response = prior_e1["parsed"].get(pair_id) if prior_e1 else None
+                if e1_can_reuse(prior_input, prior_response, current_digest, item["recomputedContextDigest"]):
+                    result = reused_e1(pair_id, prior_e1, resume_e1_from)
+                    e1_raw.append(result)
+                    e1_validated.append(_validate_pair(item, result))
+                    ledger.append(_compact(result))
+                    print(json.dumps({"lane": "E1", "pairId": pair_id, "transport": "REUSED_PRIOR_RUN"}, ensure_ascii=False), flush=True)
+                    continue
+                if not budget.can("E1"):
                     break
                 result = _call_model(token, budget, "E1", item["modelInput"], E1_MAX_TOKENS, temperature, transport)
                 result["pairId"] = item["pair"]["pairId"]
@@ -1046,6 +1112,8 @@ def _assemble(run_id, config, probe, prepared, e1_raw, e2_raw, e1_validated, e2_
     tokens = Counter()
     reported_costs = []
     for item in ledger:
+        if item.get("reusedFrom"):
+            continue
         usage = item.get("usage") or {}
         for key, name in (("inputTokens", "input"), ("outputTokens", "output"), ("reasoningTokens", "reasoning")):
             value = usage.get(key)
@@ -1264,7 +1332,7 @@ def _write_all(destination: Path, summary: dict) -> None:
 
 
 def _rates(summary: dict) -> dict:
-    ledger = summary["ledger"]
+    ledger = [item for item in summary["ledger"] if not item.get("reusedFrom")]
     calls = len(ledger)
     transport_ok = sum(1 for item in ledger if item.get("transport") == "OK")
     parsed = sum(1 for item in ledger if item.get("schemaStatus") == "PARSED")
@@ -1352,7 +1420,12 @@ def _write_reports(summary: dict, reports: Path, counts: dict, incremental: dict
         "# B04-E1/E2 真实模型对照",
         "",
         f"runId：`{summary['runId']}`。模型请求 `{MODEL}`。返回模型名 {returned or ['未返回']}。身份 PROVIDER_DECLARED / BACKEND_UNVERIFIED。",
-        f"探针 {summary['budget']['probe']}，E1 {summary['budget']['E1']}，E2 {summary['budget']['E2']}，合计 {summary['budget']['total']}，上限 {BUDGET_TOTAL}。停止原因：{summary['budget']['stopped']}。",
+        f"探针 {summary['budget']['probe']}，E1 {summary['budget']['E1']}，E2 {summary['budget']['E2']}，合计 {summary['budget']['total']}，上限 {BUDGET_TOTAL}。停止原因：{summary['budget']['stopped'] or '没有提前停止'}。",
+        *(
+            [f"接续 `{summary['config'].get('continuationOf')}`。输入摘要一致且已经解析的 E1 复用，不重复调用。"]
+            if summary["config"].get("continuationOf")
+            else []
+        ),
         "E3/E4 没有调用。没有宣布胜者。`publishesMatch=false`。`finalRecommendation=false`。",
         "",
         f"冻结 24 对。可发送 {len(sent)}。类别 {class_counts}。",
@@ -1527,7 +1600,7 @@ def _update_roadmap(summary: dict, counts: dict, incremental: dict) -> None:
     paragraph = (
         f"E1/E2 已按本轮批准执行，runId `{summary['runId']}`。模型请求名 `{MODEL}`，提供方 {PROVIDER}，"
         f"身份 PROVIDER_DECLARED / BACKEND_UNVERIFIED。调用探针 {summary['budget']['probe']}、"
-        f"E1 {summary['budget']['E1']}、E2 {summary['budget']['E2']}，停止原因 {summary['budget']['stopped']}。"
+        f"E1 {summary['budget']['E1']}、E2 {summary['budget']['E2']}，停止原因 {summary['budget']['stopped'] or '没有提前停止'}。"
         f"同样本严格完全一致 E0 {exact['E0']}、E1 {exact['E1']}、E2 {exact['E2']}，分母 {exact['denominator']}。"
         "合法候选与安全反例分开计数。E3/E4 仍未批准，也没有调用。没有宣布胜者。"
         "正式 Holdout、B05 和 B06 未执行。生产放行仍是 NO-GO。`publishesMatch=false`。"
@@ -1538,7 +1611,8 @@ def _update_roadmap(summary: dict, counts: dict, incremental: dict) -> None:
 
 
 def main() -> None:
-    summary = execute()
+    resume = os.environ.get("DITTO_E1_RESUME_FROM", "").strip() or None
+    summary = execute(resume_e1_from=resume)
     print(json.dumps({
         "runId": summary["runId"],
         "calls": summary["externalModelCalls"],
