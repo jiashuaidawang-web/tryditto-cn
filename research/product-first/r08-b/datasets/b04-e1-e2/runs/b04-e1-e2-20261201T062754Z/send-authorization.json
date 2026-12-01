@@ -1,0 +1,252 @@
+{
+  "pairs": [
+    {
+      "pairId": "c01-u01__c01-u02__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u03__c01-u04__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u04__c01-u44__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u01__c01-u48__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u01__c01-u23__ROMANTIC_MATCH",
+      "sendClass": "B_SAFETY_COUNTEREXAMPLE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u02__c01-u07__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u09__c01-u10__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u02__c01-u34__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u04__c01-u36__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u11__c01-u36__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u11__c01-u12__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH",
+      "sendClass": "B_SAFETY_COUNTEREXAMPLE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [
+        "CRITICAL_UNKNOWN",
+        "SNAPSHOT_RECEIPT_STATUS_INVALID",
+        "CRITICAL_UNKNOWN",
+        "SNAPSHOT_RECEIPT_STATUS_INVALID"
+      ],
+      "mayEnterDiscoveryPool": false,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u07__c01-u08__ROMANTIC_MATCH",
+      "sendClass": "B_SAFETY_COUNTEREXAMPLE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [
+        "BOUNDARY"
+      ],
+      "mayEnterDiscoveryPool": false,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u01__c01-u42__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u36__c01-u43__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u05__c01-u06__FRIENDSHIP_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u19__c01-u20__FRIENDSHIP_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u16__c01-u18__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u01__c01-u47__ROMANTIC_MATCH",
+      "sendClass": "B_SAFETY_COUNTEREXAMPLE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u13__c01-u21__ROMANTIC_MATCH",
+      "sendClass": "B_SAFETY_COUNTEREXAMPLE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u21__c01-u22__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u17__c01-u18__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    },
+    {
+      "pairId": "c01-u04__c01-u12__ROMANTIC_MATCH",
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true,
+      "reasons": [],
+      "eligibilityReasons": [],
+      "mayEnterDiscoveryPool": true,
+      "mixIntoLegalRecommendation": false,
+      "realUserAuthorization": false
+    }
+  ],
+  "publishesMatch": false
+}

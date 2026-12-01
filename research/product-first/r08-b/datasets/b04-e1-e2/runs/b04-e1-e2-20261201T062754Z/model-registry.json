@@ -1,0 +1,45 @@
+{
+  "modelRequested": "claude-sonnet-4-6",
+  "provider": "api.gpt.ge",
+  "endpoint": "https://api.gpt.ge/v1/chat/completions",
+  "temperature": 0,
+  "temperatureRequested": 0,
+  "temperatureGuaranteesDeterminism": false,
+  "thinking": "NOT_REQUESTED_SERVICE_DEFAULT",
+  "maxTokens": {
+    "probe": 32,
+    "E1": 4096,
+    "E2": 2048
+  },
+  "identity": "PROVIDER_DECLARED / BACKEND_UNVERIFIED",
+  "promptVersion": "b04-e1-e2-prompt-0.1",
+  "schemaVersion": "b04-e1-e2-output-0.1",
+  "aggregationVersion": "b04-e0-relationship-comparison-0.1",
+  "cohortFileApprovedField": false,
+  "thisRunApprovedByProjectOwner": true,
+  "publishesMatch": false,
+  "modelReturned": [
+    "claude-sonnet-4-6"
+  ],
+  "probe": {
+    "lane": "probe",
+    "httpStatus": 200,
+    "elapsedMs": 4601.763793994905,
+    "transport": "OK",
+    "modelRequested": "claude-sonnet-4-6",
+    "modelReturned": "claude-sonnet-4-6",
+    "finishReason": "length",
+    "usage": {
+      "inputTokens": 605,
+      "outputTokens": 32,
+      "reasoningTokens": null
+    },
+    "providerReportedCost": null,
+    "rawText": "```json\n{\"directions\":[{\"direction\":\"A_TO_B\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationD",
+    "errorBody": null,
+    "schemaStatus": "SCHEMA_FAILED",
+    "temperature": 0,
+    "identity": "PROVIDER_DECLARED / BACKEND_UNVERIFIED",
+    "publishesMatch": false
+  }
+}

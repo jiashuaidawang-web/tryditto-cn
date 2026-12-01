@@ -1,0 +1,5405 @@
+{
+  "audits": [
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A 对伴侣参与 music 的偏好 vs B 的 music 活动",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫目标与共享意愿",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking 共同活动意愿",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music 共同活动意愿",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "整体互补性",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B 对伴侣参与 cooking 的偏好 vs A 的 cooking 活动",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫目标与共享意愿",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking 共同活动意愿",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music 共同活动意愿",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "整体互补性",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A偏好对方参与徒步活动",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A偏好对方参与摄影活动",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "阅读活动",
+      "relationDimension": "SIMILARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "徒步活动",
+      "relationDimension": "SIMILARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "阅读与徒步活动",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "徒步共同活动机会",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫关系整体意图",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "整体活动与偏好兼容性",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B偏好对方参与摄影活动",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B偏好对方参与阅读活动",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "徒步活动",
+      "relationDimension": "SIMILARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "阅读活动",
+      "relationDimension": "SIMILARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "徒步与阅读活动",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "徒步共同活动机会",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫关系整体意图",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "整体活动与偏好兼容性",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A对伴侣从事摄影的偏好 vs B实际从事摄影",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "共同参与徒步活动的可能性",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "共同参与摄影活动的可能性",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫关系目标层面的兼容性",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "兴趣活动重叠（徒步与摄影）",
+      "relationDimension": "SIMILARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "徒步与摄影活动的互补组合",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B对伴侣从事徒步的偏好 vs A实际从事徒步",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "共同参与摄影活动的可能性",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "共同参与徒步活动的可能性",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫关系目标层面的兼容性",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "兴趣活动重叠（摄影与徒步）",
+      "relationDimension": "SIMILARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "摄影与徒步活动的互补组合",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A 对伴侣参与音乐的偏好是否被 B 满足",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B 对伴侣参与摄影的偏好是否被 A 满足",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking 共同活动意愿",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music 共同活动意愿",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B8",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫关系目标一致性",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A 与 B 之间的互补性",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B 对伴侣参与摄影的偏好是否被 A 满足",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A 对伴侣参与音乐的偏好是否被 B 满足",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking 共同活动意愿",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music 共同活动意愿",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B8",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "reading 共同活动意愿",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B9",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫关系目标一致性",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B 与 A 之间的互补性",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A 对 partner 从事 music 的软偏好",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking 共同活动可能性",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music 共同活动可能性",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "整体共同活动意向兼容性",
+      "relationDimension": "COMPATIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A 与 B 之间的互补性",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B 对 partner 的偏好是否被 A 满足",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking 共同活动可能性（从 B 视角）",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music 共同活动可能性（从 B 视角）",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "B7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "reading 共同活动可能性（从 B 视角）",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "B8",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "整体共同活动意向兼容性（从 B 视角）",
+      "relationDimension": "COMPATIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B 与 A 之间的互补性",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SIMILARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A's soft preference for partner who cooks",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B's hard boundary on smoking",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking together",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music together",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "general",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B's expressed preferences toward A",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B's hard boundary on smoking",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking together",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music together",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "general",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A偏好伴侣参与live_shows，B确认参加live_shows",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "guitar共同活动意愿",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "romantic目标与信息共享意愿",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "音乐/演出兴趣领域重叠",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A演奏者与B观众角色",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "整体活动与目标层面",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B偏好伴侣弹吉他，A确认演奏吉他",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "live_shows共同活动意愿",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "romantic目标与信息共享意愿",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "音乐/演出兴趣领域重叠",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B观众与A演奏者角色",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "整体活动与目标层面",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A 对伴侣参与烹饪的偏好 vs B 的烹饪事实",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫目标与共享意愿",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "共同烹饪活动",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "共同音乐活动",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "整体互补性",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B 对伴侣参与音乐的偏好 vs A 的音乐事实",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫目标与共享意愿",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "共同烹饪活动",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "共同音乐活动",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "整体互补性",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "hiking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "photography as preferred partner trait",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "hiking shared activity",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "photography shared activity",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "romantic intent",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "photography skill or interest",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "hiking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "hiking as preferred partner trait",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "hiking shared activity",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "photography shared activity",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "romantic intent",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "photography skill or interest",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "hiking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "photography activity",
+      "relationDimension": "SIMILARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B 对伴侣参与徒步的偏好",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "共同进行徒步活动",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "共同进行摄影活动",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫关系目标",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "hiking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A 对伴侣偏好的满足",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "共同进行徒步活动",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "共同进行摄影活动",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫关系目标",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "hiking活动",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "共同参与hiking活动的可能性",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A对B的偏好满足情况",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A与B的整体相容性",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A与B的互补性",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "hiking活动",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "共同参与hiking活动的可能性",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B对A的偏好满足情况",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B与A的整体相容性",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B与A的互补性",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "reading activity with CRAFT motivation",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "romantic matching context",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A对B的偏好满足",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A与B的互补性",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "边界与限制条件兼容性",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "reading activity with CRAFT motivation",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "romantic matching context",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B对A的偏好满足",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B与A的互补性",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "边界与限制条件兼容性",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A 对吸烟的硬边界 vs B 的吸烟习惯",
+      "relationDimension": "COMPATIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A 对 B 的具体偏好满足情况",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "双方均表达浪漫意图且愿意共同探索",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A 与 B 之间的互补性",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B 的吸烟习惯 vs A 的禁烟硬边界",
+      "relationDimension": "COMPATIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B 对 A 的具体偏好满足情况",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "双方均表达浪漫意图且愿意共同探索",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B 与 A 之间的互补性",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SIMILARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking motivation",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A 对伴侣参与音乐的偏好",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "romantic goal",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking shared activity",
+      "relationDimension": "COMPATIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music shared activity",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking shared activity",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music shared activity",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SIMILARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking motivation",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B 对伴侣的偏好",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "romantic goal",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking shared activity",
+      "relationDimension": "COMPATIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music shared activity",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking shared activity",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music shared activity",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "photography activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "hiking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A对伴侣参与徒步的软性偏好",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "hiking共同活动可能性",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "photography共同活动可能性",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫关系目标",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "任意维度",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "photography activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "hiking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B对伴侣活动偏好",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "hiking共同活动可能性",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "photography共同活动可能性",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫关系目标",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "任意维度",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music活动参与",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music共同活动机会",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "友谊目标层面",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A对B的具体偏好满足",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A与B的互补性",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music活动参与",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music共同活动机会",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "友谊目标层面",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B对A的具体偏好满足",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B与A的互补性",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "partner music preference",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "romantic goal",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "overall",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "partner music preference",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "romantic goal",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "overall",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "leisure activity type (reading vs games)",
+      "relationDimension": "SIMILARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "activity pairing (reading and games)",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "partner activity preference",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "friendship intent alignment",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "shared activity execution",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "leisure activity type (games vs reading)",
+      "relationDimension": "SIMILARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "activity pairing (games and reading)",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "partner activity preference",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "friendship intent alignment",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "shared activity execution",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "reading activity with CRAFT motivation",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "romantic goal and willingness to share intention",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A's expressed preferences toward B",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A and B's complementary traits or needs",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A and B's lifestyle, values, or boundary compatibility",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "reading activity with CRAFT motivation",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "romantic goal and willingness to share intention",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B's expressed preferences toward A",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B and A's complementary traits or needs",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B and A's lifestyle, values, or boundary compatibility",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "partner music preference",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music shared activity",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking shared activity",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "romantic intent",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "overall",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "partner preference",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "music shared activity",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A7",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "cooking shared activity",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "B6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A6",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "romantic intent",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "overall",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "games activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B对伴侣参与photography的偏好",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "games共同活动",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "整体浪漫关系意向共享",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫关系目标",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "整体",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "games activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B对伴侣参与photography的偏好是否被A满足",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "games共同活动",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "整体浪漫关系意向共享",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "CONFLICT",
+      "checks": [
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫关系目标",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "整体",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A对伴侣从事摄影的偏好 vs B实际从事摄影",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "A愿意共同参与游戏活动",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫关系意图与开放态度",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "兴趣爱好重叠（游戏与摄影）",
+      "relationDimension": "SIMILARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "游戏与摄影技能互补",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B对伴侣从事游戏的偏好 vs A实际从事游戏",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "B愿意共同参与摄影活动",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "浪漫关系意图与开放态度",
+      "relationDimension": "COMPATIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "兴趣爱好重叠（摄影与游戏）",
+      "relationDimension": "SIMILARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "摄影与游戏技能互补",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "reading activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "general",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "general",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "general",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "romantic engagement willingness",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "reading activity",
+      "relationDimension": "SIMILARITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "general",
+      "relationDimension": "COMPLEMENTARITY",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "general",
+      "relationDimension": "PREFERENCE_SATISFACTION",
+      "status": "UNKNOWN",
+      "checks": [],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "general",
+      "relationDimension": "COMPATIBILITY",
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    },
+    {
+      "hypothesisScope": "romantic engagement willingness",
+      "relationDimension": "SHARED_POSSIBILITY",
+      "status": "SUPPORTED",
+      "checks": [
+        {
+          "ref": "B2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "B3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A2",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        },
+        {
+          "ref": "A3",
+          "result": "REFERENCE_EXISTS",
+          "owner": "REFERENCE_OWNER_VALID"
+        }
+      ],
+      "problems": [],
+      "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED"
+    }
+  ],
+  "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED",
+  "publishesMatch": false
+}

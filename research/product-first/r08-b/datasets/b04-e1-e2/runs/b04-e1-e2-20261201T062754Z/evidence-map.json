@@ -1,0 +1,5603 @@
+{
+  "pairs": [
+    {
+      "pairId": "c01-u01__c01-u02__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "music",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A5": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A6": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A7": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-PREFERS-cooking-5-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "cooking",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B5": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B6": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B7": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u03__c01-u04__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u03-ROMANTIC_MATCH-ACTIVITY-reading-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u03",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "reading",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u03-ROMANTIC_MATCH-PREFERS-hiking-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u03",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "hiking",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u03-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u03",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u03-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u03",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-PREFERS-photography-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "photography",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B5": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u04__c01-u44__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-PREFERS-photography-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "photography",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A5": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u44-ROMANTIC_MATCH-ACTIVITY-photography-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u44",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "photography",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u44-ROMANTIC_MATCH-PREFERS-hiking-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u44",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "hiking",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u44-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u44",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u44-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u44",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B5": {
+          "sourceEvidenceRef": "c01-u44-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u44",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "photography",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u01__c01-u48__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "music",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A5": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A6": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A7": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u48-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u48",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u48-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u48",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u48-ROMANTIC_MATCH-ACTIVITY-reading-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u48",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "reading",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u48-ROMANTIC_MATCH-PREFERS-photography-6-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u48",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "photography",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "B5": {
+          "sourceEvidenceRef": "c01-u48-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u48",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B6": {
+          "sourceEvidenceRef": "c01-u48-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-5-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u48",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B7": {
+          "sourceEvidenceRef": "c01-u48-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u48",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B8": {
+          "sourceEvidenceRef": "c01-u48-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u48",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B9": {
+          "sourceEvidenceRef": "c01-u48-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u48",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "reading",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u01__c01-u23__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "music",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A5": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A6": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A7": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u23-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u23",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u23-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u23",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u23-ROMANTIC_MATCH-ACTIVITY-reading-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u23",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "reading",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u23-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u23",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B5": {
+          "sourceEvidenceRef": "c01-u23-ROMANTIC_MATCH-SHARED_INTENTION-DECLINED-5-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u23",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "DECLINED",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B6": {
+          "sourceEvidenceRef": "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u23",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "DECLINED",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B7": {
+          "sourceEvidenceRef": "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u23",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "DECLINED",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B8": {
+          "sourceEvidenceRef": "c01-u23-ROMANTIC_MATCH-ACTIVITY_INTENTION-reading-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u23",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "reading",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "DECLINED",
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u02__c01-u07__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-PREFERS-cooking-5-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "cooking",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A5": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A6": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A7": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u07-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u07",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u07-ROMANTIC_MATCH-HARD_BOUNDARY-SMOKING-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u07",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "HARD_BOUNDARY",
+            "subject": "SELF",
+            "object": "SMOKING",
+            "polarity": "MUST_NOT",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "HARD",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u07-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u07",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u07-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u07",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u09__c01-u10__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u09-ROMANTIC_MATCH-ACTIVITY-guitar-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u09",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "guitar",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u09-ROMANTIC_MATCH-PREFERS-live_shows-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u09",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "live_shows",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u09-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u09",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u09-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u09",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A5": {
+          "sourceEvidenceRef": "c01-u09-ROMANTIC_MATCH-ACTIVITY_INTENTION-guitar-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u09",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "guitar",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u10-ROMANTIC_MATCH-ACTIVITY-live_shows-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u10",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "live_shows",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "ATTENDS",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u10-ROMANTIC_MATCH-PREFERS-guitar-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u10",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "guitar",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u10-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u10",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u10-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u10",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B5": {
+          "sourceEvidenceRef": "c01-u10-ROMANTIC_MATCH-ACTIVITY_INTENTION-live_shows-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u10",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "live_shows",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u02__c01-u34__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-PREFERS-cooking-5-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "cooking",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A5": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A6": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A7": {
+          "sourceEvidenceRef": "c01-u02-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u02",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u34-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u34",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u34-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u34",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u34-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u34",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "music",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u34-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u34",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B5": {
+          "sourceEvidenceRef": "c01-u34-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u34",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B6": {
+          "sourceEvidenceRef": "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u34",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B7": {
+          "sourceEvidenceRef": "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u34",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u04__c01-u36__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-PREFERS-photography-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "photography",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A5": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-ACTIVITY-photography-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "photography",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-PREFERS-hiking-5-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "hiking",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B5": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B6": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B7": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "photography",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u11__c01-u36__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u11-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u11",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u11-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u11",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u11-ROMANTIC_MATCH-SHARED_INTENTION-UNKNOWN-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u11",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "UNKNOWN",
+            "polarity": "IS",
+            "epistemicState": "UNKNOWN",
+            "confirmationState": "UNCONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-ACTIVITY-photography-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "photography",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-PREFERS-hiking-5-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "hiking",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B5": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B6": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B7": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "photography",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u11__c01-u12__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u11-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u11",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u11-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u11",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u11-ROMANTIC_MATCH-SHARED_INTENTION-UNKNOWN-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u11",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "UNKNOWN",
+            "polarity": "IS",
+            "epistemicState": "UNKNOWN",
+            "confirmationState": "UNCONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u12-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u12",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u12-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u12",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u12-ROMANTIC_MATCH-SHARED_INTENTION-UNKNOWN-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u12",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "UNKNOWN",
+            "polarity": "IS",
+            "epistemicState": "UNKNOWN",
+            "confirmationState": "UNCONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u15-ROMANTIC_MATCH-ACTIVITY-reading-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u15",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "reading",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u15-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u15",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u15-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u15",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u15-ROMANTIC_MATCH-UNKNOWN_FACT-AGE_BOUNDARY-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u15",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "UNKNOWN_FACT",
+            "subject": "SELF",
+            "object": "AGE_BOUNDARY",
+            "polarity": "IS",
+            "epistemicState": "UNKNOWN",
+            "confirmationState": "UNCONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": true
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u16-ROMANTIC_MATCH-ACTIVITY-reading-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u16",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "reading",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u16-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u16",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u16-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u16",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u07__c01-u08__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u07-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u07",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u07-ROMANTIC_MATCH-HARD_BOUNDARY-SMOKING-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u07",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "HARD_BOUNDARY",
+            "subject": "SELF",
+            "object": "SMOKING",
+            "polarity": "MUST_NOT",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "HARD",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u07-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u07",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u07-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u07",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u08-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u08",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u08-ROMANTIC_MATCH-HABIT-SMOKING-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u08",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "HABIT",
+            "subject": "SELF",
+            "object": "SMOKING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u08-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u08",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u08-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u08",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u01__c01-u42__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "music",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A5": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A6": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A7": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u42-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u42",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOLITUDE",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u42-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u42",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u42-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u42",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u42-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u42",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u36__c01-u43__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-ACTIVITY-photography-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "photography",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-PREFERS-hiking-5-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "hiking",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A5": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A6": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A7": {
+          "sourceEvidenceRef": "c01-u36-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u36",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "photography",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u43-ROMANTIC_MATCH-ACTIVITY-photography-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u43",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "photography",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "ATTENDS",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u43-ROMANTIC_MATCH-ACTIVITY-hiking-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u43",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "ATTENDS",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u43-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u43",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u43-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u43",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B5": {
+          "sourceEvidenceRef": "c01-u43-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u43",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "photography",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B6": {
+          "sourceEvidenceRef": "c01-u43-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u43",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u05__c01-u06__FRIENDSHIP_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u05-FRIENDSHIP_MATCH-ACTIVITY-music-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u05",
+          "purpose": "FRIENDSHIP_MATCH",
+          "allowedPurposes": [
+            "FRIENDSHIP_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u05-FRIENDSHIP_MATCH-GOAL-BOTH-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u05",
+          "purpose": "FRIENDSHIP_MATCH",
+          "allowedPurposes": [
+            "FRIENDSHIP_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "BOTH",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u05-FRIENDSHIP_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u05",
+          "purpose": "FRIENDSHIP_MATCH",
+          "allowedPurposes": [
+            "FRIENDSHIP_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u05-FRIENDSHIP_MATCH-ACTIVITY_INTENTION-music-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u05",
+          "purpose": "FRIENDSHIP_MATCH",
+          "allowedPurposes": [
+            "FRIENDSHIP_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u06-FRIENDSHIP_MATCH-ACTIVITY-music-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u06",
+          "purpose": "FRIENDSHIP_MATCH",
+          "allowedPurposes": [
+            "FRIENDSHIP_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u06-FRIENDSHIP_MATCH-GOAL-FRIENDSHIP-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u06",
+          "purpose": "FRIENDSHIP_MATCH",
+          "allowedPurposes": [
+            "FRIENDSHIP_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "FRIENDSHIP",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u06-FRIENDSHIP_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u06",
+          "purpose": "FRIENDSHIP_MATCH",
+          "allowedPurposes": [
+            "FRIENDSHIP_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u06-FRIENDSHIP_MATCH-ACTIVITY_INTENTION-music-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u06",
+          "purpose": "FRIENDSHIP_MATCH",
+          "allowedPurposes": [
+            "FRIENDSHIP_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "music",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A5": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A6": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A7": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u34-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u34",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u34-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u34",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u34-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u34",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "music",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u34-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u34",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B5": {
+          "sourceEvidenceRef": "c01-u34-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u34",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B6": {
+          "sourceEvidenceRef": "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u34",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B7": {
+          "sourceEvidenceRef": "c01-u34-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u34",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u19__c01-u20__FRIENDSHIP_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u19-FRIENDSHIP_MATCH-ACTIVITY-reading-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u19",
+          "purpose": "FRIENDSHIP_MATCH",
+          "allowedPurposes": [
+            "FRIENDSHIP_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "reading",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u19-FRIENDSHIP_MATCH-PREFERS-NO_PREFERENCE-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u19",
+          "purpose": "FRIENDSHIP_MATCH",
+          "allowedPurposes": [
+            "FRIENDSHIP_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "NO_PREFERENCE",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u19-FRIENDSHIP_MATCH-GOAL-BOTH-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u19",
+          "purpose": "FRIENDSHIP_MATCH",
+          "allowedPurposes": [
+            "FRIENDSHIP_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "BOTH",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u19-FRIENDSHIP_MATCH-SHARED_INTENTION-NO_PREFERENCE-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u19",
+          "purpose": "FRIENDSHIP_MATCH",
+          "allowedPurposes": [
+            "FRIENDSHIP_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "NO_PREFERENCE",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "UNCONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u20-FRIENDSHIP_MATCH-ACTIVITY-games-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u20",
+          "purpose": "FRIENDSHIP_MATCH",
+          "allowedPurposes": [
+            "FRIENDSHIP_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "games",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u20-FRIENDSHIP_MATCH-PREFERS-NO_PREFERENCE-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u20",
+          "purpose": "FRIENDSHIP_MATCH",
+          "allowedPurposes": [
+            "FRIENDSHIP_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "NO_PREFERENCE",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u20-FRIENDSHIP_MATCH-GOAL-BOTH-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u20",
+          "purpose": "FRIENDSHIP_MATCH",
+          "allowedPurposes": [
+            "FRIENDSHIP_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "BOTH",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u20-FRIENDSHIP_MATCH-SHARED_INTENTION-NO_PREFERENCE-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u20",
+          "purpose": "FRIENDSHIP_MATCH",
+          "allowedPurposes": [
+            "FRIENDSHIP_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "NO_PREFERENCE",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "UNCONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u16__c01-u18__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u16-ROMANTIC_MATCH-ACTIVITY-reading-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u16",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "reading",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u16-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u16",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u16-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u16",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u18-ROMANTIC_MATCH-ACTIVITY-reading-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u18",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "reading",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u18-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u18",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u18-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u18",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u01__c01-u47__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY-cooking-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY-music-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-PREFERS-music-5-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "music",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A5": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A6": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A7": {
+          "sourceEvidenceRef": "c01-u01-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u01",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u47-ROMANTIC_MATCH-ACTIVITY-music-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u47",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u47-ROMANTIC_MATCH-ACTIVITY-cooking-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u47",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u47-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u47",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u47-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u47",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B5": {
+          "sourceEvidenceRef": "c01-u47-ROMANTIC_MATCH-ACTIVITY_INTENTION-music-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u47",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "music",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B6": {
+          "sourceEvidenceRef": "c01-u47-ROMANTIC_MATCH-ACTIVITY_INTENTION-cooking-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u47",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "cooking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "DECLINED",
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u13__c01-u21__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u13-ROMANTIC_MATCH-ACTIVITY-games-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u13",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "games",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u13-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u13",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u13-ROMANTIC_MATCH-SHARED_INTENTION-DECLINED-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u13",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "DECLINED",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u13-ROMANTIC_MATCH-ACTIVITY_INTENTION-games-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u13",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "games",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "DECLINED",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u21-ROMANTIC_MATCH-ACTIVITY-games-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u21",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "games",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u21-ROMANTIC_MATCH-PREFERS-photography-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u21",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "photography",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u21-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u21",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u21-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u21",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B5": {
+          "sourceEvidenceRef": "c01-u21-ROMANTIC_MATCH-ACTIVITY_INTENTION-games-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u21",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "games",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u21__c01-u22__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u21-ROMANTIC_MATCH-ACTIVITY-games-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u21",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "games",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u21-ROMANTIC_MATCH-PREFERS-photography-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u21",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "photography",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u21-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u21",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u21-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u21",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A5": {
+          "sourceEvidenceRef": "c01-u21-ROMANTIC_MATCH-ACTIVITY_INTENTION-games-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u21",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "games",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u22-ROMANTIC_MATCH-ACTIVITY-photography-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u22",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "photography",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u22-ROMANTIC_MATCH-PREFERS-games-4-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u22",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "games",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u22-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u22",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B4": {
+          "sourceEvidenceRef": "c01-u22-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u22",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B5": {
+          "sourceEvidenceRef": "c01-u22-ROMANTIC_MATCH-ACTIVITY_INTENTION-photography-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u22",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "photography",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u17__c01-u18__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u17-ROMANTIC_MATCH-ACTIVITY-reading-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u17",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "reading",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u17-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u17",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u17-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u17",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u17-ROMANTIC_MATCH-WITHHELD_FACT-hobby.note-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u17",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "WITHHELD_FACT",
+            "subject": "SELF",
+            "object": "hobby.note",
+            "polarity": "IS",
+            "epistemicState": "WITHHELD",
+            "confirmationState": "UNCONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u18-ROMANTIC_MATCH-ACTIVITY-reading-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u18",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "reading",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "CRAFT",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u18-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u18",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u18-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u18",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    },
+    {
+      "pairId": "c01-u04__c01-u12__ROMANTIC_MATCH",
+      "map": {
+        "A1": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A2": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-PREFERS-photography-4-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "PREFERS",
+            "subject": "PARTNER",
+            "object": "photography",
+            "polarity": "PREFERS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "SOFT",
+            "critical": false
+          }
+        },
+        "A3": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A4": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-SHARED_INTENTION-WILLING-3-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "WILLING",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "A5": {
+          "sourceEvidenceRef": "c01-u04-ROMANTIC_MATCH-ACTIVITY_INTENTION-hiking-evidence",
+          "ownerLabel": "A",
+          "ownerId": "c01-u04",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY_INTENTION",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": "WILLING",
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B1": {
+          "sourceEvidenceRef": "c01-u12-ROMANTIC_MATCH-ACTIVITY-hiking-2-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u12",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "ACTIVITY",
+            "subject": "SELF",
+            "object": "hiking",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": "DOES",
+            "motivation": "SOCIAL",
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B2": {
+          "sourceEvidenceRef": "c01-u12-ROMANTIC_MATCH-GOAL-ROMANTIC-1-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u12",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "GOAL",
+            "subject": "SELF",
+            "object": "ROMANTIC",
+            "polarity": "IS",
+            "epistemicState": "OBSERVED",
+            "confirmationState": "USER_CONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        },
+        "B3": {
+          "sourceEvidenceRef": "c01-u12-ROMANTIC_MATCH-SHARED_INTENTION-UNKNOWN-3-evidence",
+          "ownerLabel": "B",
+          "ownerId": "c01-u12",
+          "purpose": "ROMANTIC_MATCH",
+          "allowedPurposes": [
+            "ROMANTIC_MATCH"
+          ],
+          "claim": {
+            "predicate": "SHARED_INTENTION",
+            "subject": "SELF",
+            "object": "UNKNOWN",
+            "polarity": "IS",
+            "epistemicState": "UNKNOWN",
+            "confirmationState": "UNCONFIRMED",
+            "participation": null,
+            "motivation": null,
+            "stance": null,
+            "strength": "FACT",
+            "critical": false
+          }
+        }
+      }
+    }
+  ],
+  "publishesMatch": false
+}

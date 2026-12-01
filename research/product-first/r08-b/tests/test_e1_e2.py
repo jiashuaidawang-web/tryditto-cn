@@ -97,8 +97,9 @@ class ProjectionTests(unittest.TestCase):
         self.assertFalse(decision["sendable"])
 
     def test_chat_url_is_only_the_approved_completion_endpoint(self):
-        self.assertEqual(approved_chat_url("https://api.vveai.com/v1/chat/completions"), "https://api.vveai.com/v1/chat/completions")
-        for url in ("https://api.vveai.com/v1/embeddings", "https://example.com/v1/chat/completions", "http://api.vveai.com/v1/chat/completions"):
+        self.assertEqual(approved_chat_url("https://api.gpt.ge/v1/chat/completions"), "https://api.gpt.ge/v1/chat/completions")
+        self.assertEqual(approved_chat_url("https://api.gpt.ge/v1/models"), "https://api.gpt.ge/v1/models")
+        for url in ("https://api.vveai.com/v1/chat/completions", "https://api.gpt.ge/v1/embeddings", "https://example.com/v1/chat/completions", "http://api.gpt.ge/v1/chat/completions"):
             with self.assertRaises(ValueError):
                 approved_chat_url(url)
 

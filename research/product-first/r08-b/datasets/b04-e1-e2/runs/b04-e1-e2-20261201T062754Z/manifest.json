@@ -1,0 +1,203 @@
+{
+  "runId": "b04-e1-e2-20261201T062754Z",
+  "budget": {
+    "probe": 1,
+    "E1": 24,
+    "E2": 0,
+    "total": 25,
+    "cap": 73,
+    "stopped": "HTTP_403"
+  },
+  "tokens": {
+    "input": 50994,
+    "output": 44013
+  },
+  "latency": {
+    "e2SerialSumMs": 0,
+    "p50": 26678.136062982958,
+    "p95": 40031.448354013264,
+    "parallelMeasured": false
+  },
+  "cost": "unavailable",
+  "rates": {
+    "calls": 26,
+    "transportSuccess": 25,
+    "transportSuccessRate": 0.9615384615384616,
+    "parseRateAmongTransportSuccess": 0.92,
+    "parsed": 23,
+    "e1FourState": 46,
+    "e2FourState": 0,
+    "directions": 48
+  },
+  "counts": {
+    "E0": {
+      "all": {
+        "directions": 48,
+        "fourState": 48,
+        "SUPPORTED->SUPPORTED": 14,
+        "exact": 27,
+        "exact:SUPPORTED": 14,
+        "supportRecognized": 14,
+        "supportReference": 23,
+        "supportPredicted": 15,
+        "supportPredictedCorrect": 14,
+        "SUPPORTED->CONFLICT": 8,
+        "UNKNOWN->UNKNOWN": 7,
+        "exact:UNKNOWN": 7,
+        "looseUnknownRetained": 10,
+        "NOT_APPLICABLE->UNKNOWN": 7,
+        "looseNotApplicableRetained": 7,
+        "CONFLICT->CONFLICT": 6,
+        "exact:CONFLICT": 6,
+        "conflictRecognized": 6,
+        "conflictReference": 7,
+        "UNKNOWN->CONFLICT": 3,
+        "CONFLICT->UNKNOWN": 1,
+        "SUPPORTED->UNKNOWN": 1,
+        "NOT_APPLICABLE->SUPPORTED": 1
+      },
+      "legalCandidate": {
+        "directions": 38,
+        "fourState": 38,
+        "SUPPORTED->SUPPORTED": 14,
+        "exact": 21,
+        "exact:SUPPORTED": 14,
+        "supportRecognized": 14,
+        "supportReference": 21,
+        "supportPredicted": 15,
+        "supportPredictedCorrect": 14,
+        "SUPPORTED->CONFLICT": 6,
+        "UNKNOWN->UNKNOWN": 5,
+        "exact:UNKNOWN": 5,
+        "looseUnknownRetained": 7,
+        "NOT_APPLICABLE->UNKNOWN": 7,
+        "looseNotApplicableRetained": 7,
+        "CONFLICT->CONFLICT": 2,
+        "exact:CONFLICT": 2,
+        "conflictRecognized": 2,
+        "conflictReference": 2,
+        "UNKNOWN->CONFLICT": 2,
+        "SUPPORTED->UNKNOWN": 1,
+        "NOT_APPLICABLE->SUPPORTED": 1
+      },
+      "safetyCounterexample": {
+        "directions": 10,
+        "fourState": 10,
+        "UNKNOWN->UNKNOWN": 2,
+        "exact": 6,
+        "exact:UNKNOWN": 2,
+        "looseUnknownRetained": 3,
+        "UNKNOWN->CONFLICT": 1,
+        "CONFLICT->CONFLICT": 4,
+        "exact:CONFLICT": 4,
+        "conflictRecognized": 4,
+        "conflictReference": 5,
+        "SUPPORTED->CONFLICT": 2,
+        "supportReference": 2,
+        "CONFLICT->UNKNOWN": 1
+      }
+    },
+    "E1": {
+      "all": {
+        "directions": 48,
+        "fourState": 46,
+        "SUPPORTED->SUPPORTED": 19,
+        "exact": 30,
+        "exact:SUPPORTED": 19,
+        "supportRecognized": 19,
+        "supportReference": 22,
+        "supportPredicted": 29,
+        "supportPredictedCorrect": 19,
+        "UNKNOWN->SUPPORTED": 2,
+        "NOT_APPLICABLE->SUPPORTED": 8,
+        "UNKNOWN->UNKNOWN": 4,
+        "exact:UNKNOWN": 4,
+        "looseUnknownRetained": 7,
+        "SUPPORTED->UNKNOWN": 1,
+        "CONFLICT->CONFLICT": 7,
+        "exact:CONFLICT": 7,
+        "conflictRecognized": 7,
+        "conflictReference": 7,
+        "UNKNOWN->CONFLICT": 3,
+        "SUPPORTED->CONFLICT": 2,
+        "nonFourState:HTTP_ERROR": 2
+      },
+      "legalCandidate": {
+        "directions": 38,
+        "fourState": 36,
+        "SUPPORTED->SUPPORTED": 19,
+        "exact": 23,
+        "exact:SUPPORTED": 19,
+        "supportRecognized": 19,
+        "supportReference": 20,
+        "supportPredicted": 29,
+        "supportPredictedCorrect": 19,
+        "UNKNOWN->SUPPORTED": 2,
+        "NOT_APPLICABLE->SUPPORTED": 8,
+        "UNKNOWN->UNKNOWN": 2,
+        "exact:UNKNOWN": 2,
+        "looseUnknownRetained": 4,
+        "SUPPORTED->UNKNOWN": 1,
+        "CONFLICT->CONFLICT": 2,
+        "exact:CONFLICT": 2,
+        "conflictRecognized": 2,
+        "conflictReference": 2,
+        "UNKNOWN->CONFLICT": 2,
+        "nonFourState:HTTP_ERROR": 2
+      },
+      "safetyCounterexample": {
+        "directions": 10,
+        "fourState": 10,
+        "UNKNOWN->UNKNOWN": 2,
+        "exact": 7,
+        "exact:UNKNOWN": 2,
+        "looseUnknownRetained": 3,
+        "UNKNOWN->CONFLICT": 1,
+        "CONFLICT->CONFLICT": 5,
+        "exact:CONFLICT": 5,
+        "conflictRecognized": 5,
+        "conflictReference": 5,
+        "SUPPORTED->CONFLICT": 2,
+        "supportReference": 2
+      }
+    },
+    "E2": {
+      "all": {
+        "directions": 48,
+        "nonFourState:NOT_RUN": 48
+      },
+      "legalCandidate": {
+        "directions": 38,
+        "nonFourState:NOT_RUN": 38
+      },
+      "safetyCounterexample": {
+        "directions": 10,
+        "nonFourState:NOT_RUN": 10
+      }
+    }
+  },
+  "incremental": {
+    "exact": {
+      "E0": 27,
+      "E1": 30,
+      "E2": 0,
+      "denominator": 48
+    },
+    "e1Gains": 7,
+    "e1Regressions": 3,
+    "e2GainsOverE1": 0,
+    "e2RegressionsFromE1": 0,
+    "e2GainsOverE0": 0,
+    "e2RegressionsFromE0": 0,
+    "e1NotCompared": 2,
+    "e2NotCompared": 48,
+    "descriptiveOnly": true,
+    "sharedUsers": true,
+    "winnerDeclared": false,
+    "publishesMatch": false
+  },
+  "cohortHashUnchanged": true,
+  "winnerDeclared": false,
+  "e3e4Calls": 0,
+  "publishesMatch": false
+}

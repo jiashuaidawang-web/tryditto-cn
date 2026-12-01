@@ -28,9 +28,11 @@ from relationship_b04.reasoning_context import ResearchCatalog, resolve_c021_pai
 E0_RUN = "b04-e0-20261201T054832Z"
 COHORT_PATH = R08B / "reports/B04-E1-E4-FROZEN-DEVELOPMENT-COHORT.json"
 COHORT_ID = "b04-e1-e4-dev-cohort-0.1"
-ENDPOINT = "https://api.vveai.com/v1/chat/completions"
+APPROVED_HOST = "api.gpt.ge"
+MODELS_URL = "https://api.gpt.ge/v1/models"
+ENDPOINT = "https://api.gpt.ge/v1/chat/completions"
 MODEL = "claude-sonnet-4-6"
-PROVIDER = "VVEAI"
+PROVIDER = "api.gpt.ge"
 PROMPT_VERSION = "b04-e1-e2-prompt-0.1"
 SCHEMA_VERSION = "b04-e1-e2-output-0.1"
 AGGREGATION_VERSION = "b04-e0-relationship-comparison-0.1"
@@ -142,13 +144,13 @@ def redact(value):
 
 def approved_chat_url(url: str) -> str:
     parsed = urllib.parse.urlsplit(url)
-    if parsed.scheme != "https" or parsed.hostname != "api.vveai.com":
+    if parsed.scheme != "https" or parsed.hostname != APPROVED_HOST:
         raise ValueError("ENDPOINT_NOT_APPROVED")
     if parsed.username or parsed.password or parsed.port not in (None, 443):
         raise ValueError("ENDPOINT_NOT_APPROVED")
-    if parsed.path != "/v1/chat/completions" or parsed.query or parsed.fragment:
+    if parsed.query or parsed.fragment or parsed.path not in {"/v1/chat/completions", "/v1/models"}:
         raise ValueError("ENDPOINT_NOT_APPROVED")
-    return ENDPOINT
+    return f"https://{APPROVED_HOST}{parsed.path}"
 
 
 class _RefuseRedirect(urllib.request.HTTPRedirectHandler):
@@ -573,14 +575,14 @@ def temperature_unsupported(http_status: int | None, body) -> bool:
     return "temperature" in text.lower()
 
 
-def post_chat(token: str, payload: dict, timeout: int = 180) -> dict:
-    url = approved_chat_url(ENDPOINT)
-    data = json.dumps(payload).encode("utf-8")
+def _open_api(token: str, url: str, payload: dict | None, method: str, timeout: int = 180) -> dict:
+    approved = approved_chat_url(url)
+    data = None if payload is None else json.dumps(payload).encode("utf-8")
     request = urllib.request.Request(
-        url,
+        approved,
         data=data,
         headers={"Authorization": "Bearer " + token, "Content-Type": "application/json"},
-        method="POST",
+        method=method,
     )
     opener = urllib.request.build_opener(_RefuseRedirect, urllib.request.HTTPSHandler(context=verified_ssl_context()))
     started = time.perf_counter()
@@ -606,9 +608,35 @@ def post_chat(token: str, payload: dict, timeout: int = 180) -> dict:
         parsed = json.loads(raw)
     except json.JSONDecodeError:
         parsed = {"unparsed": redact(raw[:4000])}
-    if isinstance(parsed, dict) and "error" in parsed and "choices" not in parsed:
+    if isinstance(parsed, dict) and "error" in parsed and "choices" not in parsed and "data" not in parsed:
         transport = "PROVIDER_ERROR"
     return {"httpStatus": status, "elapsedMs": elapsed, "body": redact(parsed), "transport": transport}
+
+
+def list_models(token: str) -> dict:
+    response = _open_api(token, MODELS_URL, None, "GET", timeout=60)
+    body = response.get("body") if isinstance(response.get("body"), dict) else {}
+    data = body.get("data") if isinstance(body, dict) else None
+    model_ids = []
+    if isinstance(data, list):
+        model_ids = [item.get("id") for item in data if isinstance(item, dict) and isinstance(item.get("id"), str)]
+    stop = _fatal(response.get("httpStatus"), response.get("body"), response.get("transport")) if response.get("transport") != "OK" else None
+    return {
+        "lane": "models",
+        "httpStatus": response.get("httpStatus"),
+        "elapsedMs": response.get("elapsedMs"),
+        "transport": response.get("transport"),
+        "modelIds": model_ids,
+        "targetListed": MODEL in model_ids,
+        "errorBody": response.get("body") if response.get("transport") != "OK" else None,
+        "stop": stop,
+        "identity": "PROVIDER_DECLARED / BACKEND_UNVERIFIED",
+        "publishesMatch": False,
+    }
+
+
+def post_chat(token: str, payload: dict, timeout: int = 180) -> dict:
+    return _open_api(token, ENDPOINT, payload, "POST", timeout)
 
 
 def _message_text(body: dict) -> str:
@@ -846,14 +874,24 @@ def execute(*, transport=post_chat, token: str | None = None) -> dict:
     try:
         budget = Budget()
         temperature = TEMPERATURE
+        models = list_models(token)
+        near = [item for item in models.get("modelIds") or [] if "claude-sonnet" in item.lower()][:20]
+        print(json.dumps({"lane": "models", "http": models.get("httpStatus"), "transport": models.get("transport"), "count": len(models.get("modelIds") or []), "targetListed": models.get("targetListed"), "claudeSonnetIds": near}, ensure_ascii=False), flush=True)
+        if models.get("stop"):
+            budget.stopped = models["stop"]
+        elif not models.get("targetListed"):
+            budget.stopped = "MODEL_NOT_LISTED"
         probe_input = {"task": "PROBE", "requestedDirection": None, "text": "只回复 ready。"}
-        probes = [_call_model(token, budget, "probe", probe_input, PROBE_MAX_TOKENS, temperature, transport)]
-        print(json.dumps({"lane": "probe", "http": probes[-1].get("httpStatus"), "transport": probes[-1].get("transport")}, ensure_ascii=False), flush=True)
-        if not budget.stopped and temperature_unsupported(probes[-1].get("httpStatus"), probes[-1].get("errorBody")):
+        probes = []
+        if not budget.stopped:
+            probes = [_call_model(token, budget, "probe", probe_input, PROBE_MAX_TOKENS, temperature, transport)]
+        if probes:
+            print(json.dumps({"lane": "probe", "http": probes[-1].get("httpStatus"), "transport": probes[-1].get("transport")}, ensure_ascii=False), flush=True)
+        if probes and not budget.stopped and temperature_unsupported(probes[-1].get("httpStatus"), probes[-1].get("errorBody")):
             temperature = None
             probes.append(_call_model(token, budget, "probe", probe_input, PROBE_MAX_TOKENS, None, transport))
             print(json.dumps({"lane": "probe-temperature", "http": probes[-1].get("httpStatus"), "transport": probes[-1].get("transport")}, ensure_ascii=False), flush=True)
-        probe = probes[-1]
+        probe = probes[-1] if probes else {"lane": "probe", "transport": "NOT_SENT", "reason": budget.stopped, "publishesMatch": False}
         config = {
             "modelRequested": MODEL,
             "provider": PROVIDER,
@@ -878,7 +916,7 @@ def execute(*, transport=post_chat, token: str | None = None) -> dict:
         e2_raw = []
         e1_validated = []
         e2_validated = []
-        ledger = [_compact(item) for item in probes]
+        ledger = [_compact(models), *[_compact(item) for item in probes]]
         if budget.stopped or probe.get("transport") != "OK":
             if not budget.stopped:
                 budget.stopped = "PROBE_NOT_USABLE"
@@ -1288,6 +1326,8 @@ def _write_reports(summary: dict, reports: Path, counts: dict, incremental: dict
     exact = incremental["exact"]
     if rates["e1FourState"] == 0 and rates["e2FourState"] == 0:
         continue_note = "E1 和 E2 没有返回可评分的四状态结果，不能据此比较，也没有进入 E3。"
+    elif rates["e2FourState"] == 0:
+        continue_note = "E2 没有发出。缺席不能拿来和 E1 比较，也没有进入 E3。"
     elif exact["E2"] > exact["E1"]:
         continue_note = "E2 的严格一致数高于 E1。这是共享用户上的描述性差额，不宣布胜者，也不批准 E3。"
     else:
@@ -1296,7 +1336,8 @@ def _write_reports(summary: dict, reports: Path, counts: dict, incremental: dict
         "# B04-E1/E2 实验协议",
         "",
         f"运行 `{summary['runId']}`。提示 `{PROMPT_VERSION}`。输出 `{SCHEMA_VERSION}`。聚合 `{AGGREGATION_VERSION}`。",
-        f"模型请求名 `{MODEL}`。提供方 VVEAI。地址 `{ENDPOINT}`。身份 PROVIDER_DECLARED / BACKEND_UNVERIFIED。",
+        f"模型请求名 `{MODEL}`。提供方 `{PROVIDER}`。地址 `{ENDPOINT}`。身份 PROVIDER_DECLARED / BACKEND_UNVERIFIED。",
+        "上一轮 `b04-e1-e2-20261201T061857Z` 打到 api.vveai.com，探针 HTTP 401。本轮改用项目负责人给出的 api.gpt.ge。模型名没有更换。",
         "冻结队列文件的 approved 字段保持 false。这一轮的发送许可只记在运行清单里。",
         "E1 先对全部可发送对各调用一次，同时要求两个方向。E2 在全部 E1 之后进行，每对两个独立请求，汇总前互不可见，不把 E1 输出送入 E2，也不增加模型汇总调用。",
         "对照状态使用已冻结的关系聚合：非相似度假设里冲突优先，其次支持，其次未知，否则不适用。相似度重叠本身不提升关系对照状态。",
@@ -1484,7 +1525,7 @@ def _update_roadmap(summary: dict, counts: dict, incremental: dict) -> None:
         return
     exact = incremental["exact"]
     paragraph = (
-        f"E1/E2 已按本轮批准执行，runId `{summary['runId']}`。模型请求名 `{MODEL}`，提供方 VVEAI，"
+        f"E1/E2 已按本轮批准执行，runId `{summary['runId']}`。模型请求名 `{MODEL}`，提供方 {PROVIDER}，"
         f"身份 PROVIDER_DECLARED / BACKEND_UNVERIFIED。调用探针 {summary['budget']['probe']}、"
         f"E1 {summary['budget']['E1']}、E2 {summary['budget']['E2']}，停止原因 {summary['budget']['stopped']}。"
         f"同样本严格完全一致 E0 {exact['E0']}、E1 {exact['E1']}、E2 {exact['E2']}，分母 {exact['denominator']}。"
