@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 11959.944596048445,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 1754,
+    "outputTokens": 1261,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"A_TO_B\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"romantic goal\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A3\"],\"counterpartEvidenceRefs\":[\"B3\"],\"rationale\":\"A 和 B 都确认有浪漫目标，因此在该范围上相似。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"shared intention willingness\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A4\"],\"counterpartEvidenceRefs\":[\"B4\"],\"rationale\":\"A 和 B 都确认愿意共享意向，因此在该范围上相似。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"guitar activity\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"A 确认自己弹吉他，但没有 B 也弹吉他的证据。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"live_shows activity\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"B 确认参加现场演出，但没有 A 也参加现场演出的证据。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"guitar activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"A 确认弹吉他，B 偏好伴侣会吉他，因此 A 在该活动上满足 B 的偏好。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"live_shows activity\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"B1\",\"B5\"],\"rationale\":\"B 参加并愿意进行现场演出活动，但没有 A 对该活动的对应事实或偏好证据。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"partner prefers live_shows\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[\"B1\",\"B5\"],\"rationale\":\"A 偏好伴侣喜欢现场演出，B 确认参加现场演出且愿意进行该活动。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"partner prefers guitar\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A1\",\"A5\"],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"B 偏好伴侣会吉他，但 A 的吉他事实和意愿不能替代 B 对 A 的偏好满足判断所需的对应确认。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"guitar activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A1\",\"A5\"],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"A 弹吉他且愿意进行吉他活动，B 偏好伴侣会吉他，因此该具体活动范围相容。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"live_shows activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[\"B1\",\"B5\"],\"rationale\":\"A 偏好伴侣喜欢现场演出，B 参加并愿意进行现场演出活动，因此该具体活动范围相容。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"boundaries\",\"status\":\"NOT_APPLICABLE\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[],\"rationale\":\"双方均未提供边界信息，因此该维度不适用。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"guitar activity\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A1\",\"A5\"],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"A 有吉他活动和意愿，B 有伴侣吉他偏好，但没有双方共同进行吉他活动的确认。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"live_shows activity\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[\"B1\",\"B5\"],\"rationale\":\"A 偏好伴侣喜欢现场演出，B 有现场演出活动和意愿，但没有双方共同参加现场演出的确认。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"romantic shared intention\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A3\",\"A4\"],\"counterpartEvidenceRefs\":[\"B3\",\"B4\"],\"rationale\":\"双方分别确认浪漫目标和共享意向意愿，但没有双方之间已形成共同意图的确认。\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u09__c01-u10__ROMANTIC_MATCH",
+  "direction": "A_TO_B"
+}

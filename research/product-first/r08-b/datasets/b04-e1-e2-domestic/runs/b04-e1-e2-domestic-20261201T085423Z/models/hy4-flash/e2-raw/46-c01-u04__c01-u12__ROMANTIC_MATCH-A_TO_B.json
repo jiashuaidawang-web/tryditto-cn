@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 7472.371998010203,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 1517,
+    "outputTokens": 463,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"A_TO_B\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"hiking\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"A 和 B 都被确认参与徒步且动机为社交。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"photography\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"A 偏好伴侣具备摄影，但没有 B 是否具备或从事摄影的信息。\",\"missingEvidence\":[\"B3\"],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"partner photography preference\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"A 对伴侣摄影的偏好未被 B 的相关信息满足或否定。\",\"missingEvidence\":[\"B3\"],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"hiking\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A1\",\"A5\"],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"A 参与并愿意进行徒步，B 也被确认参与徒步，二者在徒步活动上相容。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"romantic shared intention\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A3\",\"A4\"],\"counterpartEvidenceRefs\":[\"B2\",\"B3\"],\"rationale\":\"A 有浪漫目标并愿意共享意图，B 有浪漫目标但其共享意图未知，因此不能确认共同可能性。\",\"missingEvidence\":[\"B3\"],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u04__c01-u12__ROMANTIC_MATCH",
+  "direction": "A_TO_B"
+}

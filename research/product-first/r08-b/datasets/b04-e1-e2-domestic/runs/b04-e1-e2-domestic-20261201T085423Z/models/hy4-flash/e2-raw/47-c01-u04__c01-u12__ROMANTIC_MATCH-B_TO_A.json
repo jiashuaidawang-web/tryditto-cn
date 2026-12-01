@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 8666.92961298395,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 1517,
+    "outputTokens": 464,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"B_TO_A\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"hiking activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"B 和 A 都被确认参与 hiking，且动机均为社交。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"photography preference\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"A 偏好伴侣具备 photography，但没有 B 具备或从事 photography 的信息。\",\"missingEvidence\":[\"B3\"],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"partner photography preference\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"A 对伴侣的 photography 偏好已给出，但没有 B 是否满足该偏好的信息。\",\"missingEvidence\":[\"B3\"],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"hiking activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A1\",\"A5\"],\"rationale\":\"B 参与 hiking，A 也参与 hiking 且愿意进行 hiking，二者在该活动上相容。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"shared intention\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B3\"],\"counterpartEvidenceRefs\":[\"A4\"],\"rationale\":\"A 有共享意愿，但 B 的共享意愿未确认，因此无法判断 B 对 A 的共享可能性。\",\"missingEvidence\":[\"B3\"],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u04__c01-u12__ROMANTIC_MATCH",
+  "direction": "B_TO_A"
+}

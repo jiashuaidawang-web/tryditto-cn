@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 7663.733572000638,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 1748,
+    "outputTokens": 490,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"B_TO_A\",\"overallRelationship\":\"SUPPORTED\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"romantic goal\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B3\"],\"counterpartEvidenceRefs\":[\"A3\"],\"rationale\":\"B 和 A 都确认有浪漫目标。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"activity exchange: B photography and A games\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\",\"B5\"],\"counterpartEvidenceRefs\":[\"A1\",\"A5\"],\"rationale\":\"B 从事并愿意进行摄影，A 从事并愿意进行游戏，双方活动可形成互补。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"B prefers partner who does games\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B2\"],\"counterpartEvidenceRefs\":[\"A1\",\"A5\"],\"rationale\":\"B 偏好伴侣进行游戏，A 确认从事游戏且愿意进行游戏。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"shared intention willingness\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B4\"],\"counterpartEvidenceRefs\":[\"A4\"],\"rationale\":\"B 和 A 都确认愿意共享意向。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"photography and games shared possibility\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\",\"B5\",\"B2\"],\"counterpartEvidenceRefs\":[\"A1\",\"A5\",\"A2\"],\"rationale\":\"B 的摄影活动与 A 对伴侣摄影的偏好相符，A 的游戏活动与 B 对伴侣游戏的偏好相符，且双方均有对应活动意愿。\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u21__c01-u22__ROMANTIC_MATCH",
+  "direction": "B_TO_A"
+}

@@ -1,0 +1,34 @@
+{
+  "models": [
+    {
+      "displayName": "Hy4 Flash",
+      "code": "D01",
+      "requestedModelId": "hy4-flash",
+      "preferredModelId": "hy4-flash",
+      "returnedModelId": "hy4-flash",
+      "provider": "tokenhub.tencentmaas.com",
+      "modelVersion": "hy4-flash",
+      "modelVersionStatus": "UNVERIFIED",
+      "modelFamily": "Hy4Flash",
+      "modelType": "flash",
+      "comparisonGroups": [
+        "G1",
+        "G6"
+      ],
+      "available": true,
+      "availabilityReason": "PREFERRED_LISTED",
+      "aliasCoincidence": false,
+      "matchedAlias": null,
+      "sharedWith": [],
+      "contextNote": null,
+      "quotaStatus": "unavailable",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "executed": true,
+      "stopped": null
+    }
+  ],
+  "provider": "tokenhub.tencentmaas.com",
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

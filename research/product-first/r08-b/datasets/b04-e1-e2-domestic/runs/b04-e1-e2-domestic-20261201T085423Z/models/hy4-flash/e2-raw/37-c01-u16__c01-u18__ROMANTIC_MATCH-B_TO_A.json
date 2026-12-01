@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 6227.7262130519375,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 1283,
+    "outputTokens": 521,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"B_TO_A\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"reading\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"B 和 A 都被确认从事 reading 活动，支持该具体活动上的相似性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"overall complementarity\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[],\"rationale\":\"没有关于 B 对 A 的互补性信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"overall preference satisfaction\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[],\"rationale\":\"B 没有表达针对 A 的偏好或偏好满足信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"overall compatibility\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[],\"rationale\":\"没有关于 B 对 A 的整体兼容性判断信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"romantic goal\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B2\"],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"B 和 A 各自有 ROMANTIC 目标，但没有信息表明 B 的目标指向 A 或双方形成共享可能。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"shared intention\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B3\"],\"counterpartEvidenceRefs\":[\"A3\"],\"rationale\":\"B 和 A 各自有 WILLING 的共享意图状态，但没有信息表明该意图在 B 到 A 方向上指向共同互动。\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u16__c01-u18__ROMANTIC_MATCH",
+  "direction": "B_TO_A"
+}

@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 8374.523098987993,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 1520,
+    "outputTokens": 474,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"B_TO_A\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"具体活动：games 与 reading\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"B 参与 games，A 参与 reading，但知识未说明两者相同或相似。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"具体活动：games 与 reading\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"B 参与 games，A 参与 reading，但知识未说明两者互补。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"偏好对象：PARTNER NO_PREFERENCE\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B2\"],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"B 对伙伴无偏好，且 A 也表示对伙伴无偏好，未显示偏好不满足。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"边界或偏好对象：NO_PREFERENCE\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B2\"],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"双方均无边界信息且均表达对伙伴无偏好，未显示不兼容。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"当前意图：BOTH\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B3\"],\"counterpartEvidenceRefs\":[\"A3\"],\"rationale\":\"B 的当前目标为 BOTH，A 的当前目标也为 BOTH，支持共同可能性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u19__c01-u20__FRIENDSHIP_MATCH",
+  "direction": "B_TO_A"
+}

@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 9853.649953962304,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 2443,
+    "outputTokens": 1034,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"A_TO_B\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"cooking activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"A和B都从事cooking活动。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"music activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"A和B都从事music活动。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"reading activity\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"B3\"],\"rationale\":\"仅有B从事reading活动的信息，缺少A对应信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"cooking motivation\",\"status\":\"CONFLICT\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"A从事cooking的动机为SOCIAL，而B从事cooking的动机为CRAFT。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"music motivation\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"A和B从事music活动的动机均为CRAFT。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"partner music preference\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A3\"],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"A偏好伴侣涉及music，且B从事music活动。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"partner photography preference\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"B4\"],\"rationale\":\"B偏好伴侣涉及photography，但缺少A从事photography或相关匹配信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"boundaries\",\"status\":\"NOT_APPLICABLE\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[],\"rationale\":\"双方均未提供边界信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"romantic goal\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A4\"],\"counterpartEvidenceRefs\":[\"B5\"],\"rationale\":\"A和B均有ROMANTIC目标。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"shared intention willingness\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A5\"],\"counterpartEvidenceRefs\":[\"B6\"],\"rationale\":\"A和B均表示SHARED_INTENTION为WILLING。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"cooking activity intention\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A6\"],\"counterpartEvidenceRefs\":[\"B7\"],\"rationale\":\"A和B均愿意参与cooking活动。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"music activity intention\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A7\"],\"counterpartEvidenceRefs\":[\"B8\"],\"rationale\":\"A和B均愿意参与music活动。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"reading activity intention\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"B9\"],\"rationale\":\"仅有B愿意参与reading活动，缺少A对应意愿信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u01__c01-u48__ROMANTIC_MATCH",
+  "direction": "A_TO_B"
+}

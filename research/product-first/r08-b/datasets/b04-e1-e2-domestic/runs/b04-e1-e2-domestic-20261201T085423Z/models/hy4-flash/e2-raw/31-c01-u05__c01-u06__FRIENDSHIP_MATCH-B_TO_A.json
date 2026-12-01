@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 4953.698154015001,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 1516,
+    "outputTokens": 475,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"B_TO_A\",\"overallRelationship\":\"SUPPORTED\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"music activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"B 和 A 都被确认参与 music 活动，且动机均为社交。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"overall friendship complementarity\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[],\"rationale\":\"没有关于 B 对 A 的互补性需求或 A 可提供互补特征的已授权信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"music activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B4\"],\"counterpartEvidenceRefs\":[\"A4\"],\"rationale\":\"B 愿意参与 music 活动，且 A 也愿意参与 music 活动，支持该具体活动上的偏好满足。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"friendship goal and shared intention\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B2\",\"B3\"],\"counterpartEvidenceRefs\":[\"A2\",\"A3\"],\"rationale\":\"B 的目标是友谊且愿意共享，A 的目标涉及双方且愿意共享，支持友谊匹配语境下的相容性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"music activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\",\"B4\"],\"counterpartEvidenceRefs\":[\"A1\",\"A4\"],\"rationale\":\"双方都参与并愿意参与 music 活动，支持该具体活动的共同可能性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u05__c01-u06__FRIENDSHIP_MATCH",
+  "direction": "B_TO_A"
+}

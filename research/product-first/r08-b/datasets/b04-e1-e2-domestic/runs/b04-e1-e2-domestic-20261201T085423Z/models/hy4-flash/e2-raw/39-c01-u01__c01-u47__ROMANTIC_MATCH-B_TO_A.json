@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 6218.251378973946,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 2097,
+    "outputTokens": 1101,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"B_TO_A\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"music activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"B does music and A does music, so this specific activity is similar.\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"cooking activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B2\"],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"B does cooking and A does cooking, so this specific activity is similar.\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"music activity motivation\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"B's music motivation is social while A's music motivation is craft, but there is no evidence that this is complementary.\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"cooking activity motivation\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B2\"],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"Both B and A do cooking with social motivation, but there is no evidence of complementary roles.\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"A's preference for partner music\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A3\"],\"rationale\":\"A prefers a partner who does music, and B does music.\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"B's preferences toward A\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[],\"rationale\":\"There is no expressed preference from B toward A or toward A's attributes.\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"music activity intention\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B5\"],\"counterpartEvidenceRefs\":[\"A7\"],\"rationale\":\"B is willing regarding music and A is willing regarding music.\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"cooking activity intention\",\"status\":\"CONFLICT\",\"subjectEvidenceRefs\":[\"B6\"],\"counterpartEvidenceRefs\":[\"A6\"],\"rationale\":\"B declined cooking while A is willing regarding cooking.\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"shared intention\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B4\"],\"counterpartEvidenceRefs\":[\"A5\"],\"rationale\":\"Both B and A are willing regarding shared intention.\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"romantic goal\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B3\"],\"counterpartEvidenceRefs\":[\"A4\"],\"rationale\":\"Both B and A have a romantic goal.\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"music activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\",\"B5\"],\"counterpartEvidenceRefs\":[\"A2\",\"A7\"],\"rationale\":\"Both do music and both are willing regarding music, supporting this specific shared possibility.\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"cooking activity\",\"status\":\"CONFLICT\",\"subjectEvidenceRefs\":[\"B2\",\"B6\"],\"counterpartEvidenceRefs\":[\"A1\",\"A6\"],\"rationale\":\"Although both do cooking, B declined cooking while A is willing regarding cooking.\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"romantic relationship\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B3\",\"B4\"],\"counterpartEvidenceRefs\":[\"A4\",\"A5\"],\"rationale\":\"Both have romantic goals and willingness, but there is no evidence of mutual agreement or actual relationship formation.\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u01__c01-u47__ROMANTIC_MATCH",
+  "direction": "B_TO_A"
+}

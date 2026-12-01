@@ -1,0 +1,31 @@
+{
+  "lane": "E1",
+  "httpStatus": 200,
+  "elapsedMs": 8853.085167997051,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 1868,
+    "outputTokens": 1388,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"A_TO_B\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"cooking activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"A 和 B 都被确认会做烹饪活动。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"music activity\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"A 被确认会做音乐活动，但没有 B 对应音乐活动的信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"cooking motivation\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"A 做烹饪的动机是社交，B 做烹饪的动机是技艺，但没有信息表明二者形成互补满足。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"partner cooking\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A3\"],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"A 偏好伴侣做烹饪，B 被确认会做烹饪活动。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"SMOKING boundary\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"B 有禁止吸烟的硬边界，但没有 A 吸烟或遵守该边界的信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"cooking activity intention\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A6\"],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"A 愿意进行烹饪活动，B 被确认会做烹饪活动。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"music activity intention\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A7\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"A 愿意进行音乐活动，但没有 B 对应音乐活动意愿或参与的信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"romantic goal and shared intention\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A4\",\"A5\"],\"counterpartEvidenceRefs\":[\"B3\",\"B4\"],\"rationale\":\"A 与 B 均被确认有浪漫目标并愿意共享意向。\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]},{\"direction\":\"B_TO_A\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"cooking activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"B 和 A 都被确认会做烹饪活动。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"music activity\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"A 被确认会做音乐活动，但没有 B 对应音乐活动的信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"cooking motivation\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"B 做烹饪的动机是技艺，A 做烹饪的动机是社交，但没有信息表明二者形成互补满足。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"partner cooking\",\"status\":\"NOT_APPLICABLE\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[],\"rationale\":\"B 没有表达关于伴侣烹饪的偏好。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"SMOKING boundary\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B2\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"B 有禁止吸烟的硬边界，但没有 A 吸烟或遵守该边界的信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"cooking activity intention\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A6\"],\"rationale\":\"A 愿意进行烹饪活动，B 被确认会做烹饪活动，但没有 B 对烹饪活动的意愿信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"music activity intention\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"A7\"],\"rationale\":\"A 愿意进行音乐活动，但没有 B 对应音乐活动意愿或参与的信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"romantic goal and shared intention\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B3\",\"B4\"],\"counterpartEvidenceRefs\":[\"A4\",\"A5\"],\"rationale\":\"B 与 A 均被确认有浪漫目标并愿意共享意向。\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 4096,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u02__c01-u07__ROMANTIC_MATCH"
+}

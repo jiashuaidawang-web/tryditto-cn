@@ -1,0 +1,31 @@
+{
+  "lane": "E1",
+  "httpStatus": 200,
+  "elapsedMs": 7439.181638008449,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 1633,
+    "outputTokens": 943,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"A_TO_B\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"games activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"A 和 B 都被确认参与 games 活动且动机为 CRAFT。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"games activity\",\"status\":\"NOT_APPLICABLE\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[],\"rationale\":\"已授权知识未提供 A 对 B 的互补性差异信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"partner photography preference\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"B 偏好伴侣 photography，但没有 A 是否满足该偏好的信息。\",\"missingEvidence\":[\"A 是否满足 photography 偏好或相关活动的信息\"],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"shared intention\",\"status\":\"CONFLICT\",\"subjectEvidenceRefs\":[\"A3\"],\"counterpartEvidenceRefs\":[\"B4\"],\"rationale\":\"A 的 SHARED_INTENTION 为 DECLINED，而 B 的 SHARED_INTENTION 为 WILLING。\",\"missingEvidence\":[],\"contradictionEvidence\":[\"A3\",\"B4\"]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"games activity intention\",\"status\":\"CONFLICT\",\"subjectEvidenceRefs\":[\"A4\"],\"counterpartEvidenceRefs\":[\"B5\"],\"rationale\":\"A 对 games 的 ACTIVITY_INTENTION 为 DECLINED，而 B 为 WILLING。\",\"missingEvidence\":[],\"contradictionEvidence\":[\"A4\",\"B5\"]}]},{\"direction\":\"B_TO_A\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"games activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"B 和 A 都被确认参与 games 活动且动机为 CRAFT。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"games activity\",\"status\":\"NOT_APPLICABLE\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[],\"rationale\":\"已授权知识未提供 B 对 A 的互补性差异信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"partner photography preference\",\"status\":\"NOT_APPLICABLE\",\"subjectEvidenceRefs\":[\"B2\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"B 的 photography 偏好是关于 B 对伴侣的偏好，不能作为 B 到 A 的偏好满足判断。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"shared intention\",\"status\":\"CONFLICT\",\"subjectEvidenceRefs\":[\"B4\"],\"counterpartEvidenceRefs\":[\"A3\"],\"rationale\":\"B 的 SHARED_INTENTION 为 WILLING，而 A 的 SHARED_INTENTION 为 DECLINED。\",\"missingEvidence\":[],\"contradictionEvidence\":[\"B4\",\"A3\"]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"games activity intention\",\"status\":\"CONFLICT\",\"subjectEvidenceRefs\":[\"B5\"],\"counterpartEvidenceRefs\":[\"A4\"],\"rationale\":\"B 对 games 的 ACTIVITY_INTENTION 为 WILLING，而 A 为 DECLINED。\",\"missingEvidence\":[],\"contradictionEvidence\":[\"B5\",\"A4\"]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 4096,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u13__c01-u21__ROMANTIC_MATCH"
+}

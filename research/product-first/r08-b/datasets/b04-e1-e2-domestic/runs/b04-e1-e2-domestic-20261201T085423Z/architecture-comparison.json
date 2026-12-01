@@ -1,0 +1,31 @@
+{
+  "models": [
+    {
+      "requestedModelId": "hy4-flash",
+      "codes": [
+        "D01"
+      ],
+      "status": "SCORED",
+      "exact": {
+        "E0": 27,
+        "E1": 30,
+        "E2": 30,
+        "denominator": 48
+      },
+      "e2GainsOverE1": 3,
+      "e2RegressionsFromE1": 3,
+      "e2GainsOverE0": 8,
+      "e2RegressionsFromE0": 5,
+      "e1Gains": 8,
+      "e1Regressions": 5,
+      "e1NotCompared": 0,
+      "e2NotCompared": 0,
+      "winnerDeclared": false
+    }
+  ],
+  "descriptiveOnly": true,
+  "sharedUsers": true,
+  "winnerDeclared": false,
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

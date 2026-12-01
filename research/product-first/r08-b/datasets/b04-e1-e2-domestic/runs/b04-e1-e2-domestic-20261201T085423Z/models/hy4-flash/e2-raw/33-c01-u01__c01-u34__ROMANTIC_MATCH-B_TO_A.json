@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 8230.881605006289,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 2211,
+    "outputTokens": 809,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"B_TO_A\",\"overallRelationship\":\"SUPPORTED\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"cooking activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"B 和 A 都从事烹饪活动，且双方动机均为社交。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"music activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B2\"],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"B 和 A 都从事音乐活动。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"music activity motivation\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B2\"],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"B 从事音乐的动机为社交，A 从事音乐的动机为创作，但缺少该差异构成互补的授权信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"partner preference for music\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B3\"],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"B 偏好伴侣参与音乐，A 从事音乐活动。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"cooking activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\",\"B6\"],\"counterpartEvidenceRefs\":[\"A1\",\"A6\"],\"rationale\":\"B 从事并愿意进行烹饪，A 也从事并愿意进行烹饪。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"music activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B2\",\"B7\"],\"counterpartEvidenceRefs\":[\"A2\",\"A7\"],\"rationale\":\"B 从事并愿意进行音乐活动，A 也从事并愿意进行音乐活动。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"cooking activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B5\",\"B6\"],\"counterpartEvidenceRefs\":[\"A5\",\"A6\"],\"rationale\":\"B 表示愿意共享意图并愿意进行烹饪，A 也表示愿意共享意图并愿意进行烹饪。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"music activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B5\",\"B7\"],\"counterpartEvidenceRefs\":[\"A5\",\"A7\"],\"rationale\":\"B 表示愿意共享意图并愿意进行音乐活动，A 也表示愿意共享意图并愿意进行音乐活动。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"romantic goal\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B4\"],\"counterpartEvidenceRefs\":[\"A4\"],\"rationale\":\"B 和 A 均有浪漫目标。\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH",
+  "direction": "B_TO_A"
+}

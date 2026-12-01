@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 6511.7658079834655,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 1754,
+    "outputTokens": 653,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"B_TO_A\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"具体活动：live_shows\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B1\",\"B5\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"B参加并愿意参与live_shows，但没有A是否也参加或愿意参加live_shows的信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"具体活动：guitar\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"A1\",\"A5\"],\"rationale\":\"A从事并愿意参与guitar，但没有B是否也从事或愿意参与guitar的信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"具体活动：B偏好伴侣guitar与A从事guitar\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B2\"],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"B偏好伴侣guitar，且A确实从事guitar，支持该具体互补假设。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"偏好对象：guitar\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B2\"],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"B对伴侣的guitar偏好可由A从事guitar这一事实满足。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"边界\",\"status\":\"NOT_APPLICABLE\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[],\"rationale\":\"双方均未提供边界信息，无法形成边界兼容性判断。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"具体活动：live_shows\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B5\"],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"B愿意参与live_shows且A偏好伴侣live_shows，但没有A本人愿意参与live_shows或双方共同意向的信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"共同意向：ROMANTIC\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B3\",\"B4\"],\"counterpartEvidenceRefs\":[\"A3\",\"A4\"],\"rationale\":\"双方分别有浪漫目标和愿意共享的意向，但没有信息表明这些意向指向彼此或已形成共同意向。\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u09__c01-u10__ROMANTIC_MATCH",
+  "direction": "B_TO_A"
+}

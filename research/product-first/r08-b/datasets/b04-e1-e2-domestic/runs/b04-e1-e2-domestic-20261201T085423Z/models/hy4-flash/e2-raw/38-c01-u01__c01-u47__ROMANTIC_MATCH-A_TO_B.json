@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 6752.655913995113,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 2097,
+    "outputTokens": 1081,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"A_TO_B\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"具体活动：music\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"A 和 B 都从事 music 活动，支持该具体活动的相似性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"具体活动：cooking\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"A 和 B 都从事 cooking 活动，支持该具体活动的相似性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"具体活动：music\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"仅有双方都从事 music 的信息，不足以判断 A 对 B 在该活动上是否存在互补性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"具体活动：cooking\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"仅有双方都从事 cooking 的信息，不足以判断 A 对 B 在该活动上是否存在互补性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"偏好对象：partner 的 music\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A3\"],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"A 偏好伴侣参与 music，且 B 从事 music 活动，支持该偏好对象上的满足。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"偏好对象：partner 的 cooking\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"没有 A 偏好伴侣参与 cooking 的信息，无法判断该偏好是否满足。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"具体活动：music\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A7\"],\"counterpartEvidenceRefs\":[\"B5\"],\"rationale\":\"A 愿意进行 music，B 也愿意进行 music，支持该具体活动上的相容性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"具体活动：cooking\",\"status\":\"CONFLICT\",\"subjectEvidenceRefs\":[\"A6\"],\"counterpartEvidenceRefs\":[\"B6\"],\"rationale\":\"A 愿意进行 cooking，而 B 对 cooking 表示拒绝，支持该具体活动上的冲突。\",\"missingEvidence\":[],\"contradictionEvidence\":[\"B6\"]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"边界\",\"status\":\"NOT_APPLICABLE\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[],\"rationale\":\"双方均未提供边界信息，该维度在此范围内不适用。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"具体活动：music\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A7\"],\"counterpartEvidenceRefs\":[\"B5\"],\"rationale\":\"A 和 B 都表示愿意进行 music，支持该具体活动的共同可能性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"具体活动：cooking\",\"status\":\"CONFLICT\",\"subjectEvidenceRefs\":[\"A6\"],\"counterpartEvidenceRefs\":[\"B6\"],\"rationale\":\"A 愿意进行 cooking，而 B 对 cooking 表示拒绝，因此该具体活动的共同可能性冲突。\",\"missingEvidence\":[],\"contradictionEvidence\":[\"B6\"]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"总体浪漫意图\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A4\",\"A5\"],\"counterpartEvidenceRefs\":[\"B3\",\"B4\"],\"rationale\":\"双方各有浪漫目标和共同意愿表述，但不足以判断 A 对 B 的整体共同可能性成立。\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u01__c01-u47__ROMANTIC_MATCH",
+  "direction": "A_TO_B"
+}

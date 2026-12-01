@@ -1,0 +1,20 @@
+{
+  "runId": "b04-e1-e2-domestic-20261201T085423Z",
+  "provider": "tokenhub.tencentmaas.com",
+  "managementCalls": 1,
+  "chatCalls": 73,
+  "e2Workers": 1,
+  "parallelMeasured": false,
+  "cohortHashBefore": "78d331a9e558bd463837df7cfcf92bcef2baab78031ca0d4c71ee5250ca2b3e7",
+  "cohortHashAfter": "78d331a9e558bd463837df7cfcf92bcef2baab78031ca0d4c71ee5250ca2b3e7",
+  "cohortHashUnchanged": true,
+  "claudeReferenceRun": "b04-e1-e2-20261201T064814Z",
+  "claudeRecalled": false,
+  "winnerDeclared": false,
+  "e3e4Calls": 0,
+  "models": [
+    "hy4-flash"
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

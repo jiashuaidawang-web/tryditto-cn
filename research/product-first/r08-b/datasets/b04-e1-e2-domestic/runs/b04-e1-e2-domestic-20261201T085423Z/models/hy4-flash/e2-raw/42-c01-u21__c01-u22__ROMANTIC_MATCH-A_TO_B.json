@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 9829.504944966175,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 1748,
+    "outputTokens": 1043,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"A_TO_B\",\"overallRelationship\":\"SUPPORTED\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"romantic goal\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A3\"],\"counterpartEvidenceRefs\":[\"B3\"],\"rationale\":\"A 和 B 都确认有浪漫目标。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"shared intention willingness\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A4\"],\"counterpartEvidenceRefs\":[\"B4\"],\"rationale\":\"A 和 B 都确认愿意共享意向。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"games activity\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"A 确认参与 games，但没有 B 参与 games 的事实。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"photography activity\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"B 确认参与 photography，但没有 A 参与 photography 的事实。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"games and photography activity exchange\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A1\",\"A5\"],\"counterpartEvidenceRefs\":[\"B1\",\"B5\"],\"rationale\":\"A 参与并愿意进行 games，B 参与并愿意进行 photography，形成不同活动的互补信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"A prefers partner photography\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[\"B1\",\"B5\"],\"rationale\":\"A 偏好伴侣 photography，B 确认参与 photography 且愿意进行 photography。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"B prefers partner games\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A1\",\"A5\"],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"B 偏好伴侣 games，A 确认参与 games 且愿意进行 games。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"boundaries\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[],\"rationale\":\"双方均未提供边界信息，无法判断边界兼容性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"activity preferences and activities\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A1\",\"A2\",\"A5\"],\"counterpartEvidenceRefs\":[\"B1\",\"B2\",\"B5\"],\"rationale\":\"A 对伴侣 photography 的偏好与 B 的 photography 活动匹配，B 对伴侣 games 的偏好与 A 的 games 活动匹配。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"romantic shared intention\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A3\",\"A4\"],\"counterpartEvidenceRefs\":[\"B3\",\"B4\"],\"rationale\":\"双方均确认浪漫目标和共享意向意愿，支持共同可能性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"games activity intention\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A5\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"A 愿意进行 games，但没有 B 对 games 活动意愿的对应信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"photography activity intention\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"B5\"],\"rationale\":\"B 愿意进行 photography，但没有 A 对 photography 活动意愿的对应信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u21__c01-u22__ROMANTIC_MATCH",
+  "direction": "A_TO_B"
+}

@@ -1,0 +1,66 @@
+{
+  "attempts": [
+    {
+      "lane": "probe",
+      "httpStatus": 200,
+      "elapsedMs": 4859.6237290184945,
+      "transport": "OK",
+      "modelRequested": "hy4-flash",
+      "modelReturned": "hy4-flash",
+      "finishReason": "stop",
+      "structure": "CHAT_MESSAGE",
+      "jsonAbility": false,
+      "usage": {
+        "inputTokens": 175,
+        "outputTokens": 2,
+        "reasoningTokens": 0
+      },
+      "providerReportedCost": null,
+      "rawText": "ready",
+      "reasoningContent": "",
+      "contentStatus": "PRESENT",
+      "errorBody": null,
+      "schemaStatus": "PROBE",
+      "temperature": 0,
+      "maxTokens": 256,
+      "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+      "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+      "fatalStop": null,
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    }
+  ],
+  "selected": {
+    "lane": "probe",
+    "httpStatus": 200,
+    "elapsedMs": 4859.6237290184945,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": false,
+    "usage": {
+      "inputTokens": 175,
+      "outputTokens": 2,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "ready",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PROBE",
+    "temperature": 0,
+    "maxTokens": 256,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false
+  },
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

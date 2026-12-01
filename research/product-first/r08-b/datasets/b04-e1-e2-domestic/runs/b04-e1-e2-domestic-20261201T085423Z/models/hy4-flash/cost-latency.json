@@ -1,0 +1,20 @@
+{
+  "tokens": {
+    "input": 129256,
+    "output": 69080,
+    "reasoning": 0
+  },
+  "cost": "unavailable",
+  "latency": {
+    "p50": 7865.835595992394,
+    "p95": 11331.250509014353,
+    "e2SerialSumMs": 379891.4532951312,
+    "e2WallMs": 381517.3238069983,
+    "e2Workers": 1,
+    "parallelMeasured": false,
+    "callsWithLatency": 73
+  },
+  "officialPriceUsed": false,
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

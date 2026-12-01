@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 5612.075709039345,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 1398,
+    "outputTokens": 459,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"A_TO_B\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"reading activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"双方都被确认从事阅读活动，因此在该具体活动上相似。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"romantic goal and willingness\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A2\",\"A3\"],\"counterpartEvidenceRefs\":[\"B2\",\"B3\"],\"rationale\":\"仅有双方各自的浪漫目标和愿意信息，不能据此判断A对B的互补性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"romantic preference satisfaction\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A2\",\"A3\"],\"counterpartEvidenceRefs\":[\"B2\",\"B3\"],\"rationale\":\"A有浪漫目标和愿意信息，但没有关于B是否满足A偏好的信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"age boundary\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A4\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"A的年龄边界信息未确认，无法判断与B的兼容性。\",\"missingEvidence\":[\"A4\"],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"shared romantic willingness\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A2\",\"A3\"],\"counterpartEvidenceRefs\":[\"B2\",\"B3\"],\"rationale\":\"双方均有浪漫目标和愿意信息，但没有确认A到B的具体共同互动机会或真实同意。\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH",
+  "direction": "A_TO_B"
+}

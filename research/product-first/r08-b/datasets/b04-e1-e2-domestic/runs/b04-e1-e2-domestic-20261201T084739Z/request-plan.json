@@ -1,0 +1,59 @@
+{
+  "planned": {
+    "provider": "tokenhub.tencentmaas.com",
+    "endpoint": "https://tokenhub.tencentmaas.com/v1/chat/completions",
+    "modelsUrl": "https://tokenhub.tencentmaas.com/v1/models",
+    "perModelCap": {
+      "probe": 1,
+      "probeWithTemperatureFallback": 2,
+      "E1": 24,
+      "E2": 48,
+      "total": 73
+    },
+    "e2Workers": 2,
+    "modelFilter": [
+      "hy4-flash"
+    ],
+    "sendablePairs": 24,
+    "thinkingPolicy": {
+      "disableableModels": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+      "cannotDisableModels": "NOT_REQUESTED_SERVICE_DEFAULT_CANNOT_DISABLE",
+      "glmRaisedMaxTokens": {
+        "E1": 16384,
+        "E2": 8192
+      },
+      "reason": "service-default thinking under Claude-comparable max_tokens produced CONTENT_CONSUMED_BY_REASONING in smoke"
+    },
+    "publishesMatch": false,
+    "finalRecommendation": false
+  },
+  "e1Order": [
+    "c01-u01__c01-u02__ROMANTIC_MATCH",
+    "c01-u03__c01-u04__ROMANTIC_MATCH",
+    "c01-u04__c01-u44__ROMANTIC_MATCH",
+    "c01-u01__c01-u48__ROMANTIC_MATCH",
+    "c01-u01__c01-u23__ROMANTIC_MATCH",
+    "c01-u02__c01-u07__ROMANTIC_MATCH",
+    "c01-u09__c01-u10__ROMANTIC_MATCH",
+    "c01-u02__c01-u34__ROMANTIC_MATCH",
+    "c01-u04__c01-u36__ROMANTIC_MATCH",
+    "c01-u11__c01-u36__ROMANTIC_MATCH",
+    "c01-u11__c01-u12__ROMANTIC_MATCH",
+    "c01-u15__c01-u16__ROMANTIC_MATCH",
+    "c01-u07__c01-u08__ROMANTIC_MATCH",
+    "c01-u01__c01-u42__ROMANTIC_MATCH",
+    "c01-u36__c01-u43__ROMANTIC_MATCH",
+    "c01-u05__c01-u06__FRIENDSHIP_MATCH",
+    "c01-u01__c01-u34__ROMANTIC_MATCH",
+    "c01-u19__c01-u20__FRIENDSHIP_MATCH",
+    "c01-u16__c01-u18__ROMANTIC_MATCH",
+    "c01-u01__c01-u47__ROMANTIC_MATCH",
+    "c01-u13__c01-u21__ROMANTIC_MATCH",
+    "c01-u21__c01-u22__ROMANTIC_MATCH",
+    "c01-u17__c01-u18__ROMANTIC_MATCH",
+    "c01-u04__c01-u12__ROMANTIC_MATCH"
+  ],
+  "e2Order": "same sendable pairs, A_TO_B then B_TO_A, after that model's E1 calls",
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

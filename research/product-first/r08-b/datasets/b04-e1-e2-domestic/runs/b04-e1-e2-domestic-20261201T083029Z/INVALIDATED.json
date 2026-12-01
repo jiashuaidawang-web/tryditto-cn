@@ -1,0 +1,5 @@
+{
+  "reason": "SERVICE_DEFAULT_THINKING_CONSUMED_MAX_TOKENS_NO_CONTENT",
+  "action": "Do not reuse; rerun with thinking disabled where supported and raised max_tokens for non-disableable GLM",
+  "publishesMatch": false
+}

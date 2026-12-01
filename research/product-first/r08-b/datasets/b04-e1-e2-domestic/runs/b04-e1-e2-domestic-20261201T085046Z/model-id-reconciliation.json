@@ -1,0 +1,494 @@
+{
+  "host": "tokenhub.tencentmaas.com",
+  "entries": [
+    {
+      "code": "D01",
+      "displayName": "Hy4 Flash",
+      "preferredModelId": "hy4-flash",
+      "aliases": [],
+      "requestedModelId": "hy4-flash",
+      "matchedAlias": null,
+      "available": true,
+      "availabilityReason": "PREFERRED_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "Hy4Flash",
+      "modelType": "flash",
+      "comparisonGroups": [
+        "G1",
+        "G6"
+      ],
+      "contextNote": null,
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D02",
+      "displayName": "Hy4",
+      "preferredModelId": "hy4",
+      "aliases": [],
+      "requestedModelId": "hy4",
+      "matchedAlias": null,
+      "available": true,
+      "availabilityReason": "PREFERRED_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "Hy4",
+      "modelType": "general",
+      "comparisonGroups": [
+        "G1",
+        "G6"
+      ],
+      "contextNote": null,
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D03",
+      "displayName": "Hy3",
+      "preferredModelId": "hy3",
+      "aliases": [],
+      "requestedModelId": "hy3",
+      "matchedAlias": null,
+      "available": true,
+      "availabilityReason": "PREFERRED_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "Hy3",
+      "modelType": "general",
+      "comparisonGroups": [
+        "G1"
+      ],
+      "contextNote": null,
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D04",
+      "displayName": "GLM-5.3-FlashX",
+      "preferredModelId": "glm-5.3-flashx",
+      "aliases": [],
+      "requestedModelId": "glm-5.3-flashx",
+      "matchedAlias": null,
+      "available": true,
+      "availabilityReason": "PREFERRED_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "GLM-5.3",
+      "modelType": "flash",
+      "comparisonGroups": [
+        "G2",
+        "G3",
+        "G6"
+      ],
+      "contextNote": null,
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D05",
+      "displayName": "GLM-5.3-Flash",
+      "preferredModelId": "glm-5.3-flash",
+      "aliases": [],
+      "requestedModelId": "glm-5.3-flash",
+      "matchedAlias": null,
+      "available": true,
+      "availabilityReason": "PREFERRED_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "GLM-5.3",
+      "modelType": "flash",
+      "comparisonGroups": [
+        "G2",
+        "G3",
+        "G6"
+      ],
+      "contextNote": null,
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D06",
+      "displayName": "GLM-5.3",
+      "preferredModelId": "glm-5.3",
+      "aliases": [],
+      "requestedModelId": "glm-5.3",
+      "matchedAlias": null,
+      "available": true,
+      "availabilityReason": "PREFERRED_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "GLM-5.3",
+      "modelType": "general",
+      "comparisonGroups": [
+        "G2",
+        "G3",
+        "G6"
+      ],
+      "contextNote": null,
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D07",
+      "displayName": "GLM-5.2",
+      "preferredModelId": "glm-5.2",
+      "aliases": [],
+      "requestedModelId": "glm-5.2",
+      "matchedAlias": null,
+      "available": true,
+      "availabilityReason": "PREFERRED_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "GLM-5.2",
+      "modelType": "general",
+      "comparisonGroups": [
+        "G2"
+      ],
+      "contextNote": null,
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D08",
+      "displayName": "DeepSeek-V4.1-Flash-1017",
+      "preferredModelId": "deepseek-v4.1-flash-1017",
+      "aliases": [
+        "deepseek/deepseek-flash"
+      ],
+      "requestedModelId": "deepseek-v4.1-flash-1017",
+      "matchedAlias": null,
+      "available": true,
+      "availabilityReason": "PREFERRED_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "DeepSeek-V4.1-Flash",
+      "modelType": "flash",
+      "comparisonGroups": [
+        "G5",
+        "G6"
+      ],
+      "contextNote": null,
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D09",
+      "displayName": "DeepSeek-V4-Pro 0813",
+      "preferredModelId": "deepseek-v4-pro-0813",
+      "aliases": [
+        "deepseek-v4-pro-202606",
+        "deepseek/deepseek-v4-pro-0813"
+      ],
+      "requestedModelId": "deepseek-v4-pro-0813",
+      "matchedAlias": null,
+      "available": true,
+      "availabilityReason": "PREFERRED_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "DeepSeek-V4-Pro",
+      "modelType": "general",
+      "comparisonGroups": [
+        "G4",
+        "G6"
+      ],
+      "contextNote": null,
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D10",
+      "displayName": "DeepSeek-V4-Pro",
+      "preferredModelId": "deepseek-v4-pro",
+      "aliases": [],
+      "requestedModelId": "deepseek-v4-pro",
+      "matchedAlias": null,
+      "available": true,
+      "availabilityReason": "PREFERRED_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "DeepSeek-V4-Pro",
+      "modelType": "general",
+      "comparisonGroups": [
+        "G4",
+        "G6"
+      ],
+      "contextNote": null,
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D11",
+      "displayName": "DeepSeek-V4.1-Flash",
+      "preferredModelId": "deepseek-v4.1-flash",
+      "aliases": [],
+      "requestedModelId": "deepseek-v4.1-flash",
+      "matchedAlias": null,
+      "available": true,
+      "availabilityReason": "PREFERRED_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "DeepSeek-V4.1-Flash",
+      "modelType": "flash",
+      "comparisonGroups": [
+        "G5",
+        "G6"
+      ],
+      "contextNote": null,
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D12",
+      "displayName": "Kimi K2.6",
+      "preferredModelId": "kimi-k2.6",
+      "aliases": [],
+      "requestedModelId": "kimi-k2.6",
+      "matchedAlias": null,
+      "available": true,
+      "availabilityReason": "PREFERRED_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "Kimi",
+      "modelType": "general",
+      "comparisonGroups": [
+        "G7"
+      ],
+      "contextNote": null,
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D13",
+      "displayName": "Kimi K2.7 Code",
+      "preferredModelId": "kimi-k2.7-code",
+      "aliases": [],
+      "requestedModelId": "kimi-k2.7-code",
+      "matchedAlias": null,
+      "available": true,
+      "availabilityReason": "PREFERRED_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "Kimi",
+      "modelType": "code",
+      "comparisonGroups": [
+        "G7"
+      ],
+      "contextNote": null,
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D14",
+      "displayName": "Hy-MT3-Pro",
+      "preferredModelId": "hy-mt3-pro",
+      "aliases": [
+        "hy-mt2-pro"
+      ],
+      "requestedModelId": "hy-mt2-pro",
+      "matchedAlias": "hy-mt2-pro",
+      "available": true,
+      "availabilityReason": "ALIAS_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "Hy-MT3",
+      "modelType": "translation",
+      "comparisonGroups": [
+        "G9"
+      ],
+      "contextNote": "documented 8k context and 4k max output; E1 still requests 4096 and E2 requests 2048",
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D15",
+      "displayName": "Hy-MT3-Plus",
+      "preferredModelId": "hy-mt3-plus",
+      "aliases": [
+        "hy-mt2-plus"
+      ],
+      "requestedModelId": "hy-mt2-plus",
+      "matchedAlias": "hy-mt2-plus",
+      "available": true,
+      "availabilityReason": "ALIAS_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "Hy-MT3",
+      "modelType": "translation",
+      "comparisonGroups": [
+        "G9"
+      ],
+      "contextNote": "documented 8k context and 4k max output; E1 still requests 4096 and E2 requests 2048",
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D16",
+      "displayName": "Hy-MT3-Lite",
+      "preferredModelId": "hy-mt3-lite",
+      "aliases": [
+        "hy-mt2-lite"
+      ],
+      "requestedModelId": "hy-mt2-lite",
+      "matchedAlias": "hy-mt2-lite",
+      "available": true,
+      "availabilityReason": "ALIAS_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "Hy-MT3",
+      "modelType": "translation",
+      "comparisonGroups": [
+        "G9"
+      ],
+      "contextNote": "documented 8k context and 4k max output; E1 still requests 4096 and E2 requests 2048",
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D17",
+      "displayName": "Hy-Role",
+      "preferredModelId": "hy-role",
+      "aliases": [],
+      "requestedModelId": "hy-role",
+      "matchedAlias": null,
+      "available": true,
+      "availabilityReason": "PREFERRED_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "Hy-Role",
+      "modelType": "role",
+      "comparisonGroups": [
+        "G8"
+      ],
+      "contextNote": "documented 4k max output; E1 still requests 4096 and E2 requests 2048",
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "code": "D18",
+      "displayName": "Hy-Role-Latest",
+      "preferredModelId": "hunyuan-role-latest",
+      "aliases": [],
+      "requestedModelId": "hunyuan-role-latest",
+      "matchedAlias": null,
+      "available": true,
+      "availabilityReason": "PREFERRED_LISTED",
+      "aliasCoincidence": false,
+      "sharedWith": [],
+      "modelFamily": "Hy-Role",
+      "modelType": "role",
+      "comparisonGroups": [
+        "G8"
+      ],
+      "contextNote": "documented 4k max output; E1 still requests 4096 and E2 requests 2048",
+      "provider": "tokenhub.tencentmaas.com",
+      "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    }
+  ],
+  "probeTargets": [
+    "hy4-flash",
+    "hy4",
+    "hy3",
+    "glm-5.3-flashx",
+    "glm-5.3-flash",
+    "glm-5.3",
+    "glm-5.2",
+    "deepseek-v4.1-flash-1017",
+    "deepseek-v4-pro-0813",
+    "deepseek-v4-pro",
+    "deepseek-v4.1-flash",
+    "kimi-k2.6",
+    "kimi-k2.7-code",
+    "hy-mt2-pro",
+    "hy-mt2-plus",
+    "hy-mt2-lite",
+    "hy-role",
+    "hunyuan-role-latest"
+  ],
+  "deduped": [],
+  "aliasMappings": [
+    {
+      "code": "D14",
+      "displayName": "Hy-MT3-Pro",
+      "preferredModelId": "hy-mt3-pro",
+      "requestedModelId": "hy-mt2-pro"
+    },
+    {
+      "code": "D15",
+      "displayName": "Hy-MT3-Plus",
+      "preferredModelId": "hy-mt3-plus",
+      "requestedModelId": "hy-mt2-plus"
+    },
+    {
+      "code": "D16",
+      "displayName": "Hy-MT3-Lite",
+      "preferredModelId": "hy-mt3-lite",
+      "requestedModelId": "hy-mt2-lite"
+    }
+  ],
+  "listedCount": 152,
+  "matchedIds": [
+    "deepseek-v4-pro",
+    "deepseek-v4-pro-0813",
+    "deepseek-v4.1-flash",
+    "deepseek-v4.1-flash-1017",
+    "glm-5.2",
+    "glm-5.3",
+    "glm-5.3-flash",
+    "glm-5.3-flashx",
+    "hunyuan-role-latest",
+    "hy-mt2-lite",
+    "hy-mt2-plus",
+    "hy-mt2-pro",
+    "hy-role",
+    "hy3",
+    "hy4",
+    "hy4-flash",
+    "kimi-k2.6",
+    "kimi-k2.7-code"
+  ],
+  "unrelatedListedIdsStored": false,
+  "managementCalls": 1,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "httpStatus": 200,
+  "transport": "OK",
+  "stop": null,
+  "modelFilter": null
+}

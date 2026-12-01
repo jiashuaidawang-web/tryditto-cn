@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 7543.14293700736,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 2101,
+    "outputTokens": 913,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"B_TO_A\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"hiking\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B2\"],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"B 参加徒步活动，A 也从事徒步活动，二者在该具体活动上相似。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"photography\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"B 参加摄影活动，A 也从事摄影活动，二者在该具体活动上相似。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"hiking\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B2\"],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"已知双方都参与徒步，但没有信息表明 B 的方面能补充 A 的徒步需求或形成互补。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"photography\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"已知双方都参与摄影，但没有信息表明 B 的方面能补充 A 的摄影需求或形成互补。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"A prefers a partner who does hiking\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B2\"],\"counterpartEvidenceRefs\":[\"A3\"],\"rationale\":\"A 偏好伴侣徒步，B 参加徒步活动，满足该具体偏好对象。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"A prefers a partner who does photography\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"B 参加摄影活动，但没有信息表明 A 偏好伴侣摄影。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"hiking\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B6\"],\"counterpartEvidenceRefs\":[\"A6\"],\"rationale\":\"B 愿意进行徒步，A 也愿意进行徒步，双方在该具体活动上相容。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"photography\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B5\"],\"counterpartEvidenceRefs\":[\"A7\"],\"rationale\":\"B 愿意进行摄影，A 也愿意进行摄影，双方在该具体活动上相容。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"hiking\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B3\",\"B4\",\"B6\"],\"counterpartEvidenceRefs\":[\"A4\",\"A5\",\"A6\"],\"rationale\":\"双方均有恋爱目标、共享意愿且愿意徒步，因此存在徒步这一具体共同可能。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"photography\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B3\",\"B4\",\"B5\"],\"counterpartEvidenceRefs\":[\"A4\",\"A5\",\"A7\"],\"rationale\":\"双方均有恋爱目标、共享意愿且愿意摄影，因此存在摄影这一具体共同可能。\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u36__c01-u43__ROMANTIC_MATCH",
+  "direction": "B_TO_A"
+}

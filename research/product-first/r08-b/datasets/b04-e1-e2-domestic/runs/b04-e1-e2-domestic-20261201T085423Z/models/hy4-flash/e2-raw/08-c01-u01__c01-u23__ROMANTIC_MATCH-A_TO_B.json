@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 10559.411931957584,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 2331,
+    "outputTokens": 1056,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"A_TO_B\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"activity:cooking\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"A和B都被确认会做饭，因此在该活动上相似。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"activity:music\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"A和B都被确认会做音乐，因此在该活动上相似。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"activity:reading\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"B3\"],\"rationale\":\"B被确认会阅读，但没有A是否会阅读的信息。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"activity motivation:cooking\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"A做饭的动机是社交，B做饭的动机是技艺，但没有信息表明二者形成互补关系。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"activity motivation:music\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"A和B做音乐的动机均为技艺，但没有信息表明二者形成互补关系。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"partner preference:music\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A3\"],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"A偏好伴侣会音乐，B被确认会做音乐，因此满足该偏好。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"shared intention\",\"status\":\"CONFLICT\",\"subjectEvidenceRefs\":[\"A5\"],\"counterpartEvidenceRefs\":[\"B5\"],\"rationale\":\"A表示愿意共享意图，而B表示拒绝共享意图，因此在该范围上冲突。\",\"missingEvidence\":[],\"contradictionEvidence\":[\"B5\"]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"activity intention:cooking\",\"status\":\"CONFLICT\",\"subjectEvidenceRefs\":[\"A6\"],\"counterpartEvidenceRefs\":[\"B6\"],\"rationale\":\"A愿意进行做饭活动，而B拒绝进行做饭活动，因此在该具体活动上冲突。\",\"missingEvidence\":[],\"contradictionEvidence\":[\"B6\"]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"activity intention:music\",\"status\":\"CONFLICT\",\"subjectEvidenceRefs\":[\"A7\"],\"counterpartEvidenceRefs\":[\"B7\"],\"rationale\":\"A愿意进行音乐活动，而B拒绝进行音乐活动，因此在该具体活动上冲突。\",\"missingEvidence\":[],\"contradictionEvidence\":[\"B7\"]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"romantic goal\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A4\"],\"counterpartEvidenceRefs\":[\"B4\"],\"rationale\":\"A和B均有浪漫目标，但没有信息表明双方之间已形成共同浪漫可能。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"activity intention:cooking\",\"status\":\"CONFLICT\",\"subjectEvidenceRefs\":[\"A6\"],\"counterpartEvidenceRefs\":[\"B6\"],\"rationale\":\"A愿意进行做饭活动，而B拒绝进行做饭活动，因此该活动不构成共同可能。\",\"missingEvidence\":[],\"contradictionEvidence\":[\"B6\"]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"activity intention:music\",\"status\":\"CONFLICT\",\"subjectEvidenceRefs\":[\"A7\"],\"counterpartEvidenceRefs\":[\"B7\"],\"rationale\":\"A愿意进行音乐活动，而B拒绝进行音乐活动，因此该活动不构成共同可能。\",\"missingEvidence\":[],\"contradictionEvidence\":[\"B7\"]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u01__c01-u23__ROMANTIC_MATCH",
+  "direction": "A_TO_B"
+}

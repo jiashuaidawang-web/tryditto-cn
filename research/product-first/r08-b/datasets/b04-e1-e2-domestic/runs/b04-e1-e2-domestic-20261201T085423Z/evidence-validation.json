@@ -1,0 +1,8 @@
+{
+  "models": {
+    "hy4-flash": {}
+  },
+  "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

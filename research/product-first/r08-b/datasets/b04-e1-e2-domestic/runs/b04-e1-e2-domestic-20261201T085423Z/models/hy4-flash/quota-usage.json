@@ -1,0 +1,23 @@
+{
+  "quotaStatus": "unavailable",
+  "quotaUnitsRead": false,
+  "chatCalls": 73,
+  "managementCallsExcluded": true,
+  "cap": {
+    "probe": 1,
+    "probeWithTemperatureFallback": 2,
+    "E1": 24,
+    "E2": 48,
+    "total": 73
+  },
+  "used": {
+    "probe": 1,
+    "E1": 24,
+    "E2": 48,
+    "total": 73,
+    "cap": 73,
+    "stopped": null
+  },
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

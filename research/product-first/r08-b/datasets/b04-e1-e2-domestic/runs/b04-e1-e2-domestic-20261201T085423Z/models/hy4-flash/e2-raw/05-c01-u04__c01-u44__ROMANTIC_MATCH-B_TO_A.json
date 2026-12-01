@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 10470.47494200524,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 1751,
+    "outputTokens": 1125,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"B_TO_A\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"共同活动：hiking\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"B偏好伴侣hiking，但知识中未显示B本人从事hiking，无法支持双方共同活动相似性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"共同活动：photography\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"B本人从事photography，但知识中未显示A本人从事photography，无法支持双方共同活动相似性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"活动互补：B的photography对应A的伴侣偏好\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"B本人从事photography，而A偏好伴侣photography，支持B在该偏好对象上满足A。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"活动互补：A的hiking对应B的伴侣偏好\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"A1\",\"A5\"],\"rationale\":\"B偏好伴侣hiking，且A从事并愿意进行hiking，支持A在该偏好对象上满足B。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"B对伴侣hiking的偏好\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"A1\",\"A5\"],\"rationale\":\"B偏好伴侣hiking，A有hiking事实及活动意愿，支持B对A的该伴侣偏好被满足。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"A对伴侣photography的偏好\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"A偏好伴侣photography，B从事photography，支持A的该伴侣偏好被B满足。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"边界信息\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[],\"rationale\":\"双方均未提供边界信息，无法判断B对A在边界层面是否兼容。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"活动意愿：photography\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B5\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"B愿意进行photography，但知识中未显示A对photography的参与意愿，无法判断该活动兼容性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"活动意愿：hiking\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"A5\"],\"rationale\":\"A愿意进行hiking，但知识中未显示B对hiking的参与意愿，无法判断该活动兼容性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"浪漫目标与共同意愿\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B3\",\"B4\"],\"counterpartEvidenceRefs\":[\"A3\",\"A4\"],\"rationale\":\"B有浪漫目标并愿意共同意向，A也有浪漫目标并愿意共同意向，支持双方存在共同可能性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"具体共同活动：hiking\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"A5\"],\"rationale\":\"A愿意进行hiking，但B仅有伴侣偏好而无本人参与意愿，无法支持具体共同活动hiking成立。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"具体共同活动：photography\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B5\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"B愿意进行photography，但A仅有伴侣偏好而无本人参与意愿，无法支持具体共同活动photography成立。\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u04__c01-u44__ROMANTIC_MATCH",
+  "direction": "B_TO_A"
+}

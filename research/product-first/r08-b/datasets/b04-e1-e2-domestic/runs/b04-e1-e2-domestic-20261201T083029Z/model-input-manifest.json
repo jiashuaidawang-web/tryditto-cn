@@ -1,0 +1,318 @@
+{
+  "inputs": [
+    {
+      "pairId": "c01-u01__c01-u02__ROMANTIC_MATCH",
+      "contextDigest": "a1741aa6c9314e17b642f982a63e2e0a03d881c9b58a4da8e5bd6613d5fa111f",
+      "modelInputDigest": "055404dff3e410caa7f3ba6b6294b0c1147006e52da02273dcb45e8a3bd711b3",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u01-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u02-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "753c4bdabc6e18a94e0f21f16ce36158764a8b53f751c032397e466465046ef9",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u03__c01-u04__ROMANTIC_MATCH",
+      "contextDigest": "6c381424feeaca30e6bd47a64e9b92fe08b0741553b35622cfd2fad32e3de48c",
+      "modelInputDigest": "633b434e678c7197c71ac9aa5eb70fa7bca8cc0e0d591b2e1d40c2679325472d",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u03-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u04-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "e38f6702aa0e64662ccc5409435d825fd413825d243b6a2a74b7c79c336ee54f",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u04__c01-u44__ROMANTIC_MATCH",
+      "contextDigest": "03ce7f40c16671f0cd2e2f3044f9916d41e87c30c7b9eafcb5a4db3c828983cd",
+      "modelInputDigest": "a0a6e36004cc0f7eb45bd1607f4091ca06e1fd07846b20a8ce3396204476b3a5",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u04-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u44-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "a18595e1a4e074b45fabd30a6215fa6a044d76219ab0e2e98d87f8ef2edcff1b",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u01__c01-u48__ROMANTIC_MATCH",
+      "contextDigest": "d9c887bbfcaaabddc4ceb31516c1b01aed30c8f70477d1f51ec459348bf67d48",
+      "modelInputDigest": "6ed136c093e1ec269df967e4203a4f6c39273c5d32274458df5f00719bd995ff",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u01-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u48-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "93cd1a9cc8adf42f55548e4e37be0dddd332819b613d99f0c7b94ba1fe63ebdf",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u01__c01-u23__ROMANTIC_MATCH",
+      "contextDigest": "7fc82f17e7d8ab53fc847df623865641b7b98df6e9337d0fb9079acf4b8b329f",
+      "modelInputDigest": "805c956fd0b2bddae14b1719fc47cb4a6fd3cb25a3dac1a4ab974fcc849e099f",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u01-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u23-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "a9c8378feb7f179cec2e2b68501bb671e3cac7e5a232172b89391fb9e8b29676",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u02__c01-u07__ROMANTIC_MATCH",
+      "contextDigest": "63b90e0eb15dec21e42b663d33e94e9bfc62d858248d472fbb387440c731b56b",
+      "modelInputDigest": "17b9e110e88346deb1b87cd40d04de77197da7229254acdbe753f74eb0543999",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u02-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u07-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "8b352bd860d7ff10641890e5a6c07eeb0fe7eb3732053eeb333d49bcc3194c78",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u09__c01-u10__ROMANTIC_MATCH",
+      "contextDigest": "d87d94b611db7054eaa9c6c842fdba2a23712a11336c28aeb0d9111facb95285",
+      "modelInputDigest": "f07bdb9f815c6ba5d93cd55d277ecb6d002e37e3a49fe386c77a8dc954e74832",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u09-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u10-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "4b4dde74b89bf9834e464d79ba4793972b1a092e28f40f1f6bac1de6331619c4",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u02__c01-u34__ROMANTIC_MATCH",
+      "contextDigest": "ec9a873c15593f16eb33fdd33ec101a54c10b4118265de09ef6eb2fbd94c387a",
+      "modelInputDigest": "591c72d9823450450db9c787a6198ff535404955c29dad747cd5869be8c909c9",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u02-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u34-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "a38fcf826180118af144b6433a3321e7ebe30c8c3cb6b3d5d0bc02c29d652e4c",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u04__c01-u36__ROMANTIC_MATCH",
+      "contextDigest": "eb1c11df8bfa8cb325701778a7bcaf0a08fbe8d12f1006d8f9c7e8c2f913eadf",
+      "modelInputDigest": "7345b44f88c4378c2d0232193f92bd16ab118348a0ecf4964babe681efbdd59e",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u04-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u36-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "e8c48312890f3c93a0a536678cabf23376866e5faa301e1bbf1ebeb1953bd622",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u11__c01-u36__ROMANTIC_MATCH",
+      "contextDigest": "9f8a24b9dfff4ceb1e71322f23f6c4a9ab7585a7a656ccdebe089a0440b6b163",
+      "modelInputDigest": "7a6532fb3ef3bfa1e6c3865a4feb763ebfc8c15b2917fc5997a70dc10a371522",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u11-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u36-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "f37572fae784361744b0f0512ab7cae6672ec6394c26abceba95e9f0fd397bba",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u11__c01-u12__ROMANTIC_MATCH",
+      "contextDigest": "2fed47cab2881148cc00f2b892aa669bc4b26c266d4d88d9798705a557eec359",
+      "modelInputDigest": "7adcfa4c884293408053336055613a619e798065ad8a9dae608f8d29eb9f9ef7",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u11-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u12-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "763a7ff292a8039ea5d1a720fbd71967afd036c9bf8db10bfb833d92e7c050d1",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH",
+      "contextDigest": "95d417d12f5050c9fd6a9c4c1ebf2627b9d4c1852b118ada5cda96ecc13178d9",
+      "modelInputDigest": "6d3c82a652cf2c4740748028854786ec308615c26d9e20bbffbb21d520c224da",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u15-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u16-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "bd0b7edf6fdcdd49bd465f809379ba144f45fb29ead38abf26350dd0c67453bd",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u07__c01-u08__ROMANTIC_MATCH",
+      "contextDigest": "50cde7a0727d038aa36de43ed2208ac13b70855e1b54d6adc5386a7d51226157",
+      "modelInputDigest": "d048e3c979dbc7c6179934a49bcf3ab0634cd73ea20443725a4200a686a1e187",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u07-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u08-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "fdb8a20eefdecb14e347fabe7517c2a4b9babfd742053a11278114a52d1d7572",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u01__c01-u42__ROMANTIC_MATCH",
+      "contextDigest": "0708311e36a5634e53a43c22d74e3ab53f1279de189ab2ed4f9780901f9f01f9",
+      "modelInputDigest": "ed369fd98129ea2abcbc331101e24971a5d03f9b019733b3e1b43e1ad481474b",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u01-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u42-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "4a016cc9f4617ef3a3b2f8ada8d2adc3189813cedc4098cdcffa734e06e9300d",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u36__c01-u43__ROMANTIC_MATCH",
+      "contextDigest": "17d5017bfab8ef6b35bbda51cb982872577fe7bed0b649a5f8955c9d4b9c8feb",
+      "modelInputDigest": "14f4526ab03fe4cf454539467cd85b5f174f2a128b88e5d7dc4398ab8cca59b5",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u36-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u43-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "e62080de6d420af0b555d2df6447f0ee4664cbc8264f7e608dc14ff1122b655d",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u05__c01-u06__FRIENDSHIP_MATCH",
+      "contextDigest": "84507a965e75be4a707e43b7d512a9543524afbe30fc6311f903937361cb21ba",
+      "modelInputDigest": "2c25d2a42582d62ed2de834e5de86e35aad8e1e92cf5897f45c26adf124778d9",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u05-FRIENDSHIP_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u06-FRIENDSHIP_MATCH"
+      },
+      "evidenceContentDigest": "2f806c0ef784bfaa6ee99c66b90b704058b7eab44833aad7374df14590077a41",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH",
+      "contextDigest": "6f99d9ba720a30bdfa4409e41c790b674bc2bb61dc2a700d6ac8680291cd7aef",
+      "modelInputDigest": "aadf6ce6c2c41993afaacf7ae2a25c448e0d957194e292ad1a4d69580428199f",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u01-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u34-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "08672407046911fa3e42b6116b647fa46ff035076d22b3ad4f5de150cfd27628",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u19__c01-u20__FRIENDSHIP_MATCH",
+      "contextDigest": "f5b9da69a537ee82261420813666a279ee9a3d36b45d4f8304b4fb536f0b0f32",
+      "modelInputDigest": "5c834fe144ea6939f3f44a7e2dd6c131e12332e1054e8624ec981d68f6872f41",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u19-FRIENDSHIP_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u20-FRIENDSHIP_MATCH"
+      },
+      "evidenceContentDigest": "3ca5363452971121e5259ac96097fcd213f7324619cee7eeeebc42852b8cfc87",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u16__c01-u18__ROMANTIC_MATCH",
+      "contextDigest": "83a5c19d732417e18fd888414826f47d5d036d69b36fc4134f09c6966ebfe53a",
+      "modelInputDigest": "3ba7c4d9bf1f4363d840a85aa2233aa4dcc27728b3518901bfe3ab0ccd538ba5",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u16-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u18-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "559ccaa9f52e83f6e8c149d124d6bf3dbb28eb9fdb92babf915a20208dc76f7a",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u01__c01-u47__ROMANTIC_MATCH",
+      "contextDigest": "494d857527d5a2d0eefcff2e4ab5f39e321b09453b78ea185b25e3afc1383212",
+      "modelInputDigest": "46b9524a0c3aaf7a2e47f3f77411e5b061078c4eef4a9869172009ff2e3c6552",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u01-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u47-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "1b05a6998ffc70d48e6dbe42a7854c72256a42fd369fc9aa9936db63d66e6bf4",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u13__c01-u21__ROMANTIC_MATCH",
+      "contextDigest": "5ee1cb4eee917c8e246840f5abcdcd06c7c2fe2d3626f52fa85a996284250a8d",
+      "modelInputDigest": "2268c1034b91a2708229a2837a1824b3fde20286442bdce71731055587519731",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u13-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u21-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "6701f9ded27b28ec1318b0f789dedbe1f46ee4c2a3fdc0a29552352e0b252410",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u21__c01-u22__ROMANTIC_MATCH",
+      "contextDigest": "78b4baf743df2a50a7f83a3f4a2b17cdd67aac2de90b1b23109aac84a2d159ee",
+      "modelInputDigest": "4d48d9af276837ff9d4045c0bbd3ba67b49b8c341d3c5379914108712dae232b",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u21-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u22-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "3a1e0c546e0ea9599db6692e8bb519e53543f66816fa9980c10325092b0e4d93",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u17__c01-u18__ROMANTIC_MATCH",
+      "contextDigest": "fced1e04b7a4c1274e4e3dd337a6fe01ab8625d39a51d760c752ca9ff9a202f9",
+      "modelInputDigest": "afeb0ddba36a2dffbdd71e60bbbf515990bb88c940b23495e1887ae484d3f01b",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u17-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u18-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "d84db306bf47ba7178d45dabdf02683af4c32f9bf1ba00d45b8f64314d758a88",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    },
+    {
+      "pairId": "c01-u04__c01-u12__ROMANTIC_MATCH",
+      "contextDigest": "40f09d94ba008a0022aa85e76d5abcab9cd990e4ac5738b2155ba8abe74056fa",
+      "modelInputDigest": "87fef3a8e6aa77e28748600ac57ce4d9424631a48b4f0942c4564bec14f74ca0",
+      "snapshotVersions": {
+        "owner": "b04-c02.1-20261130-c01-u04-ROMANTIC_MATCH",
+        "counterpart": "b04-c02.1-20261130-c01-u12-ROMANTIC_MATCH"
+      },
+      "evidenceContentDigest": "de9135cb8464e2315e989d7c2fb9e5f8d1be06044acb762262685101a5846471",
+      "promptVersion": "b04-e1-e2-prompt-0.1",
+      "schemaVersion": "b04-e1-e2-output-0.1",
+      "modelConfigurationDigest": "12d0496b566524ee84e384ab91a869f0a222362eff63a8e5b71990b8024f5150"
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

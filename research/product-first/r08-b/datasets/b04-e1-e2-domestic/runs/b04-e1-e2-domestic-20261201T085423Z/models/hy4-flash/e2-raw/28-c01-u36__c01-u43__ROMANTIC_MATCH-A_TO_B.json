@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 10749.696579005104,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 2101,
+    "outputTokens": 966,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"A_TO_B\",\"overallRelationship\":\"UNKNOWN\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"hiking\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"A 参与徒步且 B 也参加徒步，二者在该活动上相似。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"photography\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"A 从事摄影且 B 也参加摄影，二者在该活动上相似。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"activity skills or needs\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[],\"rationale\":\"没有信息表明 A 与 B 在活动技能或需求上互补。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"partner hiking\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A3\"],\"counterpartEvidenceRefs\":[\"B2\"],\"rationale\":\"A 偏好伴侣徒步，且 B 参加徒步，满足该偏好对象。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"partner photography\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"B1\"],\"rationale\":\"A 没有表达对伴侣摄影的偏好，无法判断该偏好是否被满足。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"hiking\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A1\",\"A6\"],\"counterpartEvidenceRefs\":[\"B2\",\"B6\"],\"rationale\":\"A 参与并愿意徒步，B 也参加并愿意徒步，二者在该活动上兼容。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"photography\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A2\",\"A7\"],\"counterpartEvidenceRefs\":[\"B1\",\"B5\"],\"rationale\":\"A 从事并愿意摄影，B 也参加并愿意摄影，二者在该活动上兼容。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"boundaries\",\"status\":\"NOT_APPLICABLE\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[],\"rationale\":\"双方均未提供边界信息，无法进行边界兼容性判断。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"hiking\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A4\",\"A5\",\"A6\"],\"counterpartEvidenceRefs\":[\"B3\",\"B4\",\"B6\"],\"rationale\":\"双方均有浪漫目标、共享意愿且愿意徒步，因此存在徒步相关的共同可能。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"photography\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"A4\",\"A5\",\"A7\"],\"counterpartEvidenceRefs\":[\"B3\",\"B4\",\"B5\"],\"rationale\":\"双方均有浪漫目标、共享意愿且愿意摄影，因此存在摄影相关的共同可能。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"A_TO_B\",\"hypothesisScope\":\"mutual romantic agreement\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"A4\"],\"counterpartEvidenceRefs\":[\"B3\"],\"rationale\":\"仅有双方各自的浪漫目标，不能推断双方之间已形成真实同意或匹配。\",\"missingEvidence\":[],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u36__c01-u43__ROMANTIC_MATCH",
+  "direction": "A_TO_B"
+}

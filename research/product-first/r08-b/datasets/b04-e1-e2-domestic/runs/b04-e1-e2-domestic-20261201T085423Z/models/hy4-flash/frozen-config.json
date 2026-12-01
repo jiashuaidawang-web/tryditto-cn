@@ -1,0 +1,34 @@
+{
+  "modelRequested": "hy4-flash",
+  "codes": [
+    "D01"
+  ],
+  "displayNames": [
+    "Hy4 Flash"
+  ],
+  "provider": "tokenhub.tencentmaas.com",
+  "endpoint": "https://tokenhub.tencentmaas.com/v1/chat/completions",
+  "temperature": 0,
+  "temperatureRequested": 0,
+  "temperatureGuaranteesDeterminism": false,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinkingCannotDisable": false,
+  "thinkingObservedOnProbe": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "maxTokens": {
+    "probe": 256,
+    "E1": 4096,
+    "E2": 2048
+  },
+  "maxTokensNote": "thinking disabled so Claude-comparable max_tokens can produce evaluable content; smoke showed service-default thinking often returned CONTENT_CONSUMED_BY_REASONING",
+  "providerLimitNote": null,
+  "requestedDespiteProviderLimit": false,
+  "e2Workers": 1,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "promptVersion": "b04-e1-e2-prompt-0.1",
+  "schemaVersion": "b04-e1-e2-output-0.1",
+  "aggregationVersion": "b04-e0-relationship-comparison-0.1",
+  "aliasCoincidence": false,
+  "matchedAliases": [],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

@@ -1,0 +1,32 @@
+{
+  "lane": "E2",
+  "httpStatus": 200,
+  "elapsedMs": 8646.420345990919,
+  "transport": "OK",
+  "modelRequested": "hy4-flash",
+  "modelReturned": "hy4-flash",
+  "finishReason": "stop",
+  "structure": "CHAT_MESSAGE",
+  "jsonAbility": true,
+  "usage": {
+    "inputTokens": 1984,
+    "outputTokens": 887,
+    "reasoningTokens": 0
+  },
+  "providerReportedCost": null,
+  "rawText": "{\"directions\":[{\"direction\":\"B_TO_A\",\"overallRelationship\":\"SUPPORTED\",\"hypotheses\":[{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"hiking activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\"],\"counterpartEvidenceRefs\":[\"A1\"],\"rationale\":\"B 和 A 都从事 hiking 活动，且动机均为社交。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SIMILARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"romantic goal\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B4\"],\"counterpartEvidenceRefs\":[\"A3\"],\"rationale\":\"B 和 A 都有 ROMANTIC 目标。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPLEMENTARITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"photography preference and activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B2\",\"B7\"],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"A 偏好伴侣具备 photography，B 从事 photography 且愿意进行 photography。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"partner hiking preference\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B3\"],\"counterpartEvidenceRefs\":[\"A1\",\"A5\"],\"rationale\":\"B 偏好伴侣 hiking，A 从事 hiking 且愿意进行 hiking。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"PREFERENCE_SATISFACTION\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"partner photography preference\",\"status\":\"NOT_APPLICABLE\",\"subjectEvidenceRefs\":[],\"counterpartEvidenceRefs\":[\"A2\"],\"rationale\":\"A 对伴侣 photography 的偏好不能作为 B 对 A 的偏好满足证据。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"hiking activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B1\",\"B6\"],\"counterpartEvidenceRefs\":[\"A1\",\"A5\"],\"rationale\":\"B 和 A 都从事 hiking，且双方均愿意进行 hiking。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"COMPATIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"photography activity\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B2\",\"B7\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"B 从事且愿意进行 photography，但没有 A 对 photography 活动参与或意愿的信息。\",\"missingEvidence\":[\"A 对 photography 活动的参与或意愿信息\"],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"hiking activity\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B6\"],\"counterpartEvidenceRefs\":[\"A5\"],\"rationale\":\"B 和 A 均愿意进行 hiking，存在共同活动可能性。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"shared intention\",\"status\":\"SUPPORTED\",\"subjectEvidenceRefs\":[\"B5\"],\"counterpartEvidenceRefs\":[\"A4\"],\"rationale\":\"B 和 A 均表达 SHARED_INTENTION WILLING。\",\"missingEvidence\":[],\"contradictionEvidence\":[]},{\"relationDimension\":\"SHARED_POSSIBILITY\",\"direction\":\"B_TO_A\",\"hypothesisScope\":\"photography activity\",\"status\":\"UNKNOWN\",\"subjectEvidenceRefs\":[\"B7\"],\"counterpartEvidenceRefs\":[],\"rationale\":\"B 愿意进行 photography，但没有 A 愿意参与 photography 的信息。\",\"missingEvidence\":[\"A 对 photography 活动的意愿信息\"],\"contradictionEvidence\":[]}]}]}",
+  "reasoningContent": "",
+  "contentStatus": "PRESENT",
+  "errorBody": null,
+  "schemaStatus": "PARSED",
+  "temperature": 0,
+  "maxTokens": 2048,
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "fatalStop": null,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "pairId": "c01-u04__c01-u36__ROMANTIC_MATCH",
+  "direction": "B_TO_A"
+}

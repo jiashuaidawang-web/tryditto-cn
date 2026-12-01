@@ -1,0 +1,5 @@
+{"lane": "models", "http": 200, "transport": "OK", "listed": 152, "stop": null, "managementCalls": 1}
+{"lane": "model", "model": "hy4-flash", "codes": ["D01"], "index": 1, "count": 18}
+{"lane": "skip", "model": "hy4-flash", "reason": "CHECKPOINT"}
+{"lane": "model", "model": "hy4", "codes": ["D02"], "index": 2, "count": 18}
+{"lane": "probe", "model": "hy4", "http": 200, "transport": "OK", "content": "PRESENT", "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS"}

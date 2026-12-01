@@ -1,0 +1,57 @@
+{
+  "requestedModelId": "hy4-flash",
+  "codes": [
+    "D01"
+  ],
+  "displayNames": [
+    "Hy4 Flash"
+  ],
+  "returnedModelIds": [
+    "hy4-flash"
+  ],
+  "safeModelId": "hy4-flash",
+  "executed": true,
+  "available": true,
+  "stopped": null,
+  "budget": {
+    "probe": 1,
+    "E1": 24,
+    "E2": 48,
+    "total": 73,
+    "cap": 73,
+    "stopped": null
+  },
+  "e1Complete": true,
+  "e2Complete": true,
+  "checkpointComplete": true,
+  "exact": {
+    "E0": 27,
+    "E1": 30,
+    "E2": 30,
+    "denominator": 48
+  },
+  "tokens": {
+    "input": 129256,
+    "output": 69080,
+    "reasoning": 0
+  },
+  "cost": "unavailable",
+  "latency": {
+    "p50": 7865.835595992394,
+    "p95": 11331.250509014353,
+    "e2SerialSumMs": 379891.4532951312,
+    "e2WallMs": 381517.3238069983,
+    "e2Workers": 1,
+    "parallelMeasured": false,
+    "callsWithLatency": 73
+  },
+  "quotaStatus": "unavailable",
+  "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+  "thinkingObservedAny": false,
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "provider": "tokenhub.tencentmaas.com",
+  "aliasCoincidence": false,
+  "winnerDeclared": false,
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

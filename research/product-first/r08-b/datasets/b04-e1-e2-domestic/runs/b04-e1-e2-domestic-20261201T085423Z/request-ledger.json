@@ -1,0 +1,20 @@
+{
+  "index": [
+    {
+      "requestedModelId": "hy4-flash",
+      "executed": true,
+      "budget": {
+        "probe": 1,
+        "E1": 24,
+        "E2": 48,
+        "total": 73,
+        "cap": 73,
+        "stopped": null
+      },
+      "stopped": null,
+      "ledger": "models/hy4-flash/request-ledger.json"
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}
