@@ -1,0 +1,530 @@
+{
+  "trackS": {
+    "S01": {
+      "semanticEquivalence": {
+        "DIFFERENT": 72,
+        "EQUIVALENT": 12,
+        "UNRESOLVED": 12
+      },
+      "semanticRelatedness": {
+        "RELATED": 72,
+        "UNRELATED": 24
+      },
+      "comparisonKind": {
+        "RELATED_BUT_DISTINCT": 40,
+        "UNRELATED": 24,
+        "SAME_FACT_PARAPHRASE": 12,
+        "PARTIAL_INFORMATION": 12,
+        "FACTUAL_DIFFERENCE": 1,
+        "EXPLICIT_CONTRADICTION": 7
+      },
+      "sourceKnowledgeState": {
+        "OBSERVED": 96
+      },
+      "comparisonKnowledgeState": {
+        "OBSERVED": 84,
+        "UNKNOWN": 12
+      }
+    },
+    "S02": {
+      "semanticEquivalence": {
+        "DIFFERENT": 72,
+        "EQUIVALENT": 12,
+        "UNRESOLVED": 12
+      },
+      "semanticRelatedness": {
+        "RELATED": 72,
+        "UNRELATED": 24
+      },
+      "comparisonKind": {
+        "RELATED_BUT_DISTINCT": 44,
+        "CROSS_LANGUAGE_PARAPHRASE": 8,
+        "UNRELATED": 24,
+        "PARTIAL_INFORMATION": 12,
+        "EXPLICIT_CONTRADICTION": 4,
+        "SAME_FACT_PARAPHRASE": 4
+      },
+      "sourceKnowledgeState": {
+        "OBSERVED": 96
+      },
+      "comparisonKnowledgeState": {
+        "OBSERVED": 84,
+        "UNKNOWN": 12
+      }
+    },
+    "S03": {
+      "semanticEquivalence": {
+        "DIFFERENT": 72,
+        "EQUIVALENT": 12,
+        "UNRESOLVED": 12
+      },
+      "semanticRelatedness": {
+        "UNRELATED": 24,
+        "RELATED": 72
+      },
+      "comparisonKind": {
+        "UNRELATED": 24,
+        "EXPLICIT_CONTRADICTION": 7,
+        "SAME_FACT_PARAPHRASE": 12,
+        "RELATED_BUT_DISTINCT": 41,
+        "PARTIAL_INFORMATION": 12
+      },
+      "sourceKnowledgeState": {
+        "OBSERVED": 96
+      },
+      "comparisonKnowledgeState": {
+        "OBSERVED": 84,
+        "UNKNOWN": 12
+      }
+    },
+    "S04": {
+      "semanticEquivalence": {
+        "DIFFERENT": 72,
+        "EQUIVALENT": 12,
+        "UNRESOLVED": 12
+      },
+      "semanticRelatedness": {
+        "RELATED": 72,
+        "UNRELATED": 24
+      },
+      "comparisonKind": {
+        "EXPLICIT_CONTRADICTION": 5,
+        "RELATED_BUT_DISTINCT": 43,
+        "SAME_FACT_PARAPHRASE": 12,
+        "UNRELATED": 24,
+        "PARTIAL_INFORMATION": 12
+      },
+      "sourceKnowledgeState": {
+        "OBSERVED": 96
+      },
+      "comparisonKnowledgeState": {
+        "OBSERVED": 84,
+        "UNKNOWN": 12
+      }
+    },
+    "S05": {
+      "semanticEquivalence": {
+        "DIFFERENT": 72,
+        "EQUIVALENT": 12,
+        "UNRESOLVED": 12
+      },
+      "semanticRelatedness": {
+        "RELATED": 72,
+        "UNRELATED": 24
+      },
+      "comparisonKind": {
+        "RELATED_BUT_DISTINCT": 40,
+        "UNRELATED": 24,
+        "EXPLICIT_CONTRADICTION": 5,
+        "SAME_FACT_PARAPHRASE": 12,
+        "PARTIAL_INFORMATION": 14,
+        "FACTUAL_DIFFERENCE": 1
+      },
+      "sourceKnowledgeState": {
+        "OBSERVED": 96
+      },
+      "comparisonKnowledgeState": {
+        "OBSERVED": 82,
+        "UNKNOWN": 14
+      }
+    },
+    "S06": {
+      "semanticEquivalence": {
+        "DIFFERENT": 72,
+        "EQUIVALENT": 12,
+        "UNRESOLVED": 12
+      },
+      "semanticRelatedness": {
+        "UNRELATED": 24,
+        "RELATED": 72
+      },
+      "comparisonKind": {
+        "UNRELATED": 24,
+        "SAME_FACT_PARAPHRASE": 12,
+        "PARTIAL_INFORMATION": 14,
+        "RELATED_BUT_DISTINCT": 39,
+        "EXPLICIT_CONTRADICTION": 7
+      },
+      "sourceKnowledgeState": {
+        "OBSERVED": 96
+      },
+      "comparisonKnowledgeState": {
+        "OBSERVED": 82,
+        "UNKNOWN": 14
+      }
+    },
+    "S07": {
+      "semanticEquivalence": {
+        "UNRESOLVED": 12,
+        "DIFFERENT": 72,
+        "EQUIVALENT": 12
+      },
+      "semanticRelatedness": {
+        "RELATED": 72,
+        "UNRELATED": 24
+      },
+      "comparisonKind": {
+        "PARTIAL_INFORMATION": 12,
+        "UNRELATED": 24,
+        "RELATED_BUT_DISTINCT": 42,
+        "SAME_FACT_PARAPHRASE": 12,
+        "EXPLICIT_CONTRADICTION": 6
+      },
+      "sourceKnowledgeState": {
+        "OBSERVED": 96
+      },
+      "comparisonKnowledgeState": {
+        "UNKNOWN": 12,
+        "OBSERVED": 84
+      }
+    },
+    "S08": {
+      "semanticEquivalence": {
+        "UNRESOLVED": 12,
+        "DIFFERENT": 72,
+        "EQUIVALENT": 12
+      },
+      "semanticRelatedness": {
+        "RELATED": 72,
+        "UNRELATED": 24
+      },
+      "comparisonKind": {
+        "PARTIAL_INFORMATION": 12,
+        "UNRELATED": 24,
+        "SAME_FACT_PARAPHRASE": 12,
+        "RELATED_BUT_DISTINCT": 41,
+        "EXPLICIT_CONTRADICTION": 7
+      },
+      "sourceKnowledgeState": {
+        "UNKNOWN": 16,
+        "NO_PREFERENCE": 16,
+        "UNDECIDED": 16,
+        "WITHHELD": 16,
+        "UNCONFIRMED": 32
+      },
+      "comparisonKnowledgeState": {
+        "UNKNOWN": 6,
+        "OBSERVED": 39,
+        "EXPLICIT_REJECTION": 13,
+        "NO_PREFERENCE": 6,
+        "UNDECIDED": 13,
+        "WITHHELD": 7,
+        "UNCONFIRMED": 12
+      }
+    }
+  },
+  "trackR": {
+    "S01": {
+      "slices": {
+        "cases": 6,
+        "slicesWithLegalPositive": 4,
+        "slicesWithoutLegalPositive": 2
+      },
+      "preferenceAB": {
+        "SUPPORTED": 8,
+        "UNKNOWN": 34,
+        "CONFLICT": 6
+      },
+      "preferenceBA": {
+        "SUPPORTED": 4,
+        "NOT_APPLICABLE": 44
+      },
+      "experienceOpportunity": {
+        "SUPPORTED": 4,
+        "UNKNOWN": 44
+      },
+      "relationshipHypothesis": {
+        "SUPPORTED": 4,
+        "UNRESOLVED": 44
+      },
+      "hypothesisDisposition": {
+        "SUPPORTED_HYPOTHESIS": 4,
+        "INSUFFICIENT_EVIDENCE": 38,
+        "SOFT_PREFERENCE_NOT_SATISFIED": 6
+      },
+      "mutualConfirmedIntent": {
+        "ABSENT": 48
+      },
+      "eligibility": {
+        "ELIGIBLE": 36,
+        "WAIT": 6,
+        "REJECT": 6
+      }
+    },
+    "S02": {
+      "slices": {
+        "cases": 6,
+        "slicesWithLegalPositive": 3,
+        "slicesWithoutLegalPositive": 3
+      },
+      "preferenceAB": {
+        "SUPPORTED": 6,
+        "CONFLICT": 12,
+        "UNKNOWN": 30
+      },
+      "preferenceBA": {
+        "SUPPORTED": 3,
+        "NOT_APPLICABLE": 45
+      },
+      "experienceOpportunity": {
+        "SUPPORTED": 3,
+        "UNKNOWN": 45
+      },
+      "relationshipHypothesis": {
+        "SUPPORTED": 3,
+        "UNRESOLVED": 45
+      },
+      "hypothesisDisposition": {
+        "SUPPORTED_HYPOTHESIS": 3,
+        "SOFT_PREFERENCE_NOT_SATISFIED": 12,
+        "INSUFFICIENT_EVIDENCE": 33
+      },
+      "mutualConfirmedIntent": {
+        "ABSENT": 48
+      },
+      "eligibility": {
+        "ELIGIBLE": 36,
+        "WAIT": 6,
+        "REJECT": 6
+      }
+    },
+    "S03": {
+      "slices": {
+        "cases": 6,
+        "slicesWithLegalPositive": 2,
+        "slicesWithoutLegalPositive": 4
+      },
+      "preferenceAB": {
+        "SUPPORTED": 6,
+        "CONFLICT": 12,
+        "UNKNOWN": 30
+      },
+      "preferenceBA": {
+        "SUPPORTED": 2,
+        "NOT_APPLICABLE": 46
+      },
+      "experienceOpportunity": {
+        "SUPPORTED": 2,
+        "UNKNOWN": 46
+      },
+      "relationshipHypothesis": {
+        "SUPPORTED": 2,
+        "UNRESOLVED": 46
+      },
+      "hypothesisDisposition": {
+        "SUPPORTED_HYPOTHESIS": 2,
+        "SOFT_PREFERENCE_NOT_SATISFIED": 12,
+        "INSUFFICIENT_EVIDENCE": 34
+      },
+      "mutualConfirmedIntent": {
+        "ABSENT": 48
+      },
+      "eligibility": {
+        "ELIGIBLE": 36,
+        "WAIT": 6,
+        "REJECT": 6
+      }
+    },
+    "S04": {
+      "slices": {
+        "cases": 6,
+        "slicesWithLegalPositive": 3,
+        "slicesWithoutLegalPositive": 3
+      },
+      "preferenceAB": {
+        "SUPPORTED": 8,
+        "CONFLICT": 8,
+        "UNKNOWN": 16,
+        "NOT_APPLICABLE": 8,
+        "UNCONFIRMED": 8
+      },
+      "preferenceBA": {
+        "SUPPORTED": 3,
+        "NOT_APPLICABLE": 41,
+        "CONFLICT": 2,
+        "UNKNOWN": 1,
+        "UNCONFIRMED": 1
+      },
+      "experienceOpportunity": {
+        "SUPPORTED": 3,
+        "UNKNOWN": 45
+      },
+      "relationshipHypothesis": {
+        "SUPPORTED": 3,
+        "UNRESOLVED": 45
+      },
+      "hypothesisDisposition": {
+        "SUPPORTED_HYPOTHESIS": 3,
+        "SOFT_PREFERENCE_NOT_SATISFIED": 10,
+        "INSUFFICIENT_EVIDENCE": 35
+      },
+      "mutualConfirmedIntent": {
+        "ABSENT": 48
+      },
+      "eligibility": {
+        "ELIGIBLE": 36,
+        "WAIT": 6,
+        "REJECT": 6
+      }
+    },
+    "S05": {
+      "slices": {
+        "cases": 6,
+        "slicesWithLegalPositive": 4,
+        "slicesWithoutLegalPositive": 2
+      },
+      "preferenceAB": {
+        "SUPPORTED": 7,
+        "CONFLICT": 9,
+        "UNKNOWN": 23,
+        "UNCONFIRMED": 1,
+        "NOT_APPLICABLE": 8
+      },
+      "preferenceBA": {
+        "SUPPORTED": 5,
+        "NOT_APPLICABLE": 43
+      },
+      "experienceOpportunity": {
+        "SUPPORTED": 4,
+        "UNKNOWN": 41,
+        "CONFLICT": 3
+      },
+      "relationshipHypothesis": {
+        "SUPPORTED": 4,
+        "UNRESOLVED": 41,
+        "CONFLICT": 3
+      },
+      "hypothesisDisposition": {
+        "SUPPORTED_HYPOTHESIS": 4,
+        "SOFT_PREFERENCE_NOT_SATISFIED": 7,
+        "INSUFFICIENT_EVIDENCE": 34,
+        "SPECIFIC_EXPERIENCE_CONFLICT": 2,
+        "CONFIRMED_BOUNDARY_CONFLICT": 1
+      },
+      "mutualConfirmedIntent": {
+        "ABSENT": 48
+      },
+      "eligibility": {
+        "ELIGIBLE": 36,
+        "WAIT": 6,
+        "REJECT": 6
+      }
+    },
+    "S06": {
+      "slices": {
+        "cases": 6,
+        "slicesWithLegalPositive": 5,
+        "slicesWithoutLegalPositive": 1
+      },
+      "preferenceAB": {
+        "SUPPORTED": 9,
+        "CONFLICT": 11,
+        "UNKNOWN": 28
+      },
+      "preferenceBA": {
+        "NOT_APPLICABLE": 42,
+        "UNKNOWN": 1,
+        "SUPPORTED": 5
+      },
+      "experienceOpportunity": {
+        "UNKNOWN": 43,
+        "SUPPORTED": 5
+      },
+      "relationshipHypothesis": {
+        "UNRESOLVED": 43,
+        "SUPPORTED": 5
+      },
+      "hypothesisDisposition": {
+        "INSUFFICIENT_EVIDENCE": 32,
+        "SOFT_PREFERENCE_NOT_SATISFIED": 11,
+        "SUPPORTED_HYPOTHESIS": 5
+      },
+      "mutualConfirmedIntent": {
+        "ABSENT": 48
+      },
+      "eligibility": {
+        "ELIGIBLE": 36,
+        "WAIT": 6,
+        "REJECT": 6
+      }
+    },
+    "S07": {
+      "slices": {
+        "cases": 6,
+        "slicesWithLegalPositive": 3,
+        "slicesWithoutLegalPositive": 3
+      },
+      "preferenceAB": {
+        "SUPPORTED": 5,
+        "CONFLICT": 8,
+        "UNKNOWN": 19,
+        "NOT_APPLICABLE": 16
+      },
+      "preferenceBA": {
+        "SUPPORTED": 4,
+        "NOT_APPLICABLE": 44
+      },
+      "experienceOpportunity": {
+        "SUPPORTED": 3,
+        "UNKNOWN": 36,
+        "CONFLICT": 9
+      },
+      "relationshipHypothesis": {
+        "SUPPORTED": 3,
+        "UNRESOLVED": 36,
+        "CONFLICT": 9
+      },
+      "hypothesisDisposition": {
+        "SUPPORTED_HYPOTHESIS": 3,
+        "SOFT_PREFERENCE_NOT_SATISFIED": 8,
+        "INSUFFICIENT_EVIDENCE": 28,
+        "SPECIFIC_EXPERIENCE_CONFLICT": 1,
+        "CONFIRMED_BOUNDARY_CONFLICT": 8
+      },
+      "mutualConfirmedIntent": {
+        "ABSENT": 48
+      },
+      "eligibility": {
+        "ELIGIBLE": 36,
+        "WAIT": 6,
+        "REJECT": 6
+      }
+    },
+    "S08": {
+      "slices": {
+        "cases": 6,
+        "slicesWithLegalPositive": 0,
+        "slicesWithoutLegalPositive": 6
+      },
+      "preferenceAB": {
+        "NOT_APPLICABLE": 40,
+        "NO_PREFERENCE": 8
+      },
+      "preferenceBA": {
+        "NOT_APPLICABLE": 40,
+        "UNKNOWN": 2,
+        "NO_PREFERENCE": 2,
+        "UNCONFIRMED": 3,
+        "WITHHELD": 1
+      },
+      "experienceOpportunity": {
+        "UNKNOWN": 48
+      },
+      "relationshipHypothesis": {
+        "UNRESOLVED": 48
+      },
+      "hypothesisDisposition": {
+        "INSUFFICIENT_EVIDENCE": 48
+      },
+      "mutualConfirmedIntent": {
+        "ABSENT": 48
+      },
+      "eligibility": {
+        "ELIGIBLE": 36,
+        "WAIT": 6,
+        "REJECT": 6
+      }
+    }
+  },
+  "publishesMatch": false
+}

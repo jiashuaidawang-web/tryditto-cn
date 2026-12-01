@@ -1,0 +1,6537 @@
+{
+  "seed": "b04-c022-l4b-f01-order-0.2",
+  "note": "originalIndex is audit-only and is absent from model payloads",
+  "trackS": [
+    {
+      "comparisonId": "q8d3d4375a26f5d544c87",
+      "originalCandidateId": "l4b-dev-s01-01a-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "q2c2719b3af2787f09abf",
+      "originalCandidateId": "l4b-dev-s01-01a-c8",
+      "originalIndex": 8,
+      "position": 2
+    },
+    {
+      "comparisonId": "qdc9e69c1052efa24cb78",
+      "originalCandidateId": "l4b-dev-s01-01a-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "qa9d85fbbcabee6d368ed",
+      "originalCandidateId": "l4b-dev-s01-01a-c1",
+      "originalIndex": 1,
+      "position": 4
+    },
+    {
+      "comparisonId": "qacddf97d5f257f5b9e94",
+      "originalCandidateId": "l4b-dev-s01-01a-c5",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "comparisonId": "q7372b3fed4fa9c55284f",
+      "originalCandidateId": "l4b-dev-s01-01a-c3",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "comparisonId": "qe28aa300de0f158ccf8b",
+      "originalCandidateId": "l4b-dev-s01-01a-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "qb4fb4c43fd982c61fb2d",
+      "originalCandidateId": "l4b-dev-s01-01a-c2",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "comparisonId": "q85caec790cb88c195d95",
+      "originalCandidateId": "l4b-dev-s01-01b-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "q2ac0a2157dc0f83844d2",
+      "originalCandidateId": "l4b-dev-s01-01b-c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "comparisonId": "q68aeb90bfe6158e1c286",
+      "originalCandidateId": "l4b-dev-s01-01b-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "q7507e3d36b2993f95234",
+      "originalCandidateId": "l4b-dev-s01-01b-c1",
+      "originalIndex": 1,
+      "position": 4
+    },
+    {
+      "comparisonId": "qbea5da5ddefb2988ebd7",
+      "originalCandidateId": "l4b-dev-s01-01b-c2",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "comparisonId": "qa7d4addac5df49bf0d80",
+      "originalCandidateId": "l4b-dev-s01-01b-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "q8d210ef62d42e66bc1ec",
+      "originalCandidateId": "l4b-dev-s01-01b-c5",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "comparisonId": "q3f49b064f8bc089f5edd",
+      "originalCandidateId": "l4b-dev-s01-01b-c8",
+      "originalIndex": 8,
+      "position": 8
+    },
+    {
+      "comparisonId": "q5bf12324104d10718cb1",
+      "originalCandidateId": "l4b-dev-s01-02a-c6",
+      "originalIndex": 6,
+      "position": 1
+    },
+    {
+      "comparisonId": "q79b8e05500a0514a4b5b",
+      "originalCandidateId": "l4b-dev-s01-02a-c4",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "comparisonId": "q0673552e8aef9ba5c06f",
+      "originalCandidateId": "l4b-dev-s01-02a-c5",
+      "originalIndex": 5,
+      "position": 3
+    },
+    {
+      "comparisonId": "qc9d5416efa1cd0840a4c",
+      "originalCandidateId": "l4b-dev-s01-02a-c8",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "comparisonId": "qb8fe56f6d92f40fbe60e",
+      "originalCandidateId": "l4b-dev-s01-02a-c7",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "comparisonId": "qdb2e93e28eae4040a845",
+      "originalCandidateId": "l4b-dev-s01-02a-c2",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "comparisonId": "q2e22c8f0e389867132dc",
+      "originalCandidateId": "l4b-dev-s01-02a-c3",
+      "originalIndex": 3,
+      "position": 7
+    },
+    {
+      "comparisonId": "q6cdf1080980647d73cbe",
+      "originalCandidateId": "l4b-dev-s01-02a-c1",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "comparisonId": "q2b059fbba0bc664ea092",
+      "originalCandidateId": "l4b-dev-s01-02b-c5",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "comparisonId": "q74fa50481617426989e9",
+      "originalCandidateId": "l4b-dev-s01-02b-c4",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "comparisonId": "qb879f8e2328c0a744ae0",
+      "originalCandidateId": "l4b-dev-s01-02b-c2",
+      "originalIndex": 2,
+      "position": 3
+    },
+    {
+      "comparisonId": "qa18ed7fcfc19d90226ae",
+      "originalCandidateId": "l4b-dev-s01-02b-c8",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "comparisonId": "q772dfd56f72825e3e65b",
+      "originalCandidateId": "l4b-dev-s01-02b-c3",
+      "originalIndex": 3,
+      "position": 5
+    },
+    {
+      "comparisonId": "q6e7eae51be237e8d2146",
+      "originalCandidateId": "l4b-dev-s01-02b-c1",
+      "originalIndex": 1,
+      "position": 6
+    },
+    {
+      "comparisonId": "q05f09d8fc3aa4a9afe04",
+      "originalCandidateId": "l4b-dev-s01-02b-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "q8b9287cabcb8f43bd245",
+      "originalCandidateId": "l4b-dev-s01-02b-c7",
+      "originalIndex": 7,
+      "position": 8
+    },
+    {
+      "comparisonId": "q6bea8cc6c81bb0e5cb47",
+      "originalCandidateId": "l4b-dev-s01-03a-c5",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "comparisonId": "q8c50f72a55eaa3233134",
+      "originalCandidateId": "l4b-dev-s01-03a-c8",
+      "originalIndex": 8,
+      "position": 2
+    },
+    {
+      "comparisonId": "q31c6bd84807fc0b2523a",
+      "originalCandidateId": "l4b-dev-s01-03a-c4",
+      "originalIndex": 4,
+      "position": 3
+    },
+    {
+      "comparisonId": "q89ec8039a02cd73625cb",
+      "originalCandidateId": "l4b-dev-s01-03a-c3",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "comparisonId": "q18c055e0ee629e0a4833",
+      "originalCandidateId": "l4b-dev-s01-03a-c2",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "comparisonId": "qd58ee379e0128c9df585",
+      "originalCandidateId": "l4b-dev-s01-03a-c7",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "comparisonId": "qa29606d5c421c8f0bf36",
+      "originalCandidateId": "l4b-dev-s01-03a-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "q8dcc0cf326101e6c4526",
+      "originalCandidateId": "l4b-dev-s01-03a-c1",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "comparisonId": "q272771547df8fa4e64f9",
+      "originalCandidateId": "l4b-dev-s01-03b-c3",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "comparisonId": "qc280c30c9c4448e87f51",
+      "originalCandidateId": "l4b-dev-s01-03b-c8",
+      "originalIndex": 8,
+      "position": 2
+    },
+    {
+      "comparisonId": "q27cdcd0101b11eb09804",
+      "originalCandidateId": "l4b-dev-s01-03b-c5",
+      "originalIndex": 5,
+      "position": 3
+    },
+    {
+      "comparisonId": "qb5747ed0ec290c961a91",
+      "originalCandidateId": "l4b-dev-s01-03b-c1",
+      "originalIndex": 1,
+      "position": 4
+    },
+    {
+      "comparisonId": "qf5d8857c563d0a27783a",
+      "originalCandidateId": "l4b-dev-s01-03b-c2",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "comparisonId": "q9da534c6fdc8f74bf64b",
+      "originalCandidateId": "l4b-dev-s01-03b-c4",
+      "originalIndex": 4,
+      "position": 6
+    },
+    {
+      "comparisonId": "q6ba69d27373f15c7dff2",
+      "originalCandidateId": "l4b-dev-s01-03b-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "qba1fd8357df55834cf8c",
+      "originalCandidateId": "l4b-dev-s01-03b-c7",
+      "originalIndex": 7,
+      "position": 8
+    },
+    {
+      "comparisonId": "q9ddfd0acd8e0465ebf80",
+      "originalCandidateId": "l4b-dev-s01-04a-c3",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "comparisonId": "q0919202d20a7f5f94f87",
+      "originalCandidateId": "l4b-dev-s01-04a-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "q44b377b988fb942595e2",
+      "originalCandidateId": "l4b-dev-s01-04a-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "qd9f1862dda093f868871",
+      "originalCandidateId": "l4b-dev-s01-04a-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "q8ede0b8d7656047d7f7d",
+      "originalCandidateId": "l4b-dev-s01-04a-c4",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "comparisonId": "qd11b236fed1991717e58",
+      "originalCandidateId": "l4b-dev-s01-04a-c5",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "comparisonId": "qd7975c12e2c7a0475bc0",
+      "originalCandidateId": "l4b-dev-s01-04a-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "qb05143920c92c84e9050",
+      "originalCandidateId": "l4b-dev-s01-04a-c8",
+      "originalIndex": 8,
+      "position": 8
+    },
+    {
+      "comparisonId": "q9bb3276309a3e71c77d1",
+      "originalCandidateId": "l4b-dev-s01-04b-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "q4d786ab8573524f57a6d",
+      "originalCandidateId": "l4b-dev-s01-04b-c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "comparisonId": "qda3fe98052201f3dba06",
+      "originalCandidateId": "l4b-dev-s01-04b-c8",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "comparisonId": "qc302df9e2a709e80d304",
+      "originalCandidateId": "l4b-dev-s01-04b-c5",
+      "originalIndex": 5,
+      "position": 4
+    },
+    {
+      "comparisonId": "q92dcf5ccc83b055dbef3",
+      "originalCandidateId": "l4b-dev-s01-04b-c6",
+      "originalIndex": 6,
+      "position": 5
+    },
+    {
+      "comparisonId": "q45fac67264845da8bbcb",
+      "originalCandidateId": "l4b-dev-s01-04b-c2",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "comparisonId": "q6332377a680a220250c4",
+      "originalCandidateId": "l4b-dev-s01-04b-c1",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "comparisonId": "q7d52af00c7ca8295b3a2",
+      "originalCandidateId": "l4b-dev-s01-04b-c7",
+      "originalIndex": 7,
+      "position": 8
+    },
+    {
+      "comparisonId": "q79162d0bf1b44543198d",
+      "originalCandidateId": "l4b-dev-s01-05a-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "qb3f97ab73209738e14c2",
+      "originalCandidateId": "l4b-dev-s01-05a-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "qf99668dea3176a82c503",
+      "originalCandidateId": "l4b-dev-s01-05a-c6",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "comparisonId": "qbac6daac3f015cac3e4f",
+      "originalCandidateId": "l4b-dev-s01-05a-c3",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "comparisonId": "qcb68873a37ffdc78e44e",
+      "originalCandidateId": "l4b-dev-s01-05a-c5",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "comparisonId": "q77759cdddb0980dff701",
+      "originalCandidateId": "l4b-dev-s01-05a-c8",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "comparisonId": "q7628b0f5cc8ad39c5e74",
+      "originalCandidateId": "l4b-dev-s01-05a-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "q797ac58a9ab603c82fd4",
+      "originalCandidateId": "l4b-dev-s01-05a-c2",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "comparisonId": "qb94ea6a9302d03eeff47",
+      "originalCandidateId": "l4b-dev-s01-05b-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "qf3799770503dc52a25e6",
+      "originalCandidateId": "l4b-dev-s01-05b-c2",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "comparisonId": "q669a1f8d1ac65e885c9b",
+      "originalCandidateId": "l4b-dev-s01-05b-c3",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "comparisonId": "q0d4db81777067e7b2984",
+      "originalCandidateId": "l4b-dev-s01-05b-c6",
+      "originalIndex": 6,
+      "position": 4
+    },
+    {
+      "comparisonId": "q51d1c8a66b17dd82dff4",
+      "originalCandidateId": "l4b-dev-s01-05b-c4",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "comparisonId": "q46f3015bf1d3ecdf905c",
+      "originalCandidateId": "l4b-dev-s01-05b-c5",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "comparisonId": "q94c8396ef87d5b2a0299",
+      "originalCandidateId": "l4b-dev-s01-05b-c1",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "comparisonId": "q28d18d93144d68a46515",
+      "originalCandidateId": "l4b-dev-s01-05b-c8",
+      "originalIndex": 8,
+      "position": 8
+    },
+    {
+      "comparisonId": "q8556a0a5d8699b2b53e2",
+      "originalCandidateId": "l4b-dev-s01-06a-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "q3e3473aa352f13adb25d",
+      "originalCandidateId": "l4b-dev-s01-06a-c6",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "comparisonId": "q0901ba2f47f6191bcae6",
+      "originalCandidateId": "l4b-dev-s01-06a-c1",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "comparisonId": "qadd91d410ee9f053fb50",
+      "originalCandidateId": "l4b-dev-s01-06a-c3",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "comparisonId": "q63d22f167d961679b1d1",
+      "originalCandidateId": "l4b-dev-s01-06a-c5",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "comparisonId": "q48984e1105341307139a",
+      "originalCandidateId": "l4b-dev-s01-06a-c8",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "comparisonId": "qbe949515f258772fb2c8",
+      "originalCandidateId": "l4b-dev-s01-06a-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "qabaee087d795a7b115ac",
+      "originalCandidateId": "l4b-dev-s01-06a-c2",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "comparisonId": "q7364d5a11b0f1f2feb12",
+      "originalCandidateId": "l4b-dev-s01-06b-c2",
+      "originalIndex": 2,
+      "position": 1
+    },
+    {
+      "comparisonId": "q8c791828fbf05a83677b",
+      "originalCandidateId": "l4b-dev-s01-06b-c5",
+      "originalIndex": 5,
+      "position": 2
+    },
+    {
+      "comparisonId": "qecee08f6e362fefd7efa",
+      "originalCandidateId": "l4b-dev-s01-06b-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "q67950d249b9da96acb2d",
+      "originalCandidateId": "l4b-dev-s01-06b-c8",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "comparisonId": "qd6dda1108798e18cbe5b",
+      "originalCandidateId": "l4b-dev-s01-06b-c3",
+      "originalIndex": 3,
+      "position": 5
+    },
+    {
+      "comparisonId": "q79e93c9df13b45b6cfaf",
+      "originalCandidateId": "l4b-dev-s01-06b-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "qd2f086bdc3f4bdb40962",
+      "originalCandidateId": "l4b-dev-s01-06b-c1",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "comparisonId": "q9afa36949c46325a1dc8",
+      "originalCandidateId": "l4b-dev-s01-06b-c4",
+      "originalIndex": 4,
+      "position": 8
+    },
+    {
+      "comparisonId": "qae80257a31a4a0d36304",
+      "originalCandidateId": "l4b-dev-s02-01a-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "q8f79e3b23c3fd81c9f71",
+      "originalCandidateId": "l4b-dev-s02-01a-c2",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "comparisonId": "q1e9833df9593fdcb8f02",
+      "originalCandidateId": "l4b-dev-s02-01a-c8",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "comparisonId": "q977411aab3363a6de9a4",
+      "originalCandidateId": "l4b-dev-s02-01a-c5",
+      "originalIndex": 5,
+      "position": 4
+    },
+    {
+      "comparisonId": "qf862228b76359ee30097",
+      "originalCandidateId": "l4b-dev-s02-01a-c3",
+      "originalIndex": 3,
+      "position": 5
+    },
+    {
+      "comparisonId": "qaaf49bfe11c74ea41391",
+      "originalCandidateId": "l4b-dev-s02-01a-c7",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "comparisonId": "q19fc3b4092080244f704",
+      "originalCandidateId": "l4b-dev-s02-01a-c1",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "comparisonId": "qfdfc4e6ebc7892d20c59",
+      "originalCandidateId": "l4b-dev-s02-01a-c6",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "comparisonId": "qb673ec83a393fd2852d3",
+      "originalCandidateId": "l4b-dev-s02-01b-c3",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "comparisonId": "q297cc0b50573e9fe1023",
+      "originalCandidateId": "l4b-dev-s02-01b-c2",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "comparisonId": "q0c192dee19ad45d246ea",
+      "originalCandidateId": "l4b-dev-s02-01b-c1",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "comparisonId": "q48e25640c0d5fe3398e0",
+      "originalCandidateId": "l4b-dev-s02-01b-c8",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "comparisonId": "q0fabe804500d0d878ccf",
+      "originalCandidateId": "l4b-dev-s02-01b-c4",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "comparisonId": "q19438cfb8c683a1e53f5",
+      "originalCandidateId": "l4b-dev-s02-01b-c7",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "comparisonId": "qa1057a27d7928e2d6189",
+      "originalCandidateId": "l4b-dev-s02-01b-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "qe76a0849d192f98bff36",
+      "originalCandidateId": "l4b-dev-s02-01b-c5",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "comparisonId": "q32a222305ad0effaf35f",
+      "originalCandidateId": "l4b-dev-s02-02a-c8",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "comparisonId": "qd7ab744385e922dd99ed",
+      "originalCandidateId": "l4b-dev-s02-02a-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "q6e289a60870166e8fd09",
+      "originalCandidateId": "l4b-dev-s02-02a-c6",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "comparisonId": "qc2387494458731ffba7e",
+      "originalCandidateId": "l4b-dev-s02-02a-c5",
+      "originalIndex": 5,
+      "position": 4
+    },
+    {
+      "comparisonId": "q778eb098105ab122847f",
+      "originalCandidateId": "l4b-dev-s02-02a-c4",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "comparisonId": "q2a0f08058bab1b84d6dd",
+      "originalCandidateId": "l4b-dev-s02-02a-c3",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "comparisonId": "qf5b2c0fdcc65936ddbf8",
+      "originalCandidateId": "l4b-dev-s02-02a-c7",
+      "originalIndex": 7,
+      "position": 7
+    },
+    {
+      "comparisonId": "q50be55d22732aea9f291",
+      "originalCandidateId": "l4b-dev-s02-02a-c2",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "comparisonId": "q45a9dd1ddcc6b1724fec",
+      "originalCandidateId": "l4b-dev-s02-02b-c6",
+      "originalIndex": 6,
+      "position": 1
+    },
+    {
+      "comparisonId": "qe2791200bb7c7986aa84",
+      "originalCandidateId": "l4b-dev-s02-02b-c8",
+      "originalIndex": 8,
+      "position": 2
+    },
+    {
+      "comparisonId": "q931f1ef2c3fd080cd3ed",
+      "originalCandidateId": "l4b-dev-s02-02b-c4",
+      "originalIndex": 4,
+      "position": 3
+    },
+    {
+      "comparisonId": "q88dd322d0991b972f0fd",
+      "originalCandidateId": "l4b-dev-s02-02b-c1",
+      "originalIndex": 1,
+      "position": 4
+    },
+    {
+      "comparisonId": "q0190d8f52d8e8f1477f6",
+      "originalCandidateId": "l4b-dev-s02-02b-c5",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "comparisonId": "qca62a38c9dcc27c4acbf",
+      "originalCandidateId": "l4b-dev-s02-02b-c7",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "comparisonId": "qe5df690196e60da21616",
+      "originalCandidateId": "l4b-dev-s02-02b-c2",
+      "originalIndex": 2,
+      "position": 7
+    },
+    {
+      "comparisonId": "q223651cae4a4c4b12ebc",
+      "originalCandidateId": "l4b-dev-s02-02b-c3",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "comparisonId": "qb499f9d2d44033677e5e",
+      "originalCandidateId": "l4b-dev-s02-03a-c6",
+      "originalIndex": 6,
+      "position": 1
+    },
+    {
+      "comparisonId": "qf46218e2fac8ffe9d800",
+      "originalCandidateId": "l4b-dev-s02-03a-c2",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "comparisonId": "q0c60339ddee4941cb2f9",
+      "originalCandidateId": "l4b-dev-s02-03a-c3",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "comparisonId": "qf18e864e626bd2eaa017",
+      "originalCandidateId": "l4b-dev-s02-03a-c4",
+      "originalIndex": 4,
+      "position": 4
+    },
+    {
+      "comparisonId": "q0512ea92e2fa23bc16ae",
+      "originalCandidateId": "l4b-dev-s02-03a-c8",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "comparisonId": "q3294c7ce14d691739c60",
+      "originalCandidateId": "l4b-dev-s02-03a-c1",
+      "originalIndex": 1,
+      "position": 6
+    },
+    {
+      "comparisonId": "q3af767ce72f731118edd",
+      "originalCandidateId": "l4b-dev-s02-03a-c5",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "comparisonId": "q869dda7a2ff9baa854c9",
+      "originalCandidateId": "l4b-dev-s02-03a-c7",
+      "originalIndex": 7,
+      "position": 8
+    },
+    {
+      "comparisonId": "q7cb64536f0964a254fad",
+      "originalCandidateId": "l4b-dev-s02-03b-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "qf0330fd7b0fca5328be7",
+      "originalCandidateId": "l4b-dev-s02-03b-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "q08019c8a60c07ca7111e",
+      "originalCandidateId": "l4b-dev-s02-03b-c4",
+      "originalIndex": 4,
+      "position": 3
+    },
+    {
+      "comparisonId": "q8c7c0993db7973b355d8",
+      "originalCandidateId": "l4b-dev-s02-03b-c3",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "comparisonId": "q8d9be79a1ae0602849cb",
+      "originalCandidateId": "l4b-dev-s02-03b-c2",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "comparisonId": "q76745b2fa109c010923a",
+      "originalCandidateId": "l4b-dev-s02-03b-c8",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "comparisonId": "qe42990df73c8eaf2cb05",
+      "originalCandidateId": "l4b-dev-s02-03b-c5",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "comparisonId": "q7110dd8f892f67a019aa",
+      "originalCandidateId": "l4b-dev-s02-03b-c6",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "comparisonId": "q1b9dca4bcbff3e742669",
+      "originalCandidateId": "l4b-dev-s02-04a-c2",
+      "originalIndex": 2,
+      "position": 1
+    },
+    {
+      "comparisonId": "q84b8dc9a23f97c7726c7",
+      "originalCandidateId": "l4b-dev-s02-04a-c5",
+      "originalIndex": 5,
+      "position": 2
+    },
+    {
+      "comparisonId": "q39ad87cba7ed899be8a4",
+      "originalCandidateId": "l4b-dev-s02-04a-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "q50c4d678a5f3c766bde9",
+      "originalCandidateId": "l4b-dev-s02-04a-c1",
+      "originalIndex": 1,
+      "position": 4
+    },
+    {
+      "comparisonId": "q2b91bfde78b1b370dc22",
+      "originalCandidateId": "l4b-dev-s02-04a-c8",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "comparisonId": "q7bf7735b2cf4da912b80",
+      "originalCandidateId": "l4b-dev-s02-04a-c4",
+      "originalIndex": 4,
+      "position": 6
+    },
+    {
+      "comparisonId": "q7df32ac3ea431c0399bc",
+      "originalCandidateId": "l4b-dev-s02-04a-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "qa75169dcd4a8ec58680f",
+      "originalCandidateId": "l4b-dev-s02-04a-c3",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "comparisonId": "q2f27e042690fde7a0b52",
+      "originalCandidateId": "l4b-dev-s02-04b-c8",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "comparisonId": "qd4402c3ab9decfdb5eae",
+      "originalCandidateId": "l4b-dev-s02-04b-c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "comparisonId": "q6756770b3b1c23510101",
+      "originalCandidateId": "l4b-dev-s02-04b-c6",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "comparisonId": "q1a191fd1943222e2d130",
+      "originalCandidateId": "l4b-dev-s02-04b-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "qc37274f3e9b2196c144c",
+      "originalCandidateId": "l4b-dev-s02-04b-c5",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "comparisonId": "qf62736ed2027ee1dad65",
+      "originalCandidateId": "l4b-dev-s02-04b-c7",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "comparisonId": "q388e305eacfb20e0668d",
+      "originalCandidateId": "l4b-dev-s02-04b-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "q3eda8bdd494e638ef68f",
+      "originalCandidateId": "l4b-dev-s02-04b-c1",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "comparisonId": "q0d26f4155980eb8c5bc0",
+      "originalCandidateId": "l4b-dev-s02-05a-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "qf9332ed911fef91f86a1",
+      "originalCandidateId": "l4b-dev-s02-05a-c5",
+      "originalIndex": 5,
+      "position": 2
+    },
+    {
+      "comparisonId": "q9953ac24a264a38113f4",
+      "originalCandidateId": "l4b-dev-s02-05a-c8",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "comparisonId": "q88bf56f945188c04901b",
+      "originalCandidateId": "l4b-dev-s02-05a-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "q300f96612b6adc0ad3d3",
+      "originalCandidateId": "l4b-dev-s02-05a-c3",
+      "originalIndex": 3,
+      "position": 5
+    },
+    {
+      "comparisonId": "qb778d95794b51abebb34",
+      "originalCandidateId": "l4b-dev-s02-05a-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "q257927054295c5fbcc89",
+      "originalCandidateId": "l4b-dev-s02-05a-c7",
+      "originalIndex": 7,
+      "position": 7
+    },
+    {
+      "comparisonId": "q706d65d97276e30efbb7",
+      "originalCandidateId": "l4b-dev-s02-05a-c1",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "comparisonId": "q57f8dab89d619b5f5c39",
+      "originalCandidateId": "l4b-dev-s02-05b-c3",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "comparisonId": "q49b9caad8c37d81e4e03",
+      "originalCandidateId": "l4b-dev-s02-05b-c5",
+      "originalIndex": 5,
+      "position": 2
+    },
+    {
+      "comparisonId": "qc53e88199112a3ad2c58",
+      "originalCandidateId": "l4b-dev-s02-05b-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "q8731b2f9d1325eae6e28",
+      "originalCandidateId": "l4b-dev-s02-05b-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "qa6ecc8854216bbcc16b9",
+      "originalCandidateId": "l4b-dev-s02-05b-c4",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "comparisonId": "q7876ef0ff41fc0023c8c",
+      "originalCandidateId": "l4b-dev-s02-05b-c8",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "comparisonId": "qc6226329d502d48fe250",
+      "originalCandidateId": "l4b-dev-s02-05b-c1",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "comparisonId": "q9fef994166304b62de29",
+      "originalCandidateId": "l4b-dev-s02-05b-c6",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "comparisonId": "q655b1059b5df42f74622",
+      "originalCandidateId": "l4b-dev-s02-06a-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "q23d419f4415f9780354d",
+      "originalCandidateId": "l4b-dev-s02-06a-c7",
+      "originalIndex": 7,
+      "position": 2
+    },
+    {
+      "comparisonId": "q5f92cd87d8c5bc576ebc",
+      "originalCandidateId": "l4b-dev-s02-06a-c1",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "comparisonId": "qc2d739c2357488821da9",
+      "originalCandidateId": "l4b-dev-s02-06a-c6",
+      "originalIndex": 6,
+      "position": 4
+    },
+    {
+      "comparisonId": "qa65b4b0039ef97657060",
+      "originalCandidateId": "l4b-dev-s02-06a-c8",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "comparisonId": "q5041ad063e9b4ea84bd3",
+      "originalCandidateId": "l4b-dev-s02-06a-c2",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "comparisonId": "q78d56447da00fa1819bb",
+      "originalCandidateId": "l4b-dev-s02-06a-c3",
+      "originalIndex": 3,
+      "position": 7
+    },
+    {
+      "comparisonId": "qab32efa939d589e9dd85",
+      "originalCandidateId": "l4b-dev-s02-06a-c5",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "comparisonId": "q315ffc9cdd429081813e",
+      "originalCandidateId": "l4b-dev-s02-06b-c2",
+      "originalIndex": 2,
+      "position": 1
+    },
+    {
+      "comparisonId": "q3573569adc2c3fd7de72",
+      "originalCandidateId": "l4b-dev-s02-06b-c4",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "comparisonId": "q5c77d4fccd3a37dd13d7",
+      "originalCandidateId": "l4b-dev-s02-06b-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "q606b94ff2c5a7346fb8c",
+      "originalCandidateId": "l4b-dev-s02-06b-c3",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "comparisonId": "q4005007c7eb966e2edb5",
+      "originalCandidateId": "l4b-dev-s02-06b-c5",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "comparisonId": "q5981956a31abdd0e77da",
+      "originalCandidateId": "l4b-dev-s02-06b-c8",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "comparisonId": "q51d9e23a0036fa2bd727",
+      "originalCandidateId": "l4b-dev-s02-06b-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "q231419f7d3f9fe131cbe",
+      "originalCandidateId": "l4b-dev-s02-06b-c1",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "comparisonId": "qca34fc1cf54a830bfac8",
+      "originalCandidateId": "l4b-dev-s03-01a-c8",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "comparisonId": "q17df5c0d89f1fb1d852f",
+      "originalCandidateId": "l4b-dev-s03-01a-c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "comparisonId": "qfaeaabf35ac32c6bfa8e",
+      "originalCandidateId": "l4b-dev-s03-01a-c2",
+      "originalIndex": 2,
+      "position": 3
+    },
+    {
+      "comparisonId": "q94ef60ad955db60c223a",
+      "originalCandidateId": "l4b-dev-s03-01a-c7",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "comparisonId": "qa5c1c65959d451801f90",
+      "originalCandidateId": "l4b-dev-s03-01a-c1",
+      "originalIndex": 1,
+      "position": 5
+    },
+    {
+      "comparisonId": "q57d548ab5f6765203038",
+      "originalCandidateId": "l4b-dev-s03-01a-c4",
+      "originalIndex": 4,
+      "position": 6
+    },
+    {
+      "comparisonId": "qe1b79284569c387ad00a",
+      "originalCandidateId": "l4b-dev-s03-01a-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "q806df15612d0eb761bbf",
+      "originalCandidateId": "l4b-dev-s03-01a-c5",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "comparisonId": "qcc9f9ffa9ffa9b3ea919",
+      "originalCandidateId": "l4b-dev-s03-01b-c3",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "comparisonId": "q553c2236817a9cb019f2",
+      "originalCandidateId": "l4b-dev-s03-01b-c4",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "comparisonId": "q54479668a530b0419ca0",
+      "originalCandidateId": "l4b-dev-s03-01b-c8",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "comparisonId": "q61782f9d1ab6614ab3b7",
+      "originalCandidateId": "l4b-dev-s03-01b-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "qa135b223a3e3549e08fd",
+      "originalCandidateId": "l4b-dev-s03-01b-c1",
+      "originalIndex": 1,
+      "position": 5
+    },
+    {
+      "comparisonId": "q568a0e097a74e9d3efc5",
+      "originalCandidateId": "l4b-dev-s03-01b-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "qe20f8a89d905eff883c3",
+      "originalCandidateId": "l4b-dev-s03-01b-c7",
+      "originalIndex": 7,
+      "position": 7
+    },
+    {
+      "comparisonId": "q9c283e15758187d26d1a",
+      "originalCandidateId": "l4b-dev-s03-01b-c5",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "comparisonId": "q543e60793cbe89fc1e38",
+      "originalCandidateId": "l4b-dev-s03-02a-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "qb1402e4cf5a5d17d5e9b",
+      "originalCandidateId": "l4b-dev-s03-02a-c6",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "comparisonId": "q483ed1812c185a90a770",
+      "originalCandidateId": "l4b-dev-s03-02a-c8",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "comparisonId": "q234f114d2a454faf4b01",
+      "originalCandidateId": "l4b-dev-s03-02a-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "qc65f63dad6ad9e7490b7",
+      "originalCandidateId": "l4b-dev-s03-02a-c7",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "comparisonId": "qda8293027683d42fbada",
+      "originalCandidateId": "l4b-dev-s03-02a-c5",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "comparisonId": "q3f0951bff2e999365de7",
+      "originalCandidateId": "l4b-dev-s03-02a-c3",
+      "originalIndex": 3,
+      "position": 7
+    },
+    {
+      "comparisonId": "qa65f13228d3bdf43d628",
+      "originalCandidateId": "l4b-dev-s03-02a-c1",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "comparisonId": "qcb4a140c7801f36be538",
+      "originalCandidateId": "l4b-dev-s03-02b-c8",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "comparisonId": "qe36abe7c0fbbff0513f3",
+      "originalCandidateId": "l4b-dev-s03-02b-c5",
+      "originalIndex": 5,
+      "position": 2
+    },
+    {
+      "comparisonId": "q97dbb4ae7916d851dd42",
+      "originalCandidateId": "l4b-dev-s03-02b-c3",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "comparisonId": "q125e4fd01cee8331e658",
+      "originalCandidateId": "l4b-dev-s03-02b-c7",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "comparisonId": "qcc4b27f14f826799b53a",
+      "originalCandidateId": "l4b-dev-s03-02b-c4",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "comparisonId": "qd43d5b8118a238d7b12d",
+      "originalCandidateId": "l4b-dev-s03-02b-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "qd57d02fc37d6899364e9",
+      "originalCandidateId": "l4b-dev-s03-02b-c1",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "comparisonId": "q4242edebbf617711b090",
+      "originalCandidateId": "l4b-dev-s03-02b-c2",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "comparisonId": "q1aeef776a48f21f44767",
+      "originalCandidateId": "l4b-dev-s03-03a-c1",
+      "originalIndex": 1,
+      "position": 1
+    },
+    {
+      "comparisonId": "qd136bd53be718e02c1e7",
+      "originalCandidateId": "l4b-dev-s03-03a-c2",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "comparisonId": "qbcbb7f4fbe511ae9e7d8",
+      "originalCandidateId": "l4b-dev-s03-03a-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "qee4cb06d2944525efd48",
+      "originalCandidateId": "l4b-dev-s03-03a-c8",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "comparisonId": "q5d107775a5152449cae5",
+      "originalCandidateId": "l4b-dev-s03-03a-c5",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "comparisonId": "qa85d369eb0a2ecea6e6d",
+      "originalCandidateId": "l4b-dev-s03-03a-c4",
+      "originalIndex": 4,
+      "position": 6
+    },
+    {
+      "comparisonId": "q2105727aeab321b283eb",
+      "originalCandidateId": "l4b-dev-s03-03a-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "q336bbc18a61e5bccd63f",
+      "originalCandidateId": "l4b-dev-s03-03a-c3",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "comparisonId": "qee6ac66cb001fdb132ed",
+      "originalCandidateId": "l4b-dev-s03-03b-c8",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "comparisonId": "qe79cfe353bfaee5343f0",
+      "originalCandidateId": "l4b-dev-s03-03b-c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "comparisonId": "q2fb858ed220ceb850bb0",
+      "originalCandidateId": "l4b-dev-s03-03b-c2",
+      "originalIndex": 2,
+      "position": 3
+    },
+    {
+      "comparisonId": "qd3191f0fd177d1fd5807",
+      "originalCandidateId": "l4b-dev-s03-03b-c1",
+      "originalIndex": 1,
+      "position": 4
+    },
+    {
+      "comparisonId": "qb44474c9085fc1c1e513",
+      "originalCandidateId": "l4b-dev-s03-03b-c6",
+      "originalIndex": 6,
+      "position": 5
+    },
+    {
+      "comparisonId": "qc1d0edb681a98e2c5290",
+      "originalCandidateId": "l4b-dev-s03-03b-c4",
+      "originalIndex": 4,
+      "position": 6
+    },
+    {
+      "comparisonId": "q9b23ce663fa01239ea26",
+      "originalCandidateId": "l4b-dev-s03-03b-c5",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "comparisonId": "q5bd7c555f08d34e57dbe",
+      "originalCandidateId": "l4b-dev-s03-03b-c7",
+      "originalIndex": 7,
+      "position": 8
+    },
+    {
+      "comparisonId": "q62eb69a1011ff5ec3847",
+      "originalCandidateId": "l4b-dev-s03-04a-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "q714c6703920ccdbbfdad",
+      "originalCandidateId": "l4b-dev-s03-04a-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "q66e9b345b99ca670f5c8",
+      "originalCandidateId": "l4b-dev-s03-04a-c3",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "comparisonId": "q6da44a306290cdf994ed",
+      "originalCandidateId": "l4b-dev-s03-04a-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "q468d5b70ea09fb3defd5",
+      "originalCandidateId": "l4b-dev-s03-04a-c6",
+      "originalIndex": 6,
+      "position": 5
+    },
+    {
+      "comparisonId": "q48bbe3f94dd043b4deef",
+      "originalCandidateId": "l4b-dev-s03-04a-c5",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "comparisonId": "q0753b4d072a144bf1841",
+      "originalCandidateId": "l4b-dev-s03-04a-c8",
+      "originalIndex": 8,
+      "position": 7
+    },
+    {
+      "comparisonId": "q82fca1b589dcd3b0ef77",
+      "originalCandidateId": "l4b-dev-s03-04a-c4",
+      "originalIndex": 4,
+      "position": 8
+    },
+    {
+      "comparisonId": "q06ba6b64a3f8c9d1695e",
+      "originalCandidateId": "l4b-dev-s03-04b-c8",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "comparisonId": "q50c36a8fffbac5f59bac",
+      "originalCandidateId": "l4b-dev-s03-04b-c2",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "comparisonId": "qd49c7e5d4c758539062f",
+      "originalCandidateId": "l4b-dev-s03-04b-c3",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "comparisonId": "qb7437901ad67ecba8158",
+      "originalCandidateId": "l4b-dev-s03-04b-c5",
+      "originalIndex": 5,
+      "position": 4
+    },
+    {
+      "comparisonId": "q75f570858b931b536815",
+      "originalCandidateId": "l4b-dev-s03-04b-c1",
+      "originalIndex": 1,
+      "position": 5
+    },
+    {
+      "comparisonId": "qdb63948e2f7409f991f8",
+      "originalCandidateId": "l4b-dev-s03-04b-c7",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "comparisonId": "q821326df60a8ced6fa58",
+      "originalCandidateId": "l4b-dev-s03-04b-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "q7b91b220897fba39b09f",
+      "originalCandidateId": "l4b-dev-s03-04b-c6",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "comparisonId": "q172817af4fe59c4f857e",
+      "originalCandidateId": "l4b-dev-s03-05a-c5",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "comparisonId": "q8d392f0d41978501a72e",
+      "originalCandidateId": "l4b-dev-s03-05a-c8",
+      "originalIndex": 8,
+      "position": 2
+    },
+    {
+      "comparisonId": "qfd85881f6558c00c2420",
+      "originalCandidateId": "l4b-dev-s03-05a-c2",
+      "originalIndex": 2,
+      "position": 3
+    },
+    {
+      "comparisonId": "q8093ca72a99bab3de3ae",
+      "originalCandidateId": "l4b-dev-s03-05a-c7",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "comparisonId": "q53d5b8f92bca1c15abe5",
+      "originalCandidateId": "l4b-dev-s03-05a-c4",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "comparisonId": "qace78fd471abec4a31c2",
+      "originalCandidateId": "l4b-dev-s03-05a-c3",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "comparisonId": "q1ae345228efb9db89e0d",
+      "originalCandidateId": "l4b-dev-s03-05a-c1",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "comparisonId": "q75bf1efab8790f50d403",
+      "originalCandidateId": "l4b-dev-s03-05a-c6",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "comparisonId": "qc731bf6009aa2a6413f0",
+      "originalCandidateId": "l4b-dev-s03-05b-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "qcb81b6616c54537002ab",
+      "originalCandidateId": "l4b-dev-s03-05b-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "q11d5dddc097689841871",
+      "originalCandidateId": "l4b-dev-s03-05b-c3",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "comparisonId": "q379c8f35b48b068aa556",
+      "originalCandidateId": "l4b-dev-s03-05b-c8",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "comparisonId": "q1afffacc5c490363739d",
+      "originalCandidateId": "l4b-dev-s03-05b-c2",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "comparisonId": "qec0ae6a92b0d80ae7611",
+      "originalCandidateId": "l4b-dev-s03-05b-c4",
+      "originalIndex": 4,
+      "position": 6
+    },
+    {
+      "comparisonId": "qa3d0b7ceaa4cb4940af7",
+      "originalCandidateId": "l4b-dev-s03-05b-c5",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "comparisonId": "q5561bf24c3675a558007",
+      "originalCandidateId": "l4b-dev-s03-05b-c6",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "comparisonId": "qc0316f11ebad2d4ee821",
+      "originalCandidateId": "l4b-dev-s03-06a-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "qb1ac348b4eefc0e298cc",
+      "originalCandidateId": "l4b-dev-s03-06a-c8",
+      "originalIndex": 8,
+      "position": 2
+    },
+    {
+      "comparisonId": "q333c2ae98164b3dd65a5",
+      "originalCandidateId": "l4b-dev-s03-06a-c6",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "comparisonId": "qa19f722f4d60d09ba502",
+      "originalCandidateId": "l4b-dev-s03-06a-c1",
+      "originalIndex": 1,
+      "position": 4
+    },
+    {
+      "comparisonId": "q4221dc4fcdd48938635a",
+      "originalCandidateId": "l4b-dev-s03-06a-c2",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "comparisonId": "q555009f52bfac157b296",
+      "originalCandidateId": "l4b-dev-s03-06a-c7",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "comparisonId": "q20ceae567ee76348842b",
+      "originalCandidateId": "l4b-dev-s03-06a-c5",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "comparisonId": "qc33cafd959bdde5ffce0",
+      "originalCandidateId": "l4b-dev-s03-06a-c3",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "comparisonId": "qcddf25eac1f8e43dfb0d",
+      "originalCandidateId": "l4b-dev-s03-06b-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "qaf98cf7c1ad4b17266a6",
+      "originalCandidateId": "l4b-dev-s03-06b-c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "comparisonId": "qe58f7527c0c10cec2cca",
+      "originalCandidateId": "l4b-dev-s03-06b-c6",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "comparisonId": "q465b05c349ccc9130bd5",
+      "originalCandidateId": "l4b-dev-s03-06b-c1",
+      "originalIndex": 1,
+      "position": 4
+    },
+    {
+      "comparisonId": "q05f028f4441e60efc280",
+      "originalCandidateId": "l4b-dev-s03-06b-c2",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "comparisonId": "q004d3203f275f4a93ed0",
+      "originalCandidateId": "l4b-dev-s03-06b-c5",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "comparisonId": "qa229231343cec0ea4c8b",
+      "originalCandidateId": "l4b-dev-s03-06b-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "qf84ece16b1719427c2e9",
+      "originalCandidateId": "l4b-dev-s03-06b-c8",
+      "originalIndex": 8,
+      "position": 8
+    },
+    {
+      "comparisonId": "qa7bf6d4e4aadd30abd5b",
+      "originalCandidateId": "l4b-dev-s04-01a-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "q561ca68a948480e030d8",
+      "originalCandidateId": "l4b-dev-s04-01a-c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "comparisonId": "q87be9bc081ec1767a09b",
+      "originalCandidateId": "l4b-dev-s04-01a-c6",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "comparisonId": "q34b6088a60cca3005b07",
+      "originalCandidateId": "l4b-dev-s04-01a-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "qbefa3f0efd9acc44bfad",
+      "originalCandidateId": "l4b-dev-s04-01a-c1",
+      "originalIndex": 1,
+      "position": 5
+    },
+    {
+      "comparisonId": "q50bb43ab1213a99857ed",
+      "originalCandidateId": "l4b-dev-s04-01a-c8",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "comparisonId": "qbe656087c3d5c4db312a",
+      "originalCandidateId": "l4b-dev-s04-01a-c5",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "comparisonId": "qf812162c686c4e263570",
+      "originalCandidateId": "l4b-dev-s04-01a-c7",
+      "originalIndex": 7,
+      "position": 8
+    },
+    {
+      "comparisonId": "q77744c2167bb2276334d",
+      "originalCandidateId": "l4b-dev-s04-01b-c8",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "comparisonId": "q23a2dc36c3bbf6478562",
+      "originalCandidateId": "l4b-dev-s04-01b-c7",
+      "originalIndex": 7,
+      "position": 2
+    },
+    {
+      "comparisonId": "qd94acdb4da560447443b",
+      "originalCandidateId": "l4b-dev-s04-01b-c1",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "comparisonId": "q69df2b01e45448269bf3",
+      "originalCandidateId": "l4b-dev-s04-01b-c3",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "comparisonId": "q8e6f65a2613924a4a549",
+      "originalCandidateId": "l4b-dev-s04-01b-c5",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "comparisonId": "q8bbee5d2b9de2e15ba56",
+      "originalCandidateId": "l4b-dev-s04-01b-c2",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "comparisonId": "q04561d66c2708d9946cd",
+      "originalCandidateId": "l4b-dev-s04-01b-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "qc4e2e6e445732c8b40a3",
+      "originalCandidateId": "l4b-dev-s04-01b-c6",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "comparisonId": "qa9e7a30200f7ff543804",
+      "originalCandidateId": "l4b-dev-s04-02a-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "q41b7b8acfa87ab50758c",
+      "originalCandidateId": "l4b-dev-s04-02a-c4",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "comparisonId": "q44c3e09fdbd24f98a917",
+      "originalCandidateId": "l4b-dev-s04-02a-c3",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "comparisonId": "q4d56bf278618e548dcca",
+      "originalCandidateId": "l4b-dev-s04-02a-c8",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "comparisonId": "qd06065e5b85a82ee0b3b",
+      "originalCandidateId": "l4b-dev-s04-02a-c1",
+      "originalIndex": 1,
+      "position": 5
+    },
+    {
+      "comparisonId": "qabbc64e9b6e183c897cd",
+      "originalCandidateId": "l4b-dev-s04-02a-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "q1d0c2ce70bdeb876f2f0",
+      "originalCandidateId": "l4b-dev-s04-02a-c2",
+      "originalIndex": 2,
+      "position": 7
+    },
+    {
+      "comparisonId": "qc8c22cd5442b6b259f4a",
+      "originalCandidateId": "l4b-dev-s04-02a-c5",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "comparisonId": "q0fffcc989f2d18f46d8a",
+      "originalCandidateId": "l4b-dev-s04-02b-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "q05fa4d23b0c61d0219c6",
+      "originalCandidateId": "l4b-dev-s04-02b-c5",
+      "originalIndex": 5,
+      "position": 2
+    },
+    {
+      "comparisonId": "q39181ddec14b5b8a462f",
+      "originalCandidateId": "l4b-dev-s04-02b-c1",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "comparisonId": "qd816637a808f8380c2e9",
+      "originalCandidateId": "l4b-dev-s04-02b-c3",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "comparisonId": "q0de68e69a69c96adb1b2",
+      "originalCandidateId": "l4b-dev-s04-02b-c6",
+      "originalIndex": 6,
+      "position": 5
+    },
+    {
+      "comparisonId": "qfb823194fcfa9b206c92",
+      "originalCandidateId": "l4b-dev-s04-02b-c2",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "comparisonId": "qb88553ddd831daa0f232",
+      "originalCandidateId": "l4b-dev-s04-02b-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "q4fc3aa91df8c4ea96d50",
+      "originalCandidateId": "l4b-dev-s04-02b-c8",
+      "originalIndex": 8,
+      "position": 8
+    },
+    {
+      "comparisonId": "q066205931479a89e279d",
+      "originalCandidateId": "l4b-dev-s04-03a-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "qc5397453f05e56cf718f",
+      "originalCandidateId": "l4b-dev-s04-03a-c7",
+      "originalIndex": 7,
+      "position": 2
+    },
+    {
+      "comparisonId": "q04793c594f183c2e10b2",
+      "originalCandidateId": "l4b-dev-s04-03a-c8",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "comparisonId": "qeab588f0a98d5ff16b5c",
+      "originalCandidateId": "l4b-dev-s04-03a-c1",
+      "originalIndex": 1,
+      "position": 4
+    },
+    {
+      "comparisonId": "q13c9248245c60d076be2",
+      "originalCandidateId": "l4b-dev-s04-03a-c6",
+      "originalIndex": 6,
+      "position": 5
+    },
+    {
+      "comparisonId": "q872ae4abba01e696e90e",
+      "originalCandidateId": "l4b-dev-s04-03a-c5",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "comparisonId": "qdfb630228d228a6d2a8f",
+      "originalCandidateId": "l4b-dev-s04-03a-c3",
+      "originalIndex": 3,
+      "position": 7
+    },
+    {
+      "comparisonId": "q695da5911dd5bc5aae10",
+      "originalCandidateId": "l4b-dev-s04-03a-c2",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "comparisonId": "qf4fa8c30ee9b18083ba9",
+      "originalCandidateId": "l4b-dev-s04-03b-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "q25cdce6c894dad34b019",
+      "originalCandidateId": "l4b-dev-s04-03b-c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "comparisonId": "qe91a593a32cd5fb28001",
+      "originalCandidateId": "l4b-dev-s04-03b-c8",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "comparisonId": "q748aeec3b3df3a7e52da",
+      "originalCandidateId": "l4b-dev-s04-03b-c7",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "comparisonId": "qbdfaec07bc54ccba3083",
+      "originalCandidateId": "l4b-dev-s04-03b-c1",
+      "originalIndex": 1,
+      "position": 5
+    },
+    {
+      "comparisonId": "qf1e7dfdb996330e5b11f",
+      "originalCandidateId": "l4b-dev-s04-03b-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "q399dc461c85dc418ebfc",
+      "originalCandidateId": "l4b-dev-s04-03b-c2",
+      "originalIndex": 2,
+      "position": 7
+    },
+    {
+      "comparisonId": "qc689415a7602a2dd2c47",
+      "originalCandidateId": "l4b-dev-s04-03b-c5",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "comparisonId": "q41373719ce42d071d2fc",
+      "originalCandidateId": "l4b-dev-s04-04a-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "qb25d549a5e5fd256925c",
+      "originalCandidateId": "l4b-dev-s04-04a-c5",
+      "originalIndex": 5,
+      "position": 2
+    },
+    {
+      "comparisonId": "q7695f1ca980ba5492f8e",
+      "originalCandidateId": "l4b-dev-s04-04a-c8",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "comparisonId": "q6aa497bbae03b65813ee",
+      "originalCandidateId": "l4b-dev-s04-04a-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "q49ceeb8543489ed642e0",
+      "originalCandidateId": "l4b-dev-s04-04a-c3",
+      "originalIndex": 3,
+      "position": 5
+    },
+    {
+      "comparisonId": "q69f6cc6f6acc21c7b43f",
+      "originalCandidateId": "l4b-dev-s04-04a-c7",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "comparisonId": "q93b7af02f7ec1e7b4b50",
+      "originalCandidateId": "l4b-dev-s04-04a-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "qc0b4e913df2a19d0037a",
+      "originalCandidateId": "l4b-dev-s04-04a-c1",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "comparisonId": "qa375a913e80f4383c4e6",
+      "originalCandidateId": "l4b-dev-s04-04b-c8",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "comparisonId": "qbd59caec2280336fe0cb",
+      "originalCandidateId": "l4b-dev-s04-04b-c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "comparisonId": "q3419ebe5a61f460becba",
+      "originalCandidateId": "l4b-dev-s04-04b-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "q7a47159ad4d01c13b9b3",
+      "originalCandidateId": "l4b-dev-s04-04b-c6",
+      "originalIndex": 6,
+      "position": 4
+    },
+    {
+      "comparisonId": "q5f1dab26820ba1351005",
+      "originalCandidateId": "l4b-dev-s04-04b-c2",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "comparisonId": "q6a3639a176ad438b609a",
+      "originalCandidateId": "l4b-dev-s04-04b-c5",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "comparisonId": "qcf33f8f548815745a451",
+      "originalCandidateId": "l4b-dev-s04-04b-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "q61ff5b1aab4484a6c979",
+      "originalCandidateId": "l4b-dev-s04-04b-c1",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "comparisonId": "qe3b278f8f1b78f03fc5e",
+      "originalCandidateId": "l4b-dev-s04-05a-c2",
+      "originalIndex": 2,
+      "position": 1
+    },
+    {
+      "comparisonId": "qd9a0b188da36fdf4c516",
+      "originalCandidateId": "l4b-dev-s04-05a-c6",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "comparisonId": "q9059c68302696d834764",
+      "originalCandidateId": "l4b-dev-s04-05a-c1",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "comparisonId": "qec519b225ce6225d8ec9",
+      "originalCandidateId": "l4b-dev-s04-05a-c8",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "comparisonId": "qbe6dec1113d56617a144",
+      "originalCandidateId": "l4b-dev-s04-05a-c7",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "comparisonId": "q7200a7c2116ab98ce08c",
+      "originalCandidateId": "l4b-dev-s04-05a-c5",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "comparisonId": "qa9bd223fdbf4fcd895e6",
+      "originalCandidateId": "l4b-dev-s04-05a-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "q1435c82b18c8d473a4a4",
+      "originalCandidateId": "l4b-dev-s04-05a-c3",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "comparisonId": "qb94c18356acdb5ef8515",
+      "originalCandidateId": "l4b-dev-s04-05b-c2",
+      "originalIndex": 2,
+      "position": 1
+    },
+    {
+      "comparisonId": "qd97c5383b6369395f33b",
+      "originalCandidateId": "l4b-dev-s04-05b-c6",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "comparisonId": "q2d1c8f6313ac6fa87357",
+      "originalCandidateId": "l4b-dev-s04-05b-c3",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "comparisonId": "q77b016b9e0265dd56466",
+      "originalCandidateId": "l4b-dev-s04-05b-c7",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "comparisonId": "qca54384ae00d684bdef3",
+      "originalCandidateId": "l4b-dev-s04-05b-c8",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "comparisonId": "q21c45d164247b2094f92",
+      "originalCandidateId": "l4b-dev-s04-05b-c1",
+      "originalIndex": 1,
+      "position": 6
+    },
+    {
+      "comparisonId": "qbc94b49910351f998f6e",
+      "originalCandidateId": "l4b-dev-s04-05b-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "qbe544a3b3b2848915d96",
+      "originalCandidateId": "l4b-dev-s04-05b-c5",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "comparisonId": "q89be902f9c0692c8a247",
+      "originalCandidateId": "l4b-dev-s04-06a-c6",
+      "originalIndex": 6,
+      "position": 1
+    },
+    {
+      "comparisonId": "q45a8b1d340948e7c1a93",
+      "originalCandidateId": "l4b-dev-s04-06a-c4",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "comparisonId": "q6afdc9fcf1ec7eb74eb2",
+      "originalCandidateId": "l4b-dev-s04-06a-c2",
+      "originalIndex": 2,
+      "position": 3
+    },
+    {
+      "comparisonId": "q8a12d5daff3e05931083",
+      "originalCandidateId": "l4b-dev-s04-06a-c8",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "comparisonId": "q0f61208dba59ba8bdc02",
+      "originalCandidateId": "l4b-dev-s04-06a-c7",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "comparisonId": "q1663a38e34fcefc1d544",
+      "originalCandidateId": "l4b-dev-s04-06a-c3",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "comparisonId": "q5d245882d3fd5fc01c94",
+      "originalCandidateId": "l4b-dev-s04-06a-c5",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "comparisonId": "q751e4fb8efd834dec631",
+      "originalCandidateId": "l4b-dev-s04-06a-c1",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "comparisonId": "q14e43743b10aead011fa",
+      "originalCandidateId": "l4b-dev-s04-06b-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "q397440cfbf1dc86b5d9b",
+      "originalCandidateId": "l4b-dev-s04-06b-c6",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "comparisonId": "q9446e7341e0f1b2cd623",
+      "originalCandidateId": "l4b-dev-s04-06b-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "q7b23dc75d812fb4062a3",
+      "originalCandidateId": "l4b-dev-s04-06b-c5",
+      "originalIndex": 5,
+      "position": 4
+    },
+    {
+      "comparisonId": "q7edfc5ec55b71cc81372",
+      "originalCandidateId": "l4b-dev-s04-06b-c1",
+      "originalIndex": 1,
+      "position": 5
+    },
+    {
+      "comparisonId": "qba5fc8b2b6f7cd5126eb",
+      "originalCandidateId": "l4b-dev-s04-06b-c2",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "comparisonId": "q16629ba0f29700738cfe",
+      "originalCandidateId": "l4b-dev-s04-06b-c8",
+      "originalIndex": 8,
+      "position": 7
+    },
+    {
+      "comparisonId": "q59035d4e710d344e1b1c",
+      "originalCandidateId": "l4b-dev-s04-06b-c3",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "comparisonId": "q0bdd091c3759e8692f12",
+      "originalCandidateId": "l4b-dev-s05-01a-c6",
+      "originalIndex": 6,
+      "position": 1
+    },
+    {
+      "comparisonId": "qfd7b0b0b816cae717f83",
+      "originalCandidateId": "l4b-dev-s05-01a-c7",
+      "originalIndex": 7,
+      "position": 2
+    },
+    {
+      "comparisonId": "qbb05b316204c9c883938",
+      "originalCandidateId": "l4b-dev-s05-01a-c4",
+      "originalIndex": 4,
+      "position": 3
+    },
+    {
+      "comparisonId": "q0fbd8bd51c38f453ca74",
+      "originalCandidateId": "l4b-dev-s05-01a-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "q24c3b1b4797a9940babc",
+      "originalCandidateId": "l4b-dev-s05-01a-c1",
+      "originalIndex": 1,
+      "position": 5
+    },
+    {
+      "comparisonId": "qff6b58fae47d553ccbc8",
+      "originalCandidateId": "l4b-dev-s05-01a-c5",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "comparisonId": "q17400f4b1e5af7664962",
+      "originalCandidateId": "l4b-dev-s05-01a-c3",
+      "originalIndex": 3,
+      "position": 7
+    },
+    {
+      "comparisonId": "q8097226da6dc190e8e41",
+      "originalCandidateId": "l4b-dev-s05-01a-c8",
+      "originalIndex": 8,
+      "position": 8
+    },
+    {
+      "comparisonId": "qd93e22bfed2f767b45b8",
+      "originalCandidateId": "l4b-dev-s05-01b-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "q848b6761ca47e1eea0cd",
+      "originalCandidateId": "l4b-dev-s05-01b-c6",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "comparisonId": "q2051e11850ffc69c31af",
+      "originalCandidateId": "l4b-dev-s05-01b-c3",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "comparisonId": "qf72868a0b7517af57c1f",
+      "originalCandidateId": "l4b-dev-s05-01b-c7",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "comparisonId": "q45442c8ddc88f6ea8228",
+      "originalCandidateId": "l4b-dev-s05-01b-c5",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "comparisonId": "qdfbdafd7bb5c3109f544",
+      "originalCandidateId": "l4b-dev-s05-01b-c8",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "comparisonId": "q38ce5da8bb799cc5ebfa",
+      "originalCandidateId": "l4b-dev-s05-01b-c2",
+      "originalIndex": 2,
+      "position": 7
+    },
+    {
+      "comparisonId": "qa28171f078e9b52daae9",
+      "originalCandidateId": "l4b-dev-s05-01b-c1",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "comparisonId": "q3362eb93d484d5fa198c",
+      "originalCandidateId": "l4b-dev-s05-02a-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "qffa08bf440756588769a",
+      "originalCandidateId": "l4b-dev-s05-02a-c6",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "comparisonId": "q410f11c0c047305daed8",
+      "originalCandidateId": "l4b-dev-s05-02a-c2",
+      "originalIndex": 2,
+      "position": 3
+    },
+    {
+      "comparisonId": "q975e4bef49eacf97a05b",
+      "originalCandidateId": "l4b-dev-s05-02a-c7",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "comparisonId": "qaf55c4f38418da050507",
+      "originalCandidateId": "l4b-dev-s05-02a-c3",
+      "originalIndex": 3,
+      "position": 5
+    },
+    {
+      "comparisonId": "qa781d240be1e9474d60b",
+      "originalCandidateId": "l4b-dev-s05-02a-c8",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "comparisonId": "q89c40cc4ec1f4ddfdea1",
+      "originalCandidateId": "l4b-dev-s05-02a-c1",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "comparisonId": "q368fbb2b62b530001ada",
+      "originalCandidateId": "l4b-dev-s05-02a-c5",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "comparisonId": "qa31c4c1528aa070f5101",
+      "originalCandidateId": "l4b-dev-s05-02b-c5",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "comparisonId": "q54299ba86b9c8866ab52",
+      "originalCandidateId": "l4b-dev-s05-02b-c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "comparisonId": "qb552197e4b4cc89bee35",
+      "originalCandidateId": "l4b-dev-s05-02b-c6",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "comparisonId": "q4fc41f78c93d55af9285",
+      "originalCandidateId": "l4b-dev-s05-02b-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "qc95165f760f7b391ea71",
+      "originalCandidateId": "l4b-dev-s05-02b-c8",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "comparisonId": "qad99b4f3a7f9de235c08",
+      "originalCandidateId": "l4b-dev-s05-02b-c7",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "comparisonId": "qd0e02c04c90ed27f8a1b",
+      "originalCandidateId": "l4b-dev-s05-02b-c1",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "comparisonId": "q2f0b08c837b0e6718a38",
+      "originalCandidateId": "l4b-dev-s05-02b-c4",
+      "originalIndex": 4,
+      "position": 8
+    },
+    {
+      "comparisonId": "qd8d12d95fe89f9cc3996",
+      "originalCandidateId": "l4b-dev-s05-03a-c6",
+      "originalIndex": 6,
+      "position": 1
+    },
+    {
+      "comparisonId": "qfd9f491f89839306204d",
+      "originalCandidateId": "l4b-dev-s05-03a-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "q083649b11bdb2ad95636",
+      "originalCandidateId": "l4b-dev-s05-03a-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "qa8c2d78f5c4b0b5b6261",
+      "originalCandidateId": "l4b-dev-s05-03a-c8",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "comparisonId": "qd78c2ddfec9970e5aa15",
+      "originalCandidateId": "l4b-dev-s05-03a-c2",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "comparisonId": "qdd84fc239bf8d4407a60",
+      "originalCandidateId": "l4b-dev-s05-03a-c5",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "comparisonId": "qaf6d3e5a009de405c2b0",
+      "originalCandidateId": "l4b-dev-s05-03a-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "q17dc06d7d469c212885d",
+      "originalCandidateId": "l4b-dev-s05-03a-c3",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "comparisonId": "qb4c0afd605a30c973c82",
+      "originalCandidateId": "l4b-dev-s05-03b-c3",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "comparisonId": "qa7e3e7f53d3261755e31",
+      "originalCandidateId": "l4b-dev-s05-03b-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "q521ff6696e82725736be",
+      "originalCandidateId": "l4b-dev-s05-03b-c6",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "comparisonId": "qd96d9242eb0fb860af31",
+      "originalCandidateId": "l4b-dev-s05-03b-c8",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "comparisonId": "qf2cbc73e2132ffed9eae",
+      "originalCandidateId": "l4b-dev-s05-03b-c4",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "comparisonId": "q4b416d8198412204b8ac",
+      "originalCandidateId": "l4b-dev-s05-03b-c5",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "comparisonId": "q21b98edbdc8470a4feed",
+      "originalCandidateId": "l4b-dev-s05-03b-c7",
+      "originalIndex": 7,
+      "position": 7
+    },
+    {
+      "comparisonId": "qe1afbca1c54d3916e13d",
+      "originalCandidateId": "l4b-dev-s05-03b-c2",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "comparisonId": "q16ccaf1effea9f8ee6bc",
+      "originalCandidateId": "l4b-dev-s05-04a-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "qc9d2af097c606a4d36c9",
+      "originalCandidateId": "l4b-dev-s05-04a-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "q900b4a67407970222264",
+      "originalCandidateId": "l4b-dev-s05-04a-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "q54ebf9ee02e6ae9d0ddf",
+      "originalCandidateId": "l4b-dev-s05-04a-c5",
+      "originalIndex": 5,
+      "position": 4
+    },
+    {
+      "comparisonId": "q5252ab491dd6ac4f0d70",
+      "originalCandidateId": "l4b-dev-s05-04a-c3",
+      "originalIndex": 3,
+      "position": 5
+    },
+    {
+      "comparisonId": "q18e2d7bd9dfc65cf0228",
+      "originalCandidateId": "l4b-dev-s05-04a-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "q2dcead17182f8d1e2c4b",
+      "originalCandidateId": "l4b-dev-s05-04a-c2",
+      "originalIndex": 2,
+      "position": 7
+    },
+    {
+      "comparisonId": "q5e281034bee64a191809",
+      "originalCandidateId": "l4b-dev-s05-04a-c8",
+      "originalIndex": 8,
+      "position": 8
+    },
+    {
+      "comparisonId": "qf1df3220605ca5d4ea70",
+      "originalCandidateId": "l4b-dev-s05-04b-c1",
+      "originalIndex": 1,
+      "position": 1
+    },
+    {
+      "comparisonId": "qb0a409edb74781faf6b0",
+      "originalCandidateId": "l4b-dev-s05-04b-c6",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "comparisonId": "qd6574e72b5d4048ad913",
+      "originalCandidateId": "l4b-dev-s05-04b-c8",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "comparisonId": "qd4e3e816ceffb8f1a4c7",
+      "originalCandidateId": "l4b-dev-s05-04b-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "q6e82643ffa579aa6cf24",
+      "originalCandidateId": "l4b-dev-s05-04b-c7",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "comparisonId": "qe05b6ce45bc4affc25be",
+      "originalCandidateId": "l4b-dev-s05-04b-c3",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "comparisonId": "qbb0b9079ee3b89d0be42",
+      "originalCandidateId": "l4b-dev-s05-04b-c5",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "comparisonId": "q0e34a9e4ece74cf31fd3",
+      "originalCandidateId": "l4b-dev-s05-04b-c4",
+      "originalIndex": 4,
+      "position": 8
+    },
+    {
+      "comparisonId": "q291a7b2f8b2f1f367892",
+      "originalCandidateId": "l4b-dev-s05-05a-c2",
+      "originalIndex": 2,
+      "position": 1
+    },
+    {
+      "comparisonId": "q1798961ae9e0966f5a92",
+      "originalCandidateId": "l4b-dev-s05-05a-c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "comparisonId": "q7f513ef8bf0497ac013a",
+      "originalCandidateId": "l4b-dev-s05-05a-c4",
+      "originalIndex": 4,
+      "position": 3
+    },
+    {
+      "comparisonId": "q598fae528fa80be379a8",
+      "originalCandidateId": "l4b-dev-s05-05a-c1",
+      "originalIndex": 1,
+      "position": 4
+    },
+    {
+      "comparisonId": "q770195e3a9cffe9a5ece",
+      "originalCandidateId": "l4b-dev-s05-05a-c8",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "comparisonId": "q58e8ec345c4d52b2431f",
+      "originalCandidateId": "l4b-dev-s05-05a-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "q21b4ade83e06a5d48814",
+      "originalCandidateId": "l4b-dev-s05-05a-c7",
+      "originalIndex": 7,
+      "position": 7
+    },
+    {
+      "comparisonId": "qa5e16837e496ce61e01c",
+      "originalCandidateId": "l4b-dev-s05-05a-c5",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "comparisonId": "q0973887e80082cbb2d03",
+      "originalCandidateId": "l4b-dev-s05-05b-c2",
+      "originalIndex": 2,
+      "position": 1
+    },
+    {
+      "comparisonId": "qddfacfffc92c8b1c5725",
+      "originalCandidateId": "l4b-dev-s05-05b-c5",
+      "originalIndex": 5,
+      "position": 2
+    },
+    {
+      "comparisonId": "qe3adc380230198b8b97d",
+      "originalCandidateId": "l4b-dev-s05-05b-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "q30facf21aa52c234971b",
+      "originalCandidateId": "l4b-dev-s05-05b-c4",
+      "originalIndex": 4,
+      "position": 4
+    },
+    {
+      "comparisonId": "qc5354e4a0cc3e2d30299",
+      "originalCandidateId": "l4b-dev-s05-05b-c8",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "comparisonId": "q12e1557c8d49afced4d8",
+      "originalCandidateId": "l4b-dev-s05-05b-c3",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "comparisonId": "q182dd9d8f755a920d04f",
+      "originalCandidateId": "l4b-dev-s05-05b-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "q6d59450e9532d54b7ebc",
+      "originalCandidateId": "l4b-dev-s05-05b-c1",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "comparisonId": "qfb401069cf30c1726880",
+      "originalCandidateId": "l4b-dev-s05-06a-c5",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "comparisonId": "q7c4a33bde06a3e78ddaf",
+      "originalCandidateId": "l4b-dev-s05-06a-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "q3a0bd2ad44fcf23e35ce",
+      "originalCandidateId": "l4b-dev-s05-06a-c4",
+      "originalIndex": 4,
+      "position": 3
+    },
+    {
+      "comparisonId": "qeebe91ef6c7301c5685e",
+      "originalCandidateId": "l4b-dev-s05-06a-c8",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "comparisonId": "q23465f100421deb7a1c4",
+      "originalCandidateId": "l4b-dev-s05-06a-c7",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "comparisonId": "q3f862b2e8301fafde8e8",
+      "originalCandidateId": "l4b-dev-s05-06a-c3",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "comparisonId": "q3fc20e80987d79a6c210",
+      "originalCandidateId": "l4b-dev-s05-06a-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "qcf4c404ae32ceb98c1b1",
+      "originalCandidateId": "l4b-dev-s05-06a-c2",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "comparisonId": "q7e92747cc8d0f5e8c689",
+      "originalCandidateId": "l4b-dev-s05-06b-c3",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "comparisonId": "q8e560138deda32d2986c",
+      "originalCandidateId": "l4b-dev-s05-06b-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "q1f6dd82dcb6f0923993d",
+      "originalCandidateId": "l4b-dev-s05-06b-c8",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "comparisonId": "qdd91465248ef49694a8c",
+      "originalCandidateId": "l4b-dev-s05-06b-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "q5738120f8bb94647bec9",
+      "originalCandidateId": "l4b-dev-s05-06b-c7",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "comparisonId": "q56bbd50c56689fe732d1",
+      "originalCandidateId": "l4b-dev-s05-06b-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "q215d48d62b16efae5c09",
+      "originalCandidateId": "l4b-dev-s05-06b-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "q5c4ae90c30c39c0c4b91",
+      "originalCandidateId": "l4b-dev-s05-06b-c5",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "comparisonId": "q5199f85b8f4ab3602f5b",
+      "originalCandidateId": "l4b-dev-s06-01a-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "q26f4b8e37ab0b258acef",
+      "originalCandidateId": "l4b-dev-s06-01a-c8",
+      "originalIndex": 8,
+      "position": 2
+    },
+    {
+      "comparisonId": "q34f0930affb0138961df",
+      "originalCandidateId": "l4b-dev-s06-01a-c1",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "comparisonId": "q76293d0d4c7c48c45f77",
+      "originalCandidateId": "l4b-dev-s06-01a-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "qa1e2bcff199496c4e252",
+      "originalCandidateId": "l4b-dev-s06-01a-c5",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "comparisonId": "qf2bd40c5709768d46eae",
+      "originalCandidateId": "l4b-dev-s06-01a-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "q23f29a39ee183e4b2abd",
+      "originalCandidateId": "l4b-dev-s06-01a-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "q63ed86a120808e1cba0f",
+      "originalCandidateId": "l4b-dev-s06-01a-c3",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "comparisonId": "qbf2fad204c3899184a54",
+      "originalCandidateId": "l4b-dev-s06-01b-c1",
+      "originalIndex": 1,
+      "position": 1
+    },
+    {
+      "comparisonId": "q27e50a41b0383fa89737",
+      "originalCandidateId": "l4b-dev-s06-01b-c6",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "comparisonId": "q0b53a408895d087317fc",
+      "originalCandidateId": "l4b-dev-s06-01b-c8",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "comparisonId": "q373d26416fa0d88a94d5",
+      "originalCandidateId": "l4b-dev-s06-01b-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "q42de8c601d4aa7d0193c",
+      "originalCandidateId": "l4b-dev-s06-01b-c4",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "comparisonId": "q78925488cc063d62fd83",
+      "originalCandidateId": "l4b-dev-s06-01b-c3",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "comparisonId": "qfcb08c5a9612f962b720",
+      "originalCandidateId": "l4b-dev-s06-01b-c5",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "comparisonId": "qa20b3b7e7da754fbdd6c",
+      "originalCandidateId": "l4b-dev-s06-01b-c7",
+      "originalIndex": 7,
+      "position": 8
+    },
+    {
+      "comparisonId": "q98f4736f46b38b0ee8d4",
+      "originalCandidateId": "l4b-dev-s06-02a-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "q1658f15674ce17c81dd9",
+      "originalCandidateId": "l4b-dev-s06-02a-c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "comparisonId": "q7edddef7d57e7524836d",
+      "originalCandidateId": "l4b-dev-s06-02a-c5",
+      "originalIndex": 5,
+      "position": 3
+    },
+    {
+      "comparisonId": "q9c24f4ed38a9f2ba4430",
+      "originalCandidateId": "l4b-dev-s06-02a-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "q42cc1f2bdee94acef08c",
+      "originalCandidateId": "l4b-dev-s06-02a-c8",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "comparisonId": "qaadbad02f18b1d0f27e7",
+      "originalCandidateId": "l4b-dev-s06-02a-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "q6581699277cf4bda747f",
+      "originalCandidateId": "l4b-dev-s06-02a-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "q6b628430d553da563075",
+      "originalCandidateId": "l4b-dev-s06-02a-c1",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "comparisonId": "q58585a48f73ee0e241b4",
+      "originalCandidateId": "l4b-dev-s06-02b-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "q833fa3315340a672ff3e",
+      "originalCandidateId": "l4b-dev-s06-02b-c2",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "comparisonId": "qc0e7f834c22719933556",
+      "originalCandidateId": "l4b-dev-s06-02b-c5",
+      "originalIndex": 5,
+      "position": 3
+    },
+    {
+      "comparisonId": "q31f36cc05c11edb53e82",
+      "originalCandidateId": "l4b-dev-s06-02b-c6",
+      "originalIndex": 6,
+      "position": 4
+    },
+    {
+      "comparisonId": "q6d5799012681a22f0688",
+      "originalCandidateId": "l4b-dev-s06-02b-c3",
+      "originalIndex": 3,
+      "position": 5
+    },
+    {
+      "comparisonId": "qfe71bb4d87600179d896",
+      "originalCandidateId": "l4b-dev-s06-02b-c1",
+      "originalIndex": 1,
+      "position": 6
+    },
+    {
+      "comparisonId": "qc88a287bf11a9242f6a8",
+      "originalCandidateId": "l4b-dev-s06-02b-c8",
+      "originalIndex": 8,
+      "position": 7
+    },
+    {
+      "comparisonId": "q7df3ab5f1afe524241e1",
+      "originalCandidateId": "l4b-dev-s06-02b-c7",
+      "originalIndex": 7,
+      "position": 8
+    },
+    {
+      "comparisonId": "qc439314f6f47956e3f0f",
+      "originalCandidateId": "l4b-dev-s06-03a-c5",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "comparisonId": "qf4fbbb0844dd93185523",
+      "originalCandidateId": "l4b-dev-s06-03a-c4",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "comparisonId": "q998919614554d9dc8f54",
+      "originalCandidateId": "l4b-dev-s06-03a-c3",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "comparisonId": "q0a4fb7db877abc9a7297",
+      "originalCandidateId": "l4b-dev-s06-03a-c6",
+      "originalIndex": 6,
+      "position": 4
+    },
+    {
+      "comparisonId": "q1a05bdd91b7782f1e050",
+      "originalCandidateId": "l4b-dev-s06-03a-c2",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "comparisonId": "q773cbfd384a7f969f13f",
+      "originalCandidateId": "l4b-dev-s06-03a-c8",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "comparisonId": "q1c056f9e3b7e7283055b",
+      "originalCandidateId": "l4b-dev-s06-03a-c1",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "comparisonId": "qe6830b6fcdb56355fadf",
+      "originalCandidateId": "l4b-dev-s06-03a-c7",
+      "originalIndex": 7,
+      "position": 8
+    },
+    {
+      "comparisonId": "q75be15a899a07b6caa04",
+      "originalCandidateId": "l4b-dev-s06-03b-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "q9967b60a1d14409d5223",
+      "originalCandidateId": "l4b-dev-s06-03b-c8",
+      "originalIndex": 8,
+      "position": 2
+    },
+    {
+      "comparisonId": "qdab175b207087e3f6fa2",
+      "originalCandidateId": "l4b-dev-s06-03b-c3",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "comparisonId": "qbc5cbdf03a8fe7933520",
+      "originalCandidateId": "l4b-dev-s06-03b-c4",
+      "originalIndex": 4,
+      "position": 4
+    },
+    {
+      "comparisonId": "q668ba9e13a4f709ef64b",
+      "originalCandidateId": "l4b-dev-s06-03b-c5",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "comparisonId": "qdafaaae9d45851126d06",
+      "originalCandidateId": "l4b-dev-s06-03b-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "q41a892303dc11c43c32a",
+      "originalCandidateId": "l4b-dev-s06-03b-c2",
+      "originalIndex": 2,
+      "position": 7
+    },
+    {
+      "comparisonId": "q072e547d66fe0a96e607",
+      "originalCandidateId": "l4b-dev-s06-03b-c1",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "comparisonId": "q3c3521e98a1d555a5a0e",
+      "originalCandidateId": "l4b-dev-s06-04a-c2",
+      "originalIndex": 2,
+      "position": 1
+    },
+    {
+      "comparisonId": "q68d9fc2497ff10b04856",
+      "originalCandidateId": "l4b-dev-s06-04a-c8",
+      "originalIndex": 8,
+      "position": 2
+    },
+    {
+      "comparisonId": "q893e9462ac16b524fe8c",
+      "originalCandidateId": "l4b-dev-s06-04a-c4",
+      "originalIndex": 4,
+      "position": 3
+    },
+    {
+      "comparisonId": "qebb783fa4e1021469904",
+      "originalCandidateId": "l4b-dev-s06-04a-c5",
+      "originalIndex": 5,
+      "position": 4
+    },
+    {
+      "comparisonId": "q2f02363fe367110c149b",
+      "originalCandidateId": "l4b-dev-s06-04a-c7",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "comparisonId": "q2b80a950183870c8b343",
+      "originalCandidateId": "l4b-dev-s06-04a-c3",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "comparisonId": "qefe55cb619a71532429b",
+      "originalCandidateId": "l4b-dev-s06-04a-c1",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "comparisonId": "q27a4fb790befcb74c727",
+      "originalCandidateId": "l4b-dev-s06-04a-c6",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "comparisonId": "q1942d7a9332b2aa5b24a",
+      "originalCandidateId": "l4b-dev-s06-04b-c2",
+      "originalIndex": 2,
+      "position": 1
+    },
+    {
+      "comparisonId": "q98fd3dc0e7a6e2b89ab3",
+      "originalCandidateId": "l4b-dev-s06-04b-c8",
+      "originalIndex": 8,
+      "position": 2
+    },
+    {
+      "comparisonId": "q8ebb53977ca1364bdd0f",
+      "originalCandidateId": "l4b-dev-s06-04b-c6",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "comparisonId": "q2b1f39531c7d802ed341",
+      "originalCandidateId": "l4b-dev-s06-04b-c7",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "comparisonId": "qf1e6e6971b779a571917",
+      "originalCandidateId": "l4b-dev-s06-04b-c5",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "comparisonId": "q901f380203933e8d5b25",
+      "originalCandidateId": "l4b-dev-s06-04b-c4",
+      "originalIndex": 4,
+      "position": 6
+    },
+    {
+      "comparisonId": "q74fac0d61bbc67611681",
+      "originalCandidateId": "l4b-dev-s06-04b-c1",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "comparisonId": "q37b7327acd5bb72ceb4c",
+      "originalCandidateId": "l4b-dev-s06-04b-c3",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "comparisonId": "qaa5ac821d3a653b566d8",
+      "originalCandidateId": "l4b-dev-s06-05a-c3",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "comparisonId": "qf74165ff0bf4ac6bbd39",
+      "originalCandidateId": "l4b-dev-s06-05a-c6",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "comparisonId": "q2af02d3823f7ee32d881",
+      "originalCandidateId": "l4b-dev-s06-05a-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "q97f631e75ecc1018a416",
+      "originalCandidateId": "l4b-dev-s06-05a-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "qa456e17d41d7a7620b9d",
+      "originalCandidateId": "l4b-dev-s06-05a-c4",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "comparisonId": "q5ec0c4d6bd5d1c6d9560",
+      "originalCandidateId": "l4b-dev-s06-05a-c8",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "comparisonId": "q8cdd713bfa5d554c6dfe",
+      "originalCandidateId": "l4b-dev-s06-05a-c5",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "comparisonId": "q084492da801c36dd223d",
+      "originalCandidateId": "l4b-dev-s06-05a-c1",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "comparisonId": "q17e980b6c8f81f6ca57d",
+      "originalCandidateId": "l4b-dev-s06-05b-c1",
+      "originalIndex": 1,
+      "position": 1
+    },
+    {
+      "comparisonId": "q07c8aced9df999bbb9de",
+      "originalCandidateId": "l4b-dev-s06-05b-c6",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "comparisonId": "qa7c9260feabf2f4e9db6",
+      "originalCandidateId": "l4b-dev-s06-05b-c3",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "comparisonId": "q7ba8afeea2dd1b9414a4",
+      "originalCandidateId": "l4b-dev-s06-05b-c5",
+      "originalIndex": 5,
+      "position": 4
+    },
+    {
+      "comparisonId": "q1be513b4d031e0890b58",
+      "originalCandidateId": "l4b-dev-s06-05b-c7",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "comparisonId": "q85d43631fb46c3c66843",
+      "originalCandidateId": "l4b-dev-s06-05b-c8",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "comparisonId": "q952fac400f1128e29954",
+      "originalCandidateId": "l4b-dev-s06-05b-c2",
+      "originalIndex": 2,
+      "position": 7
+    },
+    {
+      "comparisonId": "q941f292e3e13d0200245",
+      "originalCandidateId": "l4b-dev-s06-05b-c4",
+      "originalIndex": 4,
+      "position": 8
+    },
+    {
+      "comparisonId": "qae26d1a7837665e87585",
+      "originalCandidateId": "l4b-dev-s06-06a-c8",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "comparisonId": "q1b46028f44cb0e99c84e",
+      "originalCandidateId": "l4b-dev-s06-06a-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "q2d0d323a33953cd58bb1",
+      "originalCandidateId": "l4b-dev-s06-06a-c5",
+      "originalIndex": 5,
+      "position": 3
+    },
+    {
+      "comparisonId": "q69f87b38fa896d5f5a25",
+      "originalCandidateId": "l4b-dev-s06-06a-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "qcb52db0a3a3eda131cc6",
+      "originalCandidateId": "l4b-dev-s06-06a-c3",
+      "originalIndex": 3,
+      "position": 5
+    },
+    {
+      "comparisonId": "qe59f3b32fc9660c11766",
+      "originalCandidateId": "l4b-dev-s06-06a-c7",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "comparisonId": "q4ac14cb0ff2dbc8ab115",
+      "originalCandidateId": "l4b-dev-s06-06a-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "q6fb5ffd8beb81ba8b327",
+      "originalCandidateId": "l4b-dev-s06-06a-c4",
+      "originalIndex": 4,
+      "position": 8
+    },
+    {
+      "comparisonId": "q56d68e40ca4955e8af8f",
+      "originalCandidateId": "l4b-dev-s06-06b-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "q37a68da2abc6f929c8c4",
+      "originalCandidateId": "l4b-dev-s06-06b-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "q5ffd890b5a8ed07503fc",
+      "originalCandidateId": "l4b-dev-s06-06b-c4",
+      "originalIndex": 4,
+      "position": 3
+    },
+    {
+      "comparisonId": "q0664365464bda08c038f",
+      "originalCandidateId": "l4b-dev-s06-06b-c6",
+      "originalIndex": 6,
+      "position": 4
+    },
+    {
+      "comparisonId": "qa3117f15c79a46d95792",
+      "originalCandidateId": "l4b-dev-s06-06b-c5",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "comparisonId": "q0b646f086a820a98b4ca",
+      "originalCandidateId": "l4b-dev-s06-06b-c2",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "comparisonId": "qbcc2fe1e1f56cfbaa3b2",
+      "originalCandidateId": "l4b-dev-s06-06b-c8",
+      "originalIndex": 8,
+      "position": 7
+    },
+    {
+      "comparisonId": "q2714256854bd2fbec138",
+      "originalCandidateId": "l4b-dev-s06-06b-c3",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "comparisonId": "qd69d64187f43a06abe8c",
+      "originalCandidateId": "l4b-dev-s07-01a-c5",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "comparisonId": "q5aeb43fe4d11634a1d4f",
+      "originalCandidateId": "l4b-dev-s07-01a-c8",
+      "originalIndex": 8,
+      "position": 2
+    },
+    {
+      "comparisonId": "q471e53dd3d4b05250dec",
+      "originalCandidateId": "l4b-dev-s07-01a-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "qb017c4d218d10d0528d6",
+      "originalCandidateId": "l4b-dev-s07-01a-c6",
+      "originalIndex": 6,
+      "position": 4
+    },
+    {
+      "comparisonId": "q68179a396163de5940e8",
+      "originalCandidateId": "l4b-dev-s07-01a-c2",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "comparisonId": "q1a39e377ead8363d291c",
+      "originalCandidateId": "l4b-dev-s07-01a-c1",
+      "originalIndex": 1,
+      "position": 6
+    },
+    {
+      "comparisonId": "q418ba92700097a41f22d",
+      "originalCandidateId": "l4b-dev-s07-01a-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "q74688778ace0da2b98eb",
+      "originalCandidateId": "l4b-dev-s07-01a-c3",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "comparisonId": "qcfffb4643e99788b177e",
+      "originalCandidateId": "l4b-dev-s07-01b-c5",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "comparisonId": "qa8b72ba7cb1721739f66",
+      "originalCandidateId": "l4b-dev-s07-01b-c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "comparisonId": "q4d847ab9ab7261fafec7",
+      "originalCandidateId": "l4b-dev-s07-01b-c4",
+      "originalIndex": 4,
+      "position": 3
+    },
+    {
+      "comparisonId": "q95974cc7e20c5f5d27e0",
+      "originalCandidateId": "l4b-dev-s07-01b-c7",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "comparisonId": "qa6ed9720d89534467419",
+      "originalCandidateId": "l4b-dev-s07-01b-c8",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "comparisonId": "qbb6cb49663a653a2977e",
+      "originalCandidateId": "l4b-dev-s07-01b-c1",
+      "originalIndex": 1,
+      "position": 6
+    },
+    {
+      "comparisonId": "q15d902de62bfbff64814",
+      "originalCandidateId": "l4b-dev-s07-01b-c2",
+      "originalIndex": 2,
+      "position": 7
+    },
+    {
+      "comparisonId": "q59043c7dbde4f6efce19",
+      "originalCandidateId": "l4b-dev-s07-01b-c6",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "comparisonId": "qd044fd5c0b9af1d79757",
+      "originalCandidateId": "l4b-dev-s07-02a-c2",
+      "originalIndex": 2,
+      "position": 1
+    },
+    {
+      "comparisonId": "q0b833dbc39f6ea37b37d",
+      "originalCandidateId": "l4b-dev-s07-02a-c6",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "comparisonId": "q14fd23489ca882818a69",
+      "originalCandidateId": "l4b-dev-s07-02a-c3",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "comparisonId": "q12634977d22980cfae97",
+      "originalCandidateId": "l4b-dev-s07-02a-c1",
+      "originalIndex": 1,
+      "position": 4
+    },
+    {
+      "comparisonId": "qb6c95f3a1c8e520a7993",
+      "originalCandidateId": "l4b-dev-s07-02a-c7",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "comparisonId": "q138f59b2472caf9da909",
+      "originalCandidateId": "l4b-dev-s07-02a-c4",
+      "originalIndex": 4,
+      "position": 6
+    },
+    {
+      "comparisonId": "qf4c949937d77a80f9425",
+      "originalCandidateId": "l4b-dev-s07-02a-c5",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "comparisonId": "q53bf24e9117f910c74e7",
+      "originalCandidateId": "l4b-dev-s07-02a-c8",
+      "originalIndex": 8,
+      "position": 8
+    },
+    {
+      "comparisonId": "q1d729286d9aee186a4f9",
+      "originalCandidateId": "l4b-dev-s07-02b-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "qed03c470320e6c43807e",
+      "originalCandidateId": "l4b-dev-s07-02b-c8",
+      "originalIndex": 8,
+      "position": 2
+    },
+    {
+      "comparisonId": "q708744b7e1aaace601e6",
+      "originalCandidateId": "l4b-dev-s07-02b-c3",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "comparisonId": "q1380f8f09676170b0819",
+      "originalCandidateId": "l4b-dev-s07-02b-c4",
+      "originalIndex": 4,
+      "position": 4
+    },
+    {
+      "comparisonId": "qc3d4bafa15c0a294d70b",
+      "originalCandidateId": "l4b-dev-s07-02b-c5",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "comparisonId": "q895060a56e1dcdab7bdf",
+      "originalCandidateId": "l4b-dev-s07-02b-c1",
+      "originalIndex": 1,
+      "position": 6
+    },
+    {
+      "comparisonId": "q597006882e1cfd3c0961",
+      "originalCandidateId": "l4b-dev-s07-02b-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "qd306f4f762384238a98f",
+      "originalCandidateId": "l4b-dev-s07-02b-c2",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "comparisonId": "q89c6d947c89049866143",
+      "originalCandidateId": "l4b-dev-s07-03a-c8",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "comparisonId": "q02ffae9d9111a923ed6d",
+      "originalCandidateId": "l4b-dev-s07-03a-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "q86a92e5f08ae464805a9",
+      "originalCandidateId": "l4b-dev-s07-03a-c3",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "comparisonId": "q55dc9934e148c31e4df6",
+      "originalCandidateId": "l4b-dev-s07-03a-c5",
+      "originalIndex": 5,
+      "position": 4
+    },
+    {
+      "comparisonId": "q268316a64b1b04b730c6",
+      "originalCandidateId": "l4b-dev-s07-03a-c4",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "comparisonId": "q75898d7df83353499c8e",
+      "originalCandidateId": "l4b-dev-s07-03a-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "q5a0faf39a89eb3436a12",
+      "originalCandidateId": "l4b-dev-s07-03a-c7",
+      "originalIndex": 7,
+      "position": 7
+    },
+    {
+      "comparisonId": "qf51203f6d79362d0fc27",
+      "originalCandidateId": "l4b-dev-s07-03a-c2",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "comparisonId": "q8fd23768ab57e76df387",
+      "originalCandidateId": "l4b-dev-s07-03b-c3",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "comparisonId": "qc87618d27f47e74d5f4b",
+      "originalCandidateId": "l4b-dev-s07-03b-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "q2f5a57e19cd609da6c26",
+      "originalCandidateId": "l4b-dev-s07-03b-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "q0443b8b5ffd889f9ed4d",
+      "originalCandidateId": "l4b-dev-s07-03b-c5",
+      "originalIndex": 5,
+      "position": 4
+    },
+    {
+      "comparisonId": "q2c9c470ff9315728333d",
+      "originalCandidateId": "l4b-dev-s07-03b-c6",
+      "originalIndex": 6,
+      "position": 5
+    },
+    {
+      "comparisonId": "q7a904f103432653e6420",
+      "originalCandidateId": "l4b-dev-s07-03b-c8",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "comparisonId": "qbeea17377cbbd36fdc4e",
+      "originalCandidateId": "l4b-dev-s07-03b-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "qe4c5a13a618dba8c83bd",
+      "originalCandidateId": "l4b-dev-s07-03b-c2",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "comparisonId": "q6ce5217c01445ed772a0",
+      "originalCandidateId": "l4b-dev-s07-04a-c2",
+      "originalIndex": 2,
+      "position": 1
+    },
+    {
+      "comparisonId": "qca7a11087ecbedf32a17",
+      "originalCandidateId": "l4b-dev-s07-04a-c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "comparisonId": "qd58e83acde0ff13a2961",
+      "originalCandidateId": "l4b-dev-s07-04a-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "q818bc7fe85995b50aefb",
+      "originalCandidateId": "l4b-dev-s07-04a-c8",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "comparisonId": "qff9409133a6b4cb3b241",
+      "originalCandidateId": "l4b-dev-s07-04a-c4",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "comparisonId": "q6668f595dc87b45ce539",
+      "originalCandidateId": "l4b-dev-s07-04a-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "qd337bfd74dd927842ee9",
+      "originalCandidateId": "l4b-dev-s07-04a-c1",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "comparisonId": "qa57a603b9ac4adb27927",
+      "originalCandidateId": "l4b-dev-s07-04a-c5",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "comparisonId": "qfe6446b929fa2a9fe9d1",
+      "originalCandidateId": "l4b-dev-s07-04b-c1",
+      "originalIndex": 1,
+      "position": 1
+    },
+    {
+      "comparisonId": "q4fb63f7fe678a6eddb66",
+      "originalCandidateId": "l4b-dev-s07-04b-c4",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "comparisonId": "q0070604f35d5555af797",
+      "originalCandidateId": "l4b-dev-s07-04b-c6",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "comparisonId": "q99ab1365a61718ca57b2",
+      "originalCandidateId": "l4b-dev-s07-04b-c7",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "comparisonId": "qda65de0776662bb2c6ee",
+      "originalCandidateId": "l4b-dev-s07-04b-c3",
+      "originalIndex": 3,
+      "position": 5
+    },
+    {
+      "comparisonId": "qf5e28d82faf0beb5446f",
+      "originalCandidateId": "l4b-dev-s07-04b-c2",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "comparisonId": "q3cbcb56ddbe5904aeb05",
+      "originalCandidateId": "l4b-dev-s07-04b-c5",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "comparisonId": "qd6ea28081f6f8cda3742",
+      "originalCandidateId": "l4b-dev-s07-04b-c8",
+      "originalIndex": 8,
+      "position": 8
+    },
+    {
+      "comparisonId": "q01c4b5b7c16ab8ad583a",
+      "originalCandidateId": "l4b-dev-s07-05a-c1",
+      "originalIndex": 1,
+      "position": 1
+    },
+    {
+      "comparisonId": "q4fbc8187ef052e7909c7",
+      "originalCandidateId": "l4b-dev-s07-05a-c8",
+      "originalIndex": 8,
+      "position": 2
+    },
+    {
+      "comparisonId": "qaa7f62c557cee8a1bcb8",
+      "originalCandidateId": "l4b-dev-s07-05a-c3",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "comparisonId": "q82a9254cf87a6af8b759",
+      "originalCandidateId": "l4b-dev-s07-05a-c4",
+      "originalIndex": 4,
+      "position": 4
+    },
+    {
+      "comparisonId": "q599835dd5d67de59f5b4",
+      "originalCandidateId": "l4b-dev-s07-05a-c7",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "comparisonId": "q4ebfa82412dcc4129c58",
+      "originalCandidateId": "l4b-dev-s07-05a-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "q754d4144198a569fa1a4",
+      "originalCandidateId": "l4b-dev-s07-05a-c5",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "comparisonId": "q0d2df5642739088807ce",
+      "originalCandidateId": "l4b-dev-s07-05a-c2",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "comparisonId": "q4bf4de895acc790b9b80",
+      "originalCandidateId": "l4b-dev-s07-05b-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "q1369afe0a1d85d85ee71",
+      "originalCandidateId": "l4b-dev-s07-05b-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "q57ea8d341b67156ac841",
+      "originalCandidateId": "l4b-dev-s07-05b-c4",
+      "originalIndex": 4,
+      "position": 3
+    },
+    {
+      "comparisonId": "q3822ce68475f5883ba31",
+      "originalCandidateId": "l4b-dev-s07-05b-c6",
+      "originalIndex": 6,
+      "position": 4
+    },
+    {
+      "comparisonId": "qa7eeb0b70fad95d354ac",
+      "originalCandidateId": "l4b-dev-s07-05b-c8",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "comparisonId": "q6494426624316f3e8aac",
+      "originalCandidateId": "l4b-dev-s07-05b-c2",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "comparisonId": "qba15790640df1d151039",
+      "originalCandidateId": "l4b-dev-s07-05b-c5",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "comparisonId": "q26a0487141951b647ab8",
+      "originalCandidateId": "l4b-dev-s07-05b-c3",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "comparisonId": "qa4f592f49fd697e8a39e",
+      "originalCandidateId": "l4b-dev-s07-06a-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "q17dd24e1f06ad5fcc545",
+      "originalCandidateId": "l4b-dev-s07-06a-c4",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "comparisonId": "qe9f782188200bacf7cb0",
+      "originalCandidateId": "l4b-dev-s07-06a-c5",
+      "originalIndex": 5,
+      "position": 3
+    },
+    {
+      "comparisonId": "q4ed98654c6a01c260fe4",
+      "originalCandidateId": "l4b-dev-s07-06a-c3",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "comparisonId": "qed316e24bfd85624da7a",
+      "originalCandidateId": "l4b-dev-s07-06a-c1",
+      "originalIndex": 1,
+      "position": 5
+    },
+    {
+      "comparisonId": "q48ea1e09521bccf096f0",
+      "originalCandidateId": "l4b-dev-s07-06a-c2",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "comparisonId": "qb46fa2ee5d42a251763e",
+      "originalCandidateId": "l4b-dev-s07-06a-c8",
+      "originalIndex": 8,
+      "position": 7
+    },
+    {
+      "comparisonId": "q681bf7448aa45f48ad0a",
+      "originalCandidateId": "l4b-dev-s07-06a-c6",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "comparisonId": "qf7e138db723e05a57763",
+      "originalCandidateId": "l4b-dev-s07-06b-c6",
+      "originalIndex": 6,
+      "position": 1
+    },
+    {
+      "comparisonId": "q226fcfe1a78053316ab5",
+      "originalCandidateId": "l4b-dev-s07-06b-c5",
+      "originalIndex": 5,
+      "position": 2
+    },
+    {
+      "comparisonId": "q81a5b9866b9c960bd843",
+      "originalCandidateId": "l4b-dev-s07-06b-c2",
+      "originalIndex": 2,
+      "position": 3
+    },
+    {
+      "comparisonId": "qbafe3f909c118cbf531e",
+      "originalCandidateId": "l4b-dev-s07-06b-c8",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "comparisonId": "q9c50dd6078cd68b08efc",
+      "originalCandidateId": "l4b-dev-s07-06b-c1",
+      "originalIndex": 1,
+      "position": 5
+    },
+    {
+      "comparisonId": "qd1c4bde3da02386f9800",
+      "originalCandidateId": "l4b-dev-s07-06b-c7",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "comparisonId": "q64c042c0e1d0103c3351",
+      "originalCandidateId": "l4b-dev-s07-06b-c3",
+      "originalIndex": 3,
+      "position": 7
+    },
+    {
+      "comparisonId": "qfe593e3bc53a6e56b4b3",
+      "originalCandidateId": "l4b-dev-s07-06b-c4",
+      "originalIndex": 4,
+      "position": 8
+    },
+    {
+      "comparisonId": "qdda4d64d491b886c0d62",
+      "originalCandidateId": "l4b-dev-s08-01a-c5",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "comparisonId": "q5cc464e9b93b88aa9b97",
+      "originalCandidateId": "l4b-dev-s08-01a-c8",
+      "originalIndex": 8,
+      "position": 2
+    },
+    {
+      "comparisonId": "q5f660899e68f7e3fd679",
+      "originalCandidateId": "l4b-dev-s08-01a-c1",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "comparisonId": "q173ff2ad242c8aa27d04",
+      "originalCandidateId": "l4b-dev-s08-01a-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "q4d78d54686987d159e3f",
+      "originalCandidateId": "l4b-dev-s08-01a-c4",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "comparisonId": "qea27d4ac759408222545",
+      "originalCandidateId": "l4b-dev-s08-01a-c3",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "comparisonId": "qeb1c9aa4c5606abded91",
+      "originalCandidateId": "l4b-dev-s08-01a-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "q54f5e672cd16a9860622",
+      "originalCandidateId": "l4b-dev-s08-01a-c7",
+      "originalIndex": 7,
+      "position": 8
+    },
+    {
+      "comparisonId": "q1d39e8fe54a40e6915c5",
+      "originalCandidateId": "l4b-dev-s08-01b-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "q9265e562136cea722573",
+      "originalCandidateId": "l4b-dev-s08-01b-c2",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "comparisonId": "q1c267c248b20f19b3993",
+      "originalCandidateId": "l4b-dev-s08-01b-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "q6763222f12641625d493",
+      "originalCandidateId": "l4b-dev-s08-01b-c3",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "comparisonId": "qf964975b2d8b4ab43770",
+      "originalCandidateId": "l4b-dev-s08-01b-c8",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "comparisonId": "q49273fa77a9d75d2f6f4",
+      "originalCandidateId": "l4b-dev-s08-01b-c5",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "comparisonId": "q1736fd4f893cafce9833",
+      "originalCandidateId": "l4b-dev-s08-01b-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "q98ff2d8220f42ad810bd",
+      "originalCandidateId": "l4b-dev-s08-01b-c1",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "comparisonId": "q398c33cd0581ea0cc8de",
+      "originalCandidateId": "l4b-dev-s08-02a-c3",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "comparisonId": "q5dd5eff7413763d61eb6",
+      "originalCandidateId": "l4b-dev-s08-02a-c4",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "comparisonId": "q7f9f5493e1d1918e9b63",
+      "originalCandidateId": "l4b-dev-s08-02a-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "qb1d6b4ca853e258603dc",
+      "originalCandidateId": "l4b-dev-s08-02a-c2",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "comparisonId": "q1e4f1208783d9712d359",
+      "originalCandidateId": "l4b-dev-s08-02a-c8",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "comparisonId": "q68b237169a5640472bd6",
+      "originalCandidateId": "l4b-dev-s08-02a-c6",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "comparisonId": "qa2a31a54361934b872b6",
+      "originalCandidateId": "l4b-dev-s08-02a-c1",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "comparisonId": "qc99359bf6a601f281a69",
+      "originalCandidateId": "l4b-dev-s08-02a-c5",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "comparisonId": "q6c5f26d16d1314661ddd",
+      "originalCandidateId": "l4b-dev-s08-02b-c4",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "comparisonId": "q935f8ef1c9a2baa07d83",
+      "originalCandidateId": "l4b-dev-s08-02b-c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "comparisonId": "q8f0065f27b0f1ce85db9",
+      "originalCandidateId": "l4b-dev-s08-02b-c1",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "comparisonId": "qb6a51ec8c9a2b8860396",
+      "originalCandidateId": "l4b-dev-s08-02b-c5",
+      "originalIndex": 5,
+      "position": 4
+    },
+    {
+      "comparisonId": "q787e5d40ac32f784748b",
+      "originalCandidateId": "l4b-dev-s08-02b-c6",
+      "originalIndex": 6,
+      "position": 5
+    },
+    {
+      "comparisonId": "q6f6588f929b74fd5d31d",
+      "originalCandidateId": "l4b-dev-s08-02b-c7",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "comparisonId": "q391d793e6c00575d5c5a",
+      "originalCandidateId": "l4b-dev-s08-02b-c2",
+      "originalIndex": 2,
+      "position": 7
+    },
+    {
+      "comparisonId": "qabc3e0084d15e1a78a48",
+      "originalCandidateId": "l4b-dev-s08-02b-c8",
+      "originalIndex": 8,
+      "position": 8
+    },
+    {
+      "comparisonId": "q352686aa4385fb2e523e",
+      "originalCandidateId": "l4b-dev-s08-03a-c3",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "comparisonId": "q1af1f0db2c475ee7ad6f",
+      "originalCandidateId": "l4b-dev-s08-03a-c8",
+      "originalIndex": 8,
+      "position": 2
+    },
+    {
+      "comparisonId": "q066745ad995d0b13a492",
+      "originalCandidateId": "l4b-dev-s08-03a-c5",
+      "originalIndex": 5,
+      "position": 3
+    },
+    {
+      "comparisonId": "q8a35ab18745b0962b236",
+      "originalCandidateId": "l4b-dev-s08-03a-c6",
+      "originalIndex": 6,
+      "position": 4
+    },
+    {
+      "comparisonId": "q321ae3632bc8aa6c5c22",
+      "originalCandidateId": "l4b-dev-s08-03a-c2",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "comparisonId": "q4372bb61cf82c69553da",
+      "originalCandidateId": "l4b-dev-s08-03a-c4",
+      "originalIndex": 4,
+      "position": 6
+    },
+    {
+      "comparisonId": "qb26ab2dfa99b6c415971",
+      "originalCandidateId": "l4b-dev-s08-03a-c1",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "comparisonId": "qe2067a7aaa4fc822bc80",
+      "originalCandidateId": "l4b-dev-s08-03a-c7",
+      "originalIndex": 7,
+      "position": 8
+    },
+    {
+      "comparisonId": "q46475e0a7532b56f1b62",
+      "originalCandidateId": "l4b-dev-s08-03b-c1",
+      "originalIndex": 1,
+      "position": 1
+    },
+    {
+      "comparisonId": "qc38f94e3d555fb36ffa2",
+      "originalCandidateId": "l4b-dev-s08-03b-c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "comparisonId": "qe6ec0a730c456b59b950",
+      "originalCandidateId": "l4b-dev-s08-03b-c5",
+      "originalIndex": 5,
+      "position": 3
+    },
+    {
+      "comparisonId": "q16ef577383b01f3212f8",
+      "originalCandidateId": "l4b-dev-s08-03b-c6",
+      "originalIndex": 6,
+      "position": 4
+    },
+    {
+      "comparisonId": "q41e16aacced309ec4f41",
+      "originalCandidateId": "l4b-dev-s08-03b-c7",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "comparisonId": "q3bf93bb0e2ca39444305",
+      "originalCandidateId": "l4b-dev-s08-03b-c2",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "comparisonId": "q895fa70da99b04b89e84",
+      "originalCandidateId": "l4b-dev-s08-03b-c8",
+      "originalIndex": 8,
+      "position": 7
+    },
+    {
+      "comparisonId": "qdad0dbe721699d1db3ca",
+      "originalCandidateId": "l4b-dev-s08-03b-c4",
+      "originalIndex": 4,
+      "position": 8
+    },
+    {
+      "comparisonId": "qfe76f7ddf8398c3def85",
+      "originalCandidateId": "l4b-dev-s08-04a-c3",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "comparisonId": "q73dacf7f920e1034fb19",
+      "originalCandidateId": "l4b-dev-s08-04a-c1",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "comparisonId": "qa499c12d16413e5fbbd0",
+      "originalCandidateId": "l4b-dev-s08-04a-c6",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "comparisonId": "q5170c4c745b6a208a9c0",
+      "originalCandidateId": "l4b-dev-s08-04a-c8",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "comparisonId": "qd02560402cc7302a6784",
+      "originalCandidateId": "l4b-dev-s08-04a-c2",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "comparisonId": "qab6ee11ac43db3ad505f",
+      "originalCandidateId": "l4b-dev-s08-04a-c5",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "comparisonId": "q150dfa968a1b9e811cb1",
+      "originalCandidateId": "l4b-dev-s08-04a-c4",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "comparisonId": "qaaa7b4a08d8cc449cdea",
+      "originalCandidateId": "l4b-dev-s08-04a-c7",
+      "originalIndex": 7,
+      "position": 8
+    },
+    {
+      "comparisonId": "q15bdd012385d3c983833",
+      "originalCandidateId": "l4b-dev-s08-04b-c3",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "comparisonId": "q7943e866a7d40f5c3d1b",
+      "originalCandidateId": "l4b-dev-s08-04b-c5",
+      "originalIndex": 5,
+      "position": 2
+    },
+    {
+      "comparisonId": "qbed8242ae8c50d9dc301",
+      "originalCandidateId": "l4b-dev-s08-04b-c8",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "comparisonId": "q2de1b7437841a05eedd7",
+      "originalCandidateId": "l4b-dev-s08-04b-c1",
+      "originalIndex": 1,
+      "position": 4
+    },
+    {
+      "comparisonId": "qeb1994ec0af46f052c66",
+      "originalCandidateId": "l4b-dev-s08-04b-c7",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "comparisonId": "q0587aa0fa7219f19a182",
+      "originalCandidateId": "l4b-dev-s08-04b-c4",
+      "originalIndex": 4,
+      "position": 6
+    },
+    {
+      "comparisonId": "qa656465318f6b4116469",
+      "originalCandidateId": "l4b-dev-s08-04b-c2",
+      "originalIndex": 2,
+      "position": 7
+    },
+    {
+      "comparisonId": "q17bf53b0f318c02fab48",
+      "originalCandidateId": "l4b-dev-s08-04b-c6",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "comparisonId": "q327bcf8b99a1181434ab",
+      "originalCandidateId": "l4b-dev-s08-05a-c1",
+      "originalIndex": 1,
+      "position": 1
+    },
+    {
+      "comparisonId": "qa3d86b11478f8a0e4aad",
+      "originalCandidateId": "l4b-dev-s08-05a-c4",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "comparisonId": "q6b1ee40d006518226f5d",
+      "originalCandidateId": "l4b-dev-s08-05a-c7",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "comparisonId": "qe58030552945dafe69dc",
+      "originalCandidateId": "l4b-dev-s08-05a-c5",
+      "originalIndex": 5,
+      "position": 4
+    },
+    {
+      "comparisonId": "q24aba4c48fbd06e8614c",
+      "originalCandidateId": "l4b-dev-s08-05a-c2",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "comparisonId": "q82e9e5b4b9465d4cd3dd",
+      "originalCandidateId": "l4b-dev-s08-05a-c3",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "comparisonId": "q083b633ecab6e67ca07a",
+      "originalCandidateId": "l4b-dev-s08-05a-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "q73ea2d135fdfe2e22165",
+      "originalCandidateId": "l4b-dev-s08-05a-c8",
+      "originalIndex": 8,
+      "position": 8
+    },
+    {
+      "comparisonId": "q7774123e27d5e6af76f2",
+      "originalCandidateId": "l4b-dev-s08-05b-c7",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "comparisonId": "q9e0b7554cf5a3c395f12",
+      "originalCandidateId": "l4b-dev-s08-05b-c2",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "comparisonId": "q01bca89d68859c2f155c",
+      "originalCandidateId": "l4b-dev-s08-05b-c5",
+      "originalIndex": 5,
+      "position": 3
+    },
+    {
+      "comparisonId": "q160007dd69e27e64a23c",
+      "originalCandidateId": "l4b-dev-s08-05b-c1",
+      "originalIndex": 1,
+      "position": 4
+    },
+    {
+      "comparisonId": "qdd574ccfb5287341bedd",
+      "originalCandidateId": "l4b-dev-s08-05b-c8",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "comparisonId": "q1be0ab75d4116290bd0f",
+      "originalCandidateId": "l4b-dev-s08-05b-c3",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "comparisonId": "qc952435901d9d9f23789",
+      "originalCandidateId": "l4b-dev-s08-05b-c6",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "comparisonId": "qe1a87c6d8d65aed9f677",
+      "originalCandidateId": "l4b-dev-s08-05b-c4",
+      "originalIndex": 4,
+      "position": 8
+    },
+    {
+      "comparisonId": "q21d7765cb024f76dd917",
+      "originalCandidateId": "l4b-dev-s08-06a-c3",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "comparisonId": "qa35b6c1bd59181bc92a5",
+      "originalCandidateId": "l4b-dev-s08-06a-c6",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "comparisonId": "qc0fb21001e47ca39ad88",
+      "originalCandidateId": "l4b-dev-s08-06a-c5",
+      "originalIndex": 5,
+      "position": 3
+    },
+    {
+      "comparisonId": "q6cb189d485fa6f850fdb",
+      "originalCandidateId": "l4b-dev-s08-06a-c8",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "comparisonId": "q42d2ae730456614ffe21",
+      "originalCandidateId": "l4b-dev-s08-06a-c4",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "comparisonId": "q2c7aabb25f1ef1cdc14a",
+      "originalCandidateId": "l4b-dev-s08-06a-c2",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "comparisonId": "qeac2f5096af7a855f797",
+      "originalCandidateId": "l4b-dev-s08-06a-c7",
+      "originalIndex": 7,
+      "position": 7
+    },
+    {
+      "comparisonId": "q2ec7454903753cd5549b",
+      "originalCandidateId": "l4b-dev-s08-06a-c1",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "comparisonId": "qf238ff679d1c0ba577f3",
+      "originalCandidateId": "l4b-dev-s08-06b-c6",
+      "originalIndex": 6,
+      "position": 1
+    },
+    {
+      "comparisonId": "q29e9109e137d565c6771",
+      "originalCandidateId": "l4b-dev-s08-06b-c4",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "comparisonId": "q003d508ef2dc8df7edad",
+      "originalCandidateId": "l4b-dev-s08-06b-c8",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "comparisonId": "qb998c72a19802cc1dc67",
+      "originalCandidateId": "l4b-dev-s08-06b-c7",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "comparisonId": "qa6c656dfd80ec99a7e07",
+      "originalCandidateId": "l4b-dev-s08-06b-c1",
+      "originalIndex": 1,
+      "position": 5
+    },
+    {
+      "comparisonId": "q2a0bfe5f5fd7be18f91a",
+      "originalCandidateId": "l4b-dev-s08-06b-c2",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "comparisonId": "q930e2ce62ea4f3bf8c15",
+      "originalCandidateId": "l4b-dev-s08-06b-c5",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "comparisonId": "q30f8e73a6c1c25dac6f9",
+      "originalCandidateId": "l4b-dev-s08-06b-c3",
+      "originalIndex": 3,
+      "position": 8
+    }
+  ],
+  "trackR": [
+    {
+      "candidateId": "b956a94921d9426e63041",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "candidateId": "b70a036443e8dc786ff81",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "candidateId": "b7fed84cd97d2d64150a6",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "candidateId": "b898ab3244af06e3934e6",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "candidateId": "b132b0fcbc3f98961272e",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "candidateId": "b56dab0763f98e2b6d7b0",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "candidateId": "bf6e815e9c3347ea10e52",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "candidateId": "b328857786de4d98767a0",
+      "originalIndex": 7,
+      "position": 8
+    },
+    {
+      "candidateId": "b6a7304270fff5b73dc2e",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "candidateId": "becea6823749352a69d5e",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "candidateId": "b2c0b0e9b2fc00f2d2df5",
+      "originalIndex": 5,
+      "position": 3
+    },
+    {
+      "candidateId": "bd881bf6a871e1234aa81",
+      "originalIndex": 6,
+      "position": 4
+    },
+    {
+      "candidateId": "bed78ad22ee2ded2a01c1",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "candidateId": "b277955ab4df496fdd691",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "candidateId": "bc1dc74ee18472419e9b7",
+      "originalIndex": 8,
+      "position": 7
+    },
+    {
+      "candidateId": "bb5289c350a085b7f2b57",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "candidateId": "b12c0558d242562576f5d",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "candidateId": "b039208170f2b992c3c64",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "candidateId": "b67f32b711c757c5b27cf",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "candidateId": "b6c2a56750aed7c925922",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "candidateId": "b549417a3a8852f25a33f",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "candidateId": "b74a05420f77e4b4a1ea9",
+      "originalIndex": 4,
+      "position": 6
+    },
+    {
+      "candidateId": "b522a51809c17391b9951",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "candidateId": "b579225e3557cc40744d5",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "candidateId": "b7a3a903052e4cee4a2da",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "candidateId": "b15ded29c8bfd0e7f5a2e",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "candidateId": "b5e76ec97a0f83ac38562",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "candidateId": "b7955a9bcf9a94c0692dd",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "candidateId": "b7251ada7634f95e7cce3",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "candidateId": "bc086000afb6449d5ffd5",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "candidateId": "b4a0ef361075883d39bc3",
+      "originalIndex": 8,
+      "position": 7
+    },
+    {
+      "candidateId": "b66e71d6bc8f65b7ec3c3",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "candidateId": "bd59ae4f97c98f35a2182",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "candidateId": "bc164088d6b9d7d8d7702",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "candidateId": "b1c8cca5ae1c6149b6a47",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "candidateId": "b7ff502eba90f1d87d87a",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "candidateId": "b542592a91a7ca072db99",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "candidateId": "b151ad699fa3c87677cfe",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "candidateId": "bb0454f0386dd99e4f8ee",
+      "originalIndex": 3,
+      "position": 7
+    },
+    {
+      "candidateId": "b036e222297c591b75321",
+      "originalIndex": 8,
+      "position": 8
+    },
+    {
+      "candidateId": "b03f340fa4d9ab9a61330",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "candidateId": "bbc5a61b611051ed051c4",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "candidateId": "bda5c8ddc057d919c243e",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "candidateId": "b59c9c247c112e3608f20",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "candidateId": "bca2732995fdb995abcd2",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "candidateId": "b9ea8b2b57ad4cf6fb4de",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "candidateId": "bfa71c6e56d888e87dda5",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "candidateId": "b9111f2fca3063945a407",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "candidateId": "bb5f4e0a4ccb3be6095d9",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "candidateId": "b470fd2c0f30a2e528d0e",
+      "originalIndex": 5,
+      "position": 2
+    },
+    {
+      "candidateId": "bb798a1a0ef13fa2beda6",
+      "originalIndex": 4,
+      "position": 3
+    },
+    {
+      "candidateId": "b8077b412fe41bd3f386b",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "candidateId": "bf465b0ce63d63bcc54c7",
+      "originalIndex": 1,
+      "position": 5
+    },
+    {
+      "candidateId": "b7851f150e1391dd36212",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "candidateId": "bafb0665baf9328342303",
+      "originalIndex": 7,
+      "position": 7
+    },
+    {
+      "candidateId": "be7939ce7e71307ec06f7",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "candidateId": "b7f67a266957353128f54",
+      "originalIndex": 6,
+      "position": 1
+    },
+    {
+      "candidateId": "b2e8aeecb973cb89053e8",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "candidateId": "b97286b9f4d04d9386f77",
+      "originalIndex": 2,
+      "position": 3
+    },
+    {
+      "candidateId": "b1c0c817b04bdb3048f8f",
+      "originalIndex": 5,
+      "position": 4
+    },
+    {
+      "candidateId": "b0bcfdb0cf080172ce053",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "candidateId": "b05a14f37692f8b3cda78",
+      "originalIndex": 1,
+      "position": 6
+    },
+    {
+      "candidateId": "b6a3d18eb95e81b15f8e1",
+      "originalIndex": 8,
+      "position": 7
+    },
+    {
+      "candidateId": "babf8ca70d7c8f8f38a14",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "candidateId": "bb70f21942db0a98f93b1",
+      "originalIndex": 2,
+      "position": 1
+    },
+    {
+      "candidateId": "b3c83d5a945aca7555348",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "candidateId": "b16ac818ccb2ae119020b",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "candidateId": "bfe8ff6c4835362baaca1",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "candidateId": "b13d0b8d161c8f9376e3d",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "candidateId": "bee4c8ae5369d9332f5c4",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "candidateId": "b10b5439b7723c7fb557c",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "candidateId": "b1298086956e73f4cb54a",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "candidateId": "b2b6ebba43b6e4887ea02",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "candidateId": "b41a4417d22fc7809c7b0",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "candidateId": "b037c0240bda0e7dd6bdc",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "candidateId": "b82dcb159c482c38bafed",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "candidateId": "b31eaf78390fb6954445b",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "candidateId": "b3a1b257e66b75ef555de",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "candidateId": "b0a58e53f0139988d2683",
+      "originalIndex": 8,
+      "position": 7
+    },
+    {
+      "candidateId": "bbb57ad0aba79b86b5ce1",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "candidateId": "bd7b25ca58f464dba9248",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "candidateId": "b0b01a92c23ac3fbf8c53",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "candidateId": "bbdc52134c7680ae5f2f0",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "candidateId": "b3e8dc7063478a3a457a3",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "candidateId": "be3014d70ba5f45a9ea1b",
+      "originalIndex": 6,
+      "position": 5
+    },
+    {
+      "candidateId": "b6a9e761ed8e3f1ddb643",
+      "originalIndex": 4,
+      "position": 6
+    },
+    {
+      "candidateId": "b04521a03cc4e8a31cf70",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "candidateId": "b06e91e7dcefd3a7b705a",
+      "originalIndex": 7,
+      "position": 8
+    },
+    {
+      "candidateId": "bbf723f6304b1d35c9f45",
+      "originalIndex": 6,
+      "position": 1
+    },
+    {
+      "candidateId": "bf0290d15047e8e879900",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "candidateId": "b2248db392b48737764b9",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "candidateId": "b4af66ed796d726ec4211",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "candidateId": "b029560e5eab89c5a8cc7",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "candidateId": "b1b4421a34c8c993e2548",
+      "originalIndex": 1,
+      "position": 6
+    },
+    {
+      "candidateId": "b1ecda77f466958786e09",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "candidateId": "ba1835fb9a4c926af25c5",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "candidateId": "bdc7ed86a16355c43991f",
+      "originalIndex": 1,
+      "position": 1
+    },
+    {
+      "candidateId": "b61d82d757e80e757570a",
+      "originalIndex": 5,
+      "position": 2
+    },
+    {
+      "candidateId": "b41e5dc9eb7a77ad2897c",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "candidateId": "b3fc9fe9b0adbee46baa8",
+      "originalIndex": 6,
+      "position": 4
+    },
+    {
+      "candidateId": "bc4b4d272b13f01973680",
+      "originalIndex": 3,
+      "position": 5
+    },
+    {
+      "candidateId": "b76799a1e401b99585132",
+      "originalIndex": 4,
+      "position": 6
+    },
+    {
+      "candidateId": "b4f435daa8ce7f58a80bd",
+      "originalIndex": 7,
+      "position": 7
+    },
+    {
+      "candidateId": "bc2c6c9313cad0e023998",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "candidateId": "b230779a05f34e3b3ca7e",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "candidateId": "bda4b5a56879eb9133aec",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "candidateId": "b41657c89f9ee30d69d01",
+      "originalIndex": 2,
+      "position": 3
+    },
+    {
+      "candidateId": "bad33c37ca5c8a6f90507",
+      "originalIndex": 4,
+      "position": 4
+    },
+    {
+      "candidateId": "bf121aa4e0cd11b558fe7",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "candidateId": "b4f0ee24c591c7058ed74",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "candidateId": "b1f69e0b28bdc02961eb4",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "candidateId": "b0a857fc152d2c94d10d0",
+      "originalIndex": 7,
+      "position": 8
+    },
+    {
+      "candidateId": "b42f7ce1dbaebca3a96d6",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "candidateId": "b06f4f16d0b72d364cb91",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "candidateId": "bf47245fe7e9f8f41349a",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "candidateId": "b3a8e7581f4f58527e7ea",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "candidateId": "be78c43122c7771ede5af",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "candidateId": "b51cdd66203242781e5ba",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "candidateId": "b7f098348d2a596983dbc",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "candidateId": "b3811a9aa2224ee609b9c",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "candidateId": "b1cd2ae61047d5105c9f6",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "candidateId": "b8c8832e614bc704ca4c1",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "candidateId": "bbeb3638f2d1a540d979e",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "candidateId": "bbe866378c090b11f6910",
+      "originalIndex": 1,
+      "position": 4
+    },
+    {
+      "candidateId": "b25343e690db00f16a994",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "candidateId": "bdcd41a6e7bf0d2252961",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "candidateId": "b0a1f84f90938c427ca45",
+      "originalIndex": 7,
+      "position": 7
+    },
+    {
+      "candidateId": "b53179f1bbedbb7bb111a",
+      "originalIndex": 4,
+      "position": 8
+    },
+    {
+      "candidateId": "bb9fd10cf2e621fc29dc8",
+      "originalIndex": 2,
+      "position": 1
+    },
+    {
+      "candidateId": "b2779da328f63a8bc7d94",
+      "originalIndex": 7,
+      "position": 2
+    },
+    {
+      "candidateId": "b0bddbb6447170640a324",
+      "originalIndex": 4,
+      "position": 3
+    },
+    {
+      "candidateId": "b0a5f3f4e0058e9ce1b68",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "candidateId": "b50cfb88c29e4c79d6e98",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "candidateId": "bc5f692e63228c74a2c8a",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "candidateId": "b47a64dfb15aafa8e1162",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "candidateId": "bb40b41f4571159a751f7",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "candidateId": "b555ece0168335d5417a7",
+      "originalIndex": 2,
+      "position": 1
+    },
+    {
+      "candidateId": "bb7fbb95e56ed98fc7ebb",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "candidateId": "b3689880e36a816209917",
+      "originalIndex": 5,
+      "position": 3
+    },
+    {
+      "candidateId": "bfdb386939c11bd6dee2a",
+      "originalIndex": 6,
+      "position": 4
+    },
+    {
+      "candidateId": "bce4443e50ccbc0c91d3d",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "candidateId": "b12d335013b4336435d8c",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "candidateId": "b539cbfc88e877fd2f829",
+      "originalIndex": 7,
+      "position": 7
+    },
+    {
+      "candidateId": "b18fa53f29315f2d8039e",
+      "originalIndex": 8,
+      "position": 8
+    },
+    {
+      "candidateId": "b7540dbfd47a0e5759555",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "candidateId": "b730952964b3f14445289",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "candidateId": "bacb956454291045c97fb",
+      "originalIndex": 2,
+      "position": 3
+    },
+    {
+      "candidateId": "bf2c769c3ee57fa85ae15",
+      "originalIndex": 5,
+      "position": 4
+    },
+    {
+      "candidateId": "bee9d21abf3bab507f004",
+      "originalIndex": 6,
+      "position": 5
+    },
+    {
+      "candidateId": "b67275567e48999e5c0f4",
+      "originalIndex": 4,
+      "position": 6
+    },
+    {
+      "candidateId": "b1aef2381b640f498c4e4",
+      "originalIndex": 7,
+      "position": 7
+    },
+    {
+      "candidateId": "b5cde4feee9cf75ec74b2",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "candidateId": "b4e63279533a9a890096b",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "candidateId": "bb4c7426ed1cd748280c7",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "candidateId": "b097934969beda39d4db7",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "candidateId": "ba25996f804457bfe7298",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "candidateId": "b65f00b83a9e049bbdf4e",
+      "originalIndex": 6,
+      "position": 5
+    },
+    {
+      "candidateId": "b1e58d4f040ca57214cb6",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "candidateId": "b4bece66aa7a083bdf745",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "candidateId": "beb819feb9736f5044fd3",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "candidateId": "bef0cab914dbcc5cb7c87",
+      "originalIndex": 2,
+      "position": 1
+    },
+    {
+      "candidateId": "b34553fbe896e2d00e4d2",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "candidateId": "bb50553890fde37f35334",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "candidateId": "b64862303cec796fcfe4d",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "candidateId": "bbfce8f2c485b134f1dcd",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "candidateId": "bdb5ff12140974dcb47ce",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "candidateId": "bcebf4cdd0b712a361661",
+      "originalIndex": 3,
+      "position": 7
+    },
+    {
+      "candidateId": "b448a32b126748e931b5e",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "candidateId": "b009c710cf41681082e9e",
+      "originalIndex": 6,
+      "position": 1
+    },
+    {
+      "candidateId": "bafee7ca2f7d42b260461",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "candidateId": "b037882f065e8f4ce482f",
+      "originalIndex": 5,
+      "position": 3
+    },
+    {
+      "candidateId": "b18c297cf808dcbfb051f",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "candidateId": "b7bff201413029d665e3a",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "candidateId": "b3a583948e004161928a5",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "candidateId": "bf2b255f36839268e2300",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "candidateId": "bdcaf12f3b8ea23fbfc89",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "candidateId": "b9fd18138f8e9521cafa8",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "candidateId": "b65de1f61f19f9192ed10",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "candidateId": "bdc60eee1007e5d18c9a2",
+      "originalIndex": 4,
+      "position": 3
+    },
+    {
+      "candidateId": "b303a6fae085558f2fb91",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "candidateId": "bd3d2b97e136c0076a904",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "candidateId": "b0ce04d6e8d3c40c8cfcc",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "candidateId": "b090a9b6253fbdc2a7b85",
+      "originalIndex": 7,
+      "position": 7
+    },
+    {
+      "candidateId": "b504a77f1dd469cde5272",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "candidateId": "bc544e9f5e166e36af6ea",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "candidateId": "b8f30a1a413ceeb8bdad9",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "candidateId": "bb287a0012e0147740706",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "candidateId": "b364f8a64627c673bb3b1",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "candidateId": "bdff494a809beb45bd007",
+      "originalIndex": 6,
+      "position": 5
+    },
+    {
+      "candidateId": "bf51e6dd59351e9c74053",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "candidateId": "bfdca5d1c3be538eee090",
+      "originalIndex": 3,
+      "position": 7
+    },
+    {
+      "candidateId": "bd35ae792c686c8e73e15",
+      "originalIndex": 1,
+      "position": 8
+    },
+    {
+      "candidateId": "b0cec0522ce714318a980",
+      "originalIndex": 1,
+      "position": 1
+    },
+    {
+      "candidateId": "b5466abd5c8fa1719d14a",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "candidateId": "bc9cc9d55148885b8b4da",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "candidateId": "b30acf867bca8c671200d",
+      "originalIndex": 6,
+      "position": 4
+    },
+    {
+      "candidateId": "b48af5e47f2060ccf61a2",
+      "originalIndex": 3,
+      "position": 5
+    },
+    {
+      "candidateId": "b3c71933f6a67de337e28",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "candidateId": "b22ec5eda727cdcbc8108",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "candidateId": "b0e4de3a17efeff22cbfb",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "candidateId": "bf550590b784a46def90b",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "candidateId": "b0edf2d0b110d1d5619da",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "candidateId": "b6dff7bffb78c931c8c84",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "candidateId": "bb1d8191a4a1a47c6672f",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "candidateId": "b3c422dab9df936b89f75",
+      "originalIndex": 3,
+      "position": 5
+    },
+    {
+      "candidateId": "b4e3a5d972a90fe4651fb",
+      "originalIndex": 1,
+      "position": 6
+    },
+    {
+      "candidateId": "b0b232038f8d1fac12135",
+      "originalIndex": 8,
+      "position": 7
+    },
+    {
+      "candidateId": "b618e8c91557e02cc3708",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "candidateId": "b61ad6171cf55fbe73135",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "candidateId": "bce8ba1b2ffb8017a4c30",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "candidateId": "b0ac520a7a4aa71383ff2",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "candidateId": "ba7ef55f8d572fa7955ae",
+      "originalIndex": 4,
+      "position": 4
+    },
+    {
+      "candidateId": "b60595473a0a01fee189c",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "candidateId": "bcb8bff598d551e8723a3",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "candidateId": "b4327d66ee0af3cb01f6b",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "candidateId": "b7ea268077464a4e8b522",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "candidateId": "b3ae3a211407228fcf298",
+      "originalIndex": 1,
+      "position": 1
+    },
+    {
+      "candidateId": "b072d187529e54eeb7c85",
+      "originalIndex": 5,
+      "position": 2
+    },
+    {
+      "candidateId": "bc90c0ac208c3475f54ee",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "candidateId": "b8bc7d265b94294b49b7c",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "candidateId": "ba1862e404fede0a2a24b",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "candidateId": "b28bc6083202f0ffd7316",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "candidateId": "b41779318b8f5e4762f1d",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "candidateId": "be15113ff25e1e361b4b8",
+      "originalIndex": 8,
+      "position": 8
+    },
+    {
+      "candidateId": "bc475dc1fd42cbf893d1d",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "candidateId": "b0481290737a8f6036300",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "candidateId": "b6660c60acb7f955e6257",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "candidateId": "b57c84ab0e664bd8258d4",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "candidateId": "b0fa5bb07edaf8871bf44",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "candidateId": "b2074bd4f0777cda0bcfe",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "candidateId": "b522a007e3340aa54eb30",
+      "originalIndex": 7,
+      "position": 7
+    },
+    {
+      "candidateId": "bebbf39b546f57de0ee6e",
+      "originalIndex": 8,
+      "position": 8
+    },
+    {
+      "candidateId": "bcd2550c0bf8035c954a4",
+      "originalIndex": 2,
+      "position": 1
+    },
+    {
+      "candidateId": "b5de3b96501d7275e588e",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "candidateId": "b86758e8df10667314bc1",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "candidateId": "bace40fded71e0104bcaa",
+      "originalIndex": 6,
+      "position": 4
+    },
+    {
+      "candidateId": "b8a8ef60640bdb8bbb8d5",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "candidateId": "b9a0c4f6c9a03179281a5",
+      "originalIndex": 4,
+      "position": 6
+    },
+    {
+      "candidateId": "ba2f55ed4c164c8888967",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "candidateId": "b38f47bc414f303f8cd3e",
+      "originalIndex": 7,
+      "position": 8
+    },
+    {
+      "candidateId": "bf0f3aed5b6c53dcb5f67",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "candidateId": "b3dca136075c8bb572e31",
+      "originalIndex": 5,
+      "position": 2
+    },
+    {
+      "candidateId": "b7c64d6bf394928884b30",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "candidateId": "bdfeef11e55b872837259",
+      "originalIndex": 4,
+      "position": 4
+    },
+    {
+      "candidateId": "b3d190c60c4f092272cb2",
+      "originalIndex": 6,
+      "position": 5
+    },
+    {
+      "candidateId": "bd22a818a82259e3ec6b7",
+      "originalIndex": 3,
+      "position": 6
+    },
+    {
+      "candidateId": "bc9cdb03d8a97e88ad84c",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "candidateId": "b39336c28433c061a70d5",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "candidateId": "ba9bf8a0a960e6547befe",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "candidateId": "b2164f1395dbbfde50e7f",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "candidateId": "baeb1ab270e2134ca7d80",
+      "originalIndex": 4,
+      "position": 3
+    },
+    {
+      "candidateId": "bbe36cab0bb0ca85f8630",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "candidateId": "baab9d4ce6619e6bc55cf",
+      "originalIndex": 6,
+      "position": 5
+    },
+    {
+      "candidateId": "baa014b9648c32d853d6c",
+      "originalIndex": 1,
+      "position": 6
+    },
+    {
+      "candidateId": "b398426bed120fac508ce",
+      "originalIndex": 8,
+      "position": 7
+    },
+    {
+      "candidateId": "ba166eff7678fc7fc4da4",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "candidateId": "b58f29bba8892c1eb6c20",
+      "originalIndex": 1,
+      "position": 1
+    },
+    {
+      "candidateId": "b184d3a5e9f8602e8f409",
+      "originalIndex": 7,
+      "position": 2
+    },
+    {
+      "candidateId": "b2ba44ddf95add617e785",
+      "originalIndex": 4,
+      "position": 3
+    },
+    {
+      "candidateId": "b6d0cad1203f4747561b7",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "candidateId": "be1e0062d1e160816a55d",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "candidateId": "b7521af023e7e4db839ac",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "candidateId": "b8fa5e05e014266bb8ca5",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "candidateId": "b4ac44f7ed5caf31926c7",
+      "originalIndex": 3,
+      "position": 8
+    },
+    {
+      "candidateId": "b363db11774bb02f146ac",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "candidateId": "b212397741bf425b8b371",
+      "originalIndex": 7,
+      "position": 2
+    },
+    {
+      "candidateId": "bd89d20ae02c942494a7e",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "candidateId": "b2fd6b09b7bcc888ee4c7",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "candidateId": "b5ef373f404bcecb4d2bf",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "candidateId": "b7efcc221c4b07e2f8dd7",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "candidateId": "b874bd9abb2dd34acef46",
+      "originalIndex": 2,
+      "position": 7
+    },
+    {
+      "candidateId": "bfafbb2c333a2378d466a",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "candidateId": "bd1885156433c262eea0d",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "candidateId": "b316589e182f7b193a975",
+      "originalIndex": 2,
+      "position": 2
+    },
+    {
+      "candidateId": "b0e2ea260d331d65d81bd",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "candidateId": "bbf10ed3be8945a7d5ebf",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "candidateId": "b354ea64b4f95c48c0a4f",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "candidateId": "ba8f0fa4c88e31ae9e75b",
+      "originalIndex": 1,
+      "position": 6
+    },
+    {
+      "candidateId": "b3f8b8d498c9085a309e8",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "candidateId": "bb54ef69991244228e4ed",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "candidateId": "bfc5f61b79bee85ddbe8b",
+      "originalIndex": 6,
+      "position": 1
+    },
+    {
+      "candidateId": "b36b428aaaef7be607483",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "candidateId": "bc501fb4a18335d2bb801",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "candidateId": "b4a8f96ada9bf5d771bc2",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "candidateId": "b3c6f77a081861771a143",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "candidateId": "b68f56a355d666e485d9d",
+      "originalIndex": 1,
+      "position": 6
+    },
+    {
+      "candidateId": "b6c39647c71de0525ba0e",
+      "originalIndex": 2,
+      "position": 7
+    },
+    {
+      "candidateId": "bdbeaa8deca6fc8dc9efd",
+      "originalIndex": 4,
+      "position": 8
+    },
+    {
+      "candidateId": "b66e0e7b3529abb75d2f1",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "candidateId": "b89eb9e851ab81ea4c5b6",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "candidateId": "b06c9555df732cf5e5993",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "candidateId": "b1840dd1768df4054be96",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "candidateId": "b31d1d5777b01c2ec0aec",
+      "originalIndex": 3,
+      "position": 5
+    },
+    {
+      "candidateId": "b8b26e40bd018ba157047",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "candidateId": "b5605107261a404d170bd",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "candidateId": "bff310d2c128424deaa18",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "candidateId": "b8475cea05823ad3a5d68",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "candidateId": "b015d53b8e5a5428b64d3",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "candidateId": "b9e8301ba11b84b6275ce",
+      "originalIndex": 3,
+      "position": 3
+    },
+    {
+      "candidateId": "b5ec701b9d8a953309d5a",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "candidateId": "b8da68644d3e7d36c8177",
+      "originalIndex": 4,
+      "position": 5
+    },
+    {
+      "candidateId": "b5fd2e8817c8ef3586334",
+      "originalIndex": 5,
+      "position": 6
+    },
+    {
+      "candidateId": "b7bc72b818016fa95b44a",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "candidateId": "be02c67d3b9655edf7624",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "candidateId": "b92e708b37105b4b07681",
+      "originalIndex": 7,
+      "position": 1
+    },
+    {
+      "candidateId": "bbff83a4c06a852a5f022",
+      "originalIndex": 6,
+      "position": 2
+    },
+    {
+      "candidateId": "b1470da3c907fc547cba9",
+      "originalIndex": 2,
+      "position": 3
+    },
+    {
+      "candidateId": "b2abff657dd8ede0e3220",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "candidateId": "bbcf9cc38a43e634ab829",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "candidateId": "b23f215f619baaa708ee0",
+      "originalIndex": 1,
+      "position": 6
+    },
+    {
+      "candidateId": "b5329f74e87b9b8dbfad7",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "candidateId": "bf1951f5024bafb266705",
+      "originalIndex": 4,
+      "position": 8
+    },
+    {
+      "candidateId": "bcda7dc11c1165514ef54",
+      "originalIndex": 1,
+      "position": 1
+    },
+    {
+      "candidateId": "b822493cbbc591387d969",
+      "originalIndex": 4,
+      "position": 2
+    },
+    {
+      "candidateId": "b5509b3c6461ef31bf8f2",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "candidateId": "b4e0eace81a1fe332bee5",
+      "originalIndex": 3,
+      "position": 4
+    },
+    {
+      "candidateId": "b4453269dae6710896d07",
+      "originalIndex": 8,
+      "position": 5
+    },
+    {
+      "candidateId": "ba76a21cadfda8f012bfe",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "candidateId": "b7d84174e57acfdf1bf95",
+      "originalIndex": 2,
+      "position": 7
+    },
+    {
+      "candidateId": "b3559923ed21d7c0251c4",
+      "originalIndex": 5,
+      "position": 8
+    },
+    {
+      "candidateId": "baee43859c05a921304fa",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "candidateId": "bd67e3df6a4cc33749a05",
+      "originalIndex": 7,
+      "position": 2
+    },
+    {
+      "candidateId": "b4f9862ed20160811530e",
+      "originalIndex": 1,
+      "position": 3
+    },
+    {
+      "candidateId": "b60595dc9c5c63f57e793",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "candidateId": "ba11288050603927b3e2f",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "candidateId": "b5af94a32bebd6295a19a",
+      "originalIndex": 8,
+      "position": 6
+    },
+    {
+      "candidateId": "bc3d2e1af91e503ef7a9b",
+      "originalIndex": 6,
+      "position": 7
+    },
+    {
+      "candidateId": "b6dd78ec69f7ba3ff2c91",
+      "originalIndex": 4,
+      "position": 8
+    },
+    {
+      "candidateId": "baf5306b30c32615ed090",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "candidateId": "b638098eba9a3541d9663",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "candidateId": "ba916a5c637d6073088cd",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "candidateId": "be7d13e1e2ad2298ca034",
+      "originalIndex": 7,
+      "position": 4
+    },
+    {
+      "candidateId": "b23ac1768152a91b57b83",
+      "originalIndex": 3,
+      "position": 5
+    },
+    {
+      "candidateId": "b7bd3f2f4696d4290be23",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "candidateId": "bdd08a234799f8bb03fea",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "candidateId": "b3b992b16af88e1ec207a",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "candidateId": "b234f29efc1c337260a85",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "candidateId": "bc52818292af1e854b799",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "candidateId": "b39121d4ba0190a3ee3b2",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "candidateId": "b87859492c4c1d4b5b723",
+      "originalIndex": 5,
+      "position": 4
+    },
+    {
+      "candidateId": "bfaeef09d7243c51a494e",
+      "originalIndex": 7,
+      "position": 5
+    },
+    {
+      "candidateId": "b2114e95ec26428937d12",
+      "originalIndex": 1,
+      "position": 6
+    },
+    {
+      "candidateId": "b639335fe5f399108fa11",
+      "originalIndex": 2,
+      "position": 7
+    },
+    {
+      "candidateId": "b17f64ac404d542519354",
+      "originalIndex": 4,
+      "position": 8
+    },
+    {
+      "candidateId": "b171f340b2e68a015b901",
+      "originalIndex": 3,
+      "position": 1
+    },
+    {
+      "candidateId": "b4f51e73d1b6ce633295f",
+      "originalIndex": 5,
+      "position": 2
+    },
+    {
+      "candidateId": "bd0db36e0865470a9582c",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "candidateId": "bb77e053894f96ee7764f",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "candidateId": "b4c0035cf6acb666bf7bd",
+      "originalIndex": 1,
+      "position": 5
+    },
+    {
+      "candidateId": "b588c1235286d04ae60ca",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "candidateId": "b5e5965374a0c74a0c2a2",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "candidateId": "b23c0e7941c66aeb6ee66",
+      "originalIndex": 6,
+      "position": 8
+    },
+    {
+      "candidateId": "bedbf0b1ef287de5128b6",
+      "originalIndex": 5,
+      "position": 1
+    },
+    {
+      "candidateId": "b56601f1c4f4bf83a434b",
+      "originalIndex": 7,
+      "position": 2
+    },
+    {
+      "candidateId": "be8f4723bf3f780834051",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "candidateId": "be42bb607d5446b26f309",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "candidateId": "bd0be04ecd2a45aee8515",
+      "originalIndex": 2,
+      "position": 5
+    },
+    {
+      "candidateId": "b0864dc6ae003f920d190",
+      "originalIndex": 1,
+      "position": 6
+    },
+    {
+      "candidateId": "b19a78e1f7a747a59e531",
+      "originalIndex": 3,
+      "position": 7
+    },
+    {
+      "candidateId": "bc28c3d8d04c6af0c3925",
+      "originalIndex": 4,
+      "position": 8
+    },
+    {
+      "candidateId": "ba5eff826f7c4e68c6341",
+      "originalIndex": 4,
+      "position": 1
+    },
+    {
+      "candidateId": "b75df9dea4503795f01c3",
+      "originalIndex": 3,
+      "position": 2
+    },
+    {
+      "candidateId": "b0d9c431fe1863d9da450",
+      "originalIndex": 7,
+      "position": 3
+    },
+    {
+      "candidateId": "ba2587721cbba6cac89f9",
+      "originalIndex": 8,
+      "position": 4
+    },
+    {
+      "candidateId": "b237c7ae37a0efefa2131",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "candidateId": "b476e54ef6f7c4bf69d65",
+      "originalIndex": 6,
+      "position": 6
+    },
+    {
+      "candidateId": "b4a67216cc00388193e04",
+      "originalIndex": 1,
+      "position": 7
+    },
+    {
+      "candidateId": "b78db446fa29e60961d95",
+      "originalIndex": 2,
+      "position": 8
+    },
+    {
+      "candidateId": "b673bff624abc1e241c5d",
+      "originalIndex": 1,
+      "position": 1
+    },
+    {
+      "candidateId": "bd855cfa5282bda0b0682",
+      "originalIndex": 7,
+      "position": 2
+    },
+    {
+      "candidateId": "bef174b0e6bc7d15db017",
+      "originalIndex": 8,
+      "position": 3
+    },
+    {
+      "candidateId": "b08b62a5fcdfa7729241a",
+      "originalIndex": 6,
+      "position": 4
+    },
+    {
+      "candidateId": "bda43b7b0e1300b5af5f7",
+      "originalIndex": 3,
+      "position": 5
+    },
+    {
+      "candidateId": "bed6ce15d3337b3e03cde",
+      "originalIndex": 2,
+      "position": 6
+    },
+    {
+      "candidateId": "b7ec91ffb45766e411f3e",
+      "originalIndex": 5,
+      "position": 7
+    },
+    {
+      "candidateId": "b3049ce58cd19c10dd412",
+      "originalIndex": 4,
+      "position": 8
+    },
+    {
+      "candidateId": "ba1d4dd8460d35a398e59",
+      "originalIndex": 8,
+      "position": 1
+    },
+    {
+      "candidateId": "be6cc5ec8efd15106f1ec",
+      "originalIndex": 1,
+      "position": 2
+    },
+    {
+      "candidateId": "ba5868cabd0a3bb68d4bb",
+      "originalIndex": 6,
+      "position": 3
+    },
+    {
+      "candidateId": "be580c1f03e675bfa0fbd",
+      "originalIndex": 2,
+      "position": 4
+    },
+    {
+      "candidateId": "bd8f306f4bfb0ac914de3",
+      "originalIndex": 5,
+      "position": 5
+    },
+    {
+      "candidateId": "b0ae36d0bf7d9ec68c182",
+      "originalIndex": 7,
+      "position": 6
+    },
+    {
+      "candidateId": "b7134e8cb7aaa6e649a64",
+      "originalIndex": 4,
+      "position": 7
+    },
+    {
+      "candidateId": "bbf44aea054ae1b34963d",
+      "originalIndex": 3,
+      "position": 8
+    }
+  ],
+  "publishesMatch": false
+}

@@ -1,0 +1,630 @@
+{
+  "families": {
+    "l4b-fam-s01-rewatch": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s262f7af5b5668bcf1d28",
+        "s255728ae43d0d3a8bd85",
+        "rcbf8947628b863e89872"
+      ]
+    },
+    "l4b-fam-s01-clay": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sddfe83c25655df177f15",
+        "s48344e723d1a7920a2bc",
+        "r04e1883deebdeacf6d53"
+      ]
+    },
+    "l4b-fam-s01-reading": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s81a1392cdf113811d42c",
+        "sd5a1c5cb7983fe032fc4",
+        "re8bf5e650877530a6183"
+      ]
+    },
+    "l4b-fam-s01-stars": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s91bad827bbfa1e5e2b1c",
+        "se4991bef72b0e29f62e6",
+        "r280a77b20c9a4f1429ed"
+      ]
+    },
+    "l4b-fam-s01-gazetteer": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sc8b83671ea2f5c880264",
+        "sd808f25f2690d1b0f6b3",
+        "r793ca373409d32c90a0e"
+      ]
+    },
+    "l4b-fam-s01-morning": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s26b8fcf9721bf36c2d49",
+        "s217b8aa8567529558aa8",
+        "r5bc3b958f2493e2a12c7"
+      ]
+    },
+    "l4b-fam-s02-jazz": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s3c16d274e9e086901788",
+        "se8e811f15a4a7f1656aa",
+        "reaea38f7f3a62abfdb3e"
+      ]
+    },
+    "l4b-fam-s02-coffee": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sbb787d0ffbddfc172b53",
+        "sec4db996b4b5ae657cad",
+        "r21d120bc3aed3b4a99fb"
+      ]
+    },
+    "l4b-fam-s02-garden": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sd3258c11299c4aa7ab24",
+        "s7505bc7f96ca3a331ec2",
+        "r6ab73287743bec5e4701"
+      ]
+    },
+    "l4b-fam-s02-documentary": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sce0a1aa36b6aa3b030db",
+        "sf4b2f2c63bff0568c35a",
+        "rf858cb7411a1b214a475"
+      ]
+    },
+    "l4b-fam-s02-classical": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sf901812590254d6e5f69",
+        "s2ef747b1536b7a87e2f1",
+        "r6e6a7e0d774d579e8aba"
+      ]
+    },
+    "l4b-fam-s02-swim": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s161ebb67e63553171f4e",
+        "s1f8704691e6dd45ecc63",
+        "rd8ff92dfca508d8c557b"
+      ]
+    },
+    "l4b-fam-s03-darkroom": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s521b1da6ec710aec4aad",
+        "s0997982c4f528017791a",
+        "r5efd4e8dd48067c83015"
+      ]
+    },
+    "l4b-fam-s03-choir": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s2ae41d6bfde45329b04f",
+        "s6394a73428540aca66e4",
+        "rfd14dfee1dabf4097cac"
+      ]
+    },
+    "l4b-fam-s03-streets": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sf164857e9976270e2a11",
+        "sf8bbc532198e8ba6587d",
+        "r802931992b5cbc2807eb"
+      ]
+    },
+    "l4b-fam-s03-ferment": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s8d7e6723a6a3a8c25aae",
+        "s0884b1fd29741e71d181",
+        "r61c003c19890bcb64c01"
+      ]
+    },
+    "l4b-fam-s03-furniture": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sef37e2f20384bd8cb396",
+        "s404b4e2b46fe7f05ecce",
+        "rde4677d4167ba4404b1b"
+      ]
+    },
+    "l4b-fam-s03-birds": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sabab19d675a8e537ec77",
+        "s5e9485c6282a52708df2",
+        "r1e5df059bbfe563e93ad"
+      ]
+    },
+    "l4b-fam-s04-horror": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sd58ffe2437532ebb4f19",
+        "s45f2f8718a6d16881675",
+        "r49455c668da32239027a"
+      ]
+    },
+    "l4b-fam-s04-live": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s8c2631342d5379c43e23",
+        "s193c3f86ad14d94a1f8e",
+        "rbaaff870cfb2c41f97c3"
+      ]
+    },
+    "l4b-fam-s04-cook": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "seae9b31e87d290bf7a9e",
+        "s12558241b1cc1b731d17",
+        "r5dd603b2e976895d97fa"
+      ]
+    },
+    "l4b-fam-s04-climb": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s9a087bbcc3b558bf8404",
+        "s1e3bde6259bc70cffe16",
+        "r27e0efbf2ef84821ff45"
+      ]
+    },
+    "l4b-fam-s04-ok": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s097f81ca151bb26a366a",
+        "s2d8cb6c950e24d911c7d",
+        "r62583995d2f02be66fd1"
+      ]
+    },
+    "l4b-fam-s04-improv": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s5fc2c0e3effa1d317d4a",
+        "s4f544a98054f6da411d6",
+        "r72715ce86d92a564e436"
+      ]
+    },
+    "l4b-fam-s05-sound": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sa03188418c7fbf691ee4",
+        "s9cba155a16b9767ed74a",
+        "r12436d5c7ebb60ec4b5b"
+      ]
+    },
+    "l4b-fam-s05-teach": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s7ca7eb51441f48fd562f",
+        "s0dc47affc8b07698fdff",
+        "r698d0d983d8ab67edaa1"
+      ]
+    },
+    "l4b-fam-s05-host": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s7a2d4f2d47c7ba423f15",
+        "s3fdecb909460de8e648b",
+        "r629b6b8f43b6238cef3c"
+      ]
+    },
+    "l4b-fam-s05-rhythm": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s337dfe1678aef30658a2",
+        "sfc58ba0568184b1c2691",
+        "rbf27962069c10afa6aea"
+      ]
+    },
+    "l4b-fam-s05-kitchen": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sdc5c6e219bfc3d46daa5",
+        "sea6608c6d566f0158096",
+        "r77899f2093301e21045e"
+      ]
+    },
+    "l4b-fam-s05-museum": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sdbad0fd1c095bc45a961",
+        "s75cc1803cf4d044ef8de",
+        "rb2e2c3090dcf53627439"
+      ]
+    },
+    "l4b-fam-s06-bike": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sf11ef6bb58219785cc55",
+        "s5b6065fbeed664df5aa4",
+        "r58b3190a1880135a5cfe"
+      ]
+    },
+    "l4b-fam-s06-walk": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s437a993d1f29c4a7911c",
+        "s5dce0c017c736d3c5e1d",
+        "r699888b4dc8be24e2e24"
+      ]
+    },
+    "l4b-fam-s06-quiet": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sb3b17037e75ef588d1d6",
+        "sf177b945b6469bf2dedb",
+        "ra8c50add814b766304ed"
+      ]
+    },
+    "l4b-fam-s06-french": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "se75675b9789bd893ff60",
+        "s58c181af2a3147d51942",
+        "rc02d78ecb29c7851466d"
+      ]
+    },
+    "l4b-fam-s06-oneway": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s3a2ba1e23b7f837d32d5",
+        "sffacbe820e60e6c54982",
+        "r29ce044df929310463be"
+      ]
+    },
+    "l4b-fam-s06-cross": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s00887ce6e87750e46bb6",
+        "s7655ab7a10d10e05d81c",
+        "r31b008e66a963ce007de"
+      ]
+    },
+    "l4b-fam-s07-and": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s4417aab6acaecd170f92",
+        "sfc28040262cb25f746d9",
+        "r71d9e79344646358ce88"
+      ]
+    },
+    "l4b-fam-s07-or": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s4d10a2b8512e192dfdc7",
+        "s834ced5ca162d2c21901",
+        "r834f1220f3cbdd43211a"
+      ]
+    },
+    "l4b-fam-s07-priority": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s019b43cd9eb3c227b9ed",
+        "s75d0684f3a8c8c164917",
+        "rf65888199195cf2ad94d"
+      ]
+    },
+    "l4b-fam-s07-night": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sf9b34d1c8a918707246b",
+        "sc8824d309202d0063d32",
+        "r88402781256dfa02121e"
+      ]
+    },
+    "l4b-fam-s07-missing": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "se60752c63e88c58667b4",
+        "s1048febf59e70f235d4f",
+        "r79a1867dda88bd82a76d"
+      ]
+    },
+    "l4b-fam-s07-clash": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s1c643169758205fdad77",
+        "s9938eba96049cc1d075f",
+        "r10a26a038cd69d315e0e"
+      ]
+    },
+    "l4b-fam-s08-unstated": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s6bf2cf65c52ad9934ee8",
+        "s18d52aa1248e45de778e",
+        "r386c44a46b5c67e0d6eb"
+      ]
+    },
+    "l4b-fam-s08-none": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s873350a5714dfc47049f",
+        "s8dcc2ec39683d2db7d25",
+        "r9d64adca77e85ead2864"
+      ]
+    },
+    "l4b-fam-s08-undecided": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "sb2d9773ece3641c9f7cf",
+        "s74614990f5d11495de51",
+        "r431b8e28d46bfcf1cbce"
+      ]
+    },
+    "l4b-fam-s08-withheld": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s69c84881b0849c48ca00",
+        "sc5caf4dd7187142f3129",
+        "rdb26742c4ab85e56cba6"
+      ]
+    },
+    "l4b-fam-s08-gossip": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s0712578f06188fe2c953",
+        "s860284f65445f13538e3",
+        "r8f2b1eba0d78cb23976d"
+      ]
+    },
+    "l4b-fam-s08-ai": {
+      "split": "DEV",
+      "tracks": [
+        "S",
+        "S",
+        "R"
+      ],
+      "caseIds": [
+        "s15e22284ebc5429d6822",
+        "s47ee08b51a8d2e5d5eea",
+        "rc88d055a7d752f458c15"
+      ]
+    }
+  },
+  "holdoutContainsTheseFamilies": false,
+  "publishesMatch": false
+}
