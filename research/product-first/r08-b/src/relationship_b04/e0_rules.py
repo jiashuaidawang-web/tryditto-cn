@@ -57,17 +57,19 @@ def _hypothesis(
 
 
 def comparison_status(hypotheses: list[dict]) -> str:
-    """Fold relationship dimensions. Confirmed activity overlap stays in SIMILARITY."""
-    statuses = {item["status"] for item in hypotheses if item["relationDimension"] != "SIMILARITY"}
+    statuses = {item["status"] for item in hypotheses}
     if "CONFLICT" in statuses:
         return "CONFLICT"
     if "SUPPORTED" in statuses:
         return "SUPPORTED"
     if "UNKNOWN" in statuses:
         return "UNKNOWN"
-    if not statuses:
-        return "NOT_APPLICABLE"
     return "NOT_APPLICABLE"
+
+
+def relationship_comparison(hypotheses: list[dict]) -> str:
+    """Activity overlap remains visible as SIMILARITY and does not by itself support the relationship."""
+    return comparison_status([item for item in hypotheses if item["relationDimension"] != "SIMILARITY"])
 
 
 def _activities(claims: list[dict]) -> list[dict]:
@@ -163,7 +165,7 @@ def assess_direction(direction: str, owner_claims: list[dict], counterpart_claim
         "direction": direction,
         "hypotheses": hypotheses,
         "dimensionStatus": {name: comparison_status(items) for name, items in by_dimension.items()},
-        "comparisonStatus": comparison_status(hypotheses),
+        "comparisonStatus": relationship_comparison(hypotheses),
         "comparisonNote": COMPARISON_NOTE,
         "publishesMatch": False,
     }

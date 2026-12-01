@@ -1,5 +1,5 @@
 {
-  "runId": "b04-e0-20261201T054641Z",
+  "runId": "b04-e0-20261201T054832Z",
   "externalModelCalls": 0,
   "publishesMatch": false,
   "winnerDeclared": false,
@@ -40,8 +40,9 @@
   },
   "dimensionCoverage": {
     "SIMILARITY": {
-      "NOT_APPLICABLE": 1818,
-      "F01_NOT_APPLICABLE": 2
+      "SUPPORTED": 414,
+      "NOT_APPLICABLE": 1404,
+      "F01_UNKNOWN": 2
     },
     "COMPLEMENTARITY": {
       "NOT_APPLICABLE": 1776,

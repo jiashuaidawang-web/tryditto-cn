@@ -1,6 +1,6 @@
 # B04-E0 确定性关系推理基线
 
-runId：`b04-e0-20261201T054641Z`。外部模型调用 0。`publishesMatch=false`。
+runId：`b04-e0-20261201T054832Z`。外部模型调用 0。`publishesMatch=false`。
 E0 使用已经验证的活动关系、具体意愿和硬边界对习惯规则。它不读取参考标签，也不把召回名次当成关系证据。
 C02.1 的设计参考与这些规则同源，评价标记为 `REFERENCE_RULE_OVERLAP`。一致率不是真实关系理解准确率。
 
@@ -25,8 +25,9 @@ NOT_APPLICABLE 保留 41，被提升为支持 1。
 ```
 {
   "SIMILARITY": {
-    "NOT_APPLICABLE": 1818,
-    "F01_NOT_APPLICABLE": 2
+    "SUPPORTED": 414,
+    "NOT_APPLICABLE": 1404,
+    "F01_UNKNOWN": 2
   },
   "COMPLEMENTARITY": {
     "NOT_APPLICABLE": 1776,

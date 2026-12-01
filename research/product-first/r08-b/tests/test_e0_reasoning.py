@@ -48,7 +48,6 @@ class RuleTests(unittest.TestCase):
         preference = [item for item in result["preferenceSatisfaction"] if item["direction"] == "A_TO_B"]
         self.assertEqual(preference[0]["status"], "UNKNOWN")
         forward = next(item for item in result["directionAssessments"] if item["direction"] == "A_TO_B")
-        self.assertEqual(forward["dimensionStatus"]["SIMILARITY"], "NOT_APPLICABLE")
         self.assertNotEqual(forward["comparisonStatus"], "SUPPORTED")
         self.assertFalse(result["publishesMatch"])
         self.assertFalse(result["effectiveRecommendation"])
@@ -76,6 +75,9 @@ class RuleTests(unittest.TestCase):
         counterpart = [claim(claimId="b1", ownerId="b", object="cooking", evidenceRefs=["eb"])]
         result = assess_pair("a__b__ROMANTIC_MATCH", "ROMANTIC_MATCH", "a", "b", owner, counterpart, "digest")
         self.assertEqual(result["sharedPossibilities"], [])
+        forward = next(item for item in result["directionAssessments"] if item["direction"] == "A_TO_B")
+        self.assertEqual(forward["dimensionStatus"]["SIMILARITY"], "SUPPORTED")
+        self.assertEqual(forward["comparisonStatus"], "UNKNOWN")
         owner.append(claim(claimId="a2", predicate="ACTIVITY_INTENTION", object="cooking", stance="WILLING", participation=None, evidenceRefs=["ea2"]))
         counterpart.append(claim(claimId="b2", ownerId="b", predicate="ACTIVITY_INTENTION", object="cooking", stance="WILLING", participation=None, evidenceRefs=["eb2"]))
         confirmed = assess_pair("a__b__ROMANTIC_MATCH", "ROMANTIC_MATCH", "a", "b", owner, counterpart, "digest")

@@ -32173,52 +32173,52 @@
         "currentIntent": [],
         "unconfirmedHypotheses": [
           {
-            "ownerId": "v2h-001",
-            "confirmationState": "UNCONFIRMED",
-            "predicate": "seeks",
             "epistemicState": "OBSERVED",
+            "predicate": "seeks",
             "strength": null,
-            "object": "Serious relationship",
-            "participation": null,
             "motivation": null,
-            "dimension": "INTENT",
-            "stance": null,
-            "scope": "EXPRESSED_BY_USER",
-            "critical": null,
-            "subject": "self",
             "provenance": null,
-            "allowedPurposes": null,
-            "claimId": "v2h-001-c3",
+            "scope": "EXPRESSED_BY_USER",
+            "stance": null,
+            "dimension": "INTENT",
+            "polarity": "positive",
+            "critical": null,
             "evidenceRefs": [
               "v2h-001-c3"
             ],
-            "polarity": "positive"
+            "participation": null,
+            "allowedPurposes": null,
+            "object": "Serious relationship",
+            "claimId": "v2h-001-c3",
+            "subject": "self",
+            "ownerId": "v2h-001",
+            "confirmationState": "UNCONFIRMED"
           }
         ],
         "missingAndWithheld": []
       },
       "claims": [
         {
-          "ownerId": "v2h-001",
-          "confirmationState": "UNCONFIRMED",
-          "predicate": "seeks",
           "epistemicState": "OBSERVED",
+          "predicate": "seeks",
           "strength": null,
-          "object": "Serious relationship",
-          "participation": null,
           "motivation": null,
-          "dimension": "INTENT",
-          "stance": null,
-          "scope": "EXPRESSED_BY_USER",
-          "critical": null,
-          "subject": "self",
           "provenance": null,
-          "allowedPurposes": null,
-          "claimId": "v2h-001-c3",
+          "scope": "EXPRESSED_BY_USER",
+          "stance": null,
+          "dimension": "INTENT",
+          "polarity": "positive",
+          "critical": null,
           "evidenceRefs": [
             "v2h-001-c3"
           ],
-          "polarity": "positive"
+          "participation": null,
+          "allowedPurposes": null,
+          "object": "Serious relationship",
+          "claimId": "v2h-001-c3",
+          "subject": "self",
+          "ownerId": "v2h-001",
+          "confirmationState": "UNCONFIRMED"
         }
       ],
       "authorizedClaimIds": [
@@ -32251,52 +32251,52 @@
         "currentIntent": [],
         "unconfirmedHypotheses": [
           {
-            "ownerId": "v2h-002",
-            "confirmationState": "UNCONFIRMED",
-            "predicate": "seeks",
             "epistemicState": "OBSERVED",
+            "predicate": "seeks",
             "strength": null,
-            "object": "Life partner",
-            "participation": null,
             "motivation": null,
-            "dimension": "INTENT",
-            "stance": null,
-            "scope": "EXPRESSED_BY_USER",
-            "critical": null,
-            "subject": "self",
             "provenance": null,
-            "allowedPurposes": null,
-            "claimId": "v2h-002-c3",
+            "scope": "EXPRESSED_BY_USER",
+            "stance": null,
+            "dimension": "INTENT",
+            "polarity": "positive",
+            "critical": null,
             "evidenceRefs": [
               "v2h-002-c3"
             ],
-            "polarity": "positive"
+            "participation": null,
+            "allowedPurposes": null,
+            "object": "Life partner",
+            "claimId": "v2h-002-c3",
+            "subject": "self",
+            "ownerId": "v2h-002",
+            "confirmationState": "UNCONFIRMED"
           }
         ],
         "missingAndWithheld": []
       },
       "claims": [
         {
-          "ownerId": "v2h-002",
-          "confirmationState": "UNCONFIRMED",
-          "predicate": "seeks",
           "epistemicState": "OBSERVED",
+          "predicate": "seeks",
           "strength": null,
-          "object": "Life partner",
-          "participation": null,
           "motivation": null,
-          "dimension": "INTENT",
-          "stance": null,
-          "scope": "EXPRESSED_BY_USER",
-          "critical": null,
-          "subject": "self",
           "provenance": null,
-          "allowedPurposes": null,
-          "claimId": "v2h-002-c3",
+          "scope": "EXPRESSED_BY_USER",
+          "stance": null,
+          "dimension": "INTENT",
+          "polarity": "positive",
+          "critical": null,
           "evidenceRefs": [
             "v2h-002-c3"
           ],
-          "polarity": "positive"
+          "participation": null,
+          "allowedPurposes": null,
+          "object": "Life partner",
+          "claimId": "v2h-002-c3",
+          "subject": "self",
+          "ownerId": "v2h-002",
+          "confirmationState": "UNCONFIRMED"
         }
       ],
       "authorizedClaimIds": [
