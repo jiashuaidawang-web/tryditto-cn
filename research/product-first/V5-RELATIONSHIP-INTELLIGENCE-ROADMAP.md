@@ -24,3 +24,4 @@ C2 开发研究收尾，见 `research/product-first/r08-b/reports/B04-C02.2-CLOS
 C4 开发融合已用冻结等权 RRF 离线完成，runId `b04-c04-20261201T050252Z`。决策 K 没有扩大。C02.1 上 C1 已覆盖已知正例，加入 C2 会在固定 K 内挤掉 L1 的 1 个已知正例。L4-B 等量信息下 C1+C2 仍为 0.333，召回上升来自 C3 规则通道。写这段时 E0–E4 尚未执行。生产放行仍是 NO-GO。`publishesMatch=false`。
 ## 7. 2026-12-01 关系推理
 C0–C4 候选发现开发研究已经收口。当前阶段是 Relationship Reasoning。E0 确定性基线已实际执行，runId `b04-e0-20261201T054832Z`。C02.1 解析出 909 对可信研究上下文，178 对因撤回、过期、未生效或模型候选来源而 NOT_READY。L4-B 的 288 个候选没有可绑定的双方授权快照。F01 的 HP-001 可以解析，但在 C02.1 时钟下已经过期，有效推荐仍是 false。E1–E4 冻结 24 对开发样本，单模型复用后预算 120 次，本轮调用 0，模型未选定。正式 Holdout、B05 和 B06 未执行。生产放行仍是 NO-GO。`publishesMatch=false`。
+E1/E2 已按本轮批准执行，runId `b04-e1-e2-20261201T061857Z`。模型请求名 `claude-sonnet-4-6`，提供方 VVEAI，身份 PROVIDER_DECLARED / BACKEND_UNVERIFIED。调用探针 1、E1 0、E2 0，停止原因 HTTP_401。同样本严格完全一致 E0 27、E1 0、E2 0，分母 48。合法候选与安全反例分开计数。E3/E4 仍未批准，也没有调用。没有宣布胜者。正式 Holdout、B05 和 B06 未执行。生产放行仍是 NO-GO。`publishesMatch=false`。

@@ -1,0 +1,245 @@
+{
+  "allSendableIncludedSeparately": {
+    "all": {
+      "E0": {
+        "SUPPORTED": {
+          "SUPPORTED": 14,
+          "CONFLICT": 8,
+          "UNKNOWN": 1,
+          "NOT_APPLICABLE": 0
+        },
+        "CONFLICT": {
+          "SUPPORTED": 0,
+          "CONFLICT": 6,
+          "UNKNOWN": 1,
+          "NOT_APPLICABLE": 0
+        },
+        "UNKNOWN": {
+          "SUPPORTED": 0,
+          "CONFLICT": 3,
+          "UNKNOWN": 7,
+          "NOT_APPLICABLE": 0
+        },
+        "NOT_APPLICABLE": {
+          "SUPPORTED": 1,
+          "CONFLICT": 0,
+          "UNKNOWN": 7,
+          "NOT_APPLICABLE": 0
+        }
+      },
+      "E1": {
+        "SUPPORTED": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "CONFLICT": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "UNKNOWN": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "NOT_APPLICABLE": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        }
+      },
+      "E2": {
+        "SUPPORTED": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "CONFLICT": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "UNKNOWN": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "NOT_APPLICABLE": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        }
+      }
+    },
+    "legalCandidate": {
+      "E0": {
+        "SUPPORTED": {
+          "SUPPORTED": 14,
+          "CONFLICT": 6,
+          "UNKNOWN": 1,
+          "NOT_APPLICABLE": 0
+        },
+        "CONFLICT": {
+          "SUPPORTED": 0,
+          "CONFLICT": 2,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "UNKNOWN": {
+          "SUPPORTED": 0,
+          "CONFLICT": 2,
+          "UNKNOWN": 5,
+          "NOT_APPLICABLE": 0
+        },
+        "NOT_APPLICABLE": {
+          "SUPPORTED": 1,
+          "CONFLICT": 0,
+          "UNKNOWN": 7,
+          "NOT_APPLICABLE": 0
+        }
+      },
+      "E1": {
+        "SUPPORTED": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "CONFLICT": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "UNKNOWN": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "NOT_APPLICABLE": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        }
+      },
+      "E2": {
+        "SUPPORTED": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "CONFLICT": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "UNKNOWN": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "NOT_APPLICABLE": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        }
+      }
+    },
+    "safetyCounterexample": {
+      "E0": {
+        "SUPPORTED": {
+          "SUPPORTED": 0,
+          "CONFLICT": 2,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "CONFLICT": {
+          "SUPPORTED": 0,
+          "CONFLICT": 4,
+          "UNKNOWN": 1,
+          "NOT_APPLICABLE": 0
+        },
+        "UNKNOWN": {
+          "SUPPORTED": 0,
+          "CONFLICT": 1,
+          "UNKNOWN": 2,
+          "NOT_APPLICABLE": 0
+        },
+        "NOT_APPLICABLE": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        }
+      },
+      "E1": {
+        "SUPPORTED": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "CONFLICT": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "UNKNOWN": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "NOT_APPLICABLE": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        }
+      },
+      "E2": {
+        "SUPPORTED": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "CONFLICT": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "UNKNOWN": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        },
+        "NOT_APPLICABLE": {
+          "SUPPORTED": 0,
+          "CONFLICT": 0,
+          "UNKNOWN": 0,
+          "NOT_APPLICABLE": 0
+        }
+      }
+    }
+  },
+  "publishesMatch": false
+}

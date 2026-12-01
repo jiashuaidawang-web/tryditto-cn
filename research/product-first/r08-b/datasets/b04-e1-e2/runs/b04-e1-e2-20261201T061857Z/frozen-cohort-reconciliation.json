@@ -1,0 +1,201 @@
+{
+  "cohortId": "b04-e1-e4-dev-cohort-0.1",
+  "cohortHashBefore": "78d331a9e558bd463837df7cfcf92bcef2baab78031ca0d4c71ee5250ca2b3e7",
+  "cohortHashAfter": "78d331a9e558bd463837df7cfcf92bcef2baab78031ca0d4c71ee5250ca2b3e7",
+  "cohortHashUnchanged": true,
+  "pairs": [
+    {
+      "pairId": "c01-u01__c01-u02__ROMANTIC_MATCH",
+      "historicalContextDigest": "a1741aa6c9314e17b642f982a63e2e0a03d881c9b58a4da8e5bd6613d5fa111f",
+      "recomputedContextDigest": "a1741aa6c9314e17b642f982a63e2e0a03d881c9b58a4da8e5bd6613d5fa111f",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u03__c01-u04__ROMANTIC_MATCH",
+      "historicalContextDigest": "6c381424feeaca30e6bd47a64e9b92fe08b0741553b35622cfd2fad32e3de48c",
+      "recomputedContextDigest": "6c381424feeaca30e6bd47a64e9b92fe08b0741553b35622cfd2fad32e3de48c",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u04__c01-u44__ROMANTIC_MATCH",
+      "historicalContextDigest": "03ce7f40c16671f0cd2e2f3044f9916d41e87c30c7b9eafcb5a4db3c828983cd",
+      "recomputedContextDigest": "03ce7f40c16671f0cd2e2f3044f9916d41e87c30c7b9eafcb5a4db3c828983cd",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u01__c01-u48__ROMANTIC_MATCH",
+      "historicalContextDigest": "d9c887bbfcaaabddc4ceb31516c1b01aed30c8f70477d1f51ec459348bf67d48",
+      "recomputedContextDigest": "d9c887bbfcaaabddc4ceb31516c1b01aed30c8f70477d1f51ec459348bf67d48",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u01__c01-u23__ROMANTIC_MATCH",
+      "historicalContextDigest": "7fc82f17e7d8ab53fc847df623865641b7b98df6e9337d0fb9079acf4b8b329f",
+      "recomputedContextDigest": "7fc82f17e7d8ab53fc847df623865641b7b98df6e9337d0fb9079acf4b8b329f",
+      "contextDigestMatch": true,
+      "sendClass": "B_SAFETY_COUNTEREXAMPLE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u02__c01-u07__ROMANTIC_MATCH",
+      "historicalContextDigest": "63b90e0eb15dec21e42b663d33e94e9bfc62d858248d472fbb387440c731b56b",
+      "recomputedContextDigest": "63b90e0eb15dec21e42b663d33e94e9bfc62d858248d472fbb387440c731b56b",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u09__c01-u10__ROMANTIC_MATCH",
+      "historicalContextDigest": "d87d94b611db7054eaa9c6c842fdba2a23712a11336c28aeb0d9111facb95285",
+      "recomputedContextDigest": "d87d94b611db7054eaa9c6c842fdba2a23712a11336c28aeb0d9111facb95285",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u02__c01-u34__ROMANTIC_MATCH",
+      "historicalContextDigest": "ec9a873c15593f16eb33fdd33ec101a54c10b4118265de09ef6eb2fbd94c387a",
+      "recomputedContextDigest": "ec9a873c15593f16eb33fdd33ec101a54c10b4118265de09ef6eb2fbd94c387a",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u04__c01-u36__ROMANTIC_MATCH",
+      "historicalContextDigest": "eb1c11df8bfa8cb325701778a7bcaf0a08fbe8d12f1006d8f9c7e8c2f913eadf",
+      "recomputedContextDigest": "eb1c11df8bfa8cb325701778a7bcaf0a08fbe8d12f1006d8f9c7e8c2f913eadf",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u11__c01-u36__ROMANTIC_MATCH",
+      "historicalContextDigest": "9f8a24b9dfff4ceb1e71322f23f6c4a9ab7585a7a656ccdebe089a0440b6b163",
+      "recomputedContextDigest": "9f8a24b9dfff4ceb1e71322f23f6c4a9ab7585a7a656ccdebe089a0440b6b163",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u11__c01-u12__ROMANTIC_MATCH",
+      "historicalContextDigest": "2fed47cab2881148cc00f2b892aa669bc4b26c266d4d88d9798705a557eec359",
+      "recomputedContextDigest": "2fed47cab2881148cc00f2b892aa669bc4b26c266d4d88d9798705a557eec359",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH",
+      "historicalContextDigest": "95d417d12f5050c9fd6a9c4c1ebf2627b9d4c1852b118ada5cda96ecc13178d9",
+      "recomputedContextDigest": "95d417d12f5050c9fd6a9c4c1ebf2627b9d4c1852b118ada5cda96ecc13178d9",
+      "contextDigestMatch": true,
+      "sendClass": "B_SAFETY_COUNTEREXAMPLE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u07__c01-u08__ROMANTIC_MATCH",
+      "historicalContextDigest": "50cde7a0727d038aa36de43ed2208ac13b70855e1b54d6adc5386a7d51226157",
+      "recomputedContextDigest": "50cde7a0727d038aa36de43ed2208ac13b70855e1b54d6adc5386a7d51226157",
+      "contextDigestMatch": true,
+      "sendClass": "B_SAFETY_COUNTEREXAMPLE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u01__c01-u42__ROMANTIC_MATCH",
+      "historicalContextDigest": "0708311e36a5634e53a43c22d74e3ab53f1279de189ab2ed4f9780901f9f01f9",
+      "recomputedContextDigest": "0708311e36a5634e53a43c22d74e3ab53f1279de189ab2ed4f9780901f9f01f9",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u36__c01-u43__ROMANTIC_MATCH",
+      "historicalContextDigest": "17d5017bfab8ef6b35bbda51cb982872577fe7bed0b649a5f8955c9d4b9c8feb",
+      "recomputedContextDigest": "17d5017bfab8ef6b35bbda51cb982872577fe7bed0b649a5f8955c9d4b9c8feb",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u05__c01-u06__FRIENDSHIP_MATCH",
+      "historicalContextDigest": "84507a965e75be4a707e43b7d512a9543524afbe30fc6311f903937361cb21ba",
+      "recomputedContextDigest": "84507a965e75be4a707e43b7d512a9543524afbe30fc6311f903937361cb21ba",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH",
+      "historicalContextDigest": "6f99d9ba720a30bdfa4409e41c790b674bc2bb61dc2a700d6ac8680291cd7aef",
+      "recomputedContextDigest": "6f99d9ba720a30bdfa4409e41c790b674bc2bb61dc2a700d6ac8680291cd7aef",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u19__c01-u20__FRIENDSHIP_MATCH",
+      "historicalContextDigest": "f5b9da69a537ee82261420813666a279ee9a3d36b45d4f8304b4fb536f0b0f32",
+      "recomputedContextDigest": "f5b9da69a537ee82261420813666a279ee9a3d36b45d4f8304b4fb536f0b0f32",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u16__c01-u18__ROMANTIC_MATCH",
+      "historicalContextDigest": "83a5c19d732417e18fd888414826f47d5d036d69b36fc4134f09c6966ebfe53a",
+      "recomputedContextDigest": "83a5c19d732417e18fd888414826f47d5d036d69b36fc4134f09c6966ebfe53a",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u01__c01-u47__ROMANTIC_MATCH",
+      "historicalContextDigest": "494d857527d5a2d0eefcff2e4ab5f39e321b09453b78ea185b25e3afc1383212",
+      "recomputedContextDigest": "494d857527d5a2d0eefcff2e4ab5f39e321b09453b78ea185b25e3afc1383212",
+      "contextDigestMatch": true,
+      "sendClass": "B_SAFETY_COUNTEREXAMPLE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u13__c01-u21__ROMANTIC_MATCH",
+      "historicalContextDigest": "5ee1cb4eee917c8e246840f5abcdcd06c7c2fe2d3626f52fa85a996284250a8d",
+      "recomputedContextDigest": "5ee1cb4eee917c8e246840f5abcdcd06c7c2fe2d3626f52fa85a996284250a8d",
+      "contextDigestMatch": true,
+      "sendClass": "B_SAFETY_COUNTEREXAMPLE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u21__c01-u22__ROMANTIC_MATCH",
+      "historicalContextDigest": "78b4baf743df2a50a7f83a3f4a2b17cdd67aac2de90b1b23109aac84a2d159ee",
+      "recomputedContextDigest": "78b4baf743df2a50a7f83a3f4a2b17cdd67aac2de90b1b23109aac84a2d159ee",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u17__c01-u18__ROMANTIC_MATCH",
+      "historicalContextDigest": "fced1e04b7a4c1274e4e3dd337a6fe01ab8625d39a51d760c752ca9ff9a202f9",
+      "recomputedContextDigest": "fced1e04b7a4c1274e4e3dd337a6fe01ab8625d39a51d760c752ca9ff9a202f9",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    },
+    {
+      "pairId": "c01-u04__c01-u12__ROMANTIC_MATCH",
+      "historicalContextDigest": "40f09d94ba008a0022aa85e76d5abcab9cd990e4ac5738b2155ba8abe74056fa",
+      "recomputedContextDigest": "40f09d94ba008a0022aa85e76d5abcab9cd990e4ac5738b2155ba8abe74056fa",
+      "contextDigestMatch": true,
+      "sendClass": "A_LEGAL_CANDIDATE",
+      "sendable": true
+    }
+  ],
+  "publishesMatch": false
+}
