@@ -15,6 +15,7 @@ import { DatePage } from './match/DatePage';
 import { FeedbackPage } from './match/FeedbackPage';
 import { RevealPage } from './match/RevealPage';
 import { useIsDemo } from './ui';
+import { MatchingConsentPage } from './MatchingConsentPage';
 import { VoicePage } from './VoicePage';
 import { WherePage } from './WherePage';
 import { YouPage } from './YouPage';
@@ -56,6 +57,7 @@ const guarded: [string, ReactNode][] = [
   ['/onboarding/edit/:field', <EditFieldPage />],
   ['/deep-info', <DeepInfoPage />],
   ['/blocklist', <BlocklistPage />],
+  ['/matching-consent', <MatchingConsentPage />],
   ['/account', <AccountPage />],
   ['/voice', <VoicePage />],
   ['/reveal/:matchId', <RevealPage />],

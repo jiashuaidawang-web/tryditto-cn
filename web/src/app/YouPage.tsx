@@ -11,6 +11,8 @@ const C = {
   blockSub: t('People you never want Ditto to match you with.', '永远不想被匹配到的人。'),
   voice: t('How you talk', '说话方式'),
   voiceSub: t('A few scenes, in your own words, so your double sounds like you.', '用你自己的话答几道情景题，分身照着学。'),
+  consent: t('Matching permission', '匹配授权'),
+  consentSub: t('Grant or revoke whether Ditto may consider you for matches.', '授权或撤回见一面是否可以把你放进匹配池。'),
 };
 
 /** `/you` (03-you.png, 09 §10.1): three cards — Profile (photo thumbs), Deep Info, Blocklist. */
@@ -37,6 +39,9 @@ export function YouPage() {
         </NavCard>
         <NavCard title={pick(C.block, lang)} onClick={() => go('/blocklist')}>
           <span className="mt-[6px] block truncate text-[14px] leading-5 text-white/90">{pick(C.blockSub, lang)}</span>
+        </NavCard>
+        <NavCard title={pick(C.consent, lang)} onClick={() => go('/matching-consent')}>
+          <span className="mt-[6px] block truncate text-[14px] leading-5 text-white/90">{pick(C.consentSub, lang)}</span>
         </NavCard>
       </div>
     </AppScreen>

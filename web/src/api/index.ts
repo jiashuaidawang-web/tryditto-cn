@@ -148,6 +148,58 @@ export async function deleteAccount(): Promise<void> {
   clearLocal();
 }
 
+/** Matching permission is separate from account signup and service terms. */
+export interface MatchingConsentView {
+  consentStatus: 'UNKNOWN' | 'GRANTED' | 'REVOKED' | string;
+  consentVersion: number;
+  grantedAt: string | null;
+  revokedAt: string | null;
+  policyVersion: string | null;
+  updatedAt: string | null;
+}
+
+let mockMatchingConsent: MatchingConsentView = {
+  consentStatus: 'UNKNOWN',
+  consentVersion: 0,
+  grantedAt: null,
+  revokedAt: null,
+  policyVersion: null,
+  updatedAt: null,
+};
+
+export async function getMatchingConsent(): Promise<MatchingConsentView> {
+  if (!MOCK_API) return http<MatchingConsentView>('GET', '/api/me/matching-consent');
+  return { ...mockMatchingConsent };
+}
+
+export async function grantMatchingConsent(): Promise<MatchingConsentView> {
+  if (!MOCK_API) return http<MatchingConsentView>('POST', '/api/me/matching-consent');
+  const now = new Date().toISOString();
+  mockMatchingConsent = {
+    consentStatus: 'GRANTED',
+    consentVersion: Math.max(1, mockMatchingConsent.consentVersion + 1),
+    grantedAt: now,
+    revokedAt: null,
+    policyVersion: 'v5-matching-consent-draft',
+    updatedAt: now,
+  };
+  return { ...mockMatchingConsent };
+}
+
+export async function revokeMatchingConsent(): Promise<MatchingConsentView> {
+  if (!MOCK_API) return http<MatchingConsentView>('DELETE', '/api/me/matching-consent');
+  const now = new Date().toISOString();
+  mockMatchingConsent = {
+    consentStatus: 'REVOKED',
+    consentVersion: Math.max(1, mockMatchingConsent.consentVersion + 1),
+    grantedAt: mockMatchingConsent.grantedAt,
+    revokedAt: now,
+    policyVersion: mockMatchingConsent.policyVersion ?? 'v5-matching-consent-draft',
+    updatedAt: now,
+  };
+  return { ...mockMatchingConsent };
+}
+
 // ───────────────────────── Email code ─────────────────────────
 
 export async function sendEmailCode(email: string): Promise<{ sentTo: string }> {

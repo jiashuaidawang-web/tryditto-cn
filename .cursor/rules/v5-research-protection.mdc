@@ -1,0 +1,14 @@
+---
+description: Protect research assets and backlog discipline
+alwaysApply: true
+---
+
+# Research Protection
+
+- Do not delete historical research branches, frozen datasets, or reports.
+- Do not silently rewrite research conclusions or eval numbers.
+- Domestic E1/E2 family continuation is paused; Hy4 Flash first report is archived. Remaining models are Research Backlog unless newly approved.
+- Do not mix large production feature work onto `research/*` tips.
+- Development exact-match vs REFERENCE_RULE_OVERLAP is not production accuracy.
+- `publishesMatch=false` research runs are not production matches.
+- Track backlog in `plans/v5/RESEARCH-BACKLOG.md`.

@@ -37,6 +37,14 @@ public class ProductIntegrationSettings {
         return mode == ProductIntegrationMode.V4_SHADOW_TEST;
     }
 
+    public boolean v5IntegrationTest() {
+        return mode == ProductIntegrationMode.V5_INTEGRATION_TEST;
+    }
+
+    public boolean v5ShadowTest() {
+        return mode == ProductIntegrationMode.V5_SHADOW_TEST;
+    }
+
     public boolean isolatedTest() {
         return mode.isolatedTest();
     }

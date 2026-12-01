@@ -31,5 +31,7 @@ aiditto:
   integration:
     mode: LEGACY_ONLY
     environment: production
+  model-gateway:
+    paid-calls-enabled: false
   relationship-profile:
     processing-enabled: false

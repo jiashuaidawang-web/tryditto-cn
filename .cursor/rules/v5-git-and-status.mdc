@@ -1,0 +1,13 @@
+---
+description: V5 git workflow and project status updates
+alwaysApply: true
+---
+
+# Git & Status
+
+- Engineering line: `feature/v5-engineering` (from `master_agent_v4`). Milestone branches: `feature/v5-mXX-*`.
+- Research stays on `research/*`. Never force-push. Never delete historical branches.
+- Do not rewrite Flyway history. Add new versions only.
+- Maven from `api/` with `-am` for app-layer tests.
+- After Build deliveries, update `plans/v5/PROJECT-STATUS.md` and task statuses in `TASK-DEPENDENCIES.md`.
+- Do not invent completion percentages without a verifiable basis.

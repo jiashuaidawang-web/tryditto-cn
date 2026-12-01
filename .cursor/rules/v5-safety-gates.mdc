@@ -1,0 +1,17 @@
+---
+description: V5 safety, privacy, and production gates
+alwaysApply: true
+---
+
+# V5 Safety Gates
+
+- Fail-closed eligibility and consent. Missing consent is not GRANTED.
+- Unconfirmed knowledge is never trusted fact. Models cannot grant consent or accept matches.
+- Hard boundaries cannot be overridden by high scores. Recall ≠ recommend; assessment ≠ publish.
+- Revocation must affect subsequent consumption immediately.
+- Do not write hypothetical / simulation text into real user memory.
+- Do not fabricate dates or feedback. Do not commit secrets.
+- Research data and production data stay isolated.
+- Never edit frozen `WeekRunner`, `Scorer`, `MatchingSolver`, or `BlossomMatcher`.
+- Never lower the adult / S01 safety bar.
+- Paid or bulk model calls require explicit approval; prefer mock locally.

@@ -71,10 +71,14 @@ aiditto:
   synthetic:
     autoload: ${SYNTHETIC_AUTOLOAD:true}
   integration:
-    # LEGACY_ONLY keeps the current product path. V4_SHADOW and V4_PILOT fail startup.
-    # V4_INTEGRATION_TEST and V4_SHADOW_TEST also require environment local, ci, or isolated.
+    # LEGACY_ONLY keeps the current product path. V4_SHADOW / V4_PILOT / V5_SHADOW / V5_PILOT fail startup.
+    # V4/V5 *_TEST modes also require environment local, ci, or isolated.
     mode: ${INTEGRATION_MODE:LEGACY_ONLY}
     environment: ${INTEGRATION_ENVIRONMENT:}
+  model-gateway:
+    # Paid/live calls stay off unless explicitly enabled. Mock mode does not need this.
+    paid-calls-enabled: ${MODEL_GATEWAY_PAID_CALLS_ENABLED:false}
+    allowed-tasks: ${MODEL_GATEWAY_ALLOWED_TASKS:knowledge.extract,ditto.chat,relationship.assess,date.suggest,feedback.understand,evidence.review}
   relationship-profile:
     # Off until an isolated test opts in. Production profiles stay off.
     processing-enabled: ${PROFILE_PROCESSING_ENABLED:false}

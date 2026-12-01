@@ -1,0 +1,14 @@
+---
+description: Ditto V5 architecture and product-first engineering discipline
+alwaysApply: true
+---
+
+# V5 Architecture
+
+- Product: AI Relationship Intelligence Engine. Prefer vertical slices over horizontal layer dumps.
+- Stay on the modular monolith (`api/aiditto-domain`, `api/aiditto-app`, `web/`). Do not introduce microservices or a multi-Agent mesh by default.
+- Logical User Agent = persistent knowledge + event-driven workflows. LLM only at bounded nodes.
+- PostgreSQL is authority. Vectors/Qdrant are derived and rebuildable.
+- Extend `LlmGateway` via Model Gateway; do not activate unused LangChain4j/langgraph4j BOM unless an ADR changes.
+- Control plane docs live in `plans/v5/`. Update `plans/v5/PROJECT-STATUS.md` after meaningful Build work.
+- Do not enable production V5/V4 matching. Default remains `LEGACY_ONLY`.
