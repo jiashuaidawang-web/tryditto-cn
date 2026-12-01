@@ -23,7 +23,7 @@ from relationship_b04.embedding_openai_adapter import (  # noqa: E402
     within_model_cosine,
 )
 from relationship_b04.l3_execute import batches, continuity_passes  # noqa: E402
-from relationship_b04.evaluation import judged_at_k  # noqa: E402
+from relationship_b04.evaluation import complete_precision_scope, judged_at_k  # noqa: E402
 from relationship_b04.semantic_projection import ProjectionRejected, project_documents, project_owner_knowledge  # noqa: E402
 from relationship_b04.semantic_projection import (  # noqa: E402
     FORMAL_SELECTOR_VERSION,
@@ -38,6 +38,7 @@ from relationship_b04.semantic_retrieval import (  # noqa: E402
     exact_rank,
     intersection_rank,
     mutual_top_k,
+    reciprocal_owner_top_k,
     pool_violations,
     reuse_problems,
     send_block_reasons,
@@ -164,8 +165,42 @@ class RetrievalGateTests(unittest.TestCase):
         self.assertEqual(dual["ranked"][0]["score"], 0.65)
         self.assertFalse(dual["zeroFilled"])
         mutual = mutual_top_k(forward, reverse, k=5)
+        self.assertEqual(mutual["definition"], "R3-LOCAL-DIRECTION-PREFIX-INTERSECTION")
         self.assertEqual([row["candidateId"] for row in mutual["ranked"]], ["a"])
         self.assertFalse(mutual["padded"])
+        local_forward = [
+            {"candidateId": "B", "status": "SCORED", "score": 0.9},
+            {"candidateId": "C", "status": "SCORED", "score": 0.8},
+        ]
+        local_reverse = [{"candidateId": "B", "status": "SCORED", "score": 0.7}]
+        local = mutual_top_k(local_forward, local_reverse, k=2)
+        reciprocal = reciprocal_owner_top_k(
+            {"A": ["B", "C"], "B": ["D"], "C": ["A"]},
+            k=2,
+            purpose="ROMANTIC_MATCH",
+            base_strategy="R2-FORWARD",
+        )
+        self.assertEqual([row["candidateId"] for row in local["ranked"]], ["B"])
+        self.assertEqual([row["candidateId"] for row in reciprocal["owners"]["A"]], ["C"])
+        self.assertEqual(reciprocal["owners"]["A"][0]["ownerRank"], 2)
+        self.assertEqual(reciprocal["owners"]["A"][0]["reciprocalRank"], 1)
+        self.assertFalse(reciprocal["confirmsMutualIntent"])
+
+    def test_complete_precision_keeps_unresolved_slices(self) -> None:
+        slices = [
+            {"ranked": ["pos"], "judgments": {"pos": "POSITIVE"}},
+            {"ranked": ["mystery"], "judgments": {"pos": "POSITIVE"}},
+        ]
+        scoped = complete_precision_scope(slices, 5)
+        self.assertEqual(scoped["completePrecision"]["status"], "UNRESOLVED")
+        self.assertIsNone(scoped["completePrecision"]["value"])
+        self.assertEqual(scoped["binaryPrecisionMicro"]["value"], 1.0)
+        self.assertEqual(scoped["excludedSlices"], 1)
+        invalid = complete_precision_scope(
+            [{"ranked": ["x"], "judgments": {"x": "MAYBE"}}],
+            5,
+        )
+        self.assertEqual(invalid["completePrecision"]["status"], "INVALID_REFERENCE")
 
     def test_pool_and_cross_model_are_rejected(self) -> None:
         self.assertEqual(pool_violations([{"candidateId": "outside"}], {"inside"}), ["outside"])

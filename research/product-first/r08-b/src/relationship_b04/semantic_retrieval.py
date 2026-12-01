@@ -221,7 +221,11 @@ def dual_score_rank(forward: list[dict], reverse: list[dict], *, k: int | None) 
 
 
 def mutual_top_k(forward: list[dict], reverse: list[dict], *, k: int) -> dict:
-    """Intersection of the two direction prefixes. The prefix is not padded."""
+    """R3-LOCAL-DIRECTION-PREFIX-INTERSECTION.
+
+    One owner's forward prefix intersected with that same owner's reverse prefix.
+    This is not reciprocal owner Top-K.
+    """
     forward_ids = [row["candidateId"] for row in exact_rank(forward)]
     reverse_ids = [row["candidateId"] for row in exact_rank(reverse)]
     reverse_prefix = set(reverse_ids[:k])
@@ -247,6 +251,45 @@ def mutual_top_k(forward: list[dict], reverse: list[dict], *, k: int) -> dict:
         "ranked": ranked,
         "shortfall": max(0, k - len(ranked)),
         "padded": False,
+        "definition": "R3-LOCAL-DIRECTION-PREFIX-INTERSECTION",
+        "publishesMatch": False,
+    }
+
+
+def local_direction_prefix_intersection(forward: list[dict], reverse: list[dict], *, k: int) -> dict:
+    """Named alias. The historical function and its stored rankings stay in place."""
+    return mutual_top_k(forward, reverse, k=k)
+
+
+def reciprocal_owner_top_k(rankings: dict[str, list[str]], *, k: int, purpose: str, base_strategy: str) -> dict:
+    """A's base Top-K contains B and B's same base Top-K contains A.
+
+    The result is still a discovery candidate. It is not confirmed mutual intent.
+    """
+    owners = {}
+    for owner_id, ranked in rankings.items():
+        rows = []
+        for owner_rank, candidate_id in enumerate(ranked[:k], start=1):
+            other = rankings.get(candidate_id) or []
+            if owner_id not in other[:k]:
+                continue
+            rows.append({
+                "candidateId": candidate_id,
+                "ownerRank": owner_rank,
+                "reciprocalRank": other.index(owner_id) + 1,
+                "baseStrategy": base_strategy,
+                "purpose": purpose,
+                "k": k,
+                "publishesMatch": False,
+            })
+        owners[owner_id] = rows
+    return {
+        "definition": "R3-RECIPROCAL-OWNER-TOP-K",
+        "baseStrategy": base_strategy,
+        "purpose": purpose,
+        "k": k,
+        "owners": owners,
+        "confirmsMutualIntent": False,
         "publishesMatch": False,
     }
 

@@ -178,6 +178,92 @@ def macro_average(metrics: list[dict]) -> dict:
     return _result("OK", sum(usable) / len(usable), averagedUsers=len(usable), unresolvedUsers=unresolved)
 
 
+KNOWN_REFERENCE_LABELS = frozenset({"POSITIVE", "NEGATIVE", "AMBIGUOUS", "UNJUDGED"})
+
+
+def invalid_reference_labels(judgments: dict | None) -> list[str]:
+    if not isinstance(judgments, dict):
+        return ["JUDGMENTS_MISSING"]
+    return sorted({str(value) for value in judgments.values() if value not in KNOWN_REFERENCE_LABELS})
+
+
+def complete_precision_scope(slices: list[dict], k: int) -> dict:
+    """Scope-level precision. Unresolved slices stay in the decision.
+
+    A macro average that drops UNRESOLVED slices is not complete precision.
+    """
+    invalid = []
+    ambiguous = 0
+    unjudged = 0
+    positive = 0
+    negative = 0
+    binary_hits = 0
+    binary_denominator = 0
+    participating = 0
+    excluded = 0
+    returned = 0
+    ratios = []
+    for item in slices:
+        bad = invalid_reference_labels(item.get("judgments"))
+        if bad:
+            invalid.extend(bad)
+            continue
+        judgments = item["judgments"]
+        top = _top(item.get("ranked") or [], k)
+        returned += len(top)
+        labels = [judgments.get(name, "UNJUDGED") for name in top]
+        ambiguous += sum(label == "AMBIGUOUS" for label in labels)
+        unjudged += sum(label == "UNJUDGED" for label in labels)
+        pos = sum(label == "POSITIVE" for label in labels)
+        neg = sum(label == "NEGATIVE" for label in labels)
+        positive += pos
+        negative += neg
+        if pos + neg:
+            participating += 1
+            binary_hits += pos
+            binary_denominator += pos + neg
+            ratios.append(pos / (pos + neg))
+        else:
+            excluded += 1
+    coverage = None if returned == 0 else (positive + negative + ambiguous) / returned
+    binary_micro = _result(
+        "OK" if binary_denominator else "UNRESOLVED",
+        (binary_hits / binary_denominator) if binary_denominator else None,
+        hits=binary_hits,
+        denominator=binary_denominator,
+    )
+    binary_macro = _result(
+        "OK" if ratios else "UNRESOLVED",
+        (sum(ratios) / len(ratios)) if ratios else None,
+        averagedSlices=participating,
+        excludedSlices=excluded,
+    )
+    incomplete = bool(ambiguous or unjudged or invalid)
+    if invalid:
+        complete = _result("INVALID_REFERENCE", reason="unknown reference label", invalidLabels=sorted(set(invalid)))
+    elif incomplete:
+        complete = _result("UNRESOLVED", reason="scope contains AMBIGUOUS or UNJUDGED", value=None)
+    elif binary_denominator:
+        complete = _result("OK", binary_hits / binary_denominator, hits=binary_hits, denominator=binary_denominator)
+    else:
+        complete = _result("UNRESOLVED", reason="no positive or negative candidate")
+    return {
+        "completePrecision": complete,
+        "binaryPrecisionMacro": binary_macro,
+        "binaryPrecisionMicro": binary_micro,
+        "positiveCount": positive,
+        "negativeCount": negative,
+        "ambiguousCount": ambiguous,
+        "unjudgedCount": unjudged,
+        "binaryDenominator": binary_denominator,
+        "macroParticipatingSlices": participating,
+        "excludedSlices": excluded,
+        "labelCoverage": coverage,
+        "returned": returned,
+        "publishesMatch": False,
+    }
+
+
 def micro_recall(rows: list[dict]) -> dict:
     """rows contain hits and relevant counts for users that have a positive reference."""
     considered = [row for row in rows if row.get("relevant", 0) > 0]

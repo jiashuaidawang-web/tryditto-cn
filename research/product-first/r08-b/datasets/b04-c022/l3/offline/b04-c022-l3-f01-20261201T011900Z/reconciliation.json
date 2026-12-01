@@ -1,0 +1,50 @@
+{
+  "runId": "b04-c022-l3-f01-20261201T011900Z",
+  "vectorAudit": {
+    "L1": {
+      "vectors": 45,
+      "roles": {
+        "CONTINUITY": 2,
+        "FORMAL_TEXT": 43
+      },
+      "uniqueDigests": 44,
+      "problems": 0,
+      "problemCodes": [],
+      "publishesMatch": false,
+      "formalTexts": 43,
+      "formalMatchesPlan": true
+    },
+    "L2": {
+      "vectors": 44,
+      "roles": {
+        "CONTINUITY": 1,
+        "FORMAL_TEXT": 43
+      },
+      "uniqueDigests": 44,
+      "problems": 0,
+      "problemCodes": [],
+      "publishesMatch": false,
+      "formalTexts": 43,
+      "formalMatchesPlan": true
+    }
+  },
+  "rankingMatch": {
+    "L1": {
+      "compared": 440,
+      "mismatches": [],
+      "match": true,
+      "publishesMatch": false
+    },
+    "L2": {
+      "compared": 440,
+      "mismatches": [],
+      "match": true,
+      "publishesMatch": false
+    }
+  },
+  "eligiblePairs": 784,
+  "directedEdges": 1568,
+  "positiveSlices": 19,
+  "frozenAssetsUnchanged": true,
+  "publishesMatch": false
+}
