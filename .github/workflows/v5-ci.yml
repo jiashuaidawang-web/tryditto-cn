@@ -49,6 +49,7 @@ jobs:
         run: |
           set -euo pipefail
           python3 ci/v5/test_flyway_guard_negatives.py | tee ci-meta/flyway-guard-negatives.txt
+          python3 ci/v5/test_m2_backup_guard_negatives.py | tee ci-meta/m2-backup-guard-negatives.txt
       - name: Compile the reactor
         working-directory: api
         run: mvn -B -DskipTests compile -pl aiditto-app -am

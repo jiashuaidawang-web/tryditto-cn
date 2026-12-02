@@ -1,5 +1,6 @@
 package cn.aiditto.knowledge;
 
+import cn.aiditto.account.TransactionPause;
 import cn.aiditto.account.UserLock;
 import cn.aiditto.consent.MatchingConsentService;
 import cn.aiditto.consent.PurposeConsentService;
@@ -11,7 +12,6 @@ import cn.aiditto.domain.consent.ConsentStatus;
 import cn.aiditto.domain.consent.MatchingConsent;
 import cn.aiditto.domain.knowledge.EvidenceRef;
 import cn.aiditto.domain.knowledge.KnowledgeDigests;
-import cn.aiditto.domain.knowledge.KnowledgeTrust;
 import cn.aiditto.domain.knowledge.MatchProjectionWhitelist;
 import cn.aiditto.domain.knowledge.OnboardingClaimMapping;
 import cn.aiditto.infra.json.Json;
@@ -30,7 +30,9 @@ import java.util.Map;
 /**
  * Purpose-scoped trusted knowledge snapshots.
  * MATCH uses V13 matching_consent authority via authorizeCurrentConsumption (empty scopes).
- * New consumption requires a frozen body, confirmation lineage, and the knowledge head at create.
+ * Create and consume share {@link KnowledgeAuthorityVerifier}. A history read or the
+ * {@code authorizesNewConsumption} response flag is not a stored grant. M4 must authorize
+ * again inside its own transaction.
  */
 @Service
 public class TrustedSnapshotService {
@@ -38,17 +40,22 @@ public class TrustedSnapshotService {
     public static final String DICTIONARY_VERSION = "v5-dict-1";
 
     private final KnowledgeStore store;
+    private final KnowledgeAuthorityVerifier authority;
     private final PurposeConsentService consents;
     private final MatchingConsentService matching;
     private final UserLock userLock;
+    private final TransactionPause pause;
     private final Clock clock;
 
-    public TrustedSnapshotService(KnowledgeStore store, PurposeConsentService consents,
-                                  MatchingConsentService matching, UserLock userLock, Clock clock) {
+    public TrustedSnapshotService(KnowledgeStore store, KnowledgeAuthorityVerifier authority,
+                                  PurposeConsentService consents, MatchingConsentService matching,
+                                  UserLock userLock, TransactionPause pause, Clock clock) {
         this.store = store;
+        this.authority = authority;
         this.consents = consents;
         this.matching = matching;
         this.userLock = userLock;
+        this.pause = pause;
         this.clock = clock;
     }
 
@@ -90,27 +97,9 @@ public class TrustedSnapshotService {
         List<Long> confirmationIds = new ArrayList<>();
         List<Map<String, Object>> bodyClaims = new ArrayList<>();
         for (KnowledgeStore.ClaimRow c : store.listTrustedActive(userId)) {
-            if (c.userId() != userId) continue;
-            if (!KnowledgeTrust.trustedForMatchSnapshot(
-                    c.confirmationState(), c.epistemicState(), c.lifecycleState(),
-                    c.confirmationId(), c.canonicalPredicate())) {
-                continue;
-            }
-            if (!MatchProjectionWhitelist.allows(c.canonicalPredicate())) continue;
-            KnowledgeStore.ConfirmationRow confirmation = store.findConfirmation(c.confirmationId()).orElse(null);
-            if (confirmation == null || confirmation.userId() != userId) continue;
-            if (confirmation.claimId() != null && confirmation.claimId() != c.claimId()) continue;
-            List<EvidenceRef> claimRefs = new ArrayList<>();
-            boolean evidenceOk = true;
-            for (long evidenceId : EvidenceJson.readLongs(c.evidenceIdsJson())) {
-                KnowledgeStore.EvidenceRow ev = store.findEvidence(evidenceId).orElse(null);
-                if (ev == null || ev.userId() != userId || ev.revokedAt() != null) {
-                    evidenceOk = false;
-                    break;
-                }
-                claimRefs.add(toRef(ev));
-            }
-            if (!evidenceOk || claimRefs.isEmpty()) continue;
+            KnowledgeAuthorityVerifier.Admission admission = authority.admit(userId, c, now);
+            if (admission == KnowledgeAuthorityVerifier.Admission.SKIP) continue;
+            List<EvidenceRef> claimRefs = evidenceRefsOf(c);
             trusted.add(c);
             evidenceRefs.addAll(claimRefs);
             confirmationIds.add(c.confirmationId());
@@ -126,11 +115,7 @@ public class TrustedSnapshotService {
         List<Long> sortedConfirmations = confirmationIds.stream().distinct().sorted().toList();
         bodyClaims.sort(Comparator.comparingLong(m -> ((Number) m.get("claimId")).longValue()));
 
-        Map<String, Object> frozen = new LinkedHashMap<>();
-        frozen.put("claims", bodyClaims);
-        frozen.put("confirmationRefs", sortedConfirmations);
-        frozen.put("evidenceRefs", evidenceRefs.stream().map(EvidenceJson::toMap).toList());
-        String frozenCanonical = Json.canonicalWrite(frozen);
+        String frozenCanonical = frozenCanonical(bodyClaims, sortedConfirmations, evidenceRefs);
         String frozenDigest = KnowledgeDigests.sha256Hex(frozenCanonical);
 
         String consentReceiptRef = "matching_consent:" + userId + ":v" + match.consentVersion();
@@ -150,6 +135,7 @@ public class TrustedSnapshotService {
             if (prior.contentDigest() != null
                     && prior.contentDigest().equalsIgnoreCase(contentDigest)
                     && prior.supersededAt() == null) {
+                pause.awaitHoldingLock(userId);
                 return snapshotView(prior, bodyClaims, "PURPOSE_CONSUMPTION", false);
             }
             throw new DomainException(ErrorCode.EVIDENCE_CONTENT_CONFLICT, "同快照 ID 内容冲突");
@@ -165,6 +151,7 @@ public class TrustedSnapshotService {
                 Json.write(sortedConfirmations), asOf, now, null, null,
                 frozenCanonical, frozenDigest, knowledgeRevision));
 
+        pause.awaitHoldingLock(userId);
         return snapshotView(store.findSnapshot(snapshotId).orElseThrow(), bodyClaims, "PURPOSE_CONSUMPTION", false);
     }
 
@@ -181,8 +168,9 @@ public class TrustedSnapshotService {
     }
 
     /**
-     * Internal consumption read for future M4. Re-checks CURRENT MATCH authorization.
-     * Authorizes a new consumption only when the frozen body, head, expiry, and consent all match.
+     * Internal consumption read for a future M4 caller. Re-checks CURRENT MATCH authorization
+     * in this transaction. The returned flag is not a grant the caller can keep.
+     * M4 must call this again inside the task transaction that would use the knowledge.
      */
     @Transactional
     public Map<String, Object> consumeMatchSnapshot(long userId, long snapshotId) {
@@ -204,10 +192,17 @@ public class TrustedSnapshotService {
         if (row.expiresAt() != null && !row.expiresAt().isAfter(now)) {
             throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "快照已过期");
         }
-        if (!KnowledgeDigests.SNAPSHOT_DIGEST_VERSION.equals(row.digestVersion())) {
-            throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "快照摘要版本已过期");
+        if (!SCHEMA_VERSION.equals(row.schemaVersion())
+                || !DICTIONARY_VERSION.equals(row.dictionaryVersion())
+                || !OnboardingClaimMapping.MAPPING_VERSION.equals(row.mappingVersion())
+                || !KnowledgeDigests.SNAPSHOT_DIGEST_VERSION.equals(row.digestVersion())) {
+            throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "快照版本字段不符合当前合同");
         }
         String frozenBody = row.frozenBody() == null ? "" : row.frozenBody();
+        String projectionVersion = projectionVersion(frozenBody);
+        if (!MatchProjectionWhitelist.VERSION.equals(projectionVersion)) {
+            throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "快照投影版本不符合当前合同");
+        }
         String recomputedFrozen = KnowledgeDigests.sha256Hex(frozenBody);
         if (row.frozenBodyDigest() == null || !recomputedFrozen.equalsIgnoreCase(row.frozenBodyDigest())) {
             throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "快照冻结正文摘要不匹配");
@@ -217,16 +212,38 @@ public class TrustedSnapshotService {
         if (row.knowledgeHeadAtCreate() != store.currentRevision(userId)) {
             throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "知识修订已变化，快照不能新消费");
         }
-        String recomputed = snapshotDigest(
-                row.snapshotId(), row.userId(), row.knowledgeRevision(),
+        List<EvidenceRef> storedRefs = readRefsOrStale(row.evidenceRefsJson());
+        String recomputed = KnowledgeDigests.snapshotDigest(
+                row.snapshotId(), row.userId(), row.purpose(), row.knowledgeRevision(),
                 EvidenceJson.readLongs(row.claimIdsJson()),
                 Json.readStringList(row.claimRevisionRefsJson()),
-                readRefsOrStale(row.evidenceRefsJson()),
+                storedRefs,
                 EvidenceJson.readLongs(row.confirmationRefsJson()),
                 row.consentVersion(), row.consentReceiptRef(), row.policyVersion(),
-                Times.iso(row.asOf()), frozenBody);
+                row.mappingVersion(), row.schemaVersion(), row.dictionaryVersion(),
+                Times.iso(row.asOf()), frozenBody, projectionVersion);
         if (!recomputed.equalsIgnoreCase(row.contentDigest())) {
             throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "快照摘要不匹配");
+        }
+        List<EvidenceRef> liveRefs = new ArrayList<>();
+        List<Long> liveConfirmations = new ArrayList<>();
+        List<Map<String, Object>> liveClaims = new ArrayList<>();
+        for (long claimId : EvidenceJson.readLongs(row.claimIdsJson())) {
+            KnowledgeStore.ClaimRow claim = store.findClaim(claimId)
+                    .orElseThrow(() -> new DomainException(ErrorCode.STALE_KNOWLEDGE, "快照主张已不存在"));
+            if (authority.admit(userId, claim, now) != KnowledgeAuthorityVerifier.Admission.INCLUDE) {
+                throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "快照主张已不是当前权威知识");
+            }
+            liveRefs.addAll(evidenceRefsOf(claim));
+            liveConfirmations.add(claim.confirmationId());
+            liveClaims.add(claimSlim(claim));
+        }
+        liveClaims.sort(Comparator.comparingLong(m -> ((Number) m.get("claimId")).longValue()));
+        liveRefs.sort(Comparator.comparing(EvidenceRef::canonicalLine));
+        List<Long> sortedLiveConfirmations = liveConfirmations.stream().distinct().sorted().toList();
+        String liveFrozen = frozenCanonical(liveClaims, sortedLiveConfirmations, liveRefs);
+        if (!liveFrozen.equals(frozenBody)) {
+            throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "快照冻结正文或引用与当前权威知识不一致");
         }
         ConsentDecision decision = consents.authorizeCurrentConsumption(
                 userId, ConsentPurpose.MATCH, List.of(), "m2-match-snapshot-consume");
@@ -234,7 +251,11 @@ public class TrustedSnapshotService {
             throw new DomainException(ErrorCode.CONSENT_REQUIRED, "MATCH 未授权，拒绝新消费");
         }
         MatchingConsent match = matching.current(userId);
-        if (match.consentVersion() != row.consentVersion()) {
+        String expectedReceipt = "matching_consent:" + userId + ":v" + match.consentVersion();
+        String expectedPolicy = match.policyVersion() == null ? "legacy-match" : match.policyVersion();
+        if (match.consentVersion() != row.consentVersion()
+                || !expectedReceipt.equals(row.consentReceiptRef())
+                || !expectedPolicy.equals(row.policyVersion())) {
             throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "授权版本已变化，需重新生成快照");
         }
         return snapshotView(row, null, "VERIFIED_MATCH_SNAPSHOT", true);
@@ -256,6 +277,40 @@ public class TrustedSnapshotService {
                 confirmationIds, consentVersion, consentReceiptRef, policyVersion,
                 OnboardingClaimMapping.MAPPING_VERSION, SCHEMA_VERSION, DICTIONARY_VERSION, asOfIso,
                 frozenBodyCanonical, MatchProjectionWhitelist.VERSION);
+    }
+
+    private static String frozenCanonical(
+            List<Map<String, Object>> claims, List<Long> confirmationIds, List<EvidenceRef> evidenceRefs) {
+        Map<String, Object> frozen = new LinkedHashMap<>();
+        frozen.put("claims", claims);
+        frozen.put("confirmationRefs", confirmationIds);
+        frozen.put("evidenceRefs", evidenceRefs.stream().map(EvidenceJson::toMap).toList());
+        frozen.put("matchProjectionVersion", MatchProjectionWhitelist.VERSION);
+        return Json.canonicalWrite(frozen);
+    }
+
+    private static String projectionVersion(String frozenBody) {
+        Map<String, Object> parsed;
+        try {
+            parsed = Json.readMap(frozenBody);
+        } catch (RuntimeException e) {
+            throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "快照冻结正文无法解析");
+        }
+        Object version = parsed.get("matchProjectionVersion");
+        return version == null ? "" : String.valueOf(version);
+    }
+
+    private List<EvidenceRef> evidenceRefsOf(KnowledgeStore.ClaimRow claim) {
+        List<EvidenceRef> claimRefs = new ArrayList<>();
+        for (long evidenceId : EvidenceJson.readLongs(claim.evidenceIdsJson())) {
+            KnowledgeStore.EvidenceRow ev = store.findEvidence(evidenceId)
+                    .orElseThrow(() -> new DomainException(ErrorCode.STALE_KNOWLEDGE, "快照证据已不存在"));
+            claimRefs.add(toRef(ev));
+        }
+        if (claimRefs.isEmpty()) {
+            throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "快照主张缺少证据");
+        }
+        return claimRefs;
     }
 
     private static List<EvidenceRef> readRefsOrStale(String json) {

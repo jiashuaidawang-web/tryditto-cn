@@ -1,6 +1,7 @@
 package cn.aiditto.onboarding;
 
 import cn.aiditto.account.AccountService;
+import cn.aiditto.account.TransactionPause;
 import cn.aiditto.account.User;
 import cn.aiditto.account.UserLock;
 import cn.aiditto.account.UserMapper;
@@ -57,12 +58,14 @@ public class OnboardingService {
     private final cn.aiditto.match.PublishGuard publishGuard;
     private final IsolatedProfileSync isolatedProfiles;
     private final OnboardingConfirmFlow knowledgeIngest;
+    private final TransactionPause pause;
 
     public OnboardingService(AnswerStore store, QuestionCatalog catalog, AccountService accounts, UserMapper users,
                              EmailCodeService emails, PhotoService photos, PlaceService places,
                              ProfileProjection projection, ApplicationEventPublisher events, Clock clock,
                              UserLock userLock, cn.aiditto.match.PublishGuard publishGuard,
-                             IsolatedProfileSync isolatedProfiles, OnboardingConfirmFlow knowledgeIngest) {
+                             IsolatedProfileSync isolatedProfiles, OnboardingConfirmFlow knowledgeIngest,
+                             TransactionPause pause) {
         this.store = store;
         this.catalog = catalog;
         this.accounts = accounts;
@@ -77,6 +80,7 @@ public class OnboardingService {
         this.publishGuard = publishGuard;
         this.isolatedProfiles = isolatedProfiles;
         this.knowledgeIngest = knowledgeIngest;
+        this.pause = pause;
     }
 
     /**
@@ -180,11 +184,13 @@ public class OnboardingService {
     private Map<String, Object> afterWrite(User u, long userId) {
         // V5 knowledge ingest runs for in-progress and completed onboarding so evidence is continuous.
         Map<String, Object> ingest = knowledgeIngest.ingestAuthoritativeAnswers(userId);
-        if (!u.onboarded()) return ingest;
-        projection.write(userId, store.load(userId), photos.countActive(userId, "profile"));
-        isolatedProfiles.projectStored(userId);
-        events.publishEvent(new ProfileWrittenEvent(userId, "answer_edit"));
-        publishGuard.releaseUser(userId, clock.instant());
+        if (u.onboarded()) {
+            projection.write(userId, store.load(userId), photos.countActive(userId, "profile"));
+            isolatedProfiles.projectStored(userId);
+            events.publishEvent(new ProfileWrittenEvent(userId, "answer_edit"));
+            publishGuard.releaseUser(userId, clock.instant());
+        }
+        pause.awaitHoldingLock(userId);
         return ingest;
     }
 

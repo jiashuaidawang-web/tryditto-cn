@@ -30,10 +30,10 @@ class KnowledgeDigestsTest {
     void proposalDigestBindsBodyNotOnlyId() {
         String a = KnowledgeDigests.proposalDigest(
                 1L, 9L, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
-                "{\"v\":\"cooking\"}", List.of(ref(11L, "aa")), "onboarding-map-1");
+                "{\"v\":\"cooking\"}", List.of(ref(11L, "aa")), "onboarding-map-1", 1, 0);
         String b = KnowledgeDigests.proposalDigest(
                 1L, 9L, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
-                "{\"v\":\"music\"}", List.of(ref(11L, "aa")), "onboarding-map-1");
+                "{\"v\":\"music\"}", List.of(ref(11L, "aa")), "onboarding-map-1", 1, 0);
         assertThat(a).isNotEqualTo(b);
     }
 
@@ -41,13 +41,13 @@ class KnowledgeDigestsTest {
     void proposalDigestIgnoresKnowledgeHeadForStableReingest() {
         String a = KnowledgeDigests.proposalDigest(
                 1L, 9L, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
-                "{\"v\":\"cooking\"}", List.of(ref(11L, "aa")), "onboarding-map-1");
+                "{\"v\":\"cooking\"}", List.of(ref(11L, "aa")), "onboarding-map-1", 1, 0);
         String b = KnowledgeDigests.proposalDigest(
                 1L, 9L, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
-                "{\"v\":\"cooking\"}", List.of(ref(11L, "bb")), "onboarding-map-1");
+                "{\"v\":\"cooking\"}", List.of(ref(11L, "bb")), "onboarding-map-1", 1, 0);
         String same = KnowledgeDigests.proposalDigest(
                 1L, 9L, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
-                "{\"v\":\"cooking\"}", List.of(ref(11L, "aa")), "onboarding-map-1");
+                "{\"v\":\"cooking\"}", List.of(ref(11L, "aa")), "onboarding-map-1", 1, 0);
         assertThat(a).isEqualTo(same);
         assertThat(a).isNotEqualTo(b);
     }
@@ -58,18 +58,33 @@ class KnowledgeDigestsTest {
         EvidenceRef second = ref(2L, "aaaa");
         String forward = KnowledgeDigests.proposalDigest(
                 3L, 9L, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
-                "{}", List.of(first, second), "onboarding-map-1");
+                "{}", List.of(first, second), "onboarding-map-1", 1, 0);
         String reversed = KnowledgeDigests.proposalDigest(
                 3L, 9L, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
-                "{}", List.of(second, first), "onboarding-map-1");
+                "{}", List.of(second, first), "onboarding-map-1", 1, 0);
         EvidenceRef swapped = ref(1L, "aaaa");
         String swappedPairs = KnowledgeDigests.proposalDigest(
                 3L, 9L, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
-                "{}", List.of(swapped, ref(2L, "bbbb")), "onboarding-map-1");
+                "{}", List.of(swapped, ref(2L, "bbbb")), "onboarding-map-1", 1, 0);
         assertThat(forward).isEqualTo(reversed);
         assertThat(forward).isNotEqualTo(swappedPairs);
-        assertThat(KnowledgeDigests.PROPOSAL_DIGEST_VERSION).isEqualTo("v5-proposal-digest-3");
+        assertThat(KnowledgeDigests.PROPOSAL_DIGEST_VERSION).isEqualTo("v5-proposal-digest-4");
         assertThat(KnowledgeDigests.SNAPSHOT_DIGEST_VERSION).isEqualTo("v5-snapshot-digest-2");
+    }
+
+    @Test
+    void proposalDigestBindsSourceAndTargetRevisions() {
+        String base = KnowledgeDigests.proposalDigest(
+                1L, 9L, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
+                "{\"v\":\"cooking\"}", List.of(ref(11L, "aa")), "onboarding-map-1", 1, 0);
+        String otherSource = KnowledgeDigests.proposalDigest(
+                1L, 9L, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
+                "{\"v\":\"cooking\"}", List.of(ref(11L, "aa")), "onboarding-map-1", 2, 0);
+        String otherTarget = KnowledgeDigests.proposalDigest(
+                1L, 9L, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
+                "{\"v\":\"cooking\"}", List.of(ref(11L, "aa")), "onboarding-map-1", 1, 4);
+        assertThat(base).isNotEqualTo(otherSource);
+        assertThat(base).isNotEqualTo(otherTarget);
     }
 
     @Test

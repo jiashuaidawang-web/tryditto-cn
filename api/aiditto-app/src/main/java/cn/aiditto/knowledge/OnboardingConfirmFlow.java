@@ -123,9 +123,6 @@ public class OnboardingConfirmFlow {
         var mapped = OnboardingClaimMapping.mapAnswer(questionId, value);
         boolean withheld = mapped.valueStatus() == ValueStatus.WITHHELD;
         var latest = store.findLatestEvidence(userId, SOURCE_TYPE, sourceRef);
-        int targetClaimRevision = store.findActiveClaimByQuestion(userId, questionId)
-                .map(KnowledgeStore.ClaimRow::revision)
-                .orElse(0);
 
         boolean evidenceWritten = false;
         int sourceRevision;
@@ -164,6 +161,11 @@ public class OnboardingConfirmFlow {
             }
         }
 
+        // Target revision is the ACTIVE claim after this pass's invalidation (0 when the prior claim was ended).
+        int targetClaimRevision = store.findActiveClaimByQuestion(userId, questionId)
+                .map(KnowledgeStore.ClaimRow::revision)
+                .orElse(0);
+
         if (!mapped.createsCandidate()) {
             return new IngestOne(evidenceWritten, null);
         }
@@ -190,12 +192,15 @@ public class OnboardingConfirmFlow {
         List<EvidenceRef> refs = List.of(ref);
         long proposalId = KnowledgeDigests.stableId(
                 Long.toString(userId), "PROPOSAL", claimKey, digest, Integer.toString(sourceRevision));
+        var existingProposal = store.findProposal(proposalId);
+        // Keep the revisions frozen on the existing row. Do not rebind them to a newer head.
+        int boundSource = existingProposal.map(KnowledgeStore.ProposalRow::sourceEvidenceRevision).orElse(sourceRevision);
+        int boundTarget = existingProposal.map(KnowledgeStore.ProposalRow::targetClaimRevision).orElse(targetClaimRevision);
         String proposalDigest = KnowledgeDigests.proposalDigest(
                 proposalId, userId, claimKey, mapped.dimension().name(),
                 mapped.canonicalPredicate(), candidateCanonical, refs,
-                OnboardingClaimMapping.MAPPING_VERSION);
+                OnboardingClaimMapping.MAPPING_VERSION, boundSource, boundTarget);
 
-        var existingProposal = store.findProposal(proposalId);
         if (existingProposal.isPresent()) {
             KnowledgeStore.ProposalRow prior = existingProposal.get();
             if (prior.userId() != userId) {
@@ -223,7 +228,7 @@ public class OnboardingConfirmFlow {
                 OnboardingClaimMapping.MAPPING_VERSION, proposalDigest,
                 KnowledgeDigests.PROPOSAL_DIGEST_VERSION, ProposalState.PENDING,
                 "ONBOARDING_CONFIRM_FLOW", questionId, now, null, null,
-                EvidenceJson.write(refs), sourceRevision, targetClaimRevision));
+                EvidenceJson.write(refs), boundSource, boundTarget));
         return new IngestOne(evidenceWritten, proposalId);
     }
 

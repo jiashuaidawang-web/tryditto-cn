@@ -14,8 +14,11 @@ import java.util.stream.Collectors;
  */
 public final class KnowledgeDigests {
     public static final String EVIDENCE_DIGEST_VERSION = "v5-evidence-digest-1";
-    /** v3: paired EvidenceRef lines (not independently sorted id/digest lists). */
-    public static final String PROPOSAL_DIGEST_VERSION = "v5-proposal-digest-3";
+    /**
+     * v4 binds the immutable source-evidence revision and the post-invalidation target claim revision.
+     * v3 proposals fail closed and cannot be confirmed or newly consumed.
+     */
+    public static final String PROPOSAL_DIGEST_VERSION = "v5-proposal-digest-4";
     /** v2: includes frozen body + confirmation refs. */
     public static final String SNAPSHOT_DIGEST_VERSION = "v5-snapshot-digest-2";
     public static final String CLAIM_DIGEST_VERSION = "v5-claim-digest-1";
@@ -60,7 +63,9 @@ public final class KnowledgeDigests {
             String canonicalPredicate,
             String candidateCanonical,
             List<EvidenceRef> evidenceRefs,
-            String mappingVersion) {
+            String mappingVersion,
+            int sourceEvidenceRevision,
+            int targetClaimRevision) {
         if (evidenceRefs == null || evidenceRefs.isEmpty()) {
             throw new IllegalArgumentException("evidenceRefs required");
         }
@@ -73,7 +78,9 @@ public final class KnowledgeDigests {
                 nullToEmpty(canonicalPredicate),
                 nullToEmpty(candidateCanonical),
                 EvidenceRef.canonicalList(evidenceRefs),
-                nullToEmpty(mappingVersion));
+                nullToEmpty(mappingVersion),
+                Integer.toString(sourceEvidenceRevision),
+                Integer.toString(targetClaimRevision));
         return sha256Hex(canonical);
     }
 

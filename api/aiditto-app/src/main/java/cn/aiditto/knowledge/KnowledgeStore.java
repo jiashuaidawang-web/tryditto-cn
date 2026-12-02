@@ -353,6 +353,18 @@ public class KnowledgeStore {
         return rows.stream().findFirst();
     }
 
+    public Optional<ClaimRow> findActiveClaimByPredicate(long userId, String dimension, String predicate) {
+        List<ClaimRow> rows = jdbc.query(
+                CLAIM_SELECT + """
+                 FROM v5_claim
+                WHERE user_id = ? AND dimension = ? AND canonical_predicate = ?
+                  AND lifecycle_state = 'ACTIVE'
+                ORDER BY revision DESC
+                LIMIT 1
+                """, claimMapper(), userId, dimension, predicate);
+        return rows.stream().findFirst();
+    }
+
     public Optional<ClaimRow> findActiveClaimByQuestion(long userId, String questionId) {
         List<ClaimRow> rows = jdbc.query(
                 CLAIM_SELECT + """

@@ -1,96 +1,59 @@
 #!/usr/bin/env bash
 # Isolated synthetic PostgreSQL dump/restore proof for R10-M2 / R09-43.
-# Creates two ephemeral databases, seeds synthetic rows, dumps, restores, compares counts.
-# Exit 0 only after a real restore check. Missing connection or create failure is exit 2
-# (CLEAR_BLOCKED), never a silent PASS. Does not touch production.
+# Proves dump/restore of revision head, frozen snapshot body, and Flyway history
+# on databases this run creates. It does not prove Evidence→Proposal→Confirmation→Claim
+# lineage recovery or CURRENT consumption. That remains a production-restore gate.
+# Exit 0 only after a real restore check. Missing isolation is exit 2 (CLEAR_BLOCKED).
+# Never terminates sessions on the maintenance database.
 set -euo pipefail
+
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+GUARD="$ROOT/ci/v5/m2_backup_guard.py"
 
 announce_blocked() {
   echo "CLEAR_BLOCKED: $*"
   echo "::error title=m2-backup-restore::CLEAR_BLOCKED: $*"
 }
 
-if [[ -z "${DATABASE_URL:-}" && -z "${TEST_DB_URL:-}" ]]; then
-  announce_blocked "DATABASE_URL or TEST_DB_URL is unset. Refusing a silent PASS."
+if [[ ! -f "$GUARD" ]]; then
+  announce_blocked "m2 backup guard is missing at $GUARD"
   exit 2
 fi
 
-ENV_FILE="$(mktemp)"
-export M2_PROOF_ENV_FILE="$ENV_FILE"
-python3 - <<'PY'
-import os, sys
-from urllib.parse import urlparse, parse_qs, unquote
-
-raw = os.environ.get("DATABASE_URL") or os.environ.get("TEST_DB_URL") or ""
-if raw.startswith("jdbc:"):
-    raw = raw[len("jdbc:"):]
-user = os.environ.get("TEST_DB_USER") or os.environ.get("PGUSER") or ""
-password = os.environ.get("TEST_DB_PASSWORD") or os.environ.get("PGPASSWORD") or ""
-if raw.startswith("postgresql://") or raw.startswith("postgres://"):
-    parsed = urlparse(raw)
-    host = parsed.hostname or "127.0.0.1"
-    port = str(parsed.port or 5432)
-    database = (parsed.path or "/").lstrip("/")
-    user = unquote(parsed.username or "") or user
-    password = unquote(parsed.password or "") or password
-else:
-    body = raw.split("://", 1)[1] if "://" in raw else raw
-    main, _, query = body.partition("?")
-    if "/" not in main:
-        print("CLEAR_BLOCKED: database URL has no database name", file=sys.stderr)
-        sys.exit(2)
-    hostport, database = main.split("/", 1)
-    if ":" in hostport:
-        host, port = hostport.rsplit(":", 1)
-    else:
-        host, port = hostport, "5432"
-    host = host or "127.0.0.1"
-    qs = parse_qs(query)
-    user = unquote((qs.get("user") or qs.get("username") or [""])[0]) or user
-    password = unquote((qs.get("password") or [""])[0]) or password
-if not database or not user:
-    print("CLEAR_BLOCKED: could not resolve database name and user from URL/env", file=sys.stderr)
-    sys.exit(2)
-# Quote values for shell sourcing.
-def q(value: str) -> str:
-    return "'" + value.replace("'", "'\"'\"'") + "'"
-
-with open(os.environ["M2_PROOF_ENV_FILE"], "w", encoding="utf-8") as fh:
-    fh.write(f"PGHOST={q(host)}\n")
-    fh.write(f"PGPORT={q(port)}\n")
-    fh.write(f"PGUSER={q(user)}\n")
-    fh.write(f"PGPASSWORD={q(password)}\n")
-    fh.write(f"PGDATABASE={q(database)}\n")
-print(f"parsed host={host} port={port} maintenance_db={database} user={user}")
-PY
-
+GUARD_ENV="$(mktemp)"
+if ! python3 "$GUARD" check >"$GUARD_ENV"; then
+  announce_blocked "isolated PostgreSQL guard rejected this environment. DATABASE_URL is not proof."
+  rm -f "$GUARD_ENV"
+  exit 2
+fi
 # shellcheck disable=SC1090
-set -a
-# shellcheck disable=SC1091
-source "$ENV_FILE"
-set +a
-rm -f "$ENV_FILE"
-unset M2_PROOF_ENV_FILE
+source "$GUARD_ENV"
+rm -f "$GUARD_ENV"
 
-forbidden_name() {
-  # Exact / token matches only. Do not use *prod* — it false-positives on "m2proof".
-  local n
-  n="$(printf '%s' "$1" | tr '[:upper:]' '[:lower:]')"
-  case "$n" in
-    postgres|template0|template1|production|prod|main|live|primary) return 0 ;;
-  esac
-  case "$n" in
-    production-*|prod-*|*-prod|*-prod-*|*-production|*-production-*|main-*|*-main|live-*|*-live) return 0 ;;
-  esac
-  return 1
-}
+PGHOST="$host"
+PGPORT="$port"
+PGDATABASE="$database"
+PGUSER="${TEST_DB_USER:-${PGUSER:-}}"
+if [[ -z "$PGUSER" ]]; then
+  announce_blocked "TEST_DB_USER is unset. Refusing to guess a database role from DATABASE_URL."
+  exit 2
+fi
+export PGHOST PGPORT PGDATABASE PGUSER
+if [[ -n "${TEST_DB_PASSWORD:-}" ]]; then
+  export PGPASSWORD="$TEST_DB_PASSWORD"
+fi
+echo "guarded maintenance host=$PGHOST port=$PGPORT db=$PGDATABASE user=$PGUSER mode=${mode:-}"
 
 SUFFIX="${GITHUB_RUN_ID:-local}_$$_${RANDOM}"
 SOURCE_DB="${M2_PROOF_SOURCE_DB:-m2proof_src_${SUFFIX}}"
 RESTORE_DB="${M2_PROOF_RESTORE_DB:-m2proof_dst_${SUFFIX}}"
 
-if forbidden_name "$SOURCE_DB" || forbidden_name "$RESTORE_DB"; then
-  announce_blocked "refusing database name that looks like production (source=$SOURCE_DB restore=$RESTORE_DB)"
+if ! python3 "$GUARD" check-name source "$SOURCE_DB" >/dev/null; then
+  announce_blocked "source database name is not an ephemeral proof identifier ($SOURCE_DB)"
+  exit 2
+fi
+if ! python3 "$GUARD" check-name restore "$RESTORE_DB" >/dev/null; then
+  announce_blocked "restore database name is not an ephemeral proof identifier ($RESTORE_DB)"
   exit 2
 fi
 if [[ "$SOURCE_DB" == "$RESTORE_DB" ]]; then
@@ -114,11 +77,12 @@ fi
 CREATED_SOURCE=0
 CREATED_RESTORE=0
 drop_ephemeral() {
-  if [[ "$CREATED_SOURCE" == 1 ]]; then
+  # FORCE applies only to a proof database this run created. Never the maintenance DB.
+  if [[ "$CREATED_SOURCE" == 1 ]] && python3 "$GUARD" check-name source "$SOURCE_DB" >/dev/null; then
     psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$PGDATABASE" -v ON_ERROR_STOP=1 \
       -c "DROP DATABASE IF EXISTS \"${SOURCE_DB}\" WITH (FORCE)" >/dev/null 2>&1 || true
   fi
-  if [[ "$CREATED_RESTORE" == 1 ]]; then
+  if [[ "$CREATED_RESTORE" == 1 ]] && python3 "$GUARD" check-name restore "$RESTORE_DB" >/dev/null; then
     psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$PGDATABASE" -v ON_ERROR_STOP=1 \
       -c "DROP DATABASE IF EXISTS \"${RESTORE_DB}\" WITH (FORCE)" >/dev/null 2>&1 || true
   fi
@@ -135,15 +99,14 @@ trap cleanup EXIT
 exec > >(tee -a "$LOG") 2>&1
 
 echo "m2-backup-restore-proof start maintenance=$PGDATABASE source=$SOURCE_DB restore=$RESTORE_DB"
+echo "Not terminating sessions on maintenance database $PGDATABASE"
 
-# TEMPLATE clone needs no other sessions on the maintenance DB.
-echo "Terminating other sessions on maintenance database $PGDATABASE"
-psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$PGDATABASE" -v ON_ERROR_STOP=1 <<SQL >/dev/null
-SELECT pg_terminate_backend(pid)
-FROM pg_stat_activity
-WHERE datname = current_database()
-  AND pid <> pg_backend_pid();
-SQL
+# The connected database must be the guarded maintenance DB, not a name we merely blacklisted.
+CONNECTED="$(psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$PGDATABASE" -Atc "SELECT current_database();" | tr -d '[:space:]')"
+if [[ "$CONNECTED" != "aiditto_s01_test" || "$CONNECTED" != "$PGDATABASE" ]]; then
+  announce_blocked "connected database '$CONNECTED' is not the guarded isolated database"
+  exit 2
+fi
 
 create_db_from_template() {
   local name="$1"
@@ -249,4 +212,6 @@ test "$DST_COL" = "frozen_body"
 test "$DST_HEAD_VER" = "30"
 
 echo "RESTORE_PROOF_OK source=$SOURCE_DB restore=$RESTORE_DB revision_rows=$DST_HEAD snapshots=$DST_SNAP flyway_head=$DST_HEAD_VER"
+echo "LIMITATION: synthetic marker user ${MARKER} is not an Evidence-Proposal-Confirmation-Claim lineage."
+echo "LIMITATION: CURRENT consumption after restore was not executed. Required before production data restore."
 echo "Restore does not grant new MATCH consumption. Callers must re-check CURRENT consent and snapshot validity."

@@ -160,6 +160,9 @@ required = {
         "flywayV29TablesExist",
         "flywayV30ColumnsExist",
         "finalAuthorityAndLifecycleGates",
+        "authorityLineageCounterexamples",
+        "proposalDependencyRevisionBinding",
+        "knowledgeAuthorityConcurrency",
     ],
 }
 surefire_required = {

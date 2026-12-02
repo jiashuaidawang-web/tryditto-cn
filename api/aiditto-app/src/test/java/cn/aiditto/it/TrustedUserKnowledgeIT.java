@@ -1,5 +1,6 @@
 package cn.aiditto.it;
 
+import cn.aiditto.account.TransactionPause;
 import cn.aiditto.domain.knowledge.EvidenceRef;
 import cn.aiditto.domain.knowledge.KnowledgeDigests;
 import cn.aiditto.domain.knowledge.MatchProjectionWhitelist;
@@ -19,6 +20,7 @@ import java.util.Map;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.util.concurrent.Future;
 import java.util.concurrent.TimeUnit;
 
 import static org.assertj.core.api.Assertions.assertThat;
@@ -32,6 +34,7 @@ class TrustedUserKnowledgeIT extends ApiIT {
     private static final String EMAIL = "m2know@pku.edu.cn";
 
     @Autowired ConfirmProposalFlow confirmFlow;
+    @Autowired TransactionPause pause;
 
     @Test
     void onboardingToTrustedKnowledgeMatrix() throws Exception {
@@ -638,6 +641,468 @@ class TrustedUserKnowledgeIT extends ApiIT {
         // Z — concurrent confirm of one proposal: one success, one stale conflict.
         concurrentConfirmOneWins();
     }
+
+    @Test
+    void authorityLineageCounterexamples() throws Exception {
+        String token = login(randomPhone());
+        long userId = meId(token);
+        answer(token, "isStudent", "yes");
+        answer(token, "gender", "man");
+        answer(token, "birthday", "2004-05-01");
+        answer(token, "hobbies", List.of("reading"));
+        confirmPending(token, "persona.gender", "ax-gender");
+        Resp hobbies = confirmPending(token, "taste.self_hobbies", "ax-hobbies");
+        long hobbyClaimId = hobbies.body().get("claimId").asLong();
+        long hobbyConfirmationId = hobbies.body().get("confirmationId").asLong();
+        assertThat(call("POST", "/api/me/matching-consent", null, token).status()).isEqualTo(200);
+
+        Resp created = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+        assertThat(created.status()).as("%s", created.body()).isEqualTo(200);
+        long snapshotId = created.body().get("snapshotId").asLong();
+        Resp history = call("GET", "/api/v5/me/knowledge/snapshots/" + snapshotId, null, token);
+        assertThat(history.status()).isEqualTo(200);
+        assertThat(history.body().get("authorizesNewConsumption").asBoolean()).isFalse();
+        assertThat(history.body().get("verifiedMatchSnapshot").asBoolean()).isFalse();
+        Resp consumed = call("POST", "/api/v5/me/knowledge/snapshots/" + snapshotId + "/consume-check", null, token);
+        assertThat(consumed.status()).as("%s", consumed.body()).isEqualTo(200);
+        assertThat(consumed.body().get("authorizesNewConsumption").asBoolean()).isTrue();
+        assertThat(consumed.body().get("verifiedMatchSnapshot").asBoolean()).isTrue();
+
+        // A — null confirmation.claimId cannot form a trusted snapshot.
+        Long originalClaimId = jdbc.queryForObject(
+                "SELECT claim_id FROM v5_knowledge_confirmation WHERE confirmation_id = ?",
+                Long.class, hobbyConfirmationId);
+        try {
+            jdbc.update("UPDATE v5_knowledge_confirmation SET claim_id = NULL WHERE confirmation_id = ?",
+                    hobbyConfirmationId);
+            Resp rejected = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+            assertThat(rejected.status()).isEqualTo(409);
+            assertThat(rejected.code()).isEqualTo("STALE_KNOWLEDGE");
+        } finally {
+            jdbc.update("UPDATE v5_knowledge_confirmation SET claim_id = ? WHERE confirmation_id = ?",
+                    originalClaimId, hobbyConfirmationId);
+        }
+
+        // B — REJECT is not a basis for a trusted claim.
+        try {
+            jdbc.update("UPDATE v5_knowledge_confirmation SET action = 'REJECT' WHERE confirmation_id = ?",
+                    hobbyConfirmationId);
+            Resp rejected = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+            assertThat(rejected.status()).isEqualTo(409);
+            assertThat(rejected.code()).isEqualTo("STALE_KNOWLEDGE");
+        } finally {
+            jdbc.update("UPDATE v5_knowledge_confirmation SET action = 'CONFIRM' WHERE confirmation_id = ?",
+                    hobbyConfirmationId);
+        }
+
+        // C — confirmation bound to the wrong proposal.
+        long genderProposalId = jdbc.queryForObject(
+                "SELECT proposal_id FROM v5_claim WHERE user_id = ? AND canonical_predicate = 'persona.gender' AND lifecycle_state = 'ACTIVE'",
+                Long.class, userId);
+        long hobbyProposalId = jdbc.queryForObject(
+                "SELECT proposal_id FROM v5_knowledge_confirmation WHERE confirmation_id = ?",
+                Long.class, hobbyConfirmationId);
+        try {
+            jdbc.update("UPDATE v5_knowledge_confirmation SET proposal_id = ? WHERE confirmation_id = ?",
+                    genderProposalId, hobbyConfirmationId);
+            Resp rejected = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+            assertThat(rejected.status()).isEqualTo(409);
+            assertThat(rejected.code()).isIn("STALE_KNOWLEDGE", "PROPOSAL_DIGEST_MISMATCH");
+        } finally {
+            jdbc.update("UPDATE v5_knowledge_confirmation SET proposal_id = ? WHERE confirmation_id = ?",
+                    hobbyProposalId, hobbyConfirmationId);
+        }
+
+        // D — confirmation digest must match a fresh recomputation.
+        String originalConfirmationDigest = jdbc.queryForObject(
+                "SELECT confirmation_digest FROM v5_knowledge_confirmation WHERE confirmation_id = ?",
+                String.class, hobbyConfirmationId);
+        try {
+            jdbc.update("UPDATE v5_knowledge_confirmation SET confirmation_digest = ? WHERE confirmation_id = ?",
+                    "ab".repeat(32), hobbyConfirmationId);
+            Resp rejected = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+            assertThat(rejected.status()).isEqualTo(409);
+            assertThat(rejected.code()).isEqualTo("STALE_KNOWLEDGE");
+        } finally {
+            jdbc.update("UPDATE v5_knowledge_confirmation SET confirmation_digest = ? WHERE confirmation_id = ?",
+                    originalConfirmationDigest, hobbyConfirmationId);
+        }
+
+        // E — claim body must match the confirmed proposal.
+        String originalObject = jdbc.queryForObject(
+                "SELECT object_text FROM v5_claim WHERE claim_id = ?", String.class, hobbyClaimId);
+        try {
+            jdbc.update("UPDATE v5_claim SET object_text = '\"forged\"' WHERE claim_id = ?", hobbyClaimId);
+            Resp rejected = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+            assertThat(rejected.status()).isEqualTo(409);
+            assertThat(rejected.code()).isEqualTo("STALE_KNOWLEDGE");
+        } finally {
+            jdbc.update("UPDATE v5_claim SET object_text = ? WHERE claim_id = ?", originalObject, hobbyClaimId);
+        }
+
+        // F — revoked authoritative evidence cannot enter a trusted snapshot.
+        long evidenceId = jdbc.queryForObject(
+                "SELECT evidence_id FROM v5_evidence WHERE user_id = ? AND question_id = 'hobbies' AND revoked_at IS NULL",
+                Long.class, userId);
+        try {
+            jdbc.update("UPDATE v5_evidence SET revoked_at = NOW() WHERE evidence_id = ?", evidenceId);
+            Resp rejected = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+            assertThat(rejected.status()).isEqualTo(409);
+            assertThat(rejected.code()).isEqualTo("STALE_KNOWLEDGE");
+        } finally {
+            jdbc.update("UPDATE v5_evidence SET revoked_at = NULL WHERE evidence_id = ?", evidenceId);
+        }
+
+        String frozen = jdbc.queryForObject(
+                "SELECT frozen_body FROM v5_knowledge_snapshot WHERE snapshot_id = ?", String.class, snapshotId);
+        String frozenDigest = jdbc.queryForObject(
+                "SELECT frozen_body_digest FROM v5_knowledge_snapshot WHERE snapshot_id = ?", String.class, snapshotId);
+        String contentDigest = jdbc.queryForObject(
+                "SELECT content_digest FROM v5_knowledge_snapshot WHERE snapshot_id = ?", String.class, snapshotId);
+        String receipt = jdbc.queryForObject(
+                "SELECT consent_receipt_ref FROM v5_knowledge_snapshot WHERE snapshot_id = ?", String.class, snapshotId);
+        String schema = jdbc.queryForObject(
+                "SELECT schema_version FROM v5_knowledge_snapshot WHERE snapshot_id = ?", String.class, snapshotId);
+        assertThat(contentDigestOf(created.body(), frozen, receipt, MatchProjectionWhitelist.VERSION))
+                .isEqualToIgnoringCase(contentDigest);
+
+        // H — self-consistent digests still lose when the frozen body is not current authority.
+        try {
+            assertThat(frozen).contains("reading");
+            String tampered = frozen.replace("reading", "forged");
+            assertThat(tampered).isNotEqualTo(frozen);
+            String tamperedFrozenDigest = KnowledgeDigests.sha256Hex(tampered);
+            String tamperedContent = contentDigestOf(created.body(), tampered, receipt, MatchProjectionWhitelist.VERSION);
+            jdbc.update("""
+                    UPDATE v5_knowledge_snapshot
+                    SET frozen_body = ?, frozen_body_digest = ?, content_digest = ?
+                    WHERE snapshot_id = ?
+                    """, tampered, tamperedFrozenDigest, tamperedContent, snapshotId);
+            Resp rejected = call("POST", "/api/v5/me/knowledge/snapshots/" + snapshotId + "/consume-check", null, token);
+            assertThat(rejected.status()).isEqualTo(409);
+            assertThat(rejected.code()).isEqualTo("STALE_KNOWLEDGE");
+        } finally {
+            jdbc.update("""
+                    UPDATE v5_knowledge_snapshot
+                    SET frozen_body = ?, frozen_body_digest = ?, content_digest = ?
+                    WHERE snapshot_id = ?
+                    """, frozen, frozenDigest, contentDigest, snapshotId);
+        }
+
+        // I — stored schema / receipt anomalies are not ignored by recomputing with constants.
+        try {
+            jdbc.update("UPDATE v5_knowledge_snapshot SET schema_version = 'v5-knowledge-evil' WHERE snapshot_id = ?",
+                    snapshotId);
+            Resp badSchema = call("POST", "/api/v5/me/knowledge/snapshots/" + snapshotId + "/consume-check", null, token);
+            assertThat(badSchema.status()).isEqualTo(409);
+            assertThat(badSchema.code()).isEqualTo("STALE_KNOWLEDGE");
+        } finally {
+            jdbc.update("UPDATE v5_knowledge_snapshot SET schema_version = ? WHERE snapshot_id = ?", schema, snapshotId);
+        }
+        try {
+            String badReceipt = "matching_consent:" + userId + ":v999";
+            String rebound = contentDigestOf(created.body(), frozen, badReceipt, MatchProjectionWhitelist.VERSION);
+            jdbc.update("""
+                    UPDATE v5_knowledge_snapshot
+                    SET consent_receipt_ref = ?, content_digest = ?
+                    WHERE snapshot_id = ?
+                    """, badReceipt, rebound, snapshotId);
+            Resp badReceiptResp = call("POST", "/api/v5/me/knowledge/snapshots/" + snapshotId + "/consume-check", null, token);
+            assertThat(badReceiptResp.status()).isEqualTo(409);
+            assertThat(badReceiptResp.code()).isEqualTo("STALE_KNOWLEDGE");
+        } finally {
+            jdbc.update("""
+                    UPDATE v5_knowledge_snapshot
+                    SET consent_receipt_ref = ?, content_digest = ?
+                    WHERE snapshot_id = ?
+                    """, receipt, contentDigest, snapshotId);
+        }
+
+        // G — an expired claim is left out of a new trusted snapshot.
+        try {
+            jdbc.update("UPDATE v5_claim SET valid_until = NOW() - INTERVAL '1 minute' WHERE claim_id = ?",
+                    hobbyClaimId);
+            Resp snap = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+            assertThat(snap.status()).as("%s", snap.body()).isEqualTo(200);
+            assertThat(longList(snap.body().get("claimIds"))).doesNotContain(hobbyClaimId);
+            assertThat(containsPredicate(snap.body().get("trustedClaims"), "persona.gender")).isTrue();
+        } finally {
+            jdbc.update("UPDATE v5_claim SET valid_until = NULL WHERE claim_id = ?", hobbyClaimId);
+        }
+    }
+
+    @Test
+    void proposalDependencyRevisionBinding() {
+        String token = login(randomPhone());
+        long userId = meId(token);
+        answer(token, "isStudent", "yes");
+        answer(token, "gender", "man");
+        answer(token, "birthday", "2004-05-01");
+        answer(token, "hobbies", List.of("music"));
+        answer(token, "firstDateBudget", "20to50");
+        JsonNode budget = requirePending(token, "taste.first_date_budget");
+        long budgetId = budget.get("proposalId").asLong();
+        String budgetDigest = budget.get("proposalDigest").asString();
+        int createdTarget = jdbc.queryForObject(
+                "SELECT target_claim_revision FROM v5_knowledge_proposal WHERE proposal_id = ?",
+                Integer.class, budgetId);
+        int createdSource = jdbc.queryForObject(
+                "SELECT source_evidence_revision FROM v5_knowledge_proposal WHERE proposal_id = ?",
+                Integer.class, budgetId);
+        assertThat(createdTarget).isEqualTo(0);
+        assertThat(createdSource).isGreaterThan(0);
+
+        // Head refresh alone still confirms when the bound target knowledge did not change.
+        jdbc.update("""
+                UPDATE v5_knowledge_revision_head
+                SET current_revision = current_revision + 1, updated_at = NOW()
+                WHERE user_id = ?
+                """, userId);
+        Resp stillValid = decide(token, budgetId, "confirm", knowledgeRevision(token), budgetDigest, "k-head-only");
+        assertThat(stillValid.status()).as("%s", stillValid.body()).isEqualTo(200);
+
+        // Unrelated knowledge can still be confirmed after that head change.
+        Resp hobbies = confirmPending(token, "taste.self_hobbies", "k-unrelated");
+        assertThat(hobbies.status()).isEqualTo(200);
+
+        // J — a changed target claim cannot be confirmed just by sending the new head.
+        JsonNode gender = requirePending(token, "persona.gender");
+        long genderId = gender.get("proposalId").asLong();
+        String genderDigest = gender.get("proposalDigest").asString();
+        long forgedClaimId = 880_000_000_000_000_000L + (userId % 100_000L);
+        jdbc.update("""
+                INSERT INTO v5_claim (
+                  claim_id, user_id, dimension, subject, predicate, object_text, polarity,
+                  epistemic_state, confirmation_state, lifecycle_state, evidence_ids, revision,
+                  policy_version, created_at, updated_at,
+                  value_status, mapping_version, canonical_predicate, owner_scope, target_scope,
+                  value_type, digest_version, content_digest, question_id)
+                VALUES (?, ?, 'PERSONA', 'SELF', 'persona.gender', '"man"', 'AFFIRMS',
+                        'OBSERVED', 'USER_CONFIRMED', 'ACTIVE', '[]'::jsonb, 42,
+                        'knowledge-policy-1', NOW(), NOW(),
+                        'KNOWN', 'onboarding-map-1', 'persona.gender', 'SELF', 'SELF',
+                        'ENUM', 'v5-claim-digest-1', ?, 'gender')
+                """, forgedClaimId, userId, "cd".repeat(32));
+        jdbc.update("""
+                UPDATE v5_knowledge_revision_head
+                SET current_revision = current_revision + 1, updated_at = NOW()
+                WHERE user_id = ?
+                """, userId);
+        Resp blocked = decide(token, genderId, "confirm", knowledgeRevision(token), genderDigest, "j-target-changed");
+        assertThat(blocked.status()).isEqualTo(409);
+        assertThat(blocked.code()).isEqualTo("STALE_KNOWLEDGE");
+        assertThat(jdbc.queryForObject(
+                "SELECT proposal_state FROM v5_knowledge_proposal WHERE proposal_id = ?",
+                String.class, genderId)).isEqualTo("PENDING");
+        assertThat(jdbc.queryForObject(
+                "SELECT COUNT(*) FROM v5_knowledge_confirmation WHERE proposal_id = ?",
+                Integer.class, genderId)).isZero();
+    }
+
+    @Test
+    void knowledgeAuthorityConcurrency() throws Exception {
+        answerEditThenConfirm();
+        confirmThenAnswerEdit();
+        revokeThenSnapshot();
+        snapshotThenRevoke();
+        deleteThenSnapshot();
+        snapshotThenDelete();
+    }
+
+    private String contentDigestOf(JsonNode snap, String frozenBody, String receipt, String projectionVersion) {
+        return KnowledgeDigests.snapshotDigest(
+                snap.get("snapshotId").asLong(),
+                snap.get("ownerId").asLong(),
+                snap.get("purpose").asString(),
+                snap.get("knowledgeRevision").asInt(),
+                longList(snap.get("claimIds")),
+                stringList(snap.get("claimRevisionRefs")),
+                evidenceRefs(snap.get("evidenceRefs")),
+                longList(snap.get("confirmationRefs")),
+                snap.get("consentVersion").asInt(),
+                receipt,
+                text(snap, "policyVersion"),
+                snap.get("mappingVersion").asString(),
+                snap.get("schemaVersion").asString(),
+                snap.get("dictionaryVersion").asString(),
+                snap.get("asOf").asString(),
+                frozenBody,
+                projectionVersion);
+    }
+
+    private void answerEditThenConfirm() throws Exception {
+        String token = login(randomPhone());
+        long userId = meId(token);
+        answer(token, "isStudent", "yes");
+        answer(token, "birthday", "2004-05-01");
+        answer(token, "firstDateBudget", "20to50");
+        JsonNode pending = requirePending(token, "taste.first_date_budget");
+        long proposalId = pending.get("proposalId").asLong();
+        int head = knowledgeRevision(token);
+        String digest = pending.get("proposalDigest").asString();
+        Race race = holdThenRun(userId,
+                () -> revise(token, "firstDateBudget", "100plus", "race-edit-first"),
+                () -> decide(token, proposalId, "confirm", head, digest, "race-confirm-after-edit"));
+        assertThat(race.first.status()).as("%s", race.first.body()).isEqualTo(200);
+        assertThat(race.second.status()).as("%s", race.second.body()).isEqualTo(409);
+        assertThat(race.second.code()).isEqualTo("STALE_KNOWLEDGE");
+        assertThat(jdbc.queryForObject(
+                "SELECT proposal_state FROM v5_knowledge_proposal WHERE proposal_id = ?",
+                String.class, proposalId)).isNotEqualTo("CONFIRMED");
+        assertThat(jdbc.queryForObject("""
+                SELECT COUNT(*) FROM v5_claim
+                WHERE user_id = ? AND question_id = 'firstDateBudget' AND lifecycle_state = 'ACTIVE'
+                  AND object_text = '"20to50"'
+                """, Integer.class, userId)).isZero();
+    }
+
+    private void confirmThenAnswerEdit() throws Exception {
+        String token = login(randomPhone());
+        long userId = meId(token);
+        answer(token, "isStudent", "yes");
+        answer(token, "birthday", "2004-05-01");
+        answer(token, "firstDateBudget", "20to50");
+        JsonNode pending = requirePending(token, "taste.first_date_budget");
+        long proposalId = pending.get("proposalId").asLong();
+        int head = knowledgeRevision(token);
+        String digest = pending.get("proposalDigest").asString();
+        Race race = holdThenRun(userId,
+                () -> decide(token, proposalId, "confirm", head, digest, "race-confirm-first"),
+                () -> revise(token, "firstDateBudget", "100plus", "race-edit-after-confirm"));
+        assertThat(race.first.status()).as("%s", race.first.body()).isEqualTo(200);
+        assertThat(race.second.status()).as("%s", race.second.body()).isEqualTo(200);
+        long claimId = race.first.body().get("claimId").asLong();
+        assertThat(jdbc.queryForObject(
+                "SELECT lifecycle_state FROM v5_claim WHERE claim_id = ?", String.class, claimId))
+                .isNotEqualTo("ACTIVE");
+        assertHalfRevisions(userId);
+    }
+
+    private void revokeThenSnapshot() throws Exception {
+        String token = login(randomPhone());
+        long userId = seedMatchClaim(token);
+        Race race = holdThenRun(userId,
+                () -> call("DELETE", "/api/me/matching-consent", null, token),
+                () -> call("POST", "/api/v5/me/knowledge/snapshots/match", null, token));
+        assertThat(race.first.status()).isEqualTo(200);
+        assertThat(race.second.status()).isEqualTo(403);
+        assertThat(race.second.code()).isEqualTo("CONSENT_REQUIRED");
+        assertThat(jdbc.queryForObject("""
+                SELECT COUNT(*) FROM v5_knowledge_snapshot
+                WHERE user_id = ? AND purpose = 'MATCH' AND superseded_at IS NULL
+                """, Integer.class, userId)).isZero();
+    }
+
+    private void snapshotThenRevoke() throws Exception {
+        String token = login(randomPhone());
+        long userId = seedMatchClaim(token);
+        Race race = holdThenRun(userId,
+                () -> call("POST", "/api/v5/me/knowledge/snapshots/match", null, token),
+                () -> call("DELETE", "/api/me/matching-consent", null, token));
+        assertThat(race.first.status()).as("%s", race.first.body()).isEqualTo(200);
+        assertThat(race.second.status()).isEqualTo(200);
+        long snapshotId = race.first.body().get("snapshotId").asLong();
+        Resp consumed = call("POST", "/api/v5/me/knowledge/snapshots/" + snapshotId + "/consume-check", null, token);
+        assertThat(consumed.status()).isEqualTo(403);
+        assertThat(consumed.code()).isEqualTo("CONSENT_REQUIRED");
+        assertHalfRevisions(userId);
+    }
+
+    private void deleteThenSnapshot() throws Exception {
+        String token = login(randomPhone());
+        long userId = seedMatchClaim(token);
+        confirmPending(token, "taste.first_date_budget", "race-budget-del");
+        Race race = holdThenRun(userId,
+                () -> call("PUT", "/api/onboarding/answers/firstDateBudget",
+                        java.util.Collections.singletonMap("value", null), token),
+                () -> call("POST", "/api/v5/me/knowledge/snapshots/match", null, token));
+        assertThat(race.first.status()).isEqualTo(204);
+        assertThat(race.second.status()).as("%s", race.second.body()).isEqualTo(200);
+        assertThat(containsPredicate(race.second.body().get("trustedClaims"), "taste.first_date_budget")).isFalse();
+        assertThat(jdbc.queryForObject("""
+                SELECT COUNT(*) FROM v5_claim
+                WHERE user_id = ? AND question_id = 'firstDateBudget' AND lifecycle_state = 'ACTIVE'
+                """, Integer.class, userId)).isZero();
+        assertHalfRevisions(userId);
+    }
+
+    private void snapshotThenDelete() throws Exception {
+        String token = login(randomPhone());
+        long userId = seedMatchClaim(token);
+        Resp budget = confirmPending(token, "taste.first_date_budget", "race-budget-snap");
+        long claimId = budget.body().get("claimId").asLong();
+        Race race = holdThenRun(userId,
+                () -> call("POST", "/api/v5/me/knowledge/snapshots/match", null, token),
+                () -> call("PUT", "/api/onboarding/answers/firstDateBudget",
+                        java.util.Collections.singletonMap("value", null), token));
+        assertThat(race.first.status()).as("%s", race.first.body()).isEqualTo(200);
+        assertThat(race.second.status()).isEqualTo(204);
+        assertThat(longList(race.first.body().get("claimIds"))).contains(claimId);
+        assertThat(jdbc.queryForObject(
+                "SELECT lifecycle_state FROM v5_claim WHERE claim_id = ?", String.class, claimId))
+                .isNotEqualTo("ACTIVE");
+        long snapshotId = race.first.body().get("snapshotId").asLong();
+        Resp consumed = call("POST", "/api/v5/me/knowledge/snapshots/" + snapshotId + "/consume-check", null, token);
+        assertThat(consumed.status()).isEqualTo(409);
+        assertThat(consumed.code()).isEqualTo("STALE_KNOWLEDGE");
+        assertHalfRevisions(userId);
+    }
+
+    private long seedMatchClaim(String token) {
+        answer(token, "isStudent", "yes");
+        answer(token, "gender", "man");
+        answer(token, "birthday", "2004-05-01");
+        answer(token, "firstDateBudget", "20to50");
+        confirmPending(token, "persona.gender", "race-gender-" + token.hashCode());
+        assertThat(call("POST", "/api/me/matching-consent", null, token).status()).isEqualTo(200);
+        return meId(token);
+    }
+
+    private void assertHalfRevisions(long userId) {
+        Integer orphans = jdbc.queryForObject("""
+                SELECT COUNT(*) FROM v5_knowledge_confirmation c
+                WHERE c.user_id = ? AND c.action = 'CONFIRM'
+                  AND NOT EXISTS (
+                    SELECT 1 FROM v5_claim cl WHERE cl.claim_id = c.claim_id AND cl.user_id = c.user_id)
+                """, Integer.class, userId);
+        assertThat(orphans).isZero();
+        Integer head = jdbc.queryForObject(
+                "SELECT current_revision FROM v5_knowledge_revision_head WHERE user_id = ?",
+                Integer.class, userId);
+        assertThat(head).isNotNull().isGreaterThanOrEqualTo(0);
+    }
+
+    private Race holdThenRun(long userId, java.util.concurrent.Callable<Resp> holder,
+                             java.util.concurrent.Callable<Resp> waiter) throws Exception {
+        CountDownLatch entered = new CountDownLatch(1);
+        CountDownLatch release = new CountDownLatch(1);
+        pause.arm(userId, entered, release);
+        ExecutorService pool = Executors.newFixedThreadPool(2);
+        try {
+            Future<Resp> first = pool.submit(holder);
+            assertThat(entered.await(15, TimeUnit.SECONDS)).as("holder did not reach the commit barrier").isTrue();
+            Future<Resp> second = pool.submit(waiter);
+            awaitBlockedLock();
+            release.countDown();
+            return new Race(first.get(30, TimeUnit.SECONDS), second.get(30, TimeUnit.SECONDS));
+        } finally {
+            release.countDown();
+            pause.disarm();
+            pool.shutdownNow();
+        }
+    }
+
+    private void awaitBlockedLock() throws InterruptedException {
+        long deadline = System.nanoTime() + TimeUnit.SECONDS.toNanos(15);
+        while (System.nanoTime() < deadline) {
+            Integer waiting = jdbc.queryForObject("SELECT COUNT(*) FROM pg_locks WHERE NOT granted", Integer.class);
+            if (waiting != null && waiting > 0) return;
+            Thread.sleep(40);
+        }
+        throw new AssertionError("no transaction was waiting on a lock");
+    }
+
+    private record Race(Resp first, Resp second) {}
 
     private static long evidenceJsonReadFirstId(String idsJson) {
         assertThat(idsJson).isNotBlank();

@@ -1,5 +1,6 @@
 package cn.aiditto.knowledge;
 
+import cn.aiditto.account.TransactionPause;
 import cn.aiditto.account.UserLock;
 import cn.aiditto.domain.common.DomainException;
 import cn.aiditto.domain.common.ErrorCode;
@@ -12,7 +13,6 @@ import cn.aiditto.domain.knowledge.ProposalState;
 import cn.aiditto.domain.knowledge.ValueStatus;
 import cn.aiditto.infra.json.Json;
 import cn.aiditto.infra.web.Times;
-import cn.aiditto.onboarding.AnswerStore;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -31,16 +31,19 @@ import java.util.Map;
 @Service
 public class ConfirmProposalFlow {
     private final KnowledgeStore store;
-    private final AnswerStore answers;
+    private final KnowledgeAuthorityVerifier authority;
     private final UserLock userLock;
+    private final TransactionPause pause;
     private final Clock clock;
     private volatile boolean failBeforeCommitForTest;
     private volatile boolean failAfterWritesForTest;
 
-    public ConfirmProposalFlow(KnowledgeStore store, AnswerStore answers, UserLock userLock, Clock clock) {
+    public ConfirmProposalFlow(KnowledgeStore store, KnowledgeAuthorityVerifier authority, UserLock userLock,
+                               TransactionPause pause, Clock clock) {
         this.store = store;
-        this.answers = answers;
+        this.authority = authority;
         this.userLock = userLock;
+        this.pause = pause;
         this.clock = clock;
     }
 
@@ -113,15 +116,13 @@ public class ConfirmProposalFlow {
             throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "知识修订已过期");
         }
 
-        List<EvidenceRef> refs = verifiedRefs(userId, proposal, now);
-        String recomputed = KnowledgeDigests.proposalDigest(
-                proposal.proposalId(), proposal.userId(),
-                proposal.targetClaimKey(), proposal.dimension(), proposal.canonicalPredicate(),
-                proposal.candidateJson(), refs, proposal.mappingVersion());
+        List<EvidenceRef> refs = authority.verifyEvidence(userId, proposal, now);
+        String recomputed = KnowledgeAuthorityVerifier.proposalDigest(proposal, refs);
         if (!recomputed.equalsIgnoreCase(proposalDigest)
                 || !recomputed.equalsIgnoreCase(proposal.proposalDigest())) {
             throw new DomainException(ErrorCode.PROPOSAL_DIGEST_MISMATCH);
         }
+        authority.assertDependenciesCurrent(userId, proposal, refs);
 
         long confirmationId = KnowledgeDigests.stableId(
                 Long.toString(userId), operation, Long.toString(proposalId), requestDigest);
@@ -193,70 +194,8 @@ public class ConfirmProposalFlow {
                 ? ConfirmationState.USER_CONFIRMED.name()
                 : ConfirmationState.USER_REJECTED.name());
         store.saveIdempotency(userId, operation, idempotencyKey, requestDigest, Json.write(body), now);
+        pause.awaitHoldingLock(userId);
         return body;
-    }
-
-    private List<EvidenceRef> verifiedRefs(long userId, KnowledgeStore.ProposalRow proposal, Instant now) {
-        List<EvidenceRef> refs;
-        try {
-            refs = EvidenceJson.read(proposal.evidenceRefsJson());
-        } catch (RuntimeException e) {
-            throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "证据引用无法解析");
-        }
-        if (refs.isEmpty()) {
-            throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "提案缺少成对证据引用");
-        }
-        List<Long> ids = EvidenceJson.readLongs(proposal.evidenceIdsJson());
-        List<String> digests = Json.readStringList(proposal.evidenceDigestsJson());
-        if (ids.size() != refs.size() || digests.size() != refs.size()) {
-            throw new DomainException(ErrorCode.PROPOSAL_DIGEST_MISMATCH, "证据引用与摘要长度不一致");
-        }
-        Map<String, Object> authoritative = answers.load(userId);
-        for (int i = 0; i < refs.size(); i++) {
-            EvidenceRef ref = refs.get(i);
-            if (ref.evidenceId() != ids.get(i) || !ref.contentDigest().equalsIgnoreCase(digests.get(i).trim())) {
-                throw new DomainException(ErrorCode.PROPOSAL_DIGEST_MISMATCH, "证据编号与摘要未成对");
-            }
-            KnowledgeStore.EvidenceRow ev = store.findEvidence(ref.evidenceId())
-                    .orElseThrow(() -> new DomainException(ErrorCode.STALE_KNOWLEDGE, "证据缺失"));
-            if (ev.userId() != userId || ref.ownerId() != userId) {
-                throw new DomainException(ErrorCode.FORBIDDEN, "禁止跨用户绑定证据");
-            }
-            if (ev.revokedAt() != null) {
-                throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "证据已失效");
-            }
-            if (ev.availableAt() != null && ev.availableAt().isAfter(now)) {
-                throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "证据尚未可用");
-            }
-            if (!KnowledgeDigests.EVIDENCE_DIGEST_VERSION.equals(ev.digestVersion())
-                    || !KnowledgeDigests.EVIDENCE_DIGEST_VERSION.equals(ref.digestVersion())) {
-                throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "证据摘要版本已过期");
-            }
-            if (!ev.contentDigest().equalsIgnoreCase(ref.contentDigest())) {
-                throw new DomainException(ErrorCode.PROPOSAL_DIGEST_MISMATCH, "证据摘要不匹配");
-            }
-            if (!ev.sourceType().equals(ref.sourceType())
-                    || !ev.sourceRef().equals(ref.sourceRef())
-                    || ev.sourceRevision() != ref.sourceRevision()) {
-                throw new DomainException(ErrorCode.PROPOSAL_DIGEST_MISMATCH, "证据来源与引用不一致");
-            }
-            if (OnboardingConfirmFlow.SOURCE_TYPE.equals(ev.sourceType())) {
-                if (ev.questionId() == null || !authoritative.containsKey(ev.questionId())) {
-                    throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "权威答案已变更或删除");
-                }
-                String canonical = Json.write(authoritative.get(ev.questionId()));
-                String recomputedEvidence = KnowledgeDigests.evidenceDigest(
-                        userId, ev.sourceType(), ev.sourceRef(), ev.sourceRevision(),
-                        ev.questionnaireVersion(), ev.questionId(), canonical);
-                if (!recomputedEvidence.equalsIgnoreCase(ev.contentDigest())
-                        || !recomputedEvidence.equalsIgnoreCase(ref.contentDigest())) {
-                    throw new DomainException(ErrorCode.PROPOSAL_DIGEST_MISMATCH, "证据与权威答案不一致");
-                }
-            } else {
-                throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "证据来源不可核验");
-            }
-        }
-        return refs;
     }
 
     private void maybeFailAfterWrites() {

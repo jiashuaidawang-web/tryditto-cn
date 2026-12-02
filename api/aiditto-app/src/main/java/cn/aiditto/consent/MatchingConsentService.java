@@ -1,5 +1,6 @@
 package cn.aiditto.consent;
 
+import cn.aiditto.account.TransactionPause;
 import cn.aiditto.account.UserLock;
 import cn.aiditto.domain.consent.ConsentPolicy;
 import cn.aiditto.domain.consent.MatchingConsent;
@@ -19,14 +20,16 @@ public class MatchingConsentService {
     private final PublishGuard guard;
     private final MatchConsentProperties props;
     private final Clock clock;
+    private final TransactionPause pause;
 
     public MatchingConsentService(MatchingConsentStore store, UserLock userLock, PublishGuard guard,
-                                  MatchConsentProperties props, Clock clock) {
+                                  MatchConsentProperties props, Clock clock, TransactionPause pause) {
         this.store = store;
         this.userLock = userLock;
         this.guard = guard;
         this.props = props;
         this.clock = clock;
+        this.pause = pause;
     }
 
     public MatchingConsent current(long userId) {
@@ -59,6 +62,7 @@ public class MatchingConsentService {
         MatchingConsent next = ConsentPolicy.revoke(current, now);
         if (!current.equals(next)) store.save(next);
         guard.releaseUser(userId, now);
+        pause.awaitHoldingLock(userId);
         return next;
     }
 
