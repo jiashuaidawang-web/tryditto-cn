@@ -70,7 +70,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Onboarding H5 流 | `web/src` | REFACTOR | 有 e2e | Evidence 采集 UX | R10 知识 |
 | Home / match 展示 | web | REFACTOR | LEGACY 周匹配 UX | 并存至 V5 交付 | R10 交付 |
-| Message Ditto UI | — | NEW | 标签级 | 有界对话 | R10 MD |
+| Message Ditto UI | `HomePage` alerts 片 | NEW | 菜单文案打开匹配 alerts，**不是**对话 API | 有界对话闭环 | R10-M3 |
 | Invitation/Date/Feedback UX | — | NEW | 无 | 闭环 | R10 后段 |
 | Ops Admin SPA | 弱 | NEW / P1 | AdminMatch 有限 | 审计/成本/举报 | MVP 最小 API+页 |
 

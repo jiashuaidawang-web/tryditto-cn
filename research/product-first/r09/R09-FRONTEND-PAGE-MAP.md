@@ -12,7 +12,7 @@
 | `/knowledge` | 查看/纠正/确认 | NEW | Knowledge | |
 | `/matching-consent` | 授权 | **已有** `MatchingConsentPage.tsx` | Consent | 扩多用途 |
 | `/home` | 周期状态 | REUSE | Matching status | 空匹配文案 |
-| `/ditto` | Message Ditto | NEW | Ditto | 有界 |
+| `/ditto` | Message Ditto | NEW | Ditto | 现状 Home 文案打开 alerts；本路径为设计目标 |
 | `/match/result` | 结果/解释 | NEW | Matching result | 无匹配页 |
 | `/invitations/:id` | 邀请接受/拒绝 | NEW | Invitation | 双侧独立 |
 | `/dates/:id` | 约会建议/确认 | NEW | Date | 变更重确认 |

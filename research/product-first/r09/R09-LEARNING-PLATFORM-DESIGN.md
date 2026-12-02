@@ -75,9 +75,18 @@ flowchart TB
 
 ---
 
-## 3. 阶段 S0–S4 与 DMM
+## 3. 两套 S 阶梯（禁止合并编号）
 
-S0–S3 对应档案学习等级；S4 是受控 bandit，单独命名（`research/product-first/r08-b/reports/V5-LEARNING-FLYWHEEL-RESEARCH-ROADMAP.md`，`research/product-first/r08-b/reports/B06-02-DITTO-MATCHING-MODEL-ROADMAP.md`）。
+研究资产里有**两套互不替代的 S0–S4**：
+
+| 阶梯 | 来源 | 含义 |
+| --- | --- | --- |
+| **Flywheel S0–S4** | `V5-LEARNING-FLYWHEEL-RESEARCH-ROADMAP.md` | 个人/全局学习成熟度：静态策略 → 事件记忆 → 确认个人偏好 → 离线全局模型 → 受控 bandit |
+| **DMM S0–S4** | `B06-02-DITTO-MATCHING-MODEL-ROADMAP.md` | 专属匹配模型路线：规则+召回+LLM+优化器服务链候选 → 真实数据积累 → 表格/LTR → 多任务专属模型 → 受控探索 |
+
+下文先列 Flywheel，再列 DMM 任务。同名阶段号**不得**混写成一个梯子。
+
+### 3.1 Flywheel S0–S4
 
 | 阶段 | 能力 | 数据条件 | 状态 |
 | --- | --- | --- | --- |
@@ -89,7 +98,9 @@ S0–S3 对应档案学习等级；S4 是受控 bandit，单独命名（`researc
 
 没有证据的策略版本不进入默认服务。离线提升不等于自动上线。新模型不得绕过确定性资格门禁。
 
-S3 研究顺序未分胜负：Logistic Regression、LightGBM、Learning to Rank、Multitask。Contextual Bandit 只属于 S4。目标是联合分布，不把方向接受率乘成约会概率：
+### 3.2 DMM 任务与模型阶梯
+
+DMM 阶梯 S0–S4 见 `B06-02-DITTO-MATCHING-MODEL-ROADMAP.md`（与上表同号不同义）。S3 研究顺序未分胜负：Logistic Regression、LightGBM、Learning to Rank、Multitask。Contextual Bandit 只属于 **Flywheel/DMM 的 S4**，且非默认服务。目标是联合分布，不把方向接受率乘成约会概率：
 
 | 任务 | 预测 | 方向 |
 | --- | --- | --- |
@@ -158,7 +169,7 @@ B05-03 的 108 条事件与 4 条反馈、B06-01 的记忆与假设，在 B06-02
 
 ## 6. B06-02 审计项 A–L：R09/R10 必修
 
-下列各项来自 B06-02 研究实现的已知缺口。本轮**不重跑实验**。治理上允许保留原始状态；默认训练路径必须收紧。验收落在 R09 设计与 R10 实现，生产放行前未关闭则保持 `NO-GO`。
+**来源说明（证据边界）**：字母 A–L **不是**冻结报告 `B06-02-*.md` / `R09-ENGINEERING-REQUIREMENTS-AND-BACKLOG.md` 里已经排好的官方编号。它们来自 R09 统一提示词吸收的独立审计条目（与 R09-01…25 并行）。对 `r08-b/reports` 的全文检索未找到「B06-02 缺陷 A–L」专节；B06-02 `contamination-audit.json` 的 13 条是**已处理对照**，不是这张残差表。R09 仍把 A–L 当作**强制工程要求**写入 R09-26…37，但不伪造「报告原文已字母化」。本轮**不重跑实验**。治理上允许保留原始状态；默认训练路径必须收紧。验收落在 R09 设计与 R10 实现，生产放行前未关闭则保持 `NO-GO`。
 
 | ID | 研究缺口 | R09/R10 要求 | 验收 |
 | --- | --- | --- | --- |

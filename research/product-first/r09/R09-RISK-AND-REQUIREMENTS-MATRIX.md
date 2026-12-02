@@ -2,7 +2,7 @@
 
 版本：`r09-risk-and-requirements-matrix-0.1`  
 继承：`r08-b/reports/R09-ENGINEERING-REQUIREMENTS-AND-BACKLOG.md`（R09-01…25）。  
-追加：B06-02 A–L → R09-26…37。  
+追加：R09 提示词中的 B06-02 审计项 A–L → R09-26…37（**非**冻结报告内已字母化专节；见学习平台 §6 来源说明）。  
 有文档 ≠ 关闭问题。
 
 ## 1. R09-01…25（摘要追踪）
@@ -63,5 +63,10 @@
 | R09-43 | 隐私删除外部 DONE 假完成 | Security | 合规 | 端到端删除证明 |
 | R09-44 | 运营无成本可视 | Ops | 运营 | Admin ledger |
 | R09-45 | 研究合成冒充效果 | Eval | 全程 | 门禁文案 |
+| R09-46 | 研究分支 V26=shadow 与工程分支 V26=knowledge 冲突 | DB/Audit OD-08 | R10-M0/M2 | 合并线新版本号；不改历史 checksum |
+| R09-47 | `v4-ci.yml` 未触发 `feature/v5-engineering` | Deploy | R10-M0 | 分支纳入 CI 或显式豁免记录 |
+| R09-48 | Home「Message Ditto」实为 alerts 片，无对话 API | Product/FE | R10-M3 | 有界对话闭环替换标签 |
+| R09-49 | `demo-mode` 默认 true；SMS 无运营商客户端 | Security | R10-M1/上线前 | 生产关 demo；运营商验收 |
+| R09-50 | Flywheel S 与 DMM S 同号混读 | Learning | 文档+实现 | 两套阶梯分字段存储 |
 
 Production Release 在关键项未验收前保持 **NO-GO**。

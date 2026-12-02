@@ -18,10 +18,12 @@
 ## 2. 业务 / 技术目标
 
 1. 把 R09 设计索引与门禁状态同步进工程控制面 `plans/v5/`。  
-2. 修正 PROJECT-STATUS：下一里程碑 = R10-M0 完成确认后的 R10-M1，而非未再基线的 M02。  
-3. ACCEPTANCE-MATRIX 并入 R08-B 门禁与 R09-01…37。  
-4. 回归确认：`LEGACY_ONLY`、V5_PILOT fail-closed、ModelGateway paid kill、冻结求解器未改。  
-5. **不**启用匹配、**不**付费调用、**不**训练、**不**迁生产 DB。
+2. 修正 PROJECT-STATUS：下一里程碑 = R10-M0 完成确认后的 R10-M1，而非未再基线的 M02；并写明 ACCEPTANCE 仍可能写 scaffold In progress ≠ 产品完成。  
+3. ACCEPTANCE-MATRIX 并入 R08-B 门禁与 R09-01…50（含 A–L 来源说明、V26 冲突、CI 缺口）。  
+4. 记录 OD-08：知识表与 shadow V26 的版本号和解方案（设计笔记即可；本包可不执行 migration）。  
+5. 记录是否将 `feature/v5-engineering` 纳入 `v4-ci.yml` 触发器（R09-47）；本包可只写决策，改 workflow 需另批。  
+6. 回归确认：`LEGACY_ONLY`、V5_PILOT fail-closed、ModelGateway paid kill、冻结求解器未改。  
+7. **不**启用匹配、**不**付费调用、**不**训练、**不**迁生产 DB。
 
 ## 3. 起始分支与安全同步
 
