@@ -569,9 +569,13 @@ class TrustedUserKnowledgeIT extends ApiIT {
         }
 
         // M — MATCH snapshot confirmation refs resolve to real confirmation rows.
+        // Prior A–L mutations may have cleared MATCH-eligible ACTIVE claims; re-seed one.
+        answer(token, "hobbies", List.of("reading", "music"));
+        confirmPending(token, "taste.self_hobbies", "confirm-hobbies-lineage");
         assertThat(call("POST", "/api/me/matching-consent", null, token).status()).isIn(200, 409);
         Resp snapLineage = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
         assertThat(snapLineage.status()).as("%s", snapLineage.body()).isEqualTo(200);
+        assertThat(snapLineage.body().get("trustedClaims").size()).isGreaterThanOrEqualTo(1);
         List<Long> confirmationRefs = longList(snapLineage.body().get("confirmationRefs"));
         assertThat(confirmationRefs).isNotEmpty();
         for (Long confirmationId : confirmationRefs) {
