@@ -118,9 +118,9 @@ class TrustedUserKnowledgeIT extends ApiIT {
         assertThat(replay.body().get("confirmationId").asLong())
                 .isEqualTo(confirmed.body().get("confirmationId").asLong());
 
-        // R — same key different body → 409
-        Resp conflict = decide(tokenA, toConfirm.get("proposalId").asLong(), "reject",
-                baseRev, toConfirm.get("proposalDigest").asString(), "confirm-1");
+        // R — same operation + key, different body → 409 (confirm≠reject are different ops)
+        Resp conflict = decide(tokenA, toConfirm.get("proposalId").asLong(), "confirm",
+                baseRev, "b".repeat(64), "confirm-1");
         assertThat(conflict.status()).isEqualTo(409);
         assertThat(conflict.code()).isEqualTo("IDEMPOTENCY_CONFLICT");
 
