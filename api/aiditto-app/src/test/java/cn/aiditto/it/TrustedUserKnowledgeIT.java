@@ -303,6 +303,18 @@ class TrustedUserKnowledgeIT extends ApiIT {
     }
 
     @Test
+    void flywayV31SupersededSnapshotKeyReleased() {
+        assertThat(jdbc.queryForObject("""
+                SELECT COUNT(*) FROM pg_indexes
+                WHERE schemaname = 'public' AND indexname = 'uq_v5_snapshot_user_purpose_kr_consent'
+                """, Integer.class)).isZero();
+        assertThat(jdbc.queryForObject("""
+                SELECT COUNT(*) FROM pg_indexes
+                WHERE schemaname = 'public' AND indexname = 'uq_v5_snapshot_user_purpose_live'
+                """, Integer.class)).isEqualTo(1);
+    }
+
+    @Test
     void flywayV30ColumnsExist() {
         assertThat(jdbc.queryForObject("""
                 SELECT COUNT(*) FROM information_schema.columns

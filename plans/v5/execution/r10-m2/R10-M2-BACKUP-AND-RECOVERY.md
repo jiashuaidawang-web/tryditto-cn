@@ -8,7 +8,7 @@ No real user data. No production DB copy. No unauthorized cloud resources.
 | Asset | Authority | Backup unit |
 | --- | --- | --- |
 | Onboarding answers | `onboarding_answer` | PostgreSQL logical dump |
-| Evidence / claims / proposals / confirmations / revision head / snapshots | `v5_*` knowledge tables (V26+V29+V30 `frozen_body`) | Same dump |
+| Evidence / claims / proposals / confirmations / revision head / snapshots | `v5_*` knowledge tables (V26+V29+V30 `frozen_body`; V31 drops the non-partial snapshot key) | Same dump |
 | MATCH consent | `matching_consent` (V13) | Same dump |
 | V5 purpose consents | `v5_purpose_consent*` (V27/V28) | Same dump |
 
@@ -31,7 +31,7 @@ No real user data. No production DB copy. No unauthorized cloud resources.
 
 `scripts/m2-backup-restore-proof.sh`:
 
-- Exits **2** with `CLEAR_BLOCKED` when the M0 Flyway guard rejects the environment, `TEST_DB_URL` is unset, `DATABASE_URL` disagrees with it, CREATE DATABASE fails, restore fails, or Flyway head ≠ 30. That is not a pass. `DATABASE_URL` alone is not an isolation proof. A production-name blacklist is not the isolation proof.
+- Exits **2** with `CLEAR_BLOCKED` when the M0 Flyway guard rejects the environment, `TEST_DB_URL` is unset, `DATABASE_URL` disagrees with it, CREATE DATABASE fails, restore fails, or Flyway head ≠ 31. That is not a pass. `DATABASE_URL` alone is not an isolation proof. A production-name blacklist is not the isolation proof.
 - Does **not** call `pg_terminate_backend` on the maintenance database. Other sessions there are left alone. If `CREATE DATABASE … TEMPLATE` cannot proceed, the proof is BLOCKED.
 - Drops only `m2proof_src_*` / `m2proof_dst_*` names that this run successfully created, after a strict identifier check.
 - Clones the migrated maintenance DB via `CREATE DATABASE … TEMPLATE`, seeds synthetic user `910002` + frozen snapshot, plain `pg_dump`, resets `public` on the blank target, restores with `ON_ERROR_STOP`, strips PG17-only `SET transaction_timeout` when client > server.

@@ -154,8 +154,8 @@ SQL
 HEAD_VER="$(psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$SOURCE_DB" -Atc \
   "SELECT version FROM flyway_schema_history WHERE success AND version IS NOT NULL ORDER BY installed_rank DESC LIMIT 1;" \
   | tr -d '[:space:]')"
-if [[ "$HEAD_VER" != "30" ]]; then
-  announce_blocked "source schema head is '${HEAD_VER}', expected 30. Run Flyway through V30 before this proof."
+if [[ "$HEAD_VER" != "31" ]]; then
+  announce_blocked "source schema head is '${HEAD_VER}', expected 31. Run Flyway through V31 before this proof."
   exit 2
 fi
 
@@ -209,7 +209,7 @@ test "$DST_SNAP" = "1"
 test "$SRC_FROZEN" = "$FROZEN"
 test "$DST_FROZEN" = "$FROZEN"
 test "$DST_COL" = "frozen_body"
-test "$DST_HEAD_VER" = "30"
+test "$DST_HEAD_VER" = "31"
 
 echo "RESTORE_PROOF_OK source=$SOURCE_DB restore=$RESTORE_DB revision_rows=$DST_HEAD snapshots=$DST_SNAP flyway_head=$DST_HEAD_VER"
 echo "LIMITATION: synthetic marker user ${MARKER} is not an Evidence-Proposal-Confirmation-Claim lineage."

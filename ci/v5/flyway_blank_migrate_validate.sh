@@ -189,11 +189,15 @@ if "29" not in versions:
 if "30" not in versions:
     print(f"::error title=flyway-history::V30 missing; versions={versions}")
     raise SystemExit("V30 missing from flyway_schema_history")
+if "31" not in versions:
+    print(f"::error title=flyway-history::V31 missing; versions={versions}")
+    raise SystemExit("V31 missing from flyway_schema_history")
 v26 = [r for r in rows if r[0] == "26"]
 v27 = [r for r in rows if r[0] == "27"]
 v28 = [r for r in rows if r[0] == "28"]
 v29 = [r for r in rows if r[0] == "29"]
 v30 = [r for r in rows if r[0] == "30"]
+v31 = [r for r in rows if r[0] == "31"]
 if len(v26) != 1:
     print(f"::error title=flyway-history::expected one V26 row, got {v26}")
     raise SystemExit(f"expected one V26 row, got {v26}")
@@ -223,6 +227,12 @@ if "v5_trusted_user_knowledge" not in v29[0][2]:
 if "knowledge_authority_hardening" not in v30[0][2]:
     print(f"::error title=flyway-history::V30 script unexpected: {v30[0]}")
     raise SystemExit(f"V30 script is not knowledge authority hardening: {v30[0][2]}")
+if len(v31) != 1:
+    print(f"::error title=flyway-history::expected one V31 row, got {v31}")
+    raise SystemExit(f"expected one V31 row, got {v31}")
+if "snapshot_supersede_key" not in v31[0][2]:
+    print(f"::error title=flyway-history::V31 script unexpected: {v31[0]}")
+    raise SystemExit(f"V31 script is not snapshot supersede key: {v31[0][2]}")
 if any("shadow_match" in s for s in scripts):
     raise SystemExit("research shadow V26 must not be present on engineering chain")
 if not all(r[4] in {"t", "true", "True"} for r in rows):
@@ -234,6 +244,7 @@ print("v27_script_ok", v27[0][2], "checksum", v27[0][3])
 print("v28_script_ok", v28[0][2], "checksum", v28[0][3])
 print("v29_script_ok", v29[0][2], "checksum", v29[0][3])
 print("v30_script_ok", v30[0][2], "checksum", v30[0][3])
+print("v31_script_ok", v31[0][2], "checksum", v31[0][3])
 PY
 
 psql -v ON_ERROR_STOP=1 -c "\dt public.v5_*" | tee "$META/flyway-v26-tables.txt"
@@ -392,6 +403,28 @@ psql -v ON_ERROR_STOP=1 -Atc \
    WHERE table_schema='public' AND table_name='v5_knowledge_snapshot' AND column_name='frozen_body';" \
   | tee "$META/flyway-v30-frozen-body-after-upgrade.txt"
 test "$(tr -d '[:space:]' <"$META/flyway-v30-frozen-body-after-upgrade.txt")" = "frozen_body"
+set +e
+(cd "$TOOL_DIR" && mvn -B "org.flywaydb:flyway-maven-plugin:12.4.0:migrate" \
+  -Dflyway.url="$TEST_DB_URL" \
+  -Dflyway.user="$TEST_DB_USER" \
+  -Dflyway.password="$TEST_DB_PASSWORD" \
+  -Dflyway.locations="filesystem:$MIG_DIR" \
+  -Dflyway.schemas=public,sim \
+  -Dflyway.createSchemas=true \
+  -Dflyway.validateOnMigrate=true \
+  -Dflyway.target=31) >>"$META/flyway-v27-to-v28.log" 2>&1
+T31=$?
+set -e
+echo "flyway_upgrade_to_v31_exit=$T31" | tee -a "$META/flyway-v27-to-v28-status.txt"
+test "$T31" = 0
+psql -v ON_ERROR_STOP=1 -Atc \
+  "SELECT version FROM flyway_schema_history WHERE success AND version IS NOT NULL ORDER BY installed_rank DESC LIMIT 1;" \
+  | tee "$META/flyway-after-upgrade31.txt"
+test "$(tr -d '[:space:]' <"$META/flyway-after-upgrade31.txt")" = "31"
+psql -v ON_ERROR_STOP=1 -Atc \
+  "SELECT indexname FROM pg_indexes WHERE schemaname='public' AND indexname='uq_v5_snapshot_user_purpose_kr_consent';" \
+  | tee "$META/flyway-v31-dropped-index.txt"
+test ! -s "$META/flyway-v31-dropped-index.txt"
 
 unset PGPASSWORD
 trap - EXIT

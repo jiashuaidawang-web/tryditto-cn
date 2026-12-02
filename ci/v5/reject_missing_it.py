@@ -159,6 +159,7 @@ required = {
         "onboardingToTrustedKnowledgeMatrix",
         "flywayV29TablesExist",
         "flywayV30ColumnsExist",
+        "flywayV31SupersededSnapshotKeyReleased",
         "finalAuthorityAndLifecycleGates",
         "authorityLineageCounterexamples",
         "proposalDependencyRevisionBinding",
