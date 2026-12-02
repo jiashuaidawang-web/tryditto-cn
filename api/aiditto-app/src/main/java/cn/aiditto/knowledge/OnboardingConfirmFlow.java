@@ -148,7 +148,7 @@ public class OnboardingConfirmFlow {
         candidate.put("value", mapped.value());
         candidate.put("questionId", questionId);
         candidate.put("mappingVersion", OnboardingClaimMapping.MAPPING_VERSION);
-        String candidateCanonical = Json.write(candidate);
+        String candidateCanonical = Json.canonicalWrite(candidate);
 
         long proposalId = KnowledgeDigests.stableId(
                 Long.toString(userId), "PROPOSAL", claimKey, digest, Integer.toString(sourceRevision));
