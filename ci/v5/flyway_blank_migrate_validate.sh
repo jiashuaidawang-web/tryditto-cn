@@ -30,13 +30,23 @@ dump_meta() {
   done
   if [ -f "$META/flyway-migrate.log" ]; then
     # Surface into GitHub Actions annotations (readable without admin log download).
-    tail -n 40 "$META/flyway-migrate.log" | while IFS= read -r line; do
-      cleaned=$(printf '%s' "$line" | tr '\r' ' ' | cut -c1-200)
-      case "$cleaned" in
-        *password*|*PASSWORD*|*Bearer*|*jdbc:postgresql:*) continue ;;
-      esac
-      [ -n "$cleaned" ] && echo "::error title=flyway-migrate::$cleaned"
-    done
+    # Prefer SQL/Migration failure lines; still redact credentials.
+    rg -n "ERROR|Exception|Migration .+ failed|SQL State|ERROR:" "$META/flyway-migrate.log" \
+      | tail -n 40 \
+      | while IFS= read -r line; do
+          cleaned=$(printf '%s' "$line" | tr '\r' ' ' | sed -E 's/(password|PASSWORD|Bearer)[=:][^ ]*/\1=***/g; s#jdbc:postgresql://[^ ]+#jdbc:postgresql://***/#g' | cut -c1-240)
+          [ -n "$cleaned" ] && echo "::error title=flyway-migrate::$cleaned"
+        done
+    # Fallback: last non-empty lines if rg found nothing useful.
+    if ! rg -q "ERROR|Exception|Migration .+ failed|SQL State" "$META/flyway-migrate.log"; then
+      tail -n 40 "$META/flyway-migrate.log" | while IFS= read -r line; do
+        cleaned=$(printf '%s' "$line" | tr '\r' ' ' | sed -E 's/(password|PASSWORD|Bearer)[=:][^ ]*/\1=***/g; s#jdbc:postgresql://[^ ]+#jdbc:postgresql://***/#g' | cut -c1-240)
+        case "$cleaned" in
+          *password=***|*PASSWORD=***|*Bearer=***) continue ;;
+        esac
+        [ -n "$cleaned" ] && echo "::error title=flyway-migrate::$cleaned"
+      done
+    fi
   fi
   if [ -f "$META/flyway-v26-table-names.txt" ]; then
     echo "::error title=flyway-tables::$(tr '\n' ',' <"$META/flyway-v26-table-names.txt" | cut -c1-200)"
