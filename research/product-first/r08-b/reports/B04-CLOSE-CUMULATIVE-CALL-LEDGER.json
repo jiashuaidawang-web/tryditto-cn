@@ -1,0 +1,292 @@
+{
+  "document": "B04-CLOSE-CUMULATIVE-CALL-LEDGER",
+  "generatedAt": "2026-12-02T02:27:38Z",
+  "experimentFamily": "B04-E3-E4-HY4-FLASH-E1-BASED",
+  "approvedChatCap": 49,
+  "budgetBindingRule": "Future chat budgets bind to the logical experiment family, not to a new runId. Creating another runId must not reset cumulative spend.",
+  "runs": {
+    "firstIncomplete": {
+      "runId": "b04-e3-e4-20261202T011013Z",
+      "budget": {
+        "probe": 1,
+        "E3": 12,
+        "E4": 11,
+        "total": 24,
+        "cap": 49,
+        "probeCap": 1,
+        "e3Cap": 24,
+        "e4Cap": 24,
+        "stopped": "INSUFFICIENT_BALANCE",
+        "failuresCountTowardCap": true,
+        "retry": false,
+        "modelSwap": false
+      },
+      "requestRows": 24,
+      "byLane": {
+        "probe": 1,
+        "E3": 12,
+        "E4": 11
+      },
+      "classes": {
+        "ACTUAL_SENT_SCHEMA_OK": 17,
+        "ACTUAL_SENT_SCHEMA_FAILED": 6,
+        "HTTP_FAILED": 1
+      },
+      "schemaDetail": {
+        "PROBE": 1,
+        "PARSED": 16,
+        "SCHEMA_FAILED:JSON": 6,
+        "HTTP_ERROR": 1
+      },
+      "actualSent": 24,
+      "tokens": {
+        "inputTokens": 137814,
+        "outputTokens": 58100,
+        "reasoningTokens": 0
+      },
+      "latencyMs": {
+        "n": 24,
+        "sum": 373905.0226539839,
+        "p50": 14927.820532000624,
+        "p95": 25555.30250299489,
+        "max": 27036.14414698677,
+        "mean": 15579.375943915997
+      },
+      "cost": {
+        "providerReportedCost": "UNAVAILABLE",
+        "note": "Provider did not return usable cost fields on these runs."
+      },
+      "managementApiCalls": {
+        "modelsList": 0,
+        "note": "GET /v1/models is management, not chat budget."
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "effectiveRecommendation": false
+    },
+    "resumeFinal": {
+      "runId": "b04-e3-e4-20261202T013213Z",
+      "budget": {
+        "probe": 1,
+        "E3": 13,
+        "E4": 24,
+        "total": 38,
+        "cap": 49,
+        "probeCap": 1,
+        "e3Cap": 24,
+        "e4Cap": 24,
+        "stopped": null,
+        "failuresCountTowardCap": true,
+        "retry": false,
+        "modelSwap": false
+      },
+      "requestRows": 49,
+      "byLane": {
+        "probe": 1,
+        "E3": 24,
+        "E4": 24
+      },
+      "classes": {
+        "ACTUAL_SENT_SCHEMA_OK": 34,
+        "HISTORY_REUSE": 11,
+        "ACTUAL_SENT_SCHEMA_FAILED": 4
+      },
+      "schemaDetail": {
+        "PROBE": 1,
+        "PARSED": 44,
+        "SCHEMA_FAILED:REVIEWS": 4
+      },
+      "actualSent": 38,
+      "tokens": {
+        "inputTokens": 199353,
+        "outputTokens": 58367,
+        "reasoningTokens": 0
+      },
+      "latencyMs": {
+        "n": 38,
+        "sum": 488085.6677965494,
+        "p50": 12630.229053029325,
+        "p95": 17533.79864402814,
+        "max": 19568.118096038233,
+        "mean": 12844.359678856563
+      },
+      "cost": {
+        "providerReportedCost": "UNAVAILABLE",
+        "note": "Provider did not return usable cost fields on these runs."
+      },
+      "managementApiCalls": {
+        "modelsList": 1,
+        "note": "GET /v1/models is management, not chat budget."
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "effectiveRecommendation": false
+    }
+  },
+  "cumulative": {
+    "actualSentChatRequests": 62,
+    "historyReuseE3": 11,
+    "httpFailed": 1,
+    "schemaFailedLiveAcrossRuns": 10,
+    "approvedCap": 49,
+    "overageVsApprovedCap": 13,
+    "tokens": {
+      "inputTokens": 337167,
+      "outputTokens": 116467,
+      "reasoningTokens": 0
+    },
+    "latencyMs": {
+      "n": 62,
+      "sum": 861990.6904505333,
+      "p50": 13382.691951992456,
+      "p95": 24239.032716024667,
+      "max": 27036.14414698677,
+      "mean": 13903.075652427957
+    },
+    "cost": "UNAVAILABLE",
+    "breakdown": {
+      "first": {
+        "probe": 1,
+        "E3": 12,
+        "E4": 11,
+        "actualSent": 24,
+        "stopped": "INSUFFICIENT_BALANCE"
+      },
+      "resume": {
+        "probe": 1,
+        "E3_paid": 13,
+        "E3_historyReuse": 11,
+        "E4": 24,
+        "actualSent": 38,
+        "stopped": null
+      }
+    },
+    "auditCrossCheck": {
+      "chatgptIndependentAudit": {
+        "first": "Probe1 + E3 12 (1x HTTP 402) + E4 11 = 24",
+        "resume": "Probe1 + E3 13 + E4 24 = 38 paid; 11 E3 history reuse",
+        "cumulativeActualSent": 62,
+        "approvedCap": 49,
+        "overage": 13
+      },
+      "recomputedMatchesAudit": true
+    }
+  },
+  "liveSchemaFailures": {
+    "firstRun": [
+      {
+        "lane": "E4",
+        "pairId": "c01-u01__c01-u02__ROMANTIC_MATCH",
+        "transport": "OK",
+        "httpStatus": 200,
+        "schemaStatus": "SCHEMA_FAILED",
+        "schemaDetail": "SCHEMA_FAILED:JSON",
+        "finishReason": "length"
+      },
+      {
+        "lane": "E4",
+        "pairId": "c01-u04__c01-u44__ROMANTIC_MATCH",
+        "transport": "OK",
+        "httpStatus": 200,
+        "schemaStatus": "SCHEMA_FAILED",
+        "schemaDetail": "SCHEMA_FAILED:JSON",
+        "finishReason": "length"
+      },
+      {
+        "lane": "E4",
+        "pairId": "c01-u01__c01-u23__ROMANTIC_MATCH",
+        "transport": "OK",
+        "httpStatus": 200,
+        "schemaStatus": "SCHEMA_FAILED",
+        "schemaDetail": "SCHEMA_FAILED:JSON",
+        "finishReason": "length"
+      },
+      {
+        "lane": "E4",
+        "pairId": "c01-u02__c01-u34__ROMANTIC_MATCH",
+        "transport": "OK",
+        "httpStatus": 200,
+        "schemaStatus": "SCHEMA_FAILED",
+        "schemaDetail": "SCHEMA_FAILED:JSON",
+        "finishReason": "length"
+      },
+      {
+        "lane": "E4",
+        "pairId": "c01-u04__c01-u36__ROMANTIC_MATCH",
+        "transport": "OK",
+        "httpStatus": 200,
+        "schemaStatus": "SCHEMA_FAILED",
+        "schemaDetail": "SCHEMA_FAILED:JSON",
+        "finishReason": "length"
+      },
+      {
+        "lane": "E4",
+        "pairId": "c01-u11__c01-u36__ROMANTIC_MATCH",
+        "transport": "OK",
+        "httpStatus": 200,
+        "schemaStatus": "SCHEMA_FAILED",
+        "schemaDetail": "SCHEMA_FAILED:JSON",
+        "finishReason": "length"
+      },
+      {
+        "lane": "E3",
+        "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH",
+        "transport": "HTTP_ERROR",
+        "httpStatus": 402,
+        "schemaStatus": "HTTP_ERROR",
+        "schemaDetail": null,
+        "finishReason": null
+      }
+    ],
+    "resumeRun": [
+      {
+        "lane": "E4",
+        "pairId": "c01-u05__c01-u06__FRIENDSHIP_MATCH",
+        "transport": "OK",
+        "httpStatus": 200,
+        "schemaStatus": "SCHEMA_FAILED",
+        "schemaDetail": "SCHEMA_FAILED:REVIEWS",
+        "finishReason": "stop"
+      },
+      {
+        "lane": "E4",
+        "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH",
+        "transport": "OK",
+        "httpStatus": 200,
+        "schemaStatus": "SCHEMA_FAILED",
+        "schemaDetail": "SCHEMA_FAILED:REVIEWS",
+        "finishReason": "stop"
+      },
+      {
+        "lane": "E4",
+        "pairId": "c01-u13__c01-u21__ROMANTIC_MATCH",
+        "transport": "OK",
+        "httpStatus": 200,
+        "schemaStatus": "SCHEMA_FAILED",
+        "schemaDetail": "SCHEMA_FAILED:REVIEWS",
+        "finishReason": "stop"
+      },
+      {
+        "lane": "E4",
+        "pairId": "c01-u17__c01-u18__ROMANTIC_MATCH",
+        "transport": "OK",
+        "httpStatus": 200,
+        "schemaStatus": "SCHEMA_FAILED",
+        "schemaDetail": "SCHEMA_FAILED:REVIEWS",
+        "finishReason": "stop"
+      }
+    ],
+    "offlineNormalizationNote": "Resume final run kept 4 E4 rows as SCHEMA_FAILED:REVIEWS in the live ledger. STRING_LIST_COERCION later recovered parse/validate files. Offline normalization must not be reported as original model schema adherence."
+  },
+  "classDefinitions": {
+    "ACTUAL_SENT": "transport OK or HTTP_ERROR; counts toward cumulative chat spend",
+    "HISTORY_REUSE": "REUSED_PRIOR_RUN; no new provider chat call",
+    "HTTP_FAILED": "provider rejected or errored the chat request",
+    "SCHEMA_FAILED_LIVE": "HTTP OK but live schemaStatus SCHEMA_FAILED*",
+    "OFFLINE_REPARSE": "post-hoc structural coercion / reparse; not a new model call",
+    "MANAGEMENT_API": "non-chat endpoints such as GET /v1/models"
+  },
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

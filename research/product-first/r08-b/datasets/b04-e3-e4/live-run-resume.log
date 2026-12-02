@@ -1,0 +1,28 @@
+{"priorRunId": "b04-e3-e4-20261202T011013Z", "priorE3Candidates": 11}
+{"lane": "models", "http": 200, "transport": "OK", "stop": null}
+{"lane": "probe", "model": "hy4-flash", "http": 200, "transport": "OK", "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS"}
+{"lane": "pair", "pairId": "c01-u01__c01-u02__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "REUSED_PRIOR_RUN", "e4": "PARSED", "budget": 2}
+{"lane": "pair", "pairId": "c01-u03__c01-u04__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "REUSED_PRIOR_RUN", "e4": "PARSED", "budget": 3}
+{"lane": "pair", "pairId": "c01-u04__c01-u44__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "REUSED_PRIOR_RUN", "e4": "PARSED", "budget": 4}
+{"lane": "pair", "pairId": "c01-u01__c01-u48__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "REUSED_PRIOR_RUN", "e4": "PARSED", "budget": 5}
+{"lane": "pair", "pairId": "c01-u01__c01-u23__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "REUSED_PRIOR_RUN", "e4": "PARSED", "budget": 6}
+{"lane": "pair", "pairId": "c01-u02__c01-u07__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "REUSED_PRIOR_RUN", "e4": "PARSED", "budget": 7}
+{"lane": "pair", "pairId": "c01-u09__c01-u10__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "REUSED_PRIOR_RUN", "e4": "PARSED", "budget": 8}
+{"lane": "pair", "pairId": "c01-u02__c01-u34__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "REUSED_PRIOR_RUN", "e4": "PARSED", "budget": 9}
+{"lane": "pair", "pairId": "c01-u04__c01-u36__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "REUSED_PRIOR_RUN", "e4": "PARSED", "budget": 10}
+{"lane": "pair", "pairId": "c01-u11__c01-u36__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "REUSED_PRIOR_RUN", "e4": "PARSED", "budget": 11}
+{"lane": "pair", "pairId": "c01-u11__c01-u12__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "REUSED_PRIOR_RUN", "e4": "PARSED", "budget": 12}
+{"lane": "pair", "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "OK", "e4": "PARSED", "budget": 14}
+{"lane": "pair", "pairId": "c01-u07__c01-u08__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "OK", "e4": "PARSED", "budget": 16}
+{"lane": "pair", "pairId": "c01-u01__c01-u42__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "OK", "e4": "PARSED", "budget": 18}
+{"lane": "pair", "pairId": "c01-u36__c01-u43__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "OK", "e4": "PARSED", "budget": 20}
+{"lane": "pair", "pairId": "c01-u05__c01-u06__FRIENDSHIP_MATCH", "e3": "PARSED", "e3Transport": "OK", "e4": "SCHEMA_FAILED", "budget": 22}
+{"lane": "pair", "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "OK", "e4": "SCHEMA_FAILED", "budget": 24}
+{"lane": "pair", "pairId": "c01-u19__c01-u20__FRIENDSHIP_MATCH", "e3": "PARSED", "e3Transport": "OK", "e4": "PARSED", "budget": 26}
+{"lane": "pair", "pairId": "c01-u16__c01-u18__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "OK", "e4": "PARSED", "budget": 28}
+{"lane": "pair", "pairId": "c01-u01__c01-u47__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "OK", "e4": "PARSED", "budget": 30}
+{"lane": "pair", "pairId": "c01-u13__c01-u21__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "OK", "e4": "SCHEMA_FAILED", "budget": 32}
+{"lane": "pair", "pairId": "c01-u21__c01-u22__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "OK", "e4": "PARSED", "budget": 34}
+{"lane": "pair", "pairId": "c01-u17__c01-u18__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "OK", "e4": "SCHEMA_FAILED", "budget": 36}
+{"lane": "pair", "pairId": "c01-u04__c01-u12__ROMANTIC_MATCH", "e3": "PARSED", "e3Transport": "OK", "e4": "PARSED", "budget": 38}
+{"runId": "b04-e3-e4-20261202T013213Z", "calls": 38, "stopped": null, "destination": "datasets/b04-e3-e4/runs/b04-e3-e4-20261202T013213Z", "sourceUnchanged": true, "cohortHashUnchanged": true}

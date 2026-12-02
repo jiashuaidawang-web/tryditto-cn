@@ -1,0 +1,1 @@
+prior_attempt_20261202T0048Z: probe+24 E3 SCHEMA_FAILED due to required directions under 4096; crash lost raw; fixed prompt0.2 soft-drop directions; smoke E3 PARSED E4 now soft-drops

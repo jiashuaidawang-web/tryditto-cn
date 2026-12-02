@@ -1,0 +1,231 @@
+{
+  "document": "B05-FROZEN-RESEARCH-INPUT-MANIFEST",
+  "version": "b05-frozen-research-input-0.1",
+  "generatedOn": "2026-12-02",
+  "status": "SYNTHETIC_RESEARCH_ONLY",
+  "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+  "sourceArchive": "research/product-first/conversations/2026-12-02-ditto-v5-matching-learning-flywheel-original-reply.md",
+  "sourceCommit": "fad3acb26e78044b66213ca021b8cb9d36ccab19",
+  "externalModelCallsThisRound": 0,
+  "b05OptimizerExecuted": false,
+  "b06ExperimentsExecuted": false,
+  "modelTrainingExecuted": false,
+  "productionCodeChanged": false,
+  "usableAsTrainingData": false,
+  "usableAsProductionMatchInput": false,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "notes": [
+    "Hand-authored synthetic fixtures for B05 contract review.",
+    "Utility numbers are illustrative and UNVERIFIED.",
+    "Unknown stays null. It is not imputed to 0 or 100.",
+    "No real user, no production database, no production Qdrant.",
+    "The archive six-user drawing is not encoded as a solver result."
+  ],
+  "funnelCandidateConfig": {
+    "id": "FUNNEL-CONFIG-ILLUSTRATIVE-100K-CITY",
+    "locked": false,
+    "status": "CANDIDATE_CONFIG_NOT_LOCKED",
+    "counts": {
+      "L0": 100000,
+      "L1": 5000,
+      "L2": 300,
+      "L3": 30,
+      "L4": 10,
+      "L5": "0-1"
+    }
+  },
+  "personalPolicyWeights": {
+    "status": "ILLUSTRATIVE_NOT_LOCKED",
+    "P1": {"similarity": 20, "complementarity": 15, "preference": 45, "compatibility": 15, "sharedPossibility": 5},
+    "P2": {"similarity": 40, "complementarity": 10, "preference": 20, "compatibility": 20, "sharedPossibility": 10},
+    "P3": {"similarity": 10, "complementarity": 35, "preference": 15, "compatibility": 15, "sharedPossibility": 25},
+    "P4": {"similarity": 15, "complementarity": 20, "preference": 15, "compatibility": 20, "sharedPossibility": 30}
+  },
+  "utilityAggregationsToStudy": ["ARITHMETIC", "GEOMETRIC", "HARMONIC", "MIN", "IMBALANCE_PENALTY"],
+  "utilityFormulaStatus": "UNVERIFIED",
+  "imbalancePenaltyLambda": null,
+  "syntheticScalesReservedForB05_02": [100, 1000, 10000],
+  "populationBuilt": false,
+  "labelPolicy": {
+    "notRelationshipNegativeByDefault": ["NO_EXPOSURE", "NO_REPLY", "TIMEOUT", "TIME_CONFLICT", "WITHDRAW"],
+    "noCrossDirectionCopy": true,
+    "matchConsentEqualsTrainingConsent": false
+  },
+  "records": [
+    {
+      "recordId": "syn-pair-balanced",
+      "synthetic": true,
+      "pairId": "syn-a__syn-c",
+      "purpose": "ROMANTIC_MATCH",
+      "eligibility": "PASS",
+      "hardBoundaryConflict": false,
+      "directionalUtility": {
+        "A_TO_B": {"known": true, "value": 82, "unit": "RESEARCH_RELATIVE_UTILITY"},
+        "B_TO_A": {"known": true, "value": 85, "unit": "RESEARCH_RELATIVE_UTILITY"}
+      },
+      "aggregationStatus": "UNVERIFIED_STUDY_ONLY",
+      "learningConsent": false,
+      "usableAsTrainingData": false
+    },
+    {
+      "recordId": "syn-pair-unknown",
+      "synthetic": true,
+      "pairId": "syn-a__syn-d",
+      "purpose": "ROMANTIC_MATCH",
+      "eligibility": "PASS",
+      "hardBoundaryConflict": false,
+      "directionalUtility": {
+        "A_TO_B": {"known": true, "value": 70, "unit": "RESEARCH_RELATIVE_UTILITY"},
+        "B_TO_A": {"known": false, "value": null, "unit": "RESEARCH_RELATIVE_UTILITY"}
+      },
+      "aggregationStatus": "UNDEFINED",
+      "unknownImputed": false,
+      "learningConsent": false,
+      "usableAsTrainingData": false
+    },
+    {
+      "recordId": "syn-pair-hard-boundary",
+      "synthetic": true,
+      "pairId": "syn-b__syn-e",
+      "purpose": "ROMANTIC_MATCH",
+      "eligibility": "FAIL_HARD_BOUNDARY",
+      "hardBoundaryConflict": true,
+      "weightsMayOverride": false,
+      "directionalUtility": null,
+      "aggregationStatus": "NOT_APPLICABLE",
+      "learningConsent": false,
+      "usableAsTrainingData": false
+    },
+    {
+      "recordId": "syn-label-no-reply",
+      "synthetic": true,
+      "pairId": "syn-c__syn-d",
+      "direction": "A_TO_B",
+      "label": "NO_REPLY",
+      "relationshipNegativeByDefault": false,
+      "maturity": "MATURE",
+      "copyOntoOppositeDirection": false,
+      "learningConsent": false,
+      "usableAsTrainingData": false
+    },
+    {
+      "recordId": "syn-label-time-conflict",
+      "synthetic": true,
+      "pairId": "syn-c__syn-e",
+      "direction": "B_TO_A",
+      "label": "TIME_CONFLICT",
+      "reasonClass": "TIME_FEASIBILITY",
+      "relationshipNegativeByDefault": false,
+      "maturity": "MATURE",
+      "learningConsent": false,
+      "usableAsTrainingData": false
+    },
+    {
+      "recordId": "syn-label-one-sided",
+      "synthetic": true,
+      "pairId": "syn-a__syn-e",
+      "observations": [
+        {"direction": "A_TO_B", "label": "ONE_SIDED_ACCEPT"},
+        {"direction": "B_TO_A", "label": "ONE_SIDED_REJECT", "reasonCode": "UNKNOWN"}
+      ],
+      "crossDirectionCopy": false,
+      "learningConsent": false,
+      "usableAsTrainingData": false
+    },
+    {
+      "recordId": "syn-label-censored",
+      "synthetic": true,
+      "pairId": "syn-d__syn-e",
+      "label": "NO_EXPOSURE",
+      "relationshipNegativeByDefault": false,
+      "maturity": "CENSORED",
+      "censorReason": "NO_TRAINING_CONSENT",
+      "learningConsent": false,
+      "usableAsTrainingData": false
+    },
+    {
+      "recordId": "syn-pair-one-way-utility",
+      "synthetic": true,
+      "pairId": "syn-a__syn-f",
+      "purpose": "ROMANTIC_MATCH",
+      "eligibility": "PASS",
+      "hardBoundaryConflict": false,
+      "directionalUtility": {
+        "A_TO_B": {"known": true, "value": 95, "unit": "RESEARCH_RELATIVE_UTILITY"},
+        "B_TO_A": {"known": true, "value": 30, "unit": "RESEARCH_RELATIVE_UTILITY"}
+      },
+      "aggregationStatus": "UNVERIFIED_STUDY_ONLY",
+      "note": "Unbalanced pair for aggregation/imbalance-penalty study; not a production score.",
+      "learningConsent": false,
+      "usableAsTrainingData": false
+    },
+    {
+      "recordId": "syn-graph-competition",
+      "synthetic": true,
+      "scenarioType": "MULTI_USER_COMPETITION",
+      "contestedCandidateId": "syn-c",
+      "competingOwners": ["syn-a", "syn-b", "syn-f"],
+      "matchCapacity": {"syn-c": 1, "syn-a": 1, "syn-b": 1, "syn-f": 1},
+      "personalPolicies": {"syn-a": "P1", "syn-b": "P2", "syn-f": "P3", "syn-c": "P4"},
+      "emptyMatchAllowed": true,
+      "note": "Sparse competition fixture for B05-02; not a solver oracle.",
+      "learningConsent": false,
+      "usableAsTrainingData": false
+    },
+    {
+      "recordId": "syn-no-suitable-match",
+      "synthetic": true,
+      "ownerId": "syn-g",
+      "purpose": "ROMANTIC_MATCH",
+      "candidateSet": [],
+      "expectedMatchingDecision": "EMPTY_MATCH",
+      "emptyMatchAllowed": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false
+    },
+    {
+      "recordId": "syn-friendship-purpose",
+      "synthetic": true,
+      "pairId": "syn-h__syn-i",
+      "purpose": "FRIENDSHIP_MATCH",
+      "eligibility": "PASS",
+      "hardBoundaryConflict": false,
+      "directionalUtility": {
+        "A_TO_B": {"known": true, "value": 70, "unit": "RESEARCH_RELATIVE_UTILITY"},
+        "B_TO_A": {"known": true, "value": 72, "unit": "RESEARCH_RELATIVE_UTILITY"}
+      },
+      "aggregationStatus": "UNVERIFIED_STUDY_ONLY",
+      "learningConsent": false,
+      "usableAsTrainingData": false
+    },
+    {
+      "recordId": "syn-history-feedback-variants",
+      "synthetic": true,
+      "ownerId": "syn-a",
+      "history": [
+        {"event": "MUTUAL_ACCEPT", "pairId": "syn-a__syn-c", "trainingLabelMature": false},
+        {"event": "ONE_SIDED_REJECT", "pairId": "syn-a__syn-e", "direction": "B_TO_A"},
+        {"event": "DATE_COMPLETED_MEET_AGAIN_MUTUAL", "pairId": "syn-a__syn-c", "trainingLabelMature": false}
+      ],
+      "note": "Designed synthetic history only; not real feedback and not trainable.",
+      "learningConsent": false,
+      "usableAsTrainingData": false
+    }
+  ],
+  "requiredFixtureCoverage": {
+    "legalCandidate": true,
+    "clearlyIneligible": true,
+    "keyUnknown": true,
+    "bidirectionalSupport": true,
+    "oneWaySupport": true,
+    "multiPersonCompetition": true,
+    "noSuitableMatch": true,
+    "differentPurposes": true,
+    "differentCapacities": true,
+    "differentPersonalPolicies": true,
+    "differentHistoricalFeedback": true,
+    "syntheticDistinctFromModelOutput": true,
+    "noPublishAuthority": true
+  }
+}

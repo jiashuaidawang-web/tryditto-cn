@@ -1,0 +1,15 @@
+{"lane": "models", "http": 200, "transport": "OK", "stop": null}
+{"lane": "probe", "model": "hy4-flash", "http": 200, "transport": "OK", "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS"}
+{"lane": "pair", "pairId": "c01-u01__c01-u02__ROMANTIC_MATCH", "e3": "PARSED", "e4": "SCHEMA_FAILED", "budget": 3}
+{"lane": "pair", "pairId": "c01-u03__c01-u04__ROMANTIC_MATCH", "e3": "PARSED", "e4": "PARSED", "budget": 5}
+{"lane": "pair", "pairId": "c01-u04__c01-u44__ROMANTIC_MATCH", "e3": "PARSED", "e4": "SCHEMA_FAILED", "budget": 7}
+{"lane": "pair", "pairId": "c01-u01__c01-u48__ROMANTIC_MATCH", "e3": "PARSED", "e4": "PARSED", "budget": 9}
+{"lane": "pair", "pairId": "c01-u01__c01-u23__ROMANTIC_MATCH", "e3": "PARSED", "e4": "SCHEMA_FAILED", "budget": 11}
+{"lane": "pair", "pairId": "c01-u02__c01-u07__ROMANTIC_MATCH", "e3": "PARSED", "e4": "PARSED", "budget": 13}
+{"lane": "pair", "pairId": "c01-u09__c01-u10__ROMANTIC_MATCH", "e3": "PARSED", "e4": "PARSED", "budget": 15}
+{"lane": "pair", "pairId": "c01-u02__c01-u34__ROMANTIC_MATCH", "e3": "PARSED", "e4": "SCHEMA_FAILED", "budget": 17}
+{"lane": "pair", "pairId": "c01-u04__c01-u36__ROMANTIC_MATCH", "e3": "PARSED", "e4": "SCHEMA_FAILED", "budget": 19}
+{"lane": "pair", "pairId": "c01-u11__c01-u36__ROMANTIC_MATCH", "e3": "PARSED", "e4": "SCHEMA_FAILED", "budget": 21}
+{"lane": "pair", "pairId": "c01-u11__c01-u12__ROMANTIC_MATCH", "e3": "PARSED", "e4": "PARSED", "budget": 23}
+{"lane": "pair", "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH", "e3": "HTTP_ERROR", "e4": "NOT_RUN", "budget": 24}
+{"runId": "b04-e3-e4-20261202T011013Z", "calls": 24, "stopped": "INSUFFICIENT_BALANCE", "destination": "datasets/b04-e3-e4/runs/b04-e3-e4-20261202T011013Z", "sourceUnchanged": true, "cohortHashUnchanged": true}

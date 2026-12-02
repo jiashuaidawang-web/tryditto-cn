@@ -1,0 +1,14 @@
+{
+  "document": "B04-CLOSE-OFFLINE-MANIFEST",
+  "supplementVersion": "b04-close-offline-supplement-0.1",
+  "ledger": "reports/B04-CLOSE-CUMULATIVE-CALL-LEDGER.json",
+  "offlineSupplement": "reports/B04-CLOSE-E3-E4-OFFLINE-SUPPLEMENT.json",
+  "sourceRuns": [
+    "b04-e3-e4-20261202T011013Z",
+    "b04-e3-e4-20261202T013213Z"
+  ],
+  "externalModelCalls": 0,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

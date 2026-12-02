@@ -1,0 +1,38 @@
+{"lane": "models", "http": 200, "transport": "OK", "stop": null}
+{"lane": "probe", "model": "hy4-flash", "http": 200, "transport": "OK", "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS"}
+{"lane": "pair", "pairId": "c01-u01__c01-u02__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 2}
+{"lane": "pair", "pairId": "c01-u03__c01-u04__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 3}
+{"lane": "pair", "pairId": "c01-u04__c01-u44__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 4}
+{"lane": "pair", "pairId": "c01-u01__c01-u48__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 5}
+{"lane": "pair", "pairId": "c01-u01__c01-u23__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 6}
+{"lane": "pair", "pairId": "c01-u02__c01-u07__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 7}
+{"lane": "pair", "pairId": "c01-u09__c01-u10__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 8}
+{"lane": "pair", "pairId": "c01-u02__c01-u34__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 9}
+{"lane": "pair", "pairId": "c01-u04__c01-u36__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 10}
+{"lane": "pair", "pairId": "c01-u11__c01-u36__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 11}
+{"lane": "pair", "pairId": "c01-u11__c01-u12__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 12}
+{"lane": "pair", "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 13}
+{"lane": "pair", "pairId": "c01-u07__c01-u08__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 14}
+{"lane": "pair", "pairId": "c01-u01__c01-u42__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 15}
+{"lane": "pair", "pairId": "c01-u36__c01-u43__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 16}
+{"lane": "pair", "pairId": "c01-u05__c01-u06__FRIENDSHIP_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 17}
+{"lane": "pair", "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 18}
+{"lane": "pair", "pairId": "c01-u19__c01-u20__FRIENDSHIP_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 19}
+{"lane": "pair", "pairId": "c01-u16__c01-u18__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 20}
+{"lane": "pair", "pairId": "c01-u01__c01-u47__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 21}
+{"lane": "pair", "pairId": "c01-u13__c01-u21__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 22}
+{"lane": "pair", "pairId": "c01-u21__c01-u22__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 23}
+{"lane": "pair", "pairId": "c01-u17__c01-u18__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 24}
+{"lane": "pair", "pairId": "c01-u04__c01-u12__ROMANTIC_MATCH", "e3": "SCHEMA_FAILED", "e4": "NOT_RUN", "budget": 25}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/null/IdeaProjects/AI/tryditto-cn/research/product-first/r08-b/src/relationship_b04/e3_e4_execute.py", line 2153, in <module>
+    main()
+  File "/Users/null/IdeaProjects/AI/tryditto-cn/research/product-first/r08-b/src/relationship_b04/e3_e4_execute.py", line 2136, in main
+    summary = execute()
+              ^^^^^^^^^
+  File "/Users/null/IdeaProjects/AI/tryditto-cn/research/product-first/r08-b/src/relationship_b04/e3_e4_execute.py", line 1988, in execute
+    metrics = {name: metrics_from_rows(strategy_rows[name], [], []) for name in STRATEGIES}
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: metrics_from_rows() takes 1 positional argument but 3 were given
