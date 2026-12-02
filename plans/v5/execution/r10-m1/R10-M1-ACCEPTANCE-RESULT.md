@@ -54,14 +54,15 @@ All implemented in `PurposeConsentIT.scenarioMatrixAtoV` (must execute on CI PG)
 | R09-21 | Revoke + erase hooks recorded | Full production erasure scope | Yes (`OPEN_DECISION-ERASURE-SCOPE`) |
 | R09-24 | Gate API present | Dataset asOf rebuild (M10) | Yes for train |
 
-## CI evidence (fill after run)
+## CI evidence
 
 | Field | Value |
 | --- | --- |
-| runId | _pending push_ |
-| testedCommit | _pending push_ |
-| URL | _pending push_ |
-| Job conclusion | _pending_ |
+| runId | `46850251112` |
+| testedCommit | `b72dbebb645de56bc4eb5468fdf93043c7f4dd8d` |
+| URL | https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/46850251112 |
+| Job conclusion | **success** (domain, postgres-flyway-it incl. PurposeConsentIT whitelist path, frontend-build, safety-gates) |
+| Prior failed attempt | `46849001067` @ `e543bec` (Flyway V27); fixed in `b72dbeb` |
 
 ## Frontend E2E
 

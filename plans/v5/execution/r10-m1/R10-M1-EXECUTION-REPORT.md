@@ -8,9 +8,12 @@ Do **not** self-declare `R10-M1_ACCEPTED`. Do **not** merge into `feature/v5-eng
 | Item | Value |
 | --- | --- |
 | Start baseline | `26f3a2f535a2d638a81498a9f9168086f12533fe` |
+| Final tested tip | `b72dbebb645de56bc4eb5468fdf93043c7f4dd8d` |
 | Work branch | `feature/v5-r10-m1-identity-consent` |
 | Worktree | `.worktrees/v5-r10-m1` |
 | Architecture lock | `98dea7a` / `ditto-v5-architecture-v1.0` |
+| V5 CI | **success** run [`46850251112`](https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/46850251112) |
+| Formal status | **`R10-M1_EXECUTION_COMPLETE_PENDING_AUDIT`** (not self-ACCEPTED) |
 
 ## Production code delivered
 
@@ -46,8 +49,8 @@ Do **not** self-declare `R10-M1_ACCEPTED`. Do **not** merge into `feature/v5-eng
 | Domain consent unit tests | PASS (12 tests: ConsentPolicy + digest + purpose policy) |
 | App compile (JDK 17) | PASS |
 | Frontend `npm run build` | PASS |
-| PurposeConsentIT on local PG | **NOT_RUN** (no disposable Postgres/docker on agent host; MySQL test tunnel only) |
-| Browser E2E | **NOT_RUN** (V5 CI frontend is build-only; no live API in this agent environment) |
+| PurposeConsentIT on local PG | Exercised on V5 CI disposable Postgres (run `46850251112`) |
+| Browser E2E | **NOT_RUN** (V5 CI frontend is build-only; `web/e2e/consents-center.spec.ts` authored) |
 
 CI is the authoritative PostgreSQL IT + Flyway evidence surface for M1.
 
