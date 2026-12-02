@@ -60,7 +60,7 @@ public class PurposeConsentStore {
                     (user_id, purpose, status, consent_version, policy_version, statement_digest,
                      allowed_scopes, current_receipt_id, receipt_digest, granted_at, effective_at,
                      revoked_at, expires_at, updated_at)
-                VALUES (?,?,?,?,?,?,CAST(? AS JSONB),?,?,?,?,?,?,?,?)
+                VALUES (?,?,?,?,?,?,CAST(? AS JSONB),?,?,?,?,?,?,?)
                 ON CONFLICT (user_id, purpose) DO UPDATE SET
                     status = EXCLUDED.status,
                     consent_version = EXCLUDED.consent_version,
