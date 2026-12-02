@@ -44,7 +44,9 @@ Prior (pre-FINAL) status: `R10-M1_EXECUTION_COMPLETE_PENDING_AUDIT` → audit `R
 
 | Field | Value |
 | --- | --- |
-| runId | _(fill after green FINAL CI)_ |
-| testedCommit | _(fill after push)_ |
-| URL | _(fill after green FINAL CI)_ |
+| runId | `46866589144` |
+| testedCommit | `0ac37b815dd9aef7cae05725a840c55e12f56f10` |
+| URL | https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/46866589144 |
+| Jobs | domain-compile-tests, postgres-flyway-it (incl. PurposeConsentIT + PurposeConsentHardeningIT + V28 Flyway), frontend-build, **consents-browser-e2e**, safety-gates-report — all **success** |
 | Prior green (pre-FINAL product) | `46850251112` @ `b72dbeb` |
+| Prior FINAL attempt (INSERT bug) | `46853730553` @ `b1d6c62` |

@@ -4,7 +4,8 @@ Status after this delivery (pending ChatGPT final audit): **`R10-M1_EXECUTION_CO
 Not `R10-M1_ACCEPTED`. Not merged to engineering mainline. M2 not started.
 
 Baseline product commit before FINAL: `b72dbebb645de56bc4eb5468fdf93043c7f4dd8d`  
-Docs tip before FINAL: `dfd1b60f687f54c5d645933972340467a1b25677`
+Docs tip before FINAL: `dfd1b60f687f54c5d645933972340467a1b25677`  
+FINAL green CI: run `46866589144` @ `0ac37b815dd9aef7cae05725a840c55e12f56f10`
 
 ## Finding → fix map
 
