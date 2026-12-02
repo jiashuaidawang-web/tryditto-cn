@@ -200,6 +200,11 @@ DUMP="$TMP/m2-knowledge.sql"
 # Plain SQL restore into a blank DB. Reset public schema first — a fresh Postgres
 # database already has public, and CREATE SCHEMA public from the dump would fail.
 pg_dump -Fp --no-owner --no-acl -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$SOURCE_DB" -f "$DUMP"
+# Ubuntu postgresql-client may be newer than the postgres:16 service and emit
+# SET transaction_timeout which PG16 rejects under ON_ERROR_STOP.
+FILTERED="$TMP/m2-knowledge.filtered.sql"
+grep -v -E '^SET[[:space:]]+transaction_timeout[[:space:]]*=' "$DUMP" > "$FILTERED" || cp "$DUMP" "$FILTERED"
+DUMP="$FILTERED"
 echo "Dump ok: $DUMP ($(wc -c < "$DUMP") bytes)"
 
 psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$RESTORE_DB" -v ON_ERROR_STOP=1 <<'SQL'
