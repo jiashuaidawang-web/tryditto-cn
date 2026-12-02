@@ -7,7 +7,8 @@ Statuses: TODO | READY | DOING | REVIEW | DONE | BLOCKED | DEFERRED
 | taskId | title | status | dependencies |
 | --- | --- | --- | --- |
 | V5-R10-M0 | Architecture sync & safety rebaseline | DONE | Architecture V1.0 lock; accepted with recorded limitations |
-| V5-R10-M1 | Identity / eligibility / purpose consent | IN_PROGRESS / PENDING_AUDIT | Branch `feature/v5-r10-m1-identity-consent`; not auto-merged |
+| V5-R10-M1 | Identity / eligibility / purpose consent | DONE (ACCEPTED_WITH_RECORDED_LIMITATIONS) | CI `46872083876` @ `ad08c93`; eng FF integrate |
+| V5-R10-M2 | Onboarding → Trusted User Knowledge | READY (await ChatGPT prompt) | Depends on M1 accept; do not start without prompt |
 
 ## M00
 

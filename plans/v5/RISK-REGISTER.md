@@ -34,8 +34,8 @@ Architecture V1.0 lock does **not** mark these CLOSED. Unique R09 mapping also l
 | R09-11 | Delivery bind | High | M7 | OPEN |
 | R09-12 | Events after commit | High | M7 | OPEN |
 | R09-13 | Transaction boundaries | High | M7 | OPEN |
-| R09-14 | Idempotency | High | M1+ | PARTIAL (M1 consent writers; later NEW APIs open) |
-| R09-15 | Purpose-specific consent | Critical | M1 | PARTIAL (authority write/read; M10 bilateral consume open) |
+| R09-14 | Idempotency | High | M1+ | PARTIAL (M1 consent writers + replay contract; later NEW APIs open) |
+| R09-15 | Purpose-specific consent | Critical | M1 | PARTIAL (M1 CURRENT gate + three-way bind accepted; M10 bilateral consume open) |
 | R09-16 | Stale confirmation | High | M2 | OPEN |
 | R09-17 | Proposal binding | High | M2 | OPEN |
 | R09-18 | Per-candidate features | High | M4/M5 | OPEN |
@@ -44,7 +44,7 @@ Architecture V1.0 lock does **not** mark these CLOSED. Unique R09 mapping also l
 | R09-21 | Withdraw / delete | High | M1/M10 | OPEN |
 | R09-22 | Registry digest | Medium | M2/M10 | OPEN |
 | R09-23 | Learning event linkage | High | M9/M10 | OPEN |
-| R09-24 | Consume-time consent | High | M10 | OPEN |
+| R09-24 | Consume-time consent | High | M2+/M10 | PARTIAL (M1 formal CURRENT API ready; M2 must call it; M10 dataset rebuild open) |
 | R09-25 | Leak metrics computed | Medium | M10 | OPEN |
 | R09-26…37 | B06-02 A–L training governance | High | M10 | OPEN |
 | R09-38 | Reuse / freeze matchers | High | All | OPEN (M0 digests clean) |

@@ -8,13 +8,13 @@ Volatile facts only. Long-lived constraints: root `AGENTS.md`, `.cursor/rules/`,
 | --- | --- |
 | Architecture | **Ditto V5 Production Architecture V1.0** (`ARCHITECTURE_V1.0_LOCKED`) |
 | Architecture SHA | `98dea7abe36c993a94f17c40b77567fad0da7b5e` / tag `ditto-v5-architecture-v1.0` |
-| Current milestone | **R10-M1** Identity, Eligibility & Purpose-specific Consent |
-| Current task | **R10-M1_EXECUTION_COMPLETE_PENDING_FINAL_AUDIT** (FINAL hardening after `R10-M1_CHANGES_REQUIRED`; await ChatGPT final audit) |
-| Last accepted | **R10-M0_ACCEPTED_WITH_RECORDED_LIMITATIONS** (CI `46845819494` @ `26f3a2f`) |
-| Next after M1 audit | **R10-M2** Onboarding → Trusted User Knowledge (do not start in this branch) |
-| Do not | Blind continue old **M02**; auto-merge eng; self-ACCEPT M1; prod match |
-| Engineering parent | `feature/v5-engineering` @ `26f3a2f535a2d638a81498a9f9168086f12533fe` |
-| This branch | `feature/v5-r10-m1-identity-consent` |
+| Current milestone | **R10-M1** accepted → next **R10-M2** (not started) |
+| Current task | **R10-M1_ACCEPTED_WITH_RECORDED_LIMITATIONS** (CI `46872083876` @ `ad08c93`) |
+| Last accepted | **R10-M1_ACCEPTED_WITH_RECORDED_LIMITATIONS** |
+| Next | **R10-M2** Onboarding → Trusted User Knowledge — wait for ChatGPT prompt |
+| Do not | Blind continue old **M02**; force-push; move architecture tag; prod match |
+| Engineering parent | `feature/v5-engineering` (FF-integrating M1; see tip after merge) |
+| M1 branch | `feature/v5-r10-m1-identity-consent` @ `ad08c93` (+ docs tip) |
 | Research contract | `research/r08-b-model-validation` @ locked SHA above |
 | Production matching | **NO-GO** / `LEGACY_ONLY` |
 | Semantic Accuracy | `UNRESOLVED` |
@@ -26,11 +26,11 @@ Volatile facts only. Long-lived constraints: root `AGENTS.md`, `.cursor/rules/`,
 
 - M00/M01: scaffold only.
 - M0: control plane + V5 CI rebaseline accepted with recorded limitations (Qdrant IT NOT_RUN).
-- M1: purpose consent authority + H5 `/consents` + V27/V28 + scoped consumption / receipt binding (FINAL). Not V5 matching, not training, not M2 knowledge loop.
+- M1: purpose-consent authority + H5 `/consents` + V27/V28 + unified CURRENT consumption gate + three-way policy bind. Not V5 matching, not training, not M2 knowledge loop.
 
 ## Blockers
 
-Production release blocked by acceptance gates. M1 acceptance awaits ChatGPT independent source/CI audit after green V5 CI.
+Production release blocked by acceptance gates. M2 awaits formal prompt. Qdrant IT still NOT_RUN until vector capability / M4.
 
 ## Pending owner decisions (unchanged OPEN items)
 
@@ -43,10 +43,9 @@ Production release blocked by acceptance gates. M1 acceptance awaits ChatGPT ind
 
 ## Next actions
 
-1. Green V5 CI on M1 branch; record runId/testedCommit under `plans/v5/execution/r10-m1/`.
-2. Await ChatGPT independent audit of M1.
-3. Only after accept + permit: R10-M2.
-4. Do not resume domestic model family / paid calls without approval.
+1. Eng mainline FF merge + green eng CI (this delivery).
+2. Await ChatGPT R10-M2 prompt.
+3. Do not resume domestic model family / paid calls without approval.
 
 ## Pointers
 
@@ -54,3 +53,4 @@ Production release blocked by acceptance gates. M1 acceptance awaits ChatGPT ind
 - Acceptance: [ACCEPTANCE-MATRIX.md](ACCEPTANCE-MATRIX.md)
 - Risks: [RISK-REGISTER.md](RISK-REGISTER.md)
 - M1 evidence: [execution/r10-m1/](execution/r10-m1/)
+- Independent acceptance: [execution/r10-m1/R10-M1-INDEPENDENT-ACCEPTANCE.md](execution/r10-m1/R10-M1-INDEPENDENT-ACCEPTANCE.md)
