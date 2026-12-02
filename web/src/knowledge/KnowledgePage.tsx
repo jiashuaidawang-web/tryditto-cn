@@ -9,6 +9,7 @@ import {
 } from '../api';
 import { pick, t, useLang } from '../i18n/lang';
 import { AppScreen, PrimaryButton, TopBar, useGo, useToast } from '../app/ui';
+import { lifecycleLabel, predicateTitle, summarizeValue } from './knowledgeCopy';
 
 const C = {
   title: t('Knowledge center', '知识中心'),
@@ -22,6 +23,8 @@ const C = {
   rejected: t('Rejected', '已拒绝'),
   unknown: t('Unknown / clarify', '未知或待澄清'),
   conflicted: t('Conflicted', '有冲突'),
+  superseded: t('No longer current', '已失效'),
+  diagnostic: t('Diagnostic details', '诊断信息'),
   refresh: t('Refresh from answers', '从问卷刷新'),
   open: t('Review', '查看'),
   empty: t('No items yet. Answer onboarding questions first.', '暂无条目。请先完成或更新入驻问卷。'),
@@ -84,7 +87,15 @@ export function KnowledgePage() {
 
   const pending = proposals.filter((p) => p.proposalState === 'PENDING');
   const rejected = proposals.filter((p) => p.proposalState === 'REJECTED');
-  const confirmed = claims.filter((c) => c.confirmationState === 'USER_CONFIRMED' && c.epistemicState !== 'CONFLICTED');
+  const confirmed = claims.filter(
+    (c) =>
+      c.confirmationState === 'USER_CONFIRMED' &&
+      c.epistemicState !== 'CONFLICTED' &&
+      (!c.lifecycleState || c.lifecycleState === 'ACTIVE'),
+  );
+  const retired = claims.filter(
+    (c) => c.lifecycleState === 'SUPERSEDED' || c.lifecycleState === 'REVOKED' || c.lifecycleState === 'EXPIRED',
+  );
   const conflicted = claims.filter((c) => c.epistemicState === 'CONFLICTED' || c.confirmationState === 'CONFLICTED');
 
   return (
@@ -109,10 +120,13 @@ export function KnowledgePage() {
               className="app-card mb-2 w-full text-left"
               onClick={() => go(`/knowledge/proposals/${p.proposalId}`)}
             >
-              <div className="text-[15px] font-medium text-white">{p.canonicalPredicate}</div>
-              <div className="text-[12px] text-white/70">
-                {p.dimension} · {stateLabel(p.proposalState, lang)}
+              <div data-testid="proposal-title" className="text-[15px] font-medium text-white">
+                {predicateTitle(p.canonicalPredicate, lang)}
               </div>
+              <div className="mt-1 text-[13px] text-white/85">
+                {summarizeValue(p.candidate?.value, stringField(p.candidate, 'valueStatus'), lang)}
+              </div>
+              <div className="text-[12px] text-white/70">{stateLabel(p.proposalState, lang)}</div>
               <div className="mt-1 text-[12px] text-amber-200/90">{pick(C.open, lang)}</div>
             </button>
           ))}
@@ -122,11 +136,26 @@ export function KnowledgePage() {
           {confirmed.length === 0 && <Empty lang={lang} />}
           {confirmed.map((c) => (
             <div key={c.claimId} className="app-card mb-2">
-              <div className="text-[15px] font-medium text-white">{c.canonicalPredicate}</div>
-              <div className="text-[12px] text-white/70">
-                {c.dimension} · {c.epistemicState} · rev {c.revision}
+              <div data-testid="claim-title" className="text-[15px] font-medium text-white">
+                {predicateTitle(c.canonicalPredicate, lang)}
               </div>
-              <div className="mt-1 break-all text-[12px] text-white/80">{c.objectText}</div>
+              <div className="mt-1 text-[13px] text-white/85">
+                {summarizeValue(c.objectText, c.valueStatus, lang)}
+              </div>
+              <div className="text-[12px] text-white/60">{lifecycleLabel(c.lifecycleState, lang)}</div>
+            </div>
+          ))}
+        </Section>
+
+        <Section title={pick(C.superseded, lang)}>
+          {retired.length === 0 && <Empty lang={lang} />}
+          {retired.map((c) => (
+            <div key={c.claimId} className="app-card mb-2 opacity-80">
+              <div className="text-[15px] text-white">{predicateTitle(c.canonicalPredicate, lang)}</div>
+              <div className="mt-1 text-[13px] text-white/70">
+                {summarizeValue(c.objectText, c.valueStatus, lang)}
+              </div>
+              <div className="text-[12px] text-white/60">{lifecycleLabel(c.lifecycleState, lang)}</div>
             </div>
           ))}
         </Section>
@@ -135,7 +164,7 @@ export function KnowledgePage() {
           {rejected.length === 0 && <Empty lang={lang} />}
           {rejected.map((p) => (
             <div key={p.proposalId} className="app-card mb-2 opacity-80">
-              <div className="text-[15px] text-white">{p.canonicalPredicate}</div>
+              <div className="text-[15px] text-white">{predicateTitle(p.canonicalPredicate, lang)}</div>
               <div className="text-[12px] text-white/60">{stateLabel(p.proposalState, lang)}</div>
             </div>
           ))}
@@ -145,8 +174,8 @@ export function KnowledgePage() {
           {conflicted.length === 0 && <Empty lang={lang} />}
           {conflicted.map((c) => (
             <div key={c.claimId} className="app-card mb-2">
-              <div className="text-[15px] font-medium text-white">{c.canonicalPredicate}</div>
-              <div className="text-[12px] text-white/70">{c.epistemicState}</div>
+              <div className="text-[15px] font-medium text-white">{predicateTitle(c.canonicalPredicate, lang)}</div>
+              <div className="text-[12px] text-white/70">{summarizeValue(c.objectText, c.valueStatus, lang)}</div>
             </div>
           ))}
         </Section>
@@ -179,4 +208,9 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 
 function Empty({ lang }: { lang: 'en' | 'zh' }) {
   return <p className="text-[13px] text-white/50">{pick(C.empty, lang)}</p>;
+}
+
+function stringField(record: Record<string, unknown> | undefined, key: string): string | undefined {
+  const value = record?.[key];
+  return typeof value === 'string' ? value : undefined;
 }

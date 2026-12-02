@@ -158,6 +158,8 @@ required = {
     "TrustedUserKnowledgeIT": [
         "onboardingToTrustedKnowledgeMatrix",
         "flywayV29TablesExist",
+        "flywayV30ColumnsExist",
+        "finalAuthorityAndLifecycleGates",
     ],
 }
 surefire_required = {

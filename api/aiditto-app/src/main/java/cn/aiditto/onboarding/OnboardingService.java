@@ -79,9 +79,12 @@ public class OnboardingService {
         this.knowledgeIngest = knowledgeIngest;
     }
 
-    /** {@code value == null} removes the answer (stale hobby branches, cleared optional fields). */
+    /**
+     * {@code value == null} removes the answer (stale hobby branches, cleared optional fields).
+     * Returns the knowledge ingest summary from the same transaction (one ingest, not a second pass).
+     */
     @Transactional
-    public void writeAnswer(long userId, String questionId, Object value) {
+    public Map<String, Object> writeAnswer(long userId, String questionId, Object value) {
         userLock.lock(userId);
         User u = requireOpen(userId);
         Map<String, Object> answers = store.load(userId);
@@ -90,16 +93,15 @@ public class OnboardingService {
             if (value == null) store.delete(userId, List.of(questionId));
             else if (value instanceof Boolean) store.put(userId, questionId, value);
             else throw DomainException.invalid(questionId, "应为 true 或 false");
-            afterWrite(u, userId);
-            return;
+            return afterWrite(u, userId);
         }
 
         QuestionSpec q = catalog.find(questionId).orElseThrow(() -> new DomainException(ErrorCode.NOT_FOUND, "没有这道题"));
         if (q.type() == QuestionType.CODE) {
-            if (value == null) return;
+            if (value == null) return Map.of();
             String email = OnboardingRules.emailToVerify(answers);
             if (email.isEmpty() || !emails.isVerified(userId, email)) throw new DomainException(ErrorCode.EMAIL_NOT_VERIFIED, "邮箱还没有验证");
-            return;
+            return Map.of();
         }
 
         if (value == null) {
@@ -110,8 +112,7 @@ public class OnboardingService {
             }
             store.delete(userId, List.of(questionId));
             if ("hobbies".equals(questionId)) dropStaleBranches(userId, List.of(), answers);
-            afterWrite(u, userId);
-            return;
+            return afterWrite(u, userId);
         }
 
         Object normalized = AnswerValidator.validate(q, value, context());
@@ -124,7 +125,7 @@ public class OnboardingService {
             List<String> picked = (List<String>) normalized;
             dropStaleBranches(userId, picked, answers);
         }
-        afterWrite(u, userId);
+        return afterWrite(u, userId);
     }
 
     @Transactional
@@ -176,14 +177,15 @@ public class OnboardingService {
         store.delete(userId, stale);
     }
 
-    private void afterWrite(User u, long userId) {
+    private Map<String, Object> afterWrite(User u, long userId) {
         // V5 knowledge ingest runs for in-progress and completed onboarding so evidence is continuous.
-        knowledgeIngest.ingestAuthoritativeAnswers(userId);
-        if (!u.onboarded()) return;
+        Map<String, Object> ingest = knowledgeIngest.ingestAuthoritativeAnswers(userId);
+        if (!u.onboarded()) return ingest;
         projection.write(userId, store.load(userId), photos.countActive(userId, "profile"));
         isolatedProfiles.projectStored(userId);
         events.publishEvent(new ProfileWrittenEvent(userId, "answer_edit"));
         publishGuard.releaseUser(userId, clock.instant());
+        return ingest;
     }
 
     private User requireOpen(long userId) {

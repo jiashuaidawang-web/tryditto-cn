@@ -32,6 +32,10 @@ test.describe('knowledge center business flow', () => {
     await expect(page.getByText('知识中心').first()).toBeVisible({ timeout: 20_000 });
     await expect(page.getByRole('heading', { name: '待确认' })).toBeVisible();
     await expect(page.getByText('匹配授权与知识确认是两件不同的事')).toBeVisible();
+    const pendingTitle = page.getByTestId('proposal-title').first();
+    await expect(pendingTitle).toBeVisible({ timeout: 15_000 });
+    await expect(pendingTitle).toHaveText(/[\u4e00-\u9fff]/);
+    expect((await pendingTitle.innerText()).trim()).not.toMatch(/^[\[{]/);
 
     const pendingCard = page.locator('button.app-card').filter({ hasText: '查看' }).first();
     await expect(pendingCard).toBeVisible({ timeout: 15_000 });
@@ -100,6 +104,12 @@ test.describe('knowledge center business flow', () => {
     await page.reload();
     await expect(page.getByRole('heading', { name: '已确认' })).toBeVisible({ timeout: 15_000 });
     await expect(page.getByRole('heading', { name: '已拒绝' })).toBeVisible();
+    const confirmedTitle = page.getByTestId('claim-title').first();
+    await expect(confirmedTitle).toBeVisible();
+    const confirmedLabel = (await confirmedTitle.innerText()).trim();
+    expect(confirmedLabel).toMatch(/[\u4e00-\u9fff]/);
+    expect(confirmedLabel).not.toMatch(/^[\[{]/);
+    expect(confirmedLabel).not.toContain('canonicalPredicate');
 
     const server = await page.evaluate(async (tok) => {
       const headers = { Authorization: `Bearer ${tok}`, Accept: 'application/json' };
@@ -118,6 +128,24 @@ test.describe('knowledge center business flow', () => {
     expect(server.proposals).toContain('"REJECTED"');
     expect(server.claims).toContain('USER_CONFIRMED');
     expect(server.claims).not.toContain('USER_REJECTED');
+
+    const revised = await page.evaluate(async (tok) => {
+      const res = await fetch('/api/v5/me/knowledge/revise', {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${tok}`,
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+          'Idempotency-Key': `e2e-revise-gender-${Date.now()}`,
+        },
+        body: JSON.stringify({ questionId: 'gender', value: 'woman' }),
+      });
+      return { ok: res.ok, status: res.status, body: (await res.text()).slice(0, 400) };
+    }, token);
+    expect(revised.ok, JSON.stringify(revised)).toBeTruthy();
+    await page.reload();
+    await expect(page.getByRole('heading', { name: '待确认' })).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByText('知识中心').first()).toBeVisible();
   });
 });
 

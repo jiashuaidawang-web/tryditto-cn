@@ -1,43 +1,190 @@
 #!/usr/bin/env bash
 # Isolated synthetic PostgreSQL dump/restore proof for R10-M2 / R09-43.
-# Requires: pg_dump, pg_restore, psql, and env DATABASE_URL (jdbc or postgres URL).
-# Does not touch production. Uses synthetic markers only.
+# Creates two ephemeral databases, seeds synthetic rows, dumps, restores, compares counts.
+# Exit 0 only after a real restore check. Missing connection or createdb failure is exit 2
+# (CLEAR_BLOCKED), never a silent PASS. Does not touch production.
 set -euo pipefail
 
 if [[ -z "${DATABASE_URL:-}" && -z "${TEST_DB_URL:-}" ]]; then
-  echo "SKIP: set DATABASE_URL or TEST_DB_URL for isolated proof"
-  exit 0
+  echo "CLEAR_BLOCKED: DATABASE_URL or TEST_DB_URL is unset. Refusing a silent PASS."
+  exit 2
 fi
 
-URL="${DATABASE_URL:-$TEST_DB_URL}"
-# Accept jdbc:postgresql://host:port/db?user=u&password=p
-if [[ "$URL" == jdbc:* ]]; then
-  URL="${URL#jdbc:}"
+ENV_FILE="$(mktemp)"
+export M2_PROOF_ENV_FILE="$ENV_FILE"
+python3 - <<'PY'
+import os, sys
+from urllib.parse import urlparse, parse_qs, unquote
+
+raw = os.environ.get("DATABASE_URL") or os.environ.get("TEST_DB_URL") or ""
+if raw.startswith("jdbc:"):
+    raw = raw[len("jdbc:"):]
+user = os.environ.get("TEST_DB_USER") or os.environ.get("PGUSER") or ""
+password = os.environ.get("TEST_DB_PASSWORD") or os.environ.get("PGPASSWORD") or ""
+if raw.startswith("postgresql://") or raw.startswith("postgres://"):
+    parsed = urlparse(raw)
+    host = parsed.hostname or "127.0.0.1"
+    port = str(parsed.port or 5432)
+    database = (parsed.path or "/").lstrip("/")
+    user = unquote(parsed.username or "") or user
+    password = unquote(parsed.password or "") or password
+else:
+    body = raw.split("://", 1)[1] if "://" in raw else raw
+    main, _, query = body.partition("?")
+    if "/" not in main:
+        print("CLEAR_BLOCKED: database URL has no database name", file=sys.stderr)
+        sys.exit(2)
+    hostport, database = main.split("/", 1)
+    if ":" in hostport:
+        host, port = hostport.rsplit(":", 1)
+    else:
+        host, port = hostport, "5432"
+    host = host or "127.0.0.1"
+    qs = parse_qs(query)
+    user = unquote((qs.get("user") or qs.get("username") or [""])[0]) or user
+    password = unquote((qs.get("password") or [""])[0]) or password
+if not database or not user:
+    print("CLEAR_BLOCKED: could not resolve database name and user from URL/env", file=sys.stderr)
+    sys.exit(2)
+with open(os.environ["M2_PROOF_ENV_FILE"], "w", encoding="utf-8") as fh:
+    fh.write(f"PGHOST={host}\n")
+    fh.write(f"PGPORT={port}\n")
+    fh.write(f"PGUSER={user}\n")
+    fh.write(f"PGPASSWORD={password}\n")
+    fh.write(f"PGDATABASE={database}\n")
+print(f"parsed host={host} port={port} maintenance_db={database} user={user}")
+PY
+
+# shellcheck disable=SC1090
+set -a
+# shellcheck disable=SC1091
+source "$ENV_FILE"
+set +a
+rm -f "$ENV_FILE"
+unset M2_PROOF_ENV_FILE
+
+forbidden_name() {
+  local n
+  n="$(printf '%s' "$1" | tr '[:upper:]' '[:lower:]')"
+  case "$n" in
+    *prod*|*production*|*main*|*live*|postgres|template0|template1) return 0 ;;
+  esac
+  return 1
+}
+
+SUFFIX="${GITHUB_RUN_ID:-local}_$$_${RANDOM}"
+SOURCE_DB="${M2_PROOF_SOURCE_DB:-m2proof_src_${SUFFIX}}"
+RESTORE_DB="${M2_PROOF_RESTORE_DB:-m2proof_dst_${SUFFIX}}"
+
+if forbidden_name "$SOURCE_DB" || forbidden_name "$RESTORE_DB"; then
+  echo "CLEAR_BLOCKED: refusing database name that looks like production (source=$SOURCE_DB restore=$RESTORE_DB)"
+  exit 2
+fi
+if [[ "$SOURCE_DB" == "$RESTORE_DB" ]]; then
+  echo "CLEAR_BLOCKED: source and restore databases must differ (both are $SOURCE_DB)"
+  exit 2
+fi
+if [[ "$SOURCE_DB" == "$PGDATABASE" || "$RESTORE_DB" == "$PGDATABASE" ]]; then
+  echo "CLEAR_BLOCKED: proof databases must not be the connected database ($PGDATABASE)"
+  exit 2
 fi
 
+CREATED_SOURCE=0
+CREATED_RESTORE=0
+drop_ephemeral() {
+  if [[ "$CREATED_SOURCE" == 1 ]]; then
+    dropdb --if-exists -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" "$SOURCE_DB" || true
+  fi
+  if [[ "$CREATED_RESTORE" == 1 ]]; then
+    dropdb --if-exists -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" "$RESTORE_DB" || true
+  fi
+}
 TMP="$(mktemp -d)"
-DUMP="$TMP/m2-knowledge.dump"
-trap 'rm -rf "$TMP"' EXIT
+cleanup() {
+  drop_ephemeral
+  rm -rf "$TMP"
+}
+trap cleanup EXIT
 
-echo "INSERT synthetic marker if tables exist (ignore failures on empty migrate)"
-psql "$URL" -v ON_ERROR_STOP=0 <<'SQL' || true
+if ! createdb -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$PGDATABASE" "$SOURCE_DB"; then
+  echo "CLEAR_BLOCKED: createdb failed for source database $SOURCE_DB. Not treating this as PASS."
+  exit 2
+fi
+CREATED_SOURCE=1
+if ! createdb -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$PGDATABASE" "$RESTORE_DB"; then
+  echo "CLEAR_BLOCKED: createdb failed for restore database $RESTORE_DB. Not treating this as PASS."
+  exit 2
+fi
+CREATED_RESTORE=1
+
+echo "Copying schema from $PGDATABASE into $SOURCE_DB"
+if ! pg_dump -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" --schema-only --no-owner --no-acl "$PGDATABASE" \
+  | psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$SOURCE_DB" -v ON_ERROR_STOP=1 >/dev/null; then
+  echo "CLEAR_BLOCKED: schema copy into $SOURCE_DB failed. Connected database may be unmigrated."
+  exit 2
+fi
+if ! pg_dump -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" --data-only --no-owner --table=flyway_schema_history "$PGDATABASE" \
+  | psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$SOURCE_DB" -v ON_ERROR_STOP=1 >/dev/null; then
+  echo "CLEAR_BLOCKED: could not copy flyway_schema_history into $SOURCE_DB"
+  exit 2
+fi
+
+MARKER=910002
+SNAP=91000201
+FROZEN='{"claims":[],"synthetic":true,"trusted":false}'
+psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$SOURCE_DB" -v ON_ERROR_STOP=1 <<SQL
 INSERT INTO v5_knowledge_revision_head (user_id, current_revision, updated_at)
-VALUES (910002, 0, NOW())
-ON CONFLICT (user_id) DO NOTHING;
+VALUES (${MARKER}, 3, NOW());
+INSERT INTO v5_knowledge_snapshot (
+  snapshot_id, user_id, revision, purpose, claim_ids, consent_version, content_digest,
+  created_at, schema_version, dictionary_version, mapping_version, digest_version,
+  claim_revision_refs, evidence_refs, confirmation_refs, as_of, available_at, knowledge_revision,
+  frozen_body, frozen_body_digest, knowledge_head_at_create)
+VALUES (
+  ${SNAP}, ${MARKER}, 3, 'MATCH', '[]'::jsonb, 1, repeat('ab', 32),
+  NOW(), 'v5-knowledge-1', 'v5-dict-1', 'onboarding-map-1', 'v5-snapshot-digest-2',
+  '[]'::jsonb, '[]'::jsonb, '[]'::jsonb, NOW(), NOW(), 3,
+  '${FROZEN}', repeat('cd', 32), 3);
 SQL
 
-pg_dump -Fc "$URL" -f "$DUMP"
+HEAD_VER="$(psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$SOURCE_DB" -Atc \
+  "SELECT version FROM flyway_schema_history WHERE success AND version IS NOT NULL ORDER BY installed_rank DESC LIMIT 1;" \
+  | tr -d '[:space:]')"
+if [[ "$HEAD_VER" != "30" ]]; then
+  echo "CLEAR_BLOCKED: source schema head is '${HEAD_VER}', expected 30. Run Flyway through V30 before this proof."
+  exit 2
+fi
+
+DUMP="$TMP/m2-knowledge.dump"
+pg_dump -Fc -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$SOURCE_DB" -f "$DUMP"
 echo "Dump ok: $DUMP ($(wc -c < "$DUMP") bytes)"
 
-# Restore into a side database if M2_RESTORE_URL is set; otherwise validate dump readable.
-if [[ -n "${M2_RESTORE_URL:-}" ]]; then
-  RESTORE="$M2_RESTORE_URL"
-  if [[ "$RESTORE" == jdbc:* ]]; then RESTORE="${RESTORE#jdbc:}"; fi
-  pg_restore --clean --if-exists -d "$RESTORE" "$DUMP"
-  COUNT="$(psql "$RESTORE" -Atc "SELECT COUNT(*) FROM v5_knowledge_revision_head WHERE user_id=910002")"
-  test "$COUNT" = "1"
-  echo "RESTORE_PROOF_OK count=$COUNT"
-else
-  pg_restore -l "$DUMP" | grep -q v5_knowledge_revision_head
-  echo "DUMP_LIST_PROOF_OK (set M2_RESTORE_URL for full restore)"
+if ! pg_restore --no-owner --no-acl -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$RESTORE_DB" "$DUMP"; then
+  echo "pg_restore into $RESTORE_DB failed"
+  exit 1
 fi
+
+count_of() {
+  psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$1" -Atc "$2" | tr -d '[:space:]'
+}
+
+SRC_HEAD="$(count_of "$SOURCE_DB" "SELECT COUNT(*) FROM v5_knowledge_revision_head WHERE user_id=${MARKER}")"
+DST_HEAD="$(count_of "$RESTORE_DB" "SELECT COUNT(*) FROM v5_knowledge_revision_head WHERE user_id=${MARKER}")"
+SRC_SNAP="$(count_of "$SOURCE_DB" "SELECT COUNT(*) FROM v5_knowledge_snapshot WHERE snapshot_id=${SNAP}")"
+DST_SNAP="$(count_of "$RESTORE_DB" "SELECT COUNT(*) FROM v5_knowledge_snapshot WHERE snapshot_id=${SNAP}")"
+SRC_FROZEN="$(count_of "$SOURCE_DB" "SELECT frozen_body FROM v5_knowledge_snapshot WHERE snapshot_id=${SNAP}")"
+DST_FROZEN="$(count_of "$RESTORE_DB" "SELECT frozen_body FROM v5_knowledge_snapshot WHERE snapshot_id=${SNAP}")"
+DST_COL="$(count_of "$RESTORE_DB" "SELECT column_name FROM information_schema.columns WHERE table_schema='public' AND table_name='v5_knowledge_snapshot' AND column_name='frozen_body'")"
+DST_HEAD_VER="$(count_of "$RESTORE_DB" "SELECT version FROM flyway_schema_history WHERE success AND version IS NOT NULL ORDER BY installed_rank DESC LIMIT 1")"
+
+test "$SRC_HEAD" = "1"
+test "$DST_HEAD" = "1"
+test "$SRC_SNAP" = "1"
+test "$DST_SNAP" = "1"
+test "$SRC_FROZEN" = "$FROZEN"
+test "$DST_FROZEN" = "$FROZEN"
+test "$DST_COL" = "frozen_body"
+test "$DST_HEAD_VER" = "30"
+
+echo "RESTORE_PROOF_OK source=$SOURCE_DB restore=$RESTORE_DB revision_rows=$DST_HEAD snapshots=$DST_SNAP flyway_head=$DST_HEAD_VER"
+echo "Restore does not grant new MATCH consumption. Callers must re-check CURRENT consent and snapshot validity."

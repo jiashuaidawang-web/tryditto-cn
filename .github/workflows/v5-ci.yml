@@ -280,6 +280,15 @@ jobs:
         if: always()
         working-directory: api
         run: python3 ../ci/v5/reject_missing_it.py
+      - name: Isolated knowledge backup restore proof
+        run: |
+          set -euo pipefail
+          chmod +x scripts/m2-backup-restore-proof.sh
+          DATABASE_URL="$TEST_DB_URL" \
+          TEST_DB_USER="$TEST_DB_USER" \
+          TEST_DB_PASSWORD="$TEST_DB_PASSWORD" \
+          PGPASSWORD="$TEST_DB_PASSWORD" \
+          scripts/m2-backup-restore-proof.sh
       - name: Upload integration and Flyway evidence
         if: always()
         uses: actions/upload-artifact@v4

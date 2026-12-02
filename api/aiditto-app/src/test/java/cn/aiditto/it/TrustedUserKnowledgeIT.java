@@ -1,5 +1,8 @@
 package cn.aiditto.it;
 
+import cn.aiditto.domain.knowledge.EvidenceRef;
+import cn.aiditto.domain.knowledge.KnowledgeDigests;
+import cn.aiditto.domain.knowledge.MatchProjectionWhitelist;
 import cn.aiditto.knowledge.ConfirmProposalFlow;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -13,6 +16,10 @@ import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.TimeUnit;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
@@ -87,9 +94,15 @@ class TrustedUserKnowledgeIT extends ApiIT {
             if ("PENDING".equals(item.get("proposalState").asString())) pending.add(item);
         }
         assertThat(pending.size()).isGreaterThanOrEqualTo(3);
-        JsonNode toConfirm = pending.get(0);
-        JsonNode toReject = pending.get(1);
-        JsonNode leavePending = pending.get(2);
+        JsonNode toConfirm = firstByPredicate(pending,
+                "taste.self_hobbies", "persona.gender", "taste.first_date_budget");
+        assertThat(toConfirm).as("MATCH allow-list predicate to confirm").isNotNull();
+        assertThat(MatchProjectionWhitelist.allows(toConfirm.get("canonicalPredicate").asString())).isTrue();
+        assertThat(toConfirm.get("canonicalPredicate").asString()).isNotEqualTo("persona.display_name");
+        JsonNode toReject = firstOther(pending, toConfirm);
+        JsonNode leavePending = firstOther(pending, toConfirm, toReject);
+        assertThat(toReject).isNotNull();
+        assertThat(leavePending).isNotNull();
         int baseRev = afterNoPref.get("knowledgeRevision").asInt();
 
         // M — wrong digest rejected (baseRevision must be current so digest check is reached)
@@ -184,8 +197,21 @@ class TrustedUserKnowledgeIT extends ApiIT {
         assertThat(trusted.isArray()).isTrue();
         assertThat(trusted.size()).isGreaterThanOrEqualTo(1);
         for (JsonNode t : trusted) {
+            String predicate = t.get("canonicalPredicate").asString();
             assertThat(t.get("confirmationState").asString()).isEqualTo("USER_CONFIRMED");
+            assertThat(MatchProjectionWhitelist.allows(predicate)).isTrue();
+            assertThat(predicate).isNotEqualTo("persona.display_name");
         }
+        if (snap.body().hasNonNull("frozenBody")) {
+            assertThat(snap.body().get("frozenBody").asString()).isNotBlank();
+        }
+        assertThat(snap.body().get("frozenBodyDigest").asString()).hasSize(64);
+        String frozenBody = jdbc.queryForObject(
+                "SELECT frozen_body FROM v5_knowledge_snapshot WHERE snapshot_id = ?",
+                String.class, snapshotId);
+        assertThat(frozenBody).isNotBlank();
+        assertThat(KnowledgeDigests.sha256Hex(frozenBody))
+                .isEqualToIgnoringCase(snap.body().get("frozenBodyDigest").asString());
 
         // Consume check OK while granted
         assertThat(call("POST", "/api/v5/me/knowledge/snapshots/" + snapshotId + "/consume-check", null, tokenA)
@@ -226,14 +252,14 @@ class TrustedUserKnowledgeIT extends ApiIT {
                 """, Integer.class, userA);
         assertThat(superseded).isGreaterThanOrEqualTo(1);
 
-        // S — txn rollback on forced failure (HTTP 500, no confirmation row, proposal stays PENDING)
+        // S — txn rollback after durable writes (HTTP 500, no confirmation row, proposal stays PENDING)
         JsonNode morePending = call("GET", "/api/v5/me/knowledge/proposals?state=PENDING", null, tokenA).body();
         if (morePending.get("items").size() > 0) {
             JsonNode p = morePending.get("items").get(0);
             int kr = morePending.get("knowledgeRevision").asInt();
             int confBefore = jdbc.queryForObject(
                     "SELECT COUNT(*) FROM v5_knowledge_confirmation WHERE user_id = ?", Integer.class, userA);
-            confirmFlow.armFailBeforeCommitOnceForTest();
+            confirmFlow.armFailAfterWritesForTest();
             Resp failed = decide(tokenA, p.get("proposalId").asLong(), "confirm", kr,
                     p.get("proposalDigest").asString(), "fail-txn-1");
             assertThat(failed.status()).isEqualTo(500);
@@ -273,6 +299,348 @@ class TrustedUserKnowledgeIT extends ApiIT {
                 Integer.class)).isEqualTo(1);
     }
 
+    @Test
+    void flywayV30ColumnsExist() {
+        assertThat(jdbc.queryForObject("""
+                SELECT COUNT(*) FROM information_schema.columns
+                WHERE table_schema = 'public' AND table_name = 'v5_knowledge_snapshot'
+                  AND column_name = 'frozen_body'
+                """, Integer.class)).isEqualTo(1);
+        assertThat(jdbc.queryForObject("""
+                SELECT COUNT(*) FROM information_schema.columns
+                WHERE table_schema = 'public' AND table_name = 'v5_claim'
+                  AND column_name = 'confirmation_id'
+                """, Integer.class)).isEqualTo(1);
+    }
+
+    /**
+     * FINAL authority gates A–Z against disposable PostgreSQL.
+     * Confirms only allow-listed predicates for MATCH assertions.
+     */
+    @Test
+    void finalAuthorityAndLifecycleGates() throws Exception {
+        String token = login(randomPhone());
+        long userId = meId(token);
+
+        answer(token, "isStudent", "yes");
+        answer(token, "name", "知识终验");
+        answer(token, "gender", "man");
+        answer(token, "birthday", "2004-05-01");
+        answer(token, "hobbies", List.of("music", "reading"));
+        answer(token, "firstDateBudget", "20to50");
+
+        // D — answer change stales the old pending proposal; refreshed head cannot confirm it.
+        JsonNode budgetBefore = requirePending(token, "taste.first_date_budget");
+        long staleBudgetId = budgetBefore.get("proposalId").asLong();
+        String staleBudgetDigest = budgetBefore.get("proposalDigest").asString();
+        answer(token, "firstDateBudget", "100plus");
+        int headAfterBudget = knowledgeRevision(token);
+        Resp staleConfirm = decide(token, staleBudgetId, "confirm", headAfterBudget, staleBudgetDigest, "stale-budget");
+        assertThat(staleConfirm.status()).isEqualTo(409);
+        assertThat(staleConfirm.code()).isEqualTo("STALE_KNOWLEDGE");
+        assertThat(jdbc.queryForObject(
+                "SELECT proposal_state FROM v5_knowledge_proposal WHERE proposal_id = ?",
+                String.class, staleBudgetId)).isEqualTo("STALE");
+
+        // E — confirming one claim key leaves a different key confirmable.
+        Resp genderConfirmed = confirmPending(token, "persona.gender", "confirm-gender");
+        Resp hobbiesConfirmed = confirmPending(token, "taste.self_hobbies", "confirm-hobbies");
+        assertThat(genderConfirmed.body().get("claimId").asLong())
+                .isNotEqualTo(hobbiesConfirmed.body().get("claimId").asLong());
+
+        assertThat(call("POST", "/api/me/matching-consent", null, token).status()).isEqualTo(200);
+        Resp snap1 = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+        assertThat(snap1.status()).as("%s", snap1.body()).isEqualTo(200);
+        long snap1Id = snap1.body().get("snapshotId").asLong();
+        String oldHobbyObject = objectTextOf(snap1.body().get("trustedClaims"), "taste.self_hobbies");
+        assertThat(oldHobbyObject).isNotBlank();
+        long hobbyClaimId = claimIdOf(snap1.body().get("trustedClaims"), "taste.self_hobbies");
+
+        // A/B — answer change ends the confirmed claim before the replacement is confirmed.
+        answer(token, "hobbies", List.of("music"));
+        String hobbyLife = jdbc.queryForObject(
+                "SELECT lifecycle_state FROM v5_claim WHERE claim_id = ?", String.class, hobbyClaimId);
+        assertThat(hobbyLife).isNotEqualTo("ACTIVE");
+        Resp snap2 = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+        assertThat(snap2.status()).as("%s", snap2.body()).isEqualTo(200);
+        assertThat(containsObject(snap2.body().get("trustedClaims"), oldHobbyObject)).isFalse();
+        assertThat(containsPredicate(snap2.body().get("trustedClaims"), "taste.self_hobbies")).isFalse();
+        Resp consumeOld = call("POST", "/api/v5/me/knowledge/snapshots/" + snap1Id + "/consume-check", null, token);
+        assertThat(consumeOld.status()).isIn(403, 409);
+        assertThat(consumeOld.code()).isIn("STALE_KNOWLEDGE", "CONSENT_REQUIRED");
+
+        // F/G/H — empty refs, mismatched lengths, swapped pairs reject with 409 and do not confirm.
+        JsonNode hobbyPending = requirePending(token, "taste.self_hobbies");
+        long mutateId = hobbyPending.get("proposalId").asLong();
+        String mutateDigest = hobbyPending.get("proposalDigest").asString();
+        String refsJson = jdbc.queryForObject(
+                "SELECT evidence_refs_json::text FROM v5_knowledge_proposal WHERE proposal_id = ?",
+                String.class, mutateId);
+        String idsJson = jdbc.queryForObject(
+                "SELECT evidence_ids::text FROM v5_knowledge_proposal WHERE proposal_id = ?",
+                String.class, mutateId);
+        String digestsJson = jdbc.queryForObject(
+                "SELECT evidence_digests::text FROM v5_knowledge_proposal WHERE proposal_id = ?",
+                String.class, mutateId);
+        try {
+            jdbc.update("""
+                    UPDATE v5_knowledge_proposal SET evidence_refs_json = '[]'::jsonb WHERE proposal_id = ?
+                    """, mutateId);
+            Resp emptyRefs = decide(token, mutateId, "confirm", knowledgeRevision(token), mutateDigest, "empty-refs");
+            assertThat(emptyRefs.status()).isEqualTo(409);
+            assertThat(emptyRefs.code()).isIn("STALE_KNOWLEDGE", "PROPOSAL_DIGEST_MISMATCH");
+
+            jdbc.update("""
+                    UPDATE v5_knowledge_proposal
+                    SET evidence_refs_json = CAST(? AS JSONB), evidence_ids = '[1,2]'::jsonb
+                    WHERE proposal_id = ?
+                    """, refsJson, mutateId);
+            Resp mismatch = decide(token, mutateId, "confirm", knowledgeRevision(token), mutateDigest, "len-mismatch");
+            assertThat(mismatch.status()).isEqualTo(409);
+            assertThat(mismatch.code()).isEqualTo("PROPOSAL_DIGEST_MISMATCH");
+
+            jdbc.update("""
+                    UPDATE v5_knowledge_proposal
+                    SET evidence_ids = CAST(? AS JSONB),
+                        evidence_digests = CAST(? AS JSONB)
+                    WHERE proposal_id = ?
+                    """, idsJson, swappedDigestJson(digestsJson), mutateId);
+            Resp swapped = decide(token, mutateId, "confirm", knowledgeRevision(token), mutateDigest, "swapped-pairs");
+            assertThat(swapped.status()).isEqualTo(409);
+            assertThat(swapped.code()).isEqualTo("PROPOSAL_DIGEST_MISMATCH");
+            assertThat(jdbc.queryForObject(
+                    "SELECT proposal_state FROM v5_knowledge_proposal WHERE proposal_id = ?",
+                    String.class, mutateId)).isEqualTo("PENDING");
+        } finally {
+            jdbc.update("""
+                    UPDATE v5_knowledge_proposal
+                    SET evidence_refs_json = CAST(? AS JSONB),
+                        evidence_ids = CAST(? AS JSONB),
+                        evidence_digests = CAST(? AS JSONB)
+                    WHERE proposal_id = ?
+                    """, refsJson, idsJson, digestsJson, mutateId);
+        }
+
+        // K — orphan USER_CONFIRMED row without confirmation_id stays out of MATCH.
+        long orphanId = 900_000_000_000_000_000L + (userId % 100_000L);
+        jdbc.update("""
+                INSERT INTO v5_claim (
+                  claim_id, user_id, dimension, subject, predicate, object_text, polarity,
+                  epistemic_state, confirmation_state, lifecycle_state, evidence_ids, revision,
+                  policy_version, created_at, updated_at,
+                  value_status, mapping_version, canonical_predicate, owner_scope, target_scope,
+                  value_type, digest_version, content_digest, question_id, confirmation_id)
+                VALUES (?, ?, 'TASTE', 'SELF', 'taste.self_hobbies', '"orphan-hobby"', 'AFFIRMS',
+                        'OBSERVED', 'USER_CONFIRMED', 'ACTIVE', '[]'::jsonb, 9001,
+                        'knowledge-policy-1', NOW(), NOW(),
+                        'KNOWN', 'onboarding-map-1', 'taste.self_hobbies', 'SELF', 'SELF',
+                        'TEXT', 'v5-claim-digest-1', ?, 'hobbies', NULL)
+                """, orphanId, userId, "ab".repeat(32));
+        Resp snapOrphan = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+        assertThat(snapOrphan.status()).as("%s", snapOrphan.body()).isEqualTo(200);
+        assertThat(containsObject(snapOrphan.body().get("trustedClaims"), "\"orphan-hobby\"")).isFalse();
+        assertThat(longList(snapOrphan.body().get("claimIds"))).doesNotContain(orphanId);
+
+        // L — superseded hobbies claim is not a MATCH claim id.
+        assertThat(longList(snapOrphan.body().get("claimIds"))).doesNotContain(hobbyClaimId);
+        assertThat(jdbc.queryForObject(
+                "SELECT lifecycle_state FROM v5_claim WHERE claim_id = ?",
+                String.class, hobbyClaimId)).isEqualTo("SUPERSEDED");
+
+        // N — stored content digest matches KnowledgeDigests.snapshotDigest over the frozen body.
+        assertDigestRecomputes(snapOrphan.body());
+
+        // V — confirmed display name never enters MATCH trusted claims.
+        Resp nameConfirmed = confirmPending(token, "persona.display_name", "confirm-name");
+        assertThat(nameConfirmed.status()).isEqualTo(200);
+        Resp snapName = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+        assertThat(snapName.status()).as("%s", snapName.body()).isEqualTo(200);
+        assertThat(snapName.body().get("trustedClaims").size()).isGreaterThanOrEqualTo(1);
+        assertThat(containsPredicate(snapName.body().get("trustedClaims"), "persona.display_name")).isFalse();
+        for (JsonNode t : snapName.body().get("trustedClaims")) {
+            assertThat(MatchProjectionWhitelist.allows(t.get("canonicalPredicate").asString())).isTrue();
+        }
+        if (snapName.body().hasNonNull("frozenBody")) {
+            assertThat(snapName.body().get("frozenBody").asString()).doesNotContain("persona.display_name");
+        }
+        String nameFrozen = jdbc.queryForObject(
+                "SELECT frozen_body FROM v5_knowledge_snapshot WHERE snapshot_id = ?",
+                String.class, snapName.body().get("snapshotId").asLong());
+        assertThat(nameFrozen).doesNotContain("persona.display_name");
+
+        // T — repeating create returns the same snapshot id.
+        Resp snapAgain = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+        assertThat(snapAgain.status()).as("%s", snapAgain.body()).isEqualTo(200);
+        assertThat(snapAgain.body().get("snapshotId").asLong())
+                .isEqualTo(snapName.body().get("snapshotId").asLong());
+        long liveSnap = snapAgain.body().get("snapshotId").asLong();
+
+        // R — revoke MATCH denies consumption.
+        assertThat(call("DELETE", "/api/me/matching-consent", null, token).status()).isEqualTo(200);
+        Resp revoked = call("POST", "/api/v5/me/knowledge/snapshots/" + liveSnap + "/consume-check", null, token);
+        assertThat(revoked.status()).isEqualTo(403);
+        assertThat(revoked.code()).isEqualTo("CONSENT_REQUIRED");
+
+        // U — PERSONAL_LEARNING cannot create a MATCH snapshot.
+        grantPurpose(token, "PERSONAL_LEARNING", "learn-not-match");
+        Resp learningSnap = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+        assertThat(learningSnap.status()).isEqualTo(403);
+        assertThat(learningSnap.code()).isEqualTo("CONSENT_REQUIRED");
+
+        // S — re-grant MATCH; the previous snapshot still cannot be consumed.
+        assertThat(call("POST", "/api/me/matching-consent", null, token).status()).isEqualTo(200);
+        Resp regranted = call("POST", "/api/v5/me/knowledge/snapshots/" + liveSnap + "/consume-check", null, token);
+        assertThat(regranted.status()).isEqualTo(409);
+        assertThat(regranted.code()).isEqualTo("STALE_KNOWLEDGE");
+
+        // W/X — revise replays the same body and rejects a different body for the same key.
+        Resp revised = revise(token, "gender", "woman", "revise-gender-1");
+        assertThat(revised.status()).as("%s", revised.body()).isEqualTo(200);
+        Resp replayed = revise(token, "gender", "woman", "revise-gender-1");
+        assertThat(replayed.status()).isEqualTo(200);
+        assertThat(replayed.body().get("revisedQuestionId").asString()).isEqualTo("gender");
+        assertThat(replayed.body().get("knowledgeRevision").asInt())
+                .isEqualTo(revised.body().get("knowledgeRevision").asInt());
+        Resp conflict = revise(token, "gender", "man", "revise-gender-1");
+        assertThat(conflict.status()).isEqualTo(409);
+        assertThat(conflict.code()).isEqualTo("IDEMPOTENCY_CONFLICT");
+
+        // C — removing a hobby drops its branch answers and revokes associated knowledge.
+        answer(token, "hobbies", List.of("music", "reading"));
+        answer(token, "musicSound", List.of("indie"));
+        Resp musicConfirmed = confirmPending(token, "taste.music_sound", "confirm-music-branch");
+        long musicClaimId = musicConfirmed.body().get("claimId").asLong();
+        answer(token, "hobbies", List.of("reading"));
+        assertThat(jdbc.queryForObject(
+                "SELECT lifecycle_state FROM v5_claim WHERE claim_id = ?", String.class, musicClaimId))
+                .isEqualTo("REVOKED");
+        assertThat(jdbc.queryForObject(
+                "SELECT COUNT(*) FROM v5_evidence WHERE user_id = ? AND question_id = 'musicSound' AND revoked_at IS NULL",
+                Integer.class, userId)).isEqualTo(0);
+
+        // B — deleting an answer revokes prior confirmed knowledge for that question.
+        Resp budgetConfirmed = confirmPending(token, "taste.first_date_budget", "confirm-budget-del");
+        long budgetClaimId = budgetConfirmed.body().get("claimId").asLong();
+        answer(token, "firstDateBudget", null);
+        assertThat(jdbc.queryForObject(
+                "SELECT lifecycle_state FROM v5_claim WHERE claim_id = ?", String.class, budgetClaimId))
+                .isNotEqualTo("ACTIVE");
+
+        // I — tampered Evidence contentDigest cannot confirm a still-PENDING proposal.
+        answer(token, "firstDateBudget", "20to50");
+        JsonNode budgetPending = requirePending(token, "taste.first_date_budget");
+        long budgetEvidenceId = evidenceJsonReadFirstId(jdbc.queryForObject(
+                "SELECT evidence_ids::text FROM v5_knowledge_proposal WHERE proposal_id = ?",
+                String.class, budgetPending.get("proposalId").asLong()));
+        String originalDigest = jdbc.queryForObject(
+                "SELECT content_digest FROM v5_evidence WHERE evidence_id = ?", String.class, budgetEvidenceId);
+        try {
+            jdbc.update("UPDATE v5_evidence SET content_digest = ? WHERE evidence_id = ?",
+                    "aa".repeat(32), budgetEvidenceId);
+            Resp tampered = decide(token, budgetPending.get("proposalId").asLong(), "confirm",
+                    knowledgeRevision(token), budgetPending.get("proposalDigest").asString(), "tampered-ev");
+            assertThat(tampered.status()).isEqualTo(409);
+            assertThat(tampered.code()).isIn("PROPOSAL_DIGEST_MISMATCH", "STALE_KNOWLEDGE", "EVIDENCE_CONTENT_CONFLICT");
+        } finally {
+            jdbc.update("UPDATE v5_evidence SET content_digest = ? WHERE evidence_id = ?",
+                    originalDigest, budgetEvidenceId);
+        }
+
+        // J — wrong owner on an EvidenceRef fails closed.
+        String budgetRefs = jdbc.queryForObject(
+                "SELECT evidence_refs_json::text FROM v5_knowledge_proposal WHERE proposal_id = ?",
+                String.class, budgetPending.get("proposalId").asLong());
+        try {
+            String forged = budgetRefs.replace("\"ownerId\":" + userId, "\"ownerId\":999999");
+            assertThat(forged).isNotEqualTo(budgetRefs);
+            jdbc.update("""
+                    UPDATE v5_knowledge_proposal SET evidence_refs_json = CAST(? AS JSONB) WHERE proposal_id = ?
+                    """, forged, budgetPending.get("proposalId").asLong());
+            Resp wrongOwner = decide(token, budgetPending.get("proposalId").asLong(), "confirm",
+                    knowledgeRevision(token), budgetPending.get("proposalDigest").asString(), "wrong-owner");
+            assertThat(wrongOwner.status()).isIn(403, 409);
+        } finally {
+            jdbc.update("""
+                    UPDATE v5_knowledge_proposal SET evidence_refs_json = CAST(? AS JSONB) WHERE proposal_id = ?
+                    """, budgetRefs, budgetPending.get("proposalId").asLong());
+        }
+
+        // M — MATCH snapshot confirmation refs resolve to real confirmation rows.
+        assertThat(call("POST", "/api/me/matching-consent", null, token).status()).isIn(200, 409);
+        Resp snapLineage = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+        assertThat(snapLineage.status()).as("%s", snapLineage.body()).isEqualTo(200);
+        List<Long> confirmationRefs = longList(snapLineage.body().get("confirmationRefs"));
+        assertThat(confirmationRefs).isNotEmpty();
+        for (Long confirmationId : confirmationRefs) {
+            assertThat(jdbc.queryForObject(
+                    "SELECT COUNT(*) FROM v5_knowledge_confirmation WHERE confirmation_id = ? AND user_id = ?",
+                    Integer.class, confirmationId, userId)).isEqualTo(1);
+        }
+
+        // O — mutating frozen body denies consume.
+        long lineageSnapId = snapLineage.body().get("snapshotId").asLong();
+        String frozenBefore = jdbc.queryForObject(
+                "SELECT frozen_body FROM v5_knowledge_snapshot WHERE snapshot_id = ?",
+                String.class, lineageSnapId);
+        try {
+            jdbc.update("UPDATE v5_knowledge_snapshot SET frozen_body = ? WHERE snapshot_id = ?",
+                    frozenBefore + "|tampered", lineageSnapId);
+            Resp bodyTampered = call("POST",
+                    "/api/v5/me/knowledge/snapshots/" + lineageSnapId + "/consume-check", null, token);
+            assertThat(bodyTampered.status()).isEqualTo(409);
+            assertThat(bodyTampered.code()).isEqualTo("STALE_KNOWLEDGE");
+        } finally {
+            jdbc.update("UPDATE v5_knowledge_snapshot SET frozen_body = ? WHERE snapshot_id = ?",
+                    frozenBefore, lineageSnapId);
+        }
+
+        // Q — expires_at in the past denies consume.
+        try {
+            jdbc.update("UPDATE v5_knowledge_snapshot SET expires_at = NOW() - INTERVAL '1 minute' WHERE snapshot_id = ?",
+                    lineageSnapId);
+            Resp expired = call("POST",
+                    "/api/v5/me/knowledge/snapshots/" + lineageSnapId + "/consume-check", null, token);
+            assertThat(expired.status()).isEqualTo(409);
+            assertThat(expired.code()).isEqualTo("STALE_KNOWLEDGE");
+        } finally {
+            jdbc.update("UPDATE v5_knowledge_snapshot SET expires_at = NULL WHERE snapshot_id = ?", lineageSnapId);
+        }
+
+        // P — knowledge head advance without remint denies consume (already asserted via A/B on snap1).
+        assertThat(consumeOld.code()).isIn("STALE_KNOWLEDGE", "CONSENT_REQUIRED");
+
+        // Y — failure after writes rolls the confirmation and revision head back.
+        JsonNode pendingForFail = requirePending(token, "persona.gender");
+        int revBefore = knowledgeRevision(token);
+        int confBefore = jdbc.queryForObject(
+                "SELECT COUNT(*) FROM v5_knowledge_confirmation WHERE user_id = ?", Integer.class, userId);
+        confirmFlow.armFailAfterWritesForTest();
+        Resp failed = decide(token, pendingForFail.get("proposalId").asLong(), "confirm", revBefore,
+                pendingForFail.get("proposalDigest").asString(), "fail-after-writes");
+        assertThat(failed.status()).isEqualTo(500);
+        assertThat(jdbc.queryForObject(
+                "SELECT current_revision FROM v5_knowledge_revision_head WHERE user_id = ?",
+                Integer.class, userId)).isEqualTo(revBefore);
+        assertThat(jdbc.queryForObject(
+                "SELECT COUNT(*) FROM v5_knowledge_confirmation WHERE user_id = ?",
+                Integer.class, userId)).isEqualTo(confBefore);
+        assertThat(jdbc.queryForObject(
+                "SELECT proposal_state FROM v5_knowledge_proposal WHERE proposal_id = ?",
+                String.class, pendingForFail.get("proposalId").asLong())).isEqualTo("PENDING");
+
+        // Z — concurrent confirm of one proposal: one success, one stale conflict.
+        concurrentConfirmOneWins();
+    }
+
+    private static long evidenceJsonReadFirstId(String idsJson) {
+        assertThat(idsJson).isNotBlank();
+        String trimmed = idsJson.trim();
+        assertThat(trimmed).startsWith("[");
+        String inner = trimmed.substring(1, trimmed.length() - 1).trim();
+        assertThat(inner).isNotBlank();
+        return Long.parseLong(inner.split(",")[0].trim());
+    }
+
     private long meId(String token) {
         return Long.parseLong(call("GET", "/api/me", null, token).body().get("id").asString());
     }
@@ -306,5 +674,228 @@ class TrustedUserKnowledgeIT extends ApiIT {
         } catch (Exception e) {
             throw new IllegalStateException(e);
         }
+    }
+
+    private void concurrentConfirmOneWins() throws Exception {
+        String token = login(randomPhone());
+        answer(token, "isStudent", "yes");
+        answer(token, "gender", "man");
+        answer(token, "birthday", "2004-05-01");
+        JsonNode list = call("GET", "/api/v5/me/knowledge/proposals?state=PENDING", null, token).body();
+        JsonNode proposal = findProposalByPredicate(list, "persona.gender");
+        assertThat(proposal).isNotNull();
+        long proposalId = proposal.get("proposalId").asLong();
+        int head = list.get("knowledgeRevision").asInt();
+        String digest = proposal.get("proposalDigest").asString();
+        ExecutorService pool = Executors.newFixedThreadPool(2);
+        CountDownLatch ready = new CountDownLatch(2);
+        CountDownLatch go = new CountDownLatch(1);
+        List<Resp> results = java.util.Collections.synchronizedList(new ArrayList<>());
+        for (int i = 0; i < 2; i++) {
+            String key = "concurrent-confirm-" + i;
+            pool.submit(() -> {
+                ready.countDown();
+                try {
+                    if (!go.await(15, TimeUnit.SECONDS)) return;
+                    results.add(decide(token, proposalId, "confirm", head, digest, key));
+                } catch (Exception e) {
+                    results.add(new Resp(0, null, null, e.toString().getBytes(java.nio.charset.StandardCharsets.UTF_8)));
+                }
+            });
+        }
+        assertThat(ready.await(15, TimeUnit.SECONDS)).isTrue();
+        go.countDown();
+        pool.shutdown();
+        assertThat(pool.awaitTermination(30, TimeUnit.SECONDS)).isTrue();
+        assertThat(results).hasSize(2);
+        assertThat(results.stream().filter(r -> r.status() == 200).count()).isEqualTo(1);
+        assertThat(results.stream().filter(r -> r.status() == 409).count()).isEqualTo(1);
+        Resp denied = results.stream().filter(r -> r.status() == 409).findFirst().orElseThrow();
+        assertThat(denied.code()).isEqualTo("STALE_KNOWLEDGE");
+    }
+
+    private Resp confirmPending(String token, String predicate, String idem) {
+        JsonNode list = call("GET", "/api/v5/me/knowledge/proposals?state=PENDING", null, token).body();
+        JsonNode item = findProposalByPredicate(list, predicate);
+        assertThat(item).as("pending %s", predicate).isNotNull();
+        Resp confirmed = decide(token, item.get("proposalId").asLong(), "confirm",
+                list.get("knowledgeRevision").asInt(), item.get("proposalDigest").asString(), idem);
+        assertThat(confirmed.status()).as("%s %s", predicate, confirmed.body()).isEqualTo(200);
+        return confirmed;
+    }
+
+    private JsonNode requirePending(String token, String predicate) {
+        JsonNode list = call("GET", "/api/v5/me/knowledge/proposals?state=PENDING", null, token).body();
+        JsonNode item = findProposalByPredicate(list, predicate);
+        assertThat(item).as("pending %s", predicate).isNotNull();
+        return item;
+    }
+
+    private int knowledgeRevision(String token) {
+        return call("GET", "/api/v5/me/knowledge/proposals", null, token).body().get("knowledgeRevision").asInt();
+    }
+
+    private void grantPurpose(String token, String purpose, String idem) {
+        Resp policy = call("GET", "/api/v5/me/consent-policies/" + purpose, null, token);
+        assertThat(policy.status()).as("%s", policy.body()).isEqualTo(200);
+        Map<String, Object> body = new LinkedHashMap<>();
+        body.put("status", "GRANTED");
+        body.put("policyVersion", policy.body().get("policyVersion").asString());
+        body.put("statementDigest", policy.body().get("statementDigest").asString());
+        Resp granted = sendJson(token, "PUT", "/api/v5/me/consents/" + purpose, body, idem);
+        assertThat(granted.status()).as("%s", granted.body()).isEqualTo(200);
+    }
+
+    private Resp revise(String token, String questionId, String value, String idem) {
+        Map<String, Object> body = new LinkedHashMap<>();
+        body.put("questionId", questionId);
+        body.put("value", value);
+        return sendJson(token, "POST", "/api/v5/me/knowledge/revise", body, idem);
+    }
+
+    private Resp sendJson(String token, String method, String path, Map<String, Object> body, String idem) {
+        try {
+            byte[] payload = JSON.writeValueAsString(body).getBytes();
+            HttpRequest.Builder b = HttpRequest.newBuilder(URI.create("http://127.0.0.1:" + port + path))
+                    .method(method, HttpRequest.BodyPublishers.ofByteArray(payload))
+                    .header("Content-Type", "application/json")
+                    .header("Idempotency-Key", idem);
+            if (token != null) b.header("Authorization", "Bearer " + token);
+            HttpResponse<byte[]> r = HTTP.send(b.build(), HttpResponse.BodyHandlers.ofByteArray());
+            String type = r.headers().firstValue("Content-Type").orElse("");
+            JsonNode json = r.body().length > 0 && type.contains("json") ? JSON.readTree(r.body()) : null;
+            return new Resp(r.statusCode(), json, r.headers(), r.body());
+        } catch (Exception e) {
+            throw new IllegalStateException(e);
+        }
+    }
+
+    private void assertDigestRecomputes(JsonNode snap) {
+        long snapshotId = snap.get("snapshotId").asLong();
+        String frozenBody = jdbc.queryForObject(
+                "SELECT frozen_body FROM v5_knowledge_snapshot WHERE snapshot_id = ?",
+                String.class, snapshotId);
+        assertThat(frozenBody).isNotBlank();
+        String recomputed = KnowledgeDigests.snapshotDigest(
+                snapshotId,
+                snap.get("ownerId").asLong(),
+                snap.get("purpose").asString(),
+                snap.get("knowledgeRevision").asInt(),
+                longList(snap.get("claimIds")),
+                stringList(snap.get("claimRevisionRefs")),
+                evidenceRefs(snap.get("evidenceRefs")),
+                longList(snap.get("confirmationRefs")),
+                snap.get("consentVersion").asInt(),
+                snap.get("consentReceiptRef").asString(),
+                text(snap, "policyVersion"),
+                snap.get("mappingVersion").asString(),
+                snap.get("schemaVersion").asString(),
+                snap.get("dictionaryVersion").asString(),
+                snap.get("asOf").asString(),
+                frozenBody,
+                MatchProjectionWhitelist.VERSION);
+        assertThat(recomputed).isEqualToIgnoringCase(snap.get("contentDigest").asString());
+        assertThat(KnowledgeDigests.sha256Hex(frozenBody))
+                .isEqualToIgnoringCase(snap.get("frozenBodyDigest").asString());
+    }
+
+    private static List<EvidenceRef> evidenceRefs(JsonNode node) {
+        List<EvidenceRef> refs = new ArrayList<>();
+        if (node == null || !node.isArray()) return refs;
+        for (JsonNode item : node) {
+            refs.add(new EvidenceRef(
+                    item.get("evidenceId").asLong(),
+                    item.get("ownerId").asLong(),
+                    item.get("sourceType").asString(),
+                    item.get("sourceRef").asString(),
+                    item.get("sourceRevision").asInt(),
+                    text(item, "questionnaireVersion"),
+                    item.get("contentDigest").asString(),
+                    item.get("digestVersion").asString(),
+                    text(item, "purposeScope")));
+        }
+        return refs;
+    }
+
+    private static List<Long> longList(JsonNode node) {
+        List<Long> values = new ArrayList<>();
+        if (node == null || !node.isArray()) return values;
+        for (JsonNode item : node) values.add(item.asLong());
+        return values;
+    }
+
+    private static List<String> stringList(JsonNode node) {
+        List<String> values = new ArrayList<>();
+        if (node == null || !node.isArray()) return values;
+        for (JsonNode item : node) values.add(item.asString());
+        return values;
+    }
+
+    private static String objectTextOf(JsonNode claims, String predicate) {
+        if (claims == null) return null;
+        for (JsonNode claim : claims) {
+            if (predicate.equals(claim.get("canonicalPredicate").asString())) {
+                return claim.get("objectText").asString();
+            }
+        }
+        return null;
+    }
+
+    private static long claimIdOf(JsonNode claims, String predicate) {
+        for (JsonNode claim : claims) {
+            if (predicate.equals(claim.get("canonicalPredicate").asString())) {
+                return claim.get("claimId").asLong();
+            }
+        }
+        throw new AssertionError("missing claim " + predicate);
+    }
+
+    private static boolean containsObject(JsonNode claims, String objectText) {
+        if (claims == null) return false;
+        for (JsonNode claim : claims) {
+            if (claim.hasNonNull("objectText") && objectText.equals(claim.get("objectText").asString())) return true;
+        }
+        return false;
+    }
+
+    private static boolean containsPredicate(JsonNode claims, String predicate) {
+        if (claims == null) return false;
+        for (JsonNode claim : claims) {
+            if (predicate.equals(claim.get("canonicalPredicate").asString())) return true;
+        }
+        return false;
+    }
+
+    private static JsonNode firstByPredicate(List<JsonNode> items, String... predicates) {
+        for (String predicate : predicates) {
+            for (JsonNode item : items) {
+                if (predicate.equals(item.get("canonicalPredicate").asString())) return item;
+            }
+        }
+        return null;
+    }
+
+    private static JsonNode firstOther(List<JsonNode> items, JsonNode... skip) {
+        for (JsonNode item : items) {
+            boolean excluded = false;
+            for (JsonNode skipped : skip) {
+                if (skipped != null && skipped.get("proposalId").asLong() == item.get("proposalId").asLong()) {
+                    excluded = true;
+                }
+            }
+            if (!excluded) return item;
+        }
+        return null;
+    }
+
+    private static String text(JsonNode node, String field) {
+        JsonNode value = node.get(field);
+        return value == null || value.isNull() ? "" : value.asString();
+    }
+
+    private static String swappedDigestJson(String original) {
+        String wrong = "cd".repeat(32);
+        if (original != null && original.contains(wrong)) wrong = "ef".repeat(32);
+        return "[\"" + wrong + "\"]";
     }
 }

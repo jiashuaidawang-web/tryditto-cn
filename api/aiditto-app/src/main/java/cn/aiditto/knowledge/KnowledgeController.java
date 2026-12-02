@@ -1,13 +1,11 @@
 package cn.aiditto.knowledge;
 
-import cn.aiditto.account.UserLock;
 import cn.aiditto.auth.AuthUser;
 import cn.aiditto.domain.common.DomainException;
 import cn.aiditto.domain.common.ErrorCode;
 import cn.aiditto.domain.knowledge.ProposalState;
 import cn.aiditto.infra.json.Json;
 import cn.aiditto.infra.web.Times;
-import cn.aiditto.onboarding.OnboardingService;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -17,7 +15,6 @@ import org.springframework.web.bind.annotation.RequestHeader;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
-import java.time.Clock;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
@@ -28,21 +25,14 @@ public class KnowledgeController {
     private final KnowledgeStore store;
     private final ConfirmProposalFlow confirmFlow;
     private final TrustedSnapshotService snapshots;
-    private final OnboardingConfirmFlow onboardingFlow;
-    private final OnboardingService onboarding;
-    private final UserLock userLock;
-    private final Clock clock;
+    private final KnowledgeRevisionService revisions;
 
     public KnowledgeController(KnowledgeStore store, ConfirmProposalFlow confirmFlow,
-                               TrustedSnapshotService snapshots, OnboardingConfirmFlow onboardingFlow,
-                               OnboardingService onboarding, UserLock userLock, Clock clock) {
+                               TrustedSnapshotService snapshots, KnowledgeRevisionService revisions) {
         this.store = store;
         this.confirmFlow = confirmFlow;
         this.snapshots = snapshots;
-        this.onboardingFlow = onboardingFlow;
-        this.onboarding = onboarding;
-        this.userLock = userLock;
-        this.clock = clock;
+        this.revisions = revisions;
     }
 
     @GetMapping("/api/v5/me/knowledge/claims")
@@ -90,10 +80,14 @@ public class KnowledgeController {
             throw new DomainException(ErrorCode.NOT_FOUND, "找不到提案");
         }
         Map<String, Object> body = proposalView(row);
-        body.put("knowledgeRevision", store.currentRevision(user.userId()));
-        // Confirm/reject CAS uses current knowledge revision, not the proposal creation revision.
-        body.put("baseRevision", store.currentRevision(user.userId()));
+        int head = store.currentRevision(user.userId());
+        body.put("knowledgeRevision", head);
         body.put("proposalBaseRevision", row.baseRevision());
+        body.put("expectedKnowledgeHead", head);
+        // Client CAS compares this to the live head. proposalBaseRevision keeps the creation revision.
+        body.put("baseRevision", head);
+        body.put("sourceEvidenceRevision", row.sourceEvidenceRevision());
+        body.put("evidenceRefs", Json.readPlain(row.evidenceRefsJson()));
         return body;
     }
 
@@ -130,17 +124,8 @@ public class KnowledgeController {
         if (idempotencyKey == null || idempotencyKey.isBlank()) {
             throw DomainException.invalid("Idempotency-Key", "幂等键必填");
         }
-        Object value = body.get("value");
-        if (userLock.lock(user.userId()) == null) {
-            throw new DomainException(ErrorCode.NOT_FOUND, "用户不存在");
-        }
-        onboarding.writeAnswer(user.userId(), questionId, value);
-        Map<String, Object> ingest = onboardingFlow.ingestAuthoritativeAnswers(user.userId());
-        Map<String, Object> out = new LinkedHashMap<>();
-        out.put("revisedQuestionId", questionId);
-        out.put("ingest", ingest);
-        out.put("knowledgeRevision", store.currentRevision(user.userId()));
-        return out;
+        return revisions.revise(user.userId(), questionId, body.get("value"), idempotencyKey,
+                optionalInt(body.get("expectedKnowledgeHead")));
     }
 
     @GetMapping("/api/v5/me/knowledge/snapshots")
@@ -172,10 +157,7 @@ public class KnowledgeController {
     /** Explicit re-ingest from authoritative answers (also runs after onboarding writes). */
     @PostMapping("/api/v5/me/knowledge/ingest-onboarding")
     Map<String, Object> ingest(@AuthenticationPrincipal AuthUser user) {
-        if (userLock.lock(user.userId()) == null) {
-            throw new DomainException(ErrorCode.NOT_FOUND, "用户不存在");
-        }
-        return onboardingFlow.ingestAuthoritativeAnswers(user.userId());
+        return revisions.ingestLocked(user.userId());
     }
 
     private Map<String, Object> claimView(KnowledgeStore.ClaimRow row) {
@@ -200,6 +182,7 @@ public class KnowledgeController {
         body.put("proposalId", row.proposalId());
         body.put("questionId", row.questionId());
         body.put("contentDigest", row.contentDigest());
+        body.put("confirmationId", row.confirmationId());
         body.put("updatedAt", Times.iso(row.updatedAt()));
         return body;
     }
@@ -214,6 +197,9 @@ public class KnowledgeController {
         body.put("candidate", Json.readMap(row.candidateJson()));
         body.put("evidenceIds", Json.readPlain(row.evidenceIdsJson()));
         body.put("evidenceDigests", Json.readPlain(row.evidenceDigestsJson()));
+        body.put("evidenceRefs", Json.readPlain(row.evidenceRefsJson()));
+        body.put("sourceEvidenceRevision", row.sourceEvidenceRevision());
+        body.put("targetClaimRevision", row.targetClaimRevision());
         body.put("mappingVersion", row.mappingVersion());
         body.put("proposalDigest", row.proposalDigest());
         body.put("digestVersion", row.digestVersion());
@@ -228,6 +214,20 @@ public class KnowledgeController {
 
     private static String string(Object value) {
         return value == null ? null : String.valueOf(value);
+    }
+
+    private static Integer optionalInt(Object value) {
+        if (value == null) return null;
+        if (value instanceof Number n) return n.intValue();
+        if (value instanceof String s) {
+            if (s.isBlank()) return null;
+            try {
+                return Integer.parseInt(s.trim());
+            } catch (NumberFormatException e) {
+                throw DomainException.invalid("expectedKnowledgeHead", "expectedKnowledgeHead 必须是整数");
+            }
+        }
+        throw DomainException.invalid("expectedKnowledgeHead", "expectedKnowledgeHead 必须是整数");
     }
 
     private static int intVal(Object value, String field) {

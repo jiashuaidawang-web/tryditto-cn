@@ -8,7 +8,7 @@ No real user data. No production DB copy. No unauthorized cloud resources.
 | Asset | Authority | Backup unit |
 | --- | --- | --- |
 | Onboarding answers | `onboarding_answer` | PostgreSQL logical dump |
-| Evidence / claims / proposals / confirmations / revision head / snapshots | `v5_*` knowledge tables (V26+V29) | Same dump |
+| Evidence / claims / proposals / confirmations / revision head / snapshots | `v5_*` knowledge tables (V26+V29+V30 `frozen_body`) | Same dump |
 | MATCH consent | `matching_consent` (V13) | Same dump |
 | V5 purpose consents | `v5_purpose_consent*` (V27/V28) | Same dump |
 
@@ -29,7 +29,18 @@ No real user data. No production DB copy. No unauthorized cloud resources.
 
 ## Verification artifact
 
-See `scripts/m2-backup-restore-proof.sh` (synthetic isolated PG). Passing the script proves dump/restore mechanics; it does **not** flip Production Release to GO.
+`scripts/m2-backup-restore-proof.sh`:
+
+- Exits **2** with `CLEAR_BLOCKED` when `DATABASE_URL` and `TEST_DB_URL` are both unset, when `createdb` fails, or when the connected schema is not Flyway head 30. That is not a pass.
+- Requires source and restore names to differ. Names containing `prod`, `production`, `main`, or `live` are refused. The script does not treat the substring `test` as permission to destroy an existing database.
+- Default names are `m2proof_src_*` and `m2proof_dst_*`, or `M2_PROOF_SOURCE_DB` / `M2_PROOF_RESTORE_DB` when both are set. Neither may be the connected database.
+- Copies schema (and `flyway_schema_history` rows) into the source database, inserts synthetic user `910002` plus one frozen snapshot, `pg_dump -Fc`, restores into the other empty database, and checks revision-head count, snapshot count, `frozen_body`, and Flyway head 30.
+- Drops only the databases it created, in an EXIT trap.
+- A successful restore still does not authorize new MATCH consumption. Callers re-check CURRENT consent and snapshot validity.
+
+`postgres-flyway-it` runs this script after the application integration tests, with `DATABASE_URL` set from `TEST_DB_URL` and the CI Postgres superuser. `createdb` is available in that service. If a future runner cannot create databases, the job fails with exit 2 instead of going green.
+
+Passing the script proves isolated dump/restore mechanics. It does **not** flip Production Release to GO.
 
 ## Remaining risk
 

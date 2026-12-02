@@ -14,10 +14,12 @@ import java.util.stream.Collectors;
  */
 public final class KnowledgeDigests {
     public static final String EVIDENCE_DIGEST_VERSION = "v5-evidence-digest-1";
-    /** v2: body+evidence only — knowledge head CAS uses confirm baseRevision separately. */
-    public static final String PROPOSAL_DIGEST_VERSION = "v5-proposal-digest-2";
-    public static final String SNAPSHOT_DIGEST_VERSION = "v5-snapshot-digest-1";
+    /** v3: paired EvidenceRef lines (not independently sorted id/digest lists). */
+    public static final String PROPOSAL_DIGEST_VERSION = "v5-proposal-digest-3";
+    /** v2: includes frozen body + confirmation refs. */
+    public static final String SNAPSHOT_DIGEST_VERSION = "v5-snapshot-digest-2";
     public static final String CLAIM_DIGEST_VERSION = "v5-claim-digest-1";
+    public static final String CONFIRMATION_DIGEST_VERSION = "v5-confirmation-digest-1";
 
     private KnowledgeDigests() {}
 
@@ -57,9 +59,11 @@ public final class KnowledgeDigests {
             String dimension,
             String canonicalPredicate,
             String candidateCanonical,
-            List<Long> evidenceIds,
-            List<String> evidenceDigests,
+            List<EvidenceRef> evidenceRefs,
             String mappingVersion) {
+        if (evidenceRefs == null || evidenceRefs.isEmpty()) {
+            throw new IllegalArgumentException("evidenceRefs required");
+        }
         String canonical = String.join("\n",
                 PROPOSAL_DIGEST_VERSION,
                 Long.toString(proposalId),
@@ -68,8 +72,7 @@ public final class KnowledgeDigests {
                 nullToEmpty(dimension),
                 nullToEmpty(canonicalPredicate),
                 nullToEmpty(candidateCanonical),
-                longsCanonical(evidenceIds),
-                stringsCanonical(evidenceDigests),
+                EvidenceRef.canonicalList(evidenceRefs),
                 nullToEmpty(mappingVersion));
         return sha256Hex(canonical);
     }
@@ -81,7 +84,7 @@ public final class KnowledgeDigests {
             int knowledgeRevision,
             List<Long> claimIds,
             List<String> claimRevisionRefs,
-            List<Long> evidenceIds,
+            List<EvidenceRef> evidenceRefs,
             List<Long> confirmationIds,
             int consentVersion,
             String consentReceiptRef,
@@ -90,7 +93,8 @@ public final class KnowledgeDigests {
             String schemaVersion,
             String dictionaryVersion,
             String asOfIso,
-            String claimsBodyCanonical) {
+            String frozenBodyCanonical,
+            String matchProjectionVersion) {
         String canonical = String.join("\n",
                 SNAPSHOT_DIGEST_VERSION,
                 Long.toString(snapshotId),
@@ -99,7 +103,7 @@ public final class KnowledgeDigests {
                 Integer.toString(knowledgeRevision),
                 longsCanonical(claimIds),
                 stringsCanonical(claimRevisionRefs),
-                longsCanonical(evidenceIds),
+                EvidenceRef.canonicalList(evidenceRefs),
                 longsCanonical(confirmationIds),
                 Integer.toString(consentVersion),
                 nullToEmpty(consentReceiptRef),
@@ -108,8 +112,32 @@ public final class KnowledgeDigests {
                 nullToEmpty(schemaVersion),
                 nullToEmpty(dictionaryVersion),
                 nullToEmpty(asOfIso),
-                nullToEmpty(claimsBodyCanonical));
+                nullToEmpty(matchProjectionVersion),
+                nullToEmpty(frozenBodyCanonical));
         return sha256Hex(canonical);
+    }
+
+    public static String confirmationDigest(
+            long confirmationId,
+            long userId,
+            long proposalId,
+            String action,
+            int baseRevision,
+            Integer resultRevision,
+            String proposalDigest,
+            Long claimId,
+            List<EvidenceRef> evidenceRefs) {
+        return sha256Hex(String.join("\n",
+                CONFIRMATION_DIGEST_VERSION,
+                Long.toString(confirmationId),
+                Long.toString(userId),
+                Long.toString(proposalId),
+                nullToEmpty(action).toUpperCase(Locale.ROOT),
+                Integer.toString(baseRevision),
+                resultRevision == null ? "" : Integer.toString(resultRevision),
+                nullToEmpty(proposalDigest).toLowerCase(Locale.ROOT),
+                claimId == null ? "" : Long.toString(claimId),
+                EvidenceRef.canonicalList(evidenceRefs)));
     }
 
     public static String confirmRequestDigest(
@@ -122,6 +150,14 @@ public final class KnowledgeDigests {
                 Long.toString(proposalId),
                 Integer.toString(baseRevision),
                 nullToEmpty(proposalDigest).toLowerCase(Locale.ROOT)));
+    }
+
+    public static String reviseRequestDigest(String questionId, String valueCanonical, Integer expectedHead) {
+        return sha256Hex(String.join("\n",
+                "REVISE",
+                nullToEmpty(questionId),
+                nullToEmpty(valueCanonical),
+                expectedHead == null ? "" : Integer.toString(expectedHead)));
     }
 
     /** Stable 63-bit positive id from natural key bytes (R09-22 conflict surface). */

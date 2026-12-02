@@ -10,6 +10,7 @@ import {
 } from '../api';
 import { pick, t, useLang } from '../i18n/lang';
 import { AppScreen, PrimaryButton, TopBar, useGo, useToast } from '../app/ui';
+import { predicateTitle, questionTitle, summarizeValue } from './knowledgeCopy';
 
 const C = {
   title: t('Review proposal', '确认知识提案'),
@@ -28,6 +29,8 @@ const C = {
   loading: t('Loading…', '加载中…'),
   notPending: t('This proposal is no longer pending', '该提案已不是待确认状态'),
   server: t('Server response', '服务器返回'),
+  summary: t('What this says', '这项内容'),
+  diagnostic: t('Diagnostic details', '诊断信息'),
   note: t(
     'Confirmation uses the server proposal body. Matching consent is not this confirmation.',
     '确认绑定服务端提案正文。匹配授权不等于这次确认。',
@@ -115,15 +118,20 @@ export function ProposalPage() {
           <>
             <p className="mb-3 text-[13px] text-white/70">{pick(C.note, lang)}</p>
             <div className="app-card mb-4">
-              <div className="text-[16px] font-medium text-white">{proposal.canonicalPredicate}</div>
-              <div className="mt-1 text-[13px] text-white/70">
-                {proposal.dimension} · {proposal.proposalState}
+              <div data-testid="proposal-title" className="text-[16px] font-medium text-white">
+                {predicateTitle(proposal.canonicalPredicate, lang)}
               </div>
-              <pre className="mt-3 overflow-x-auto whitespace-pre-wrap break-all text-[12px] text-white/85">
-                {JSON.stringify(proposal.candidate, null, 2)}
-              </pre>
+              <div className="mt-1 text-[13px] text-white/70">{proposal.proposalState}</div>
+              <p className="mt-3 text-[12px] text-white/60">{pick(C.summary, lang)}</p>
+              <p className="mt-1 text-[15px] text-white">
+                {summarizeValue(
+                  proposal.candidate?.value,
+                  typeof proposal.candidate?.valueStatus === 'string' ? proposal.candidate.valueStatus : undefined,
+                  lang,
+                )}
+              </p>
               <div className="mt-3 text-[12px] text-white/60">
-                {pick(C.source, lang)}: {proposal.questionId ?? '—'}
+                {pick(C.source, lang)}: {questionTitle(proposal.questionId, lang)}
               </div>
               <div className="mt-1 text-[12px] text-white/60">
                 {pick(C.createdAt, lang)}: {proposal.baseRevision}
@@ -131,9 +139,15 @@ export function ProposalPage() {
               <div className="mt-1 text-[12px] text-white/60">
                 {pick(C.head, lang)}: {headRevision ?? '—'}
               </div>
-              <div className="mt-1 break-all text-[11px] text-white/50">
-                {pick(C.digest, lang)}: {proposal.proposalDigest}
-              </div>
+              <details className="mt-3">
+                <summary className="cursor-pointer text-[12px] text-white/50">{pick(C.diagnostic, lang)}</summary>
+                <pre className="mt-2 overflow-x-auto whitespace-pre-wrap break-all text-[11px] text-white/60">
+                  {JSON.stringify(proposal.candidate, null, 2)}
+                </pre>
+                <div className="mt-1 break-all text-[11px] text-white/50">
+                  {pick(C.digest, lang)}: {proposal.proposalDigest}
+                </div>
+              </details>
             </div>
             {decision && (
               <pre

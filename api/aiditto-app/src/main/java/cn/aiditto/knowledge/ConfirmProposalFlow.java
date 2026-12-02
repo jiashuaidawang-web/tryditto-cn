@@ -5,12 +5,14 @@ import cn.aiditto.domain.common.DomainException;
 import cn.aiditto.domain.common.ErrorCode;
 import cn.aiditto.domain.knowledge.ConfirmationState;
 import cn.aiditto.domain.knowledge.EpistemicState;
+import cn.aiditto.domain.knowledge.EvidenceRef;
 import cn.aiditto.domain.knowledge.KnowledgeDigests;
 import cn.aiditto.domain.knowledge.KnowledgeTrust;
 import cn.aiditto.domain.knowledge.ProposalState;
 import cn.aiditto.domain.knowledge.ValueStatus;
 import cn.aiditto.infra.json.Json;
 import cn.aiditto.infra.web.Times;
+import cn.aiditto.onboarding.AnswerStore;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -24,23 +26,32 @@ import java.util.Map;
 /**
  * User confirmation / rejection of knowledge proposals.
  * Server recomputes digests; client confirmed=true is never trusted.
+ * v3 proposals bind {@link EvidenceRef} pairs. Older digest versions fail closed.
  */
 @Service
 public class ConfirmProposalFlow {
     private final KnowledgeStore store;
+    private final AnswerStore answers;
     private final UserLock userLock;
     private final Clock clock;
     private volatile boolean failBeforeCommitForTest;
+    private volatile boolean failAfterWritesForTest;
 
-    public ConfirmProposalFlow(KnowledgeStore store, UserLock userLock, Clock clock) {
+    public ConfirmProposalFlow(KnowledgeStore store, AnswerStore answers, UserLock userLock, Clock clock) {
         this.store = store;
+        this.answers = answers;
         this.userLock = userLock;
         this.clock = clock;
     }
 
-    /** IT hook — not a product API. */
+    /** IT hook — throws after durable writes so the transaction rollback is observable. */
     public void armFailBeforeCommitOnceForTest() {
         failBeforeCommitForTest = true;
+    }
+
+    /** IT hook — same post-write failure point as {@link #armFailBeforeCommitOnceForTest()}. */
+    public void armFailAfterWritesForTest() {
+        failAfterWritesForTest = true;
     }
 
     @Transactional
@@ -66,6 +77,7 @@ public class ConfirmProposalFlow {
         if (userLock.lock(userId) == null) {
             throw new DomainException(ErrorCode.NOT_FOUND, "用户不存在");
         }
+        store.requireWritableAccount(userId);
 
         String operation = confirm ? "CONFIRM_PROPOSAL" : "REJECT_PROPOSAL";
         String requestDigest = KnowledgeDigests.confirmRequestDigest(
@@ -84,11 +96,15 @@ public class ConfirmProposalFlow {
         if (proposal.userId() != userId) {
             throw new DomainException(ErrorCode.NOT_FOUND, "找不到提案");
         }
+        if (!KnowledgeDigests.PROPOSAL_DIGEST_VERSION.equals(proposal.digestVersion())) {
+            throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "提案摘要版本已过期");
+        }
         if (proposal.proposalState() != ProposalState.PENDING) {
             throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "提案已不是待确认状态");
         }
-        if (proposal.expiresAt() != null && !proposal.expiresAt().isAfter(Times.millis(clock.instant()))) {
-            store.updateProposalState(proposalId, ProposalState.EXPIRED, Times.millis(clock.instant()));
+        Instant now = Times.millis(clock.instant());
+        if (proposal.expiresAt() != null && !proposal.expiresAt().isAfter(now)) {
+            store.updateProposalState(proposalId, ProposalState.EXPIRED, now);
             throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "提案已过期");
         }
 
@@ -97,39 +113,21 @@ public class ConfirmProposalFlow {
             throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "知识修订已过期");
         }
 
-        String recomputed = recomputeProposalDigest(proposal);
+        List<EvidenceRef> refs = verifiedRefs(userId, proposal, now);
+        String recomputed = KnowledgeDigests.proposalDigest(
+                proposal.proposalId(), proposal.userId(),
+                proposal.targetClaimKey(), proposal.dimension(), proposal.canonicalPredicate(),
+                proposal.candidateJson(), refs, proposal.mappingVersion());
         if (!recomputed.equalsIgnoreCase(proposalDigest)
                 || !recomputed.equalsIgnoreCase(proposal.proposalDigest())) {
             throw new DomainException(ErrorCode.PROPOSAL_DIGEST_MISMATCH);
         }
 
-        // Evidence integrity + ownership
-        List<Long> evidenceIds = Json.read(proposal.evidenceIdsJson(), List.class).stream()
-                .map(o -> ((Number) o).longValue()).toList();
-        List<String> expectedDigests = Json.readStringList(proposal.evidenceDigestsJson());
-        for (int i = 0; i < evidenceIds.size(); i++) {
-            long eid = evidenceIds.get(i);
-            KnowledgeStore.EvidenceRow ev = store.findEvidence(eid)
-                    .orElseThrow(() -> new DomainException(ErrorCode.BAD_REQUEST, "证据缺失"));
-            if (ev.userId() != userId) {
-                throw new DomainException(ErrorCode.FORBIDDEN, "禁止跨用户绑定证据");
-            }
-            if (ev.revokedAt() != null) {
-                throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "证据已失效");
-            }
-            if (i < expectedDigests.size()
-                    && !ev.contentDigest().equalsIgnoreCase(expectedDigests.get(i))) {
-                throw new DomainException(ErrorCode.PROPOSAL_DIGEST_MISMATCH, "证据摘要不匹配");
-            }
-        }
-
-        Instant now = Times.millis(clock.instant());
-        maybeFailForTest();
-
         long confirmationId = KnowledgeDigests.stableId(
                 Long.toString(userId), operation, Long.toString(proposalId), requestDigest);
         Integer resultRevision = null;
         Long claimId = null;
+        List<Long> evidenceIds = refs.stream().map(EvidenceRef::evidenceId).toList();
 
         if (confirm) {
             resultRevision = store.bumpRevision(userId, current, now);
@@ -143,6 +141,8 @@ public class ConfirmProposalFlow {
                 throw new DomainException(ErrorCode.VALIDATION, "该候选不能成为可信匹配知识");
             }
             store.supersedeActiveClaims(userId, proposal.dimension(), proposal.canonicalPredicate(), now);
+            // Other claim keys stay PENDING when their evidence is still valid.
+            store.supersedePendingExcept(userId, proposal.targetClaimKey(), proposalId, now);
             claimId = KnowledgeDigests.stableId(
                     Long.toString(userId), "CLAIM", proposal.targetClaimKey(), Integer.toString(resultRevision));
             String objectText = Json.write(candidate.get("value"));
@@ -159,17 +159,26 @@ public class ConfirmProposalFlow {
                     String.valueOf(candidate.getOrDefault("targetScope", "SELF")),
                     String.valueOf(candidate.getOrDefault("valueType", "TEXT")),
                     null, proposalId, KnowledgeDigests.CLAIM_DIGEST_VERSION, contentDigest,
-                    proposal.questionId()));
+                    proposal.questionId(), confirmationId));
             store.updateProposalState(proposalId, ProposalState.CONFIRMED, now);
             store.supersedeLiveSnapshots(userId, "MATCH", now, "KNOWLEDGE_REVISED");
         } else {
             store.updateProposalState(proposalId, ProposalState.REJECTED, now);
-            // Rejection is not an opposite fact and does not enter trusted set.
         }
 
+        String confirmationDigest = KnowledgeDigests.confirmationDigest(
+                confirmationId, userId, proposalId, confirm ? "CONFIRM" : "REJECT",
+                baseRevision, resultRevision, recomputed, claimId, refs);
         store.insertConfirmation(new KnowledgeStore.ConfirmationRow(
                 confirmationId, userId, proposalId, confirm ? "CONFIRM" : "REJECT",
-                baseRevision, resultRevision, recomputed.toLowerCase(Locale.ROOT), claimId, now));
+                baseRevision, resultRevision, recomputed.toLowerCase(Locale.ROOT), claimId, now,
+                confirmationDigest, EvidenceJson.write(refs)));
+        if (confirm) {
+            store.updateClaimConfirmationId(claimId, userId, confirmationId, now);
+        }
+
+        // After bump + claim + confirmation + proposal update, so a forced failure rolls them back.
+        maybeFailAfterWrites();
 
         Map<String, Object> body = new LinkedHashMap<>();
         body.put("proposalId", proposalId);
@@ -179,6 +188,7 @@ public class ConfirmProposalFlow {
         body.put("resultRevision", resultRevision);
         body.put("claimId", claimId);
         body.put("proposalDigest", recomputed.toLowerCase(Locale.ROOT));
+        body.put("confirmationDigest", confirmationDigest);
         body.put("confirmationState", confirm
                 ? ConfirmationState.USER_CONFIRMED.name()
                 : ConfirmationState.USER_REJECTED.name());
@@ -186,20 +196,73 @@ public class ConfirmProposalFlow {
         return body;
     }
 
-    private String recomputeProposalDigest(KnowledgeStore.ProposalRow proposal) {
-        List<Long> evidenceIds = Json.read(proposal.evidenceIdsJson(), List.class).stream()
-                .map(o -> ((Number) o).longValue()).toList();
-        List<String> evidenceDigests = Json.readStringList(proposal.evidenceDigestsJson());
-        // candidate_json is immutable TEXT written at create-time (exact digest input).
-        return KnowledgeDigests.proposalDigest(
-                proposal.proposalId(), proposal.userId(),
-                proposal.targetClaimKey(), proposal.dimension(), proposal.canonicalPredicate(),
-                proposal.candidateJson(), evidenceIds, evidenceDigests, proposal.mappingVersion());
+    private List<EvidenceRef> verifiedRefs(long userId, KnowledgeStore.ProposalRow proposal, Instant now) {
+        List<EvidenceRef> refs;
+        try {
+            refs = EvidenceJson.read(proposal.evidenceRefsJson());
+        } catch (RuntimeException e) {
+            throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "证据引用无法解析");
+        }
+        if (refs.isEmpty()) {
+            throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "提案缺少成对证据引用");
+        }
+        List<Long> ids = EvidenceJson.readLongs(proposal.evidenceIdsJson());
+        List<String> digests = Json.readStringList(proposal.evidenceDigestsJson());
+        if (ids.size() != refs.size() || digests.size() != refs.size()) {
+            throw new DomainException(ErrorCode.PROPOSAL_DIGEST_MISMATCH, "证据引用与摘要长度不一致");
+        }
+        Map<String, Object> authoritative = answers.load(userId);
+        for (int i = 0; i < refs.size(); i++) {
+            EvidenceRef ref = refs.get(i);
+            if (ref.evidenceId() != ids.get(i) || !ref.contentDigest().equalsIgnoreCase(digests.get(i).trim())) {
+                throw new DomainException(ErrorCode.PROPOSAL_DIGEST_MISMATCH, "证据编号与摘要未成对");
+            }
+            KnowledgeStore.EvidenceRow ev = store.findEvidence(ref.evidenceId())
+                    .orElseThrow(() -> new DomainException(ErrorCode.STALE_KNOWLEDGE, "证据缺失"));
+            if (ev.userId() != userId || ref.ownerId() != userId) {
+                throw new DomainException(ErrorCode.FORBIDDEN, "禁止跨用户绑定证据");
+            }
+            if (ev.revokedAt() != null) {
+                throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "证据已失效");
+            }
+            if (ev.availableAt() != null && ev.availableAt().isAfter(now)) {
+                throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "证据尚未可用");
+            }
+            if (!KnowledgeDigests.EVIDENCE_DIGEST_VERSION.equals(ev.digestVersion())
+                    || !KnowledgeDigests.EVIDENCE_DIGEST_VERSION.equals(ref.digestVersion())) {
+                throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "证据摘要版本已过期");
+            }
+            if (!ev.contentDigest().equalsIgnoreCase(ref.contentDigest())) {
+                throw new DomainException(ErrorCode.PROPOSAL_DIGEST_MISMATCH, "证据摘要不匹配");
+            }
+            if (!ev.sourceType().equals(ref.sourceType())
+                    || !ev.sourceRef().equals(ref.sourceRef())
+                    || ev.sourceRevision() != ref.sourceRevision()) {
+                throw new DomainException(ErrorCode.PROPOSAL_DIGEST_MISMATCH, "证据来源与引用不一致");
+            }
+            if (OnboardingConfirmFlow.SOURCE_TYPE.equals(ev.sourceType())) {
+                if (ev.questionId() == null || !authoritative.containsKey(ev.questionId())) {
+                    throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "权威答案已变更或删除");
+                }
+                String canonical = Json.write(authoritative.get(ev.questionId()));
+                String recomputedEvidence = KnowledgeDigests.evidenceDigest(
+                        userId, ev.sourceType(), ev.sourceRef(), ev.sourceRevision(),
+                        ev.questionnaireVersion(), ev.questionId(), canonical);
+                if (!recomputedEvidence.equalsIgnoreCase(ev.contentDigest())
+                        || !recomputedEvidence.equalsIgnoreCase(ref.contentDigest())) {
+                    throw new DomainException(ErrorCode.PROPOSAL_DIGEST_MISMATCH, "证据与权威答案不一致");
+                }
+            } else {
+                throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "证据来源不可核验");
+            }
+        }
+        return refs;
     }
 
-    private void maybeFailForTest() {
-        if (failBeforeCommitForTest) {
+    private void maybeFailAfterWrites() {
+        if (failBeforeCommitForTest || failAfterWritesForTest) {
             failBeforeCommitForTest = false;
+            failAfterWritesForTest = false;
             throw new IllegalStateException("forced knowledge confirm failure for IT");
         }
     }
