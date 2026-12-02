@@ -30,75 +30,94 @@ test.describe('knowledge center business flow', () => {
 
     await page.goto('/knowledge?lang=zh');
     await expect(page.getByText('知识中心').first()).toBeVisible({ timeout: 20_000 });
-    await expect(page.getByText('待确认').first()).toBeVisible();
+    await expect(page.getByRole('heading', { name: '待确认' })).toBeVisible();
+    await expect(page.getByText('匹配授权与知识确认是两件不同的事')).toBeVisible();
 
-    // Open first pending proposal card
-    const pendingCard = page.locator('.app-card').filter({ hasText: '查看' }).first();
+    const pendingCard = page.locator('button.app-card').filter({ hasText: '查看' }).first();
     await expect(pendingCard).toBeVisible({ timeout: 15_000 });
     await pendingCard.click();
-    await expect(page).toHaveURL(/\/knowledge\/proposals\//);
+    await expect(page).toHaveURL(/\/knowledge\/proposals\/\d+/);
     await expect(page.getByText('确认知识提案').first()).toBeVisible({ timeout: 15_000 });
+
+    await page.route('**/api/v5/me/knowledge/proposals/**/confirm', async (route) => {
+      if (route.request().method() !== 'POST') return route.continue();
+      return route.fulfill({
+        status: 500,
+        contentType: 'application/json',
+        body: JSON.stringify({ code: 'INTERNAL', detail: '提案更新失败' }),
+      });
+    });
+    await page.getByRole('button', { name: '确认', exact: true }).click();
+    await expect(page.getByText('提案更新失败')).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByText('已保存')).toHaveCount(0);
+    await expect(page.getByTestId('server-body')).toHaveCount(0);
+    await page.unroute('**/api/v5/me/knowledge/proposals/**/confirm');
+
+    const [confirmReq, confirmRes] = await Promise.all([
+      page.waitForRequest(
+        (r) => r.method() === 'POST' && /\/proposals\/\d+\/confirm$/.test(r.url()),
+        { timeout: 30_000 },
+      ),
+      page.waitForResponse(
+        (r) => r.request().method() === 'POST' && /\/proposals\/\d+\/confirm$/.test(r.url()) && r.ok(),
+        { timeout: 30_000 },
+      ),
+      page.getByRole('button', { name: '确认', exact: true }).click(),
+    ]);
+    expect(confirmReq.headers()['idempotency-key']).toBeTruthy();
+    const posted = JSON.parse(confirmReq.postData() ?? '{}') as { baseRevision?: number; proposalDigest?: string };
+    expect(posted.baseRevision).toEqual(expect.any(Number));
+    expect(posted.proposalDigest).toMatch(/^[0-9a-f]{64}$/);
+    expect(confirmRes.ok()).toBeTruthy();
+    await expect(page.getByTestId('server-body')).toContainText('USER_CONFIRMED');
+    await page.getByRole('button', { name: '返回' }).click();
+    await expect(page).toHaveURL(/\/knowledge(\?|$)/);
+
+    const more = page.locator('button.app-card').filter({ hasText: '查看' });
+    await expect(more.first()).toBeVisible({ timeout: 15_000 });
+    await more.first().click();
+    await expect(page).toHaveURL(/\/knowledge\/proposals\/\d+/);
+
+    await page.route('**/api/v5/me/knowledge/proposals/**/reject', async (route) => {
+      if (route.request().method() !== 'POST') return route.continue();
+      return route.abort('failed');
+    });
+    await page.getByRole('button', { name: '否定' }).click();
+    await expect(page.getByText('网络失败，没有写入成功')).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByText('已保存')).toHaveCount(0);
+    await page.unroute('**/api/v5/me/knowledge/proposals/**/reject');
 
     await Promise.all([
       page.waitForResponse(
-        (r) =>
-          r.request().method() === 'POST' &&
-          r.url().includes('/api/v5/me/knowledge/proposals/') &&
-          r.url().includes('/confirm') &&
-          r.ok(),
+        (r) => r.request().method() === 'POST' && r.url().includes('/reject') && r.ok(),
         { timeout: 30_000 },
       ),
-      page.getByRole('button', { name: '确认' }).click(),
+      page.getByRole('button', { name: '否定' }).click(),
     ]);
-    await expect(page).toHaveURL(/\/knowledge/);
-
-    // Reject another pending proposal if present
-    const more = page.locator('.app-card').filter({ hasText: '查看' });
-    if ((await more.count()) > 0) {
-      await more.first().click();
-      await Promise.all([
-        page.waitForResponse(
-          (r) =>
-            r.request().method() === 'POST' &&
-            r.url().includes('/reject') &&
-            r.ok(),
-          { timeout: 30_000 },
-        ),
-        page.getByRole('button', { name: '否定' }).click(),
-      ]);
-      await expect(page).toHaveURL(/\/knowledge/);
-    }
+    await expect(page.getByTestId('server-body')).toContainText('USER_REJECTED');
+    await page.getByRole('button', { name: '返回' }).click();
 
     await page.reload();
-    await expect(page.getByText('已确认').first()).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByRole('heading', { name: '已确认' })).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByRole('heading', { name: '已拒绝' })).toBeVisible();
 
-    // Bad digest must not show success
-    const proposals = await page.evaluate(async (tok) => {
-      const res = await fetch('/api/v5/me/knowledge/proposals?state=PENDING', {
-        headers: { Authorization: `Bearer ${tok}`, Accept: 'application/json' },
-      });
-      return res.json();
+    const server = await page.evaluate(async (tok) => {
+      const headers = { Authorization: `Bearer ${tok}`, Accept: 'application/json' };
+      const proposalsRes = await fetch('/api/v5/me/knowledge/proposals', { headers });
+      const claimsRes = await fetch('/api/v5/me/knowledge/claims', { headers });
+      return {
+        proposalsStatus: proposalsRes.status,
+        claimsStatus: claimsRes.status,
+        proposals: await proposalsRes.text(),
+        claims: await claimsRes.text(),
+      };
     }, token);
-    if (proposals.items?.length) {
-      const p = proposals.items[0];
-      const bad = await page.evaluate(
-        async ({ tok, id, baseRevision }) => {
-          const res = await fetch(`/api/v5/me/knowledge/proposals/${id}/confirm`, {
-            method: 'POST',
-            headers: {
-              Authorization: `Bearer ${tok}`,
-              'Content-Type': 'application/json',
-              'Idempotency-Key': `e2e-bad-${Date.now()}`,
-            },
-            body: JSON.stringify({ baseRevision, proposalDigest: 'a'.repeat(64) }),
-          });
-          return { status: res.status, body: await res.text() };
-        },
-        { tok: token!, id: p.proposalId, baseRevision: proposals.knowledgeRevision ?? p.baseRevision },
-      );
-      expect(bad.status).toBe(409);
-      expect(bad.body).toContain('PROPOSAL_DIGEST_MISMATCH');
-    }
+    expect(server.proposalsStatus).toBe(200);
+    expect(server.claimsStatus).toBe(200);
+    expect(server.proposals).toContain('"CONFIRMED"');
+    expect(server.proposals).toContain('"REJECTED"');
+    expect(server.claims).toContain('USER_CONFIRMED');
+    expect(server.claims).not.toContain('USER_REJECTED');
   });
 });
 

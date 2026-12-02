@@ -272,7 +272,7 @@ export async function getConsentPolicy(purpose: Exclude<PurposeName, 'MATCH'>): 
 // ───────────────────────── V5 Knowledge (R10-M2) ─────────────────────────
 
 export interface KnowledgeClaim {
-  claimId: number;
+  claimId: string;
   dimension: string;
   canonicalPredicate: string;
   confirmationState: string;
@@ -287,7 +287,7 @@ export interface KnowledgeClaim {
 }
 
 export interface KnowledgeProposal {
-  proposalId: number;
+  proposalId: string;
   baseRevision: number;
   proposalDigest: string;
   proposalState: string;
@@ -299,6 +299,56 @@ export interface KnowledgeProposal {
   pending?: boolean;
 }
 
+/** Proposal and claim ids are 63-bit. JSON.parse would round them. */
+function parseKnowledgeBody<T>(text: string): T {
+  if (!text) return undefined as T;
+  const quotedIds = text.replace(
+    /"(proposalId|claimId|confirmationId|snapshotId)"\s*:\s*(-?\d+)/g,
+    '"$1":"$2"',
+  );
+  const quotedLongs = quotedIds.replace(/(?<=[:[,]\s*)(-?\d{16,})(?=\s*[,}\]])/g, '"$1"');
+  return JSON.parse(quotedLongs) as T;
+}
+
+async function knowledgeHttp<T>(
+  method: string,
+  path: string,
+  body?: object,
+  extraHeaders?: Record<string, string>,
+): Promise<T> {
+  const token = useAuth.getState().token;
+  const headers: Record<string, string> = { Accept: 'application/json', ...(extraHeaders ?? {}) };
+  if (token) headers.Authorization = `Bearer ${token}`;
+  let payload: string | undefined;
+  if (body !== undefined) {
+    payload = JSON.stringify(body);
+    headers['Content-Type'] = 'application/json';
+  }
+  let res: Response;
+  try {
+    res = await fetch(path, { method, headers, body: payload });
+  } catch (e) {
+    throw new ApiError(0, 'NETWORK', e instanceof Error ? e.message : 'network error');
+  }
+  const text = await res.text();
+  if (!res.ok) {
+    let parsed: { code?: string; detail?: string; title?: string; fields?: string[] } = {};
+    try {
+      parsed = text ? JSON.parse(text) : {};
+    } catch {
+      parsed = {};
+    }
+    throw new ApiError(
+      res.status,
+      parsed.code ?? `HTTP_${res.status}`,
+      parsed.detail ?? parsed.title ?? res.statusText,
+      parsed.fields ?? [],
+    );
+  }
+  if (res.status === 204 || !text) return undefined as T;
+  return parseKnowledgeBody<T>(text);
+}
+
 export async function listKnowledgeClaims(params?: {
   dimension?: string;
   confirmationState?: string;
@@ -307,7 +357,7 @@ export async function listKnowledgeClaims(params?: {
   if (params?.dimension) q.set('dimension', params.dimension);
   if (params?.confirmationState) q.set('confirmationState', params.confirmationState);
   const suffix = q.toString() ? `?${q}` : '';
-  if (!MOCK_API) return http('GET', `/api/v5/me/knowledge/claims${suffix}`);
+  if (!MOCK_API) return knowledgeHttp('GET', `/api/v5/me/knowledge/claims${suffix}`);
   return { items: [], knowledgeRevision: 0 };
 }
 
@@ -316,12 +366,12 @@ export async function listKnowledgeProposals(state?: string): Promise<{
   knowledgeRevision: number;
 }> {
   const suffix = state ? `?state=${encodeURIComponent(state)}` : '';
-  if (!MOCK_API) return http('GET', `/api/v5/me/knowledge/proposals${suffix}`);
+  if (!MOCK_API) return knowledgeHttp('GET', `/api/v5/me/knowledge/proposals${suffix}`);
   return { items: [], knowledgeRevision: 0 };
 }
 
 export async function getKnowledgeProposal(proposalId: number | string): Promise<KnowledgeProposal> {
-  if (!MOCK_API) return http('GET', `/api/v5/me/knowledge/proposals/${proposalId}`);
+  if (!MOCK_API) return knowledgeHttp('GET', `/api/v5/me/knowledge/proposals/${proposalId}`);
   throw new ApiError(404, 'NOT_FOUND', 'mock proposal missing');
 }
 
@@ -332,11 +382,10 @@ export async function confirmKnowledgeProposal(
   idempotencyKey: string,
 ): Promise<Record<string, unknown>> {
   if (!MOCK_API) {
-    return http(
+    return knowledgeHttp(
       'POST',
       `/api/v5/me/knowledge/proposals/${proposalId}/confirm`,
       { baseRevision, proposalDigest },
-      undefined,
       { 'Idempotency-Key': idempotencyKey },
     );
   }
@@ -350,11 +399,10 @@ export async function rejectKnowledgeProposal(
   idempotencyKey: string,
 ): Promise<Record<string, unknown>> {
   if (!MOCK_API) {
-    return http(
+    return knowledgeHttp(
       'POST',
       `/api/v5/me/knowledge/proposals/${proposalId}/reject`,
       { baseRevision, proposalDigest },
-      undefined,
       { 'Idempotency-Key': idempotencyKey },
     );
   }

@@ -21,7 +21,7 @@
 | GET | `/api/v5/me/knowledge/claims` | filters: dimension, confirmationState |
 | GET | `/api/v5/me/knowledge/claims/{claimId}` | non-owner 404 |
 | GET | `/api/v5/me/knowledge/proposals` | filter: state |
-| GET | `/api/v5/me/knowledge/proposals/{id}` | returns `baseRevision`=current knowledge head for CAS; `proposalDigest` immutable |
+| GET | `/api/v5/me/knowledge/proposals/{id}` | `baseRevision` is the revision when the proposal was created. Confirm/reject body `baseRevision` must equal the current head from list `knowledgeRevision`. `proposalDigest` is immutable. |
 | POST | `.../proposals/{id}/confirm` | `{baseRevision, proposalDigest}` + Idempotency-Key |
 | POST | `.../proposals/{id}/reject` | same |
 | POST | `/api/v5/me/knowledge/revise` | small-scope answer revise + re-ingest |

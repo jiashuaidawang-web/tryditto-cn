@@ -4,6 +4,7 @@ import {
   ApiError,
   confirmKnowledgeProposal,
   getKnowledgeProposal,
+  listKnowledgeProposals,
   rejectKnowledgeProposal,
   type KnowledgeProposal,
 } from '../api';
@@ -17,16 +18,19 @@ const C = {
   reject: t('Reject', '否定'),
   source: t('Source', '来源'),
   digest: t('Proposal digest', '提案摘要'),
-  revision: t('Base revision', '基准修订'),
+  createdAt: t('Proposal base revision', '提案创建时修订'),
+  head: t('Current revision sent to server', '提交的当前修订'),
   fail: t('Could not update proposal', '提案更新失败'),
   stale: t('Knowledge changed — reloaded latest state', '知识已变化，已重新加载'),
   digestMismatch: t('Proposal content mismatch', '提案摘要不匹配'),
+  network: t('Network failed. Nothing was saved.', '网络失败，没有写入成功'),
   saved: t('Saved', '已保存'),
   loading: t('Loading…', '加载中…'),
   notPending: t('This proposal is no longer pending', '该提案已不是待确认状态'),
+  server: t('Server response', '服务器返回'),
   note: t(
-    'Confirmation uses the server proposal body. The client cannot invent USER_CONFIRMED.',
-    '确认绑定服务端提案正文。前端不能自行写成已确认。',
+    'Confirmation uses the server proposal body. Matching consent is not this confirmation.',
+    '确认绑定服务端提案正文。匹配授权不等于这次确认。',
   ),
 };
 
@@ -45,6 +49,8 @@ export function ProposalPage() {
   const go = useGo();
   const [toast, showToast] = useToast();
   const [proposal, setProposal] = useState<KnowledgeProposal | null>(null);
+  const [headRevision, setHeadRevision] = useState<number | null>(null);
+  const [decision, setDecision] = useState<Record<string, unknown> | null>(null);
   const [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState<'confirm' | 'reject' | null>(null);
   const keys = useRef<{ confirm?: string; reject?: string }>({});
@@ -52,8 +58,11 @@ export function ProposalPage() {
   const reload = useCallback(async () => {
     if (!id) return;
     setLoading(true);
+    setDecision(null);
     try {
-      setProposal(await getKnowledgeProposal(id));
+      const [one, list] = await Promise.all([getKnowledgeProposal(id), listKnowledgeProposals()]);
+      setProposal(one);
+      setHeadRevision(list.knowledgeRevision);
     } catch (e) {
       showToast(e instanceof ApiError ? e.message : pick(C.fail, lang));
       setProposal(null);
@@ -67,29 +76,28 @@ export function ProposalPage() {
   }, [reload]);
 
   async function act(action: 'confirm' | 'reject') {
-    if (!proposal || !id) return;
+    if (!proposal || !id || headRevision == null) return;
     if (!keys.current[action]) keys.current[action] = opKey(action, id);
     setBusy(action);
     try {
       const fn = action === 'confirm' ? confirmKnowledgeProposal : rejectKnowledgeProposal;
-      // baseRevision is the current knowledge revision head (CAS), returned by GET proposal.
-      await fn(proposal.proposalId, proposal.baseRevision, proposal.proposalDigest, keys.current[action]!);
-      showToast(pick(C.saved, lang));
+      const body = await fn(id, headRevision, proposal.proposalDigest, keys.current[action]!);
+      setDecision(body);
       keys.current[action] = undefined;
-      go('/knowledge');
+      showToast(pick(C.saved, lang));
     } catch (e) {
-      if (e instanceof ApiError) {
-        if (e.code === 'STALE_KNOWLEDGE') {
-          showToast(pick(C.stale, lang));
-          keys.current = {};
-          await reload();
-        } else if (e.code === 'PROPOSAL_DIGEST_MISMATCH') {
-          showToast(pick(C.digestMismatch, lang));
-          keys.current = {};
-          await reload();
-        } else {
-          showToast(e.message || pick(C.fail, lang));
-        }
+      if (e instanceof ApiError && (e.code === 'NETWORK' || e.status === 0)) {
+        showToast(pick(C.network, lang));
+      } else if (e instanceof ApiError && e.code === 'STALE_KNOWLEDGE') {
+        showToast(pick(C.stale, lang));
+        keys.current = {};
+        await reload();
+      } else if (e instanceof ApiError && e.code === 'PROPOSAL_DIGEST_MISMATCH') {
+        showToast(pick(C.digestMismatch, lang));
+        keys.current = {};
+        await reload();
+      } else if (e instanceof ApiError) {
+        showToast(e.message || pick(C.fail, lang));
       } else {
         showToast(pick(C.fail, lang));
       }
@@ -101,7 +109,7 @@ export function ProposalPage() {
   return (
     <AppScreen>
       <TopBar title={pick(C.title, lang)} onBack={() => go('/knowledge')} backLabel={pick(C.back, lang)} />
-      <div className="px-4 pb-24 pt-2">
+      <div className="ob-scroll absolute inset-x-0 bottom-0 top-[80px] px-4 pb-10">
         {loading && <p className="text-white/70">{pick(C.loading, lang)}</p>}
         {!loading && proposal && (
           <>
@@ -118,28 +126,41 @@ export function ProposalPage() {
                 {pick(C.source, lang)}: {proposal.questionId ?? '—'}
               </div>
               <div className="mt-1 text-[12px] text-white/60">
-                {pick(C.revision, lang)}: {proposal.baseRevision}
+                {pick(C.createdAt, lang)}: {proposal.baseRevision}
+              </div>
+              <div className="mt-1 text-[12px] text-white/60">
+                {pick(C.head, lang)}: {headRevision ?? '—'}
               </div>
               <div className="mt-1 break-all text-[11px] text-white/50">
                 {pick(C.digest, lang)}: {proposal.proposalDigest}
               </div>
             </div>
-            {proposal.proposalState === 'PENDING' ? (
+            {decision && (
+              <pre
+                data-testid="server-body"
+                className="mb-4 overflow-x-auto whitespace-pre-wrap break-all rounded-[12px] bg-black/25 p-3 text-[12px] text-white"
+              >
+                {pick(C.server, lang)}
+                {'\n'}
+                {JSON.stringify(decision, null, 2)}
+              </pre>
+            )}
+            {!decision && proposal.proposalState === 'PENDING' ? (
               <div className="flex flex-col gap-3">
-                <PrimaryButton disabled={busy !== null} onClick={() => void act('confirm')}>
+                <PrimaryButton disabled={busy !== null || headRevision == null} onClick={() => void act('confirm')}>
                   {pick(C.confirm, lang)}
                 </PrimaryButton>
                 <button
                   type="button"
-                  className="rounded-xl border border-white/30 px-4 py-3 text-white"
-                  disabled={busy !== null}
+                  className="rounded-xl border border-white/30 px-4 py-3 text-white disabled:opacity-40"
+                  disabled={busy !== null || headRevision == null}
                   onClick={() => void act('reject')}
                 >
                   {pick(C.reject, lang)}
                 </button>
               </div>
             ) : (
-              <p className="text-white/70">{pick(C.notPending, lang)}</p>
+              !decision && <p className="text-white/70">{pick(C.notPending, lang)}</p>
             )}
           </>
         )}

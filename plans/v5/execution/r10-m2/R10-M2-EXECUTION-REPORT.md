@@ -28,4 +28,11 @@ Semantic Accuracy=`UNRESOLVED` · Product Effectiveness=`NOT_RUN` · Production 
 
 ## CI
 
-Record runId / URL after push (this file updated when green run known).
+Record runId / URL after push (this file updated when green run known). Not ACCEPTED.
+
+## UI pass (same worktree)
+
+- Knowledge ids are parsed as strings so 63-bit `proposalId` values are not rounded before confirm.
+- Confirm/reject sends the list `knowledgeRevision` head, the server `proposalDigest`, and a stable `Idempotency-Key`.
+- The page shows the server JSON body. Network or HTTP failure does not show “已保存”.
+- Playwright flow: seed answers, confirm one, reject one, reload, read proposals/claims from the API.

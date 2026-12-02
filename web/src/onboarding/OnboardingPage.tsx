@@ -50,6 +50,7 @@ export function OnboardingPage() {
   const [finishing, setFinishing] = useState(false);
   const [saveError, setSaveError] = useState<string | null>(null);
   const busy = useRef(false);
+  const finishTo = useRef('/voice');
 
   // Resume at the furthest page reached.
   useEffect(() => {
@@ -110,9 +111,10 @@ export function OnboardingPage() {
         if (!next) {
           // 09 §6 / 21-flow-4: submit → heart of dots on the bare sky (no header) → home.
           await completeOnboarding();
+          finishTo.current = '/voice';
           setFinishing(true);
           await new Promise((r) => setTimeout(r, 1900));
-          navigate(`/voice${suffix}`, { replace: true });
+          navigate(`${finishTo.current}${suffix}`, { replace: true });
           return;
         }
         const furthest = indexOf(list, fresh.furthestId);
@@ -163,6 +165,16 @@ export function OnboardingPage() {
         {finishing ? (
           <motion.div key="finish" className="absolute inset-0" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.25 }}>
             <HeartDots />
+            <button
+              type="button"
+              className="absolute bottom-24 left-1/2 z-10 -translate-x-1/2 text-[15px] font-medium text-white underline"
+              onClick={() => {
+                finishTo.current = '/knowledge';
+                navigate(`/knowledge${suffix}`, { replace: true });
+              }}
+            >
+              {lang === 'zh' ? '查看知识中心' : 'Open knowledge center'}
+            </button>
           </motion.div>
         ) : (
           <PageFrame key={pageKey} onMount={() => setFills(progressOf(shownStep))}>

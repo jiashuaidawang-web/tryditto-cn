@@ -75,23 +75,24 @@ class TrustedUserKnowledgeIT extends ApiIT {
 
         // F — explicit no_preference (questionnaire token) is distinct from missing
         answer(tokenA, "firstDateBudget", "noPref");
+        // Refresh after answer change: prior budget proposal is superseded; do not reuse stale list.
         JsonNode afterNoPref = call("GET", "/api/v5/me/knowledge/proposals?state=PENDING", null, tokenA).body();
         JsonNode budgetProposal = findProposalByPredicate(afterNoPref, "taste.first_date_budget");
         assertThat(budgetProposal).isNotNull();
         assertThat(budgetProposal.get("candidate").get("valueStatus").asString()).isEqualTo("NO_PREFERENCE");
 
-        // Pick three pending proposals: confirm / reject / leave
+        // Pick three pending proposals: confirm / reject / leave (from live server state)
         List<JsonNode> pending = new ArrayList<>();
-        for (JsonNode item : proposals.get("items")) {
+        for (JsonNode item : afterNoPref.get("items")) {
             if ("PENDING".equals(item.get("proposalState").asString())) pending.add(item);
         }
         assertThat(pending.size()).isGreaterThanOrEqualTo(3);
         JsonNode toConfirm = pending.get(0);
         JsonNode toReject = pending.get(1);
         JsonNode leavePending = pending.get(2);
-        int baseRev = proposals.get("knowledgeRevision").asInt();
+        int baseRev = afterNoPref.get("knowledgeRevision").asInt();
 
-        // M — wrong digest rejected
+        // M — wrong digest rejected (baseRevision must be current so digest check is reached)
         Resp badDigest = decide(tokenA, toConfirm.get("proposalId").asLong(), "confirm",
                 baseRev, "a".repeat(64), "bad-digest-1");
         assertThat(badDigest.status()).isEqualTo(409);

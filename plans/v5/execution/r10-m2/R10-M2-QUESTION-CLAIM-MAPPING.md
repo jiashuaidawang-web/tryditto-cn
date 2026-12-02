@@ -14,7 +14,7 @@ Source of truth: `cn.aiditto.domain.knowledge.OnboardingClaimMapping`
 - Free text → evidence only (`createsCandidate=false`), often `needs_clarification`.
 - Missing answer ≠ `NO_PREFERENCE`.
 - `prefer_not_to_say` / withheld → `WITHHELD` (no invented value).
-- Questionnaire `noPref` → explicit `NO_PREFERENCE`.
+- Explicit tokens `no_preference`, `no preference`, `无偏好`, and questionnaire `noPref` (case-insensitive) → `NO_PREFERENCE` with a null value. Missing answers stay unknown and do not become `NO_PREFERENCE`.
 
 ## Deterministic candidates (excerpt)
 

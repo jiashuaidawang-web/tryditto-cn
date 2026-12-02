@@ -21,6 +21,7 @@ const C = {
   pending: t('Pending confirmation', '待确认'),
   rejected: t('Rejected', '已拒绝'),
   unknown: t('Unknown / clarify', '未知或待澄清'),
+  conflicted: t('Conflicted', '有冲突'),
   refresh: t('Refresh from answers', '从问卷刷新'),
   open: t('Review', '查看'),
   empty: t('No items yet. Answer onboarding questions first.', '暂无条目。请先完成或更新入驻问卷。'),
@@ -83,12 +84,13 @@ export function KnowledgePage() {
 
   const pending = proposals.filter((p) => p.proposalState === 'PENDING');
   const rejected = proposals.filter((p) => p.proposalState === 'REJECTED');
-  const confirmed = claims.filter((c) => c.confirmationState === 'USER_CONFIRMED');
+  const confirmed = claims.filter((c) => c.confirmationState === 'USER_CONFIRMED' && c.epistemicState !== 'CONFLICTED');
+  const conflicted = claims.filter((c) => c.epistemicState === 'CONFLICTED' || c.confirmationState === 'CONFLICTED');
 
   return (
     <AppScreen>
       <TopBar title={pick(C.title, lang)} onBack={() => go('/you')} backLabel={pick(C.back, lang)} />
-      <div className="px-4 pb-24 pt-2">
+      <div className="ob-scroll absolute inset-x-0 bottom-0 top-[80px] px-4 pb-10">
         <p className="mb-2 text-[14px] leading-5 text-white/80">{pick(C.lead, lang)}</p>
         <p className="mb-4 text-[12px] text-white/60">
           {pick(C.revision, lang)}: {revision}
@@ -135,6 +137,16 @@ export function KnowledgePage() {
             <div key={p.proposalId} className="app-card mb-2 opacity-80">
               <div className="text-[15px] text-white">{p.canonicalPredicate}</div>
               <div className="text-[12px] text-white/60">{stateLabel(p.proposalState, lang)}</div>
+            </div>
+          ))}
+        </Section>
+
+        <Section title={pick(C.conflicted, lang)}>
+          {conflicted.length === 0 && <Empty lang={lang} />}
+          {conflicted.map((c) => (
+            <div key={c.claimId} className="app-card mb-2">
+              <div className="text-[15px] font-medium text-white">{c.canonicalPredicate}</div>
+              <div className="text-[12px] text-white/70">{c.epistemicState}</div>
             </div>
           ))}
         </Section>
