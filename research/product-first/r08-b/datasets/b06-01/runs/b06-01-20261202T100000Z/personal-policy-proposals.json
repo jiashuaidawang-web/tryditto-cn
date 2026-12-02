@@ -1,0 +1,54 @@
+{
+  "rows": [
+    {
+      "policyProposalId": "pp__learn_u01__P1__f53a1f7674",
+      "ownerId": "learn_u01",
+      "oldPolicyVersion": "P1-illustrative-0.1",
+      "proposedPolicyVersion": "P1-personal-proposal-0.1",
+      "basePolicyId": "P1",
+      "oldWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "proposedWeights": {
+        "SIMILARITY": 19.0,
+        "COMPLEMENTARITY": 14.0,
+        "PREFERENCE_SATISFACTION": 48.0,
+        "COMPATIBILITY": 14.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "deltas": {
+        "PREFERENCE_SATISFACTION": 3,
+        "SIMILARITY": -1,
+        "COMPLEMENTARITY": -1,
+        "COMPATIBILITY": -1,
+        "SHARED_POSSIBILITY": 0
+      },
+      "changeReason": "user_confirmed_relation_need",
+      "sourceConfirmationRefs": [
+        "conf__evt__learn_u01__c4__EXPLICIT_INTEREST"
+      ],
+      "approvalStatus": "SYNTHETIC_APPROVED_RESEARCH_ONLY",
+      "constraintViolations": [],
+      "mayOverrideHardBoundary": false,
+      "mayWriteProduction": false,
+      "createdAt": "2026-12-05T10:00:00Z",
+      "layer": "PERSONAL_MATCHING_POLICY",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "replayDigest": "b6e8d2d337579be4226992e05ec09272f6e1d4eaaee7b5ac93bb7cbf85816fbc",
+      "approvedAt": "2026-12-05T10:00:00Z",
+      "approvalConfirmationRef": "conf__evt__learn_u01__c4__EXPLICIT_INTEREST"
+    }
+  ],
+  "count": 1,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

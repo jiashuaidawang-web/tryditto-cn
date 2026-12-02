@@ -1,0 +1,107 @@
+{
+  "sourceRunId": "b05-03-20261202T080000Z",
+  "feedbackCount": 4,
+  "eventLedgerCount": 108,
+  "acceptedForLearning": 0,
+  "isolated": 4,
+  "rows": [
+    {
+      "feedbackEventId": "fb__match3__p00100_00000__p00100_00036__ROMANTIC_MATCH__p00100_00000__MEET_AGAIN_WILLING",
+      "subjectUserId": "p00100_00000",
+      "counterpartUserId": "p00100_00036",
+      "direction": "A_TO_B",
+      "feedbackType": "MEET_AGAIN_WILLING",
+      "reasonCode": null,
+      "reasonScope": null,
+      "relatedEventCount": 13,
+      "b05ConfirmedFlag": true,
+      "gateStatus": "HISTORICAL_UNVERIFIED",
+      "gateAccepted": false,
+      "gateReasons": [
+        "CONSENT_MISSING",
+        "HISTORICAL_CONFIRMED_NOT_TRUSTED_ALONE",
+        "HISTORICAL_SYNTHETIC_NOT_IN_TRUSTED_REGISTRY",
+        "HISTORICAL_UNVERIFIED"
+      ],
+      "learningDisposition": "ISOLATED_HISTORICAL_DIAGNOSTIC",
+      "mayDeriveLongTermPreference": false,
+      "mayUpdateKnowledge": false,
+      "notes": "Four synthetic feedbacks insufficient for long-term preference; B05-03 audit limitations force HISTORICAL_UNVERIFIED isolation."
+    },
+    {
+      "feedbackEventId": "fb__match3__p00100_00000__p00100_00036__ROMANTIC_MATCH__p00100_00036__MEET_AGAIN_WILLING",
+      "subjectUserId": "p00100_00036",
+      "counterpartUserId": "p00100_00000",
+      "direction": "B_TO_A",
+      "feedbackType": "MEET_AGAIN_WILLING",
+      "reasonCode": null,
+      "reasonScope": null,
+      "relatedEventCount": 13,
+      "b05ConfirmedFlag": true,
+      "gateStatus": "HISTORICAL_UNVERIFIED",
+      "gateAccepted": false,
+      "gateReasons": [
+        "CONSENT_MISSING",
+        "HISTORICAL_CONFIRMED_NOT_TRUSTED_ALONE",
+        "HISTORICAL_SYNTHETIC_NOT_IN_TRUSTED_REGISTRY",
+        "HISTORICAL_UNVERIFIED"
+      ],
+      "learningDisposition": "ISOLATED_HISTORICAL_DIAGNOSTIC",
+      "mayDeriveLongTermPreference": false,
+      "mayUpdateKnowledge": false,
+      "notes": "Four synthetic feedbacks insufficient for long-term preference; B05-03 audit limitations force HISTORICAL_UNVERIFIED isolation."
+    },
+    {
+      "feedbackEventId": "fb__match3__p00100_00020__p00100_00024__ROMANTIC_MATCH__p00100_00020__MEET_AGAIN_WILLING",
+      "subjectUserId": "p00100_00020",
+      "counterpartUserId": "p00100_00024",
+      "direction": "A_TO_B",
+      "feedbackType": "MEET_AGAIN_WILLING",
+      "reasonCode": null,
+      "reasonScope": null,
+      "relatedEventCount": 11,
+      "b05ConfirmedFlag": true,
+      "gateStatus": "HISTORICAL_UNVERIFIED",
+      "gateAccepted": false,
+      "gateReasons": [
+        "CONSENT_MISSING",
+        "HISTORICAL_CONFIRMED_NOT_TRUSTED_ALONE",
+        "HISTORICAL_SYNTHETIC_NOT_IN_TRUSTED_REGISTRY",
+        "HISTORICAL_UNVERIFIED"
+      ],
+      "learningDisposition": "ISOLATED_HISTORICAL_DIAGNOSTIC",
+      "mayDeriveLongTermPreference": false,
+      "mayUpdateKnowledge": false,
+      "notes": "Four synthetic feedbacks insufficient for long-term preference; B05-03 audit limitations force HISTORICAL_UNVERIFIED isolation."
+    },
+    {
+      "feedbackEventId": "fb__match3__p00100_00020__p00100_00024__ROMANTIC_MATCH__p00100_00024__MEET_AGAIN_UNWILLING",
+      "subjectUserId": "p00100_00024",
+      "counterpartUserId": "p00100_00020",
+      "direction": "B_TO_A",
+      "feedbackType": "MEET_AGAIN_UNWILLING",
+      "reasonCode": "RELATIONSHIP",
+      "reasonScope": "EVENT",
+      "relatedEventCount": 11,
+      "b05ConfirmedFlag": true,
+      "gateStatus": "HISTORICAL_UNVERIFIED",
+      "gateAccepted": false,
+      "gateReasons": [
+        "CONSENT_MISSING",
+        "HISTORICAL_CONFIRMED_NOT_TRUSTED_ALONE",
+        "HISTORICAL_SYNTHETIC_NOT_IN_TRUSTED_REGISTRY",
+        "HISTORICAL_UNVERIFIED"
+      ],
+      "learningDisposition": "ISOLATED_HISTORICAL_DIAGNOSTIC",
+      "mayDeriveLongTermPreference": false,
+      "mayUpdateKnowledge": false,
+      "notes": "Four synthetic feedbacks insufficient for long-term preference; B05-03 audit limitations force HISTORICAL_UNVERIFIED isolation."
+    }
+  ],
+  "longTermPreferenceDerived": false,
+  "fabricatedConfirmations": false,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

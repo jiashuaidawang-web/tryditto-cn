@@ -1,0 +1,817 @@
+{
+  "plans": [
+    {
+      "ownerId": "learn_u01",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u01__c1__MUTUAL_ACCEPT"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u01"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "dc41c79c6d26ec13005b4bda2a6947ab160bd96335dc4aee3531f6f11ba87ef2"
+    },
+    {
+      "ownerId": "learn_u01",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 2,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [
+        "taste.communication_preference"
+      ],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "KNOWLEDGE_CHANGED",
+          "ownerId": "learn_u01",
+          "affectedFeatures": [
+            "taste.communication_preference"
+          ]
+        }
+      ],
+      "reusableCaches": [],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "1bab581495c5f25aeed004e093faf886db099657568d55a1b14887be5c09ad63"
+    },
+    {
+      "ownerId": "learn_u01",
+      "priorKnowledgeVersion": 2,
+      "newKnowledgeVersion": 2,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u01__c3__MEET_AGAIN_WILLING"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u01"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "348aa797ed7b019fd6ae08c6b0005790927710e6d8a664e73d0a7d187673b2c6"
+    },
+    {
+      "ownerId": "learn_u01",
+      "priorKnowledgeVersion": 2,
+      "newKnowledgeVersion": 3,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [
+        "taste.communication_preference"
+      ],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "KNOWLEDGE_CHANGED",
+          "ownerId": "learn_u01",
+          "affectedFeatures": [
+            "taste.communication_preference"
+          ]
+        }
+      ],
+      "reusableCaches": [],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "c7283e98b52e44d8326a84b8749d9efb98d04cce57a8777853060046cfe402de"
+    },
+    {
+      "ownerId": "learn_u02",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u02__c1__DATE_COMPLETED"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u02"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "40397bad28c509e6feadb7691ee6f2a5e1dd88ab6184c1d9049f41452b17f770"
+    },
+    {
+      "ownerId": "learn_u02",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 2,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [
+        "taste.complementarity_preference"
+      ],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "KNOWLEDGE_CHANGED",
+          "ownerId": "learn_u02",
+          "affectedFeatures": [
+            "taste.complementarity_preference"
+          ]
+        }
+      ],
+      "reusableCaches": [],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "b40362ddc0d7e758e922936ecbeb85cb734a84736d038739ec3e0da26cbd1416"
+    },
+    {
+      "ownerId": "learn_u02",
+      "priorKnowledgeVersion": 2,
+      "newKnowledgeVersion": 2,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u02__c3__MEET_AGAIN_WILLING"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u02"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "edc9e94b043dc2653705596e685bf54e93c703acb637186b04dbfa97247081d7"
+    },
+    {
+      "ownerId": "learn_u03",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u03__c1__MEET_AGAIN_WILLING"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u03"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "b15068661bccb1a04f4b1dc14b891eac7ecce397f83a54c53e6c129922a6d5e7"
+    },
+    {
+      "ownerId": "learn_u03",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u03__c2__MEET_AGAIN_WILLING"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u03"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "ad11bef288414cbfc1d818dc39fe0da90471a7866ffeb94dc345a6ef80920734"
+    },
+    {
+      "ownerId": "learn_u03",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u03__c3__MUTUAL_ACCEPT"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u03"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "16476902b462b84f37fab2aa448b8373310d8722f89369c8807d25eaf24b1c5c"
+    },
+    {
+      "ownerId": "learn_u04",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u04__c1__MEET_AGAIN_UNWILLING"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u04"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "5c6bbd40786ea2ad9bd49a02e4e06d2ade5d6bce056b1470babbe62115c21f19"
+    },
+    {
+      "ownerId": "learn_u04",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u04__c3__NO_REPLY"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u04"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "40dce1282d161d9cf4aa3d2c0e5cfa81946e1d9d60b91fc58170a86bc7814daf"
+    },
+    {
+      "ownerId": "learn_u05",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u05__c1__DATE_CANCELLED"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u05"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "d9e8947739bba79d1253b8b21d31d2049bac0acd654ebf11fa55ffc260b826d1"
+    },
+    {
+      "ownerId": "learn_u05",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u05__c2__TIME_CONFLICT"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u05"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "dd2f86748b85135ea2b360d52cae5195841949ac20d9ab73e918b8df2ef33a2f"
+    },
+    {
+      "ownerId": "learn_u05",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u05__c3__MEET_AGAIN_WILLING"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u05"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "bf6859a5805392f22b3ba87c8a34ca9bbc5f98c62c1652fd26ced6f03e4e23e5"
+    },
+    {
+      "ownerId": "learn_u06",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u06__c1__ONE_SIDED_ACCEPT"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u06"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "95381bc8c4eabd9e5d48ec312280b6102141be0b1a798a454013f3db031d9c1f"
+    },
+    {
+      "ownerId": "learn_u06",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u06__c3__TIMEOUT"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u06"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "c8bb8a4d9793cf097d2889bd6cc0e034366db821fb7eb46775fa99876d062a25"
+    },
+    {
+      "ownerId": "learn_u06",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u06__c4__NO_EXPOSURE"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u06"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "5dfa54a36c1188950c9dde6eac9e53a63a64f4d76ea21edf0320cd8224e7958c"
+    },
+    {
+      "ownerId": "learn_u07",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u07__c3__MEET_AGAIN_WILLING"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u07"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "35ab3b70b2f48e1953e9c9f1958eb6ebdcc70d67c544db671f8da3eb3640bf98"
+    },
+    {
+      "ownerId": "learn_u08",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u08__c1__MEET_AGAIN_WILLING"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u08"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "3f1f9d19856108efe56557ba8a896fb3e7cadc80d8ea0096baa03a765173a2e0"
+    },
+    {
+      "ownerId": "learn_u08",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 2,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [
+        "taste.activity_preference"
+      ],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "KNOWLEDGE_CHANGED",
+          "ownerId": "learn_u08",
+          "affectedFeatures": [
+            "taste.activity_preference"
+          ]
+        }
+      ],
+      "reusableCaches": [],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "3937e0e945ff38c6d320f3d773761a8f9f10d28bd00742550f6937856a870c55"
+    },
+    {
+      "ownerId": "learn_u08",
+      "priorKnowledgeVersion": 2,
+      "newKnowledgeVersion": 2,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u08__c3__MEET_AGAIN_WILLING"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u08"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "ecd682c4c91b3c3794e305587724bacc0ebad4b53bab35fb8391b919b89a3ec4"
+    },
+    {
+      "ownerId": "learn_u08",
+      "priorKnowledgeVersion": 2,
+      "newKnowledgeVersion": 3,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [
+        "taste.activity_preference"
+      ],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "KNOWLEDGE_CHANGED",
+          "ownerId": "learn_u08",
+          "affectedFeatures": [
+            "taste.activity_preference"
+          ]
+        }
+      ],
+      "reusableCaches": [],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "1a7c4241dec49ae08f898d81096ac1145917700e67070da211f43be919f67816"
+    },
+    {
+      "ownerId": "learn_u09",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 2,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [
+        "taste.communication_preference"
+      ],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "KNOWLEDGE_CHANGED",
+          "ownerId": "learn_u09",
+          "affectedFeatures": [
+            "taste.communication_preference"
+          ]
+        }
+      ],
+      "reusableCaches": [],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "e498f7aeba3041cff3e567433bcd88f7fe2774f95551e890fd9d274972e1ffce"
+    },
+    {
+      "ownerId": "learn_u09",
+      "priorKnowledgeVersion": 2,
+      "newKnowledgeVersion": 2,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u09__c1__EXPLICIT_INTEREST",
+        "mem__evt__learn_u09__c2__MEET_AGAIN_WILLING"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": true,
+      "invalidations": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "CONSENT_REVOKED",
+          "ownerId": "learn_u09",
+          "affectedFeatures": []
+        },
+        {
+          "cacheClass": "LEARNING_CONSUMPTION",
+          "reason": "CONSENT_REVOKED",
+          "ownerId": "learn_u09",
+          "affectedFeatures": [
+            "ALL_PERSONAL_LEARNING"
+          ]
+        }
+      ],
+      "reusableCaches": [],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "51f33f43eb174d17d29ffbc6851d002f8437df687e64e81ba3a111aafaca019f"
+    },
+    {
+      "ownerId": "learn_u10",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u10__c1__MEET_AGAIN_WILLING"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u10"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "bc2fa4a7e05e185097cbfd095320d5125c03fc517aadac1857a5f5544f4710c0"
+    },
+    {
+      "ownerId": "learn_u10",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u10__c2__DATE_COMPLETED"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u10"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "bd60f71864ab354c0d889accf4bd4a900a8a2651c43972d7e3a5c470997827d0"
+    },
+    {
+      "ownerId": "learn_u10",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u10__c3__MEET_AGAIN_WILLING"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u10"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "c0f6309286d5d7d486ffeb279cb8f9fe72ef36669431656196af0cae1883352e"
+    },
+    {
+      "ownerId": "learn_u10",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u10__c4__MUTUAL_ACCEPT"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u10"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "b783b8ae603c3dbd5ae29325cdf416759b2553ae3556bb70e9856d297fa10145"
+    },
+    {
+      "ownerId": "learn_u10",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 1,
+      "personaEmbeddingUpdates": [],
+      "tasteEmbeddingUpdates": [],
+      "experienceEmbeddingUpdates": [],
+      "memoryOnlyNoEmbedding": [
+        "mem__evt__learn_u10__c5__MEET_AGAIN_WILLING"
+      ],
+      "realEmbeddingCalls": 0,
+      "consentRevokedInvalidation": false,
+      "invalidations": [],
+      "reusableCaches": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE",
+          "ownerId": "learn_u10"
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "planDigest": "80189d530091ed53d48555bc565be8bf14f4e15512d4e9f6dea7cfd3bc84776d"
+    }
+  ],
+  "count": 30,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

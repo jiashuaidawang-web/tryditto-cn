@@ -1,0 +1,27 @@
+{
+  "document": "B06-02 Global Learning Input Contract",
+  "fromStage": "B06-01",
+  "provides": [
+    "governedEventAndKnowledgeVersionContracts",
+    "personalLearningEvents",
+    "explicitFeedbackScopes",
+    "perUserLearningConsent",
+    "historicalMatchingSnapshots",
+    "observationWindowsAndTimeFields",
+    "maturityPlaceholders",
+    "historicalPolicyChanges",
+    "syntheticFeedbackSourceAndLimits",
+    "learningLineage"
+  ],
+  "doesNotAuthorize": [
+    "treatPersonalLearningAsRealTrainingCorpus",
+    "globalTrainingWithoutIndependentPurposeConsent",
+    "backfillFutureKnowledgeIntoPastMatchingFeatures"
+  ],
+  "runId": "b06-01-20261202T100000Z",
+  "usableAsTrainingData": false,
+  "requiresIndependentGlobalTrainingConsent": true,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "synthetic": true
+}

@@ -1,0 +1,741 @@
+{
+  "fixtureVersion": "b06-01-trajectories-0.1",
+  "trajectoryCount": 10,
+  "distinctFromB05Historical": true,
+  "usableAsTrainingData": false,
+  "trajectories": [
+    {
+      "trajectoryId": "traj_comm_pref",
+      "ownerId": "learn_u01",
+      "theme": "gradual_confirm_communication_preference",
+      "initialPolicyId": "P1",
+      "initialSemantic": {},
+      "hardBoundaries": [
+        {
+          "dimension": "COMPATIBILITY",
+          "blocks": true,
+          "label": "no_smoking_partner"
+        }
+      ],
+      "cycles": [
+        {
+          "cycle": 1,
+          "matchId": "m_learn_u01_1",
+          "counterpartUserId": "cand_a",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MUTUAL_ACCEPT",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-02T10:00:00Z"
+        },
+        {
+          "cycle": 2,
+          "matchId": "m_learn_u01_2",
+          "counterpartUserId": "cand_b",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "COMMUNICATION_EXPERIENCE",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": {
+            "feature": "taste.communication_preference",
+            "value": "deep_conversation",
+            "polarity": "POSITIVE",
+            "scope": "GENERAL"
+          },
+          "explicitCorrection": false,
+          "userDecision": "CONFIRM",
+          "policyDelta": null,
+          "occurredAt": "2026-12-03T10:00:00Z"
+        },
+        {
+          "cycle": 3,
+          "matchId": "m_learn_u01_3",
+          "counterpartUserId": "cand_c",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MEET_AGAIN_WILLING",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-04T10:00:00Z"
+        },
+        {
+          "cycle": 4,
+          "matchId": "m_learn_u01_4",
+          "counterpartUserId": "cand_d",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "EXPLICIT_INTEREST",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": {
+            "feature": "taste.communication_preference",
+            "value": "deep_conversation",
+            "polarity": "POSITIVE",
+            "scope": "GENERAL"
+          },
+          "explicitCorrection": false,
+          "userDecision": "CONFIRM",
+          "policyDelta": {
+            "PREFERENCE_SATISFACTION": 3,
+            "SIMILARITY": -1,
+            "COMPLEMENTARITY": -1,
+            "COMPATIBILITY": -1,
+            "SHARED_POSSIBILITY": 0
+          },
+          "occurredAt": "2026-12-05T10:00:00Z"
+        }
+      ]
+    },
+    {
+      "trajectoryId": "traj_complement",
+      "ownerId": "learn_u02",
+      "theme": "gradual_confirm_complementarity_preference",
+      "initialPolicyId": "P3",
+      "initialSemantic": {},
+      "hardBoundaries": [],
+      "cycles": [
+        {
+          "cycle": 1,
+          "matchId": "m_learn_u02_1",
+          "counterpartUserId": "cand_a",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "DATE_COMPLETED",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-02T10:00:00Z"
+        },
+        {
+          "cycle": 2,
+          "matchId": "m_learn_u02_2",
+          "counterpartUserId": "cand_b",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MEET_AGAIN_WILLING",
+          "reasonCode": "COMPLEMENTARY_SKILL",
+          "reasonScope": "PREFERENCE",
+          "observedValue": true,
+          "explicitPreference": {
+            "feature": "taste.complementarity_preference",
+            "value": "skill_complement",
+            "polarity": "POSITIVE",
+            "scope": "GENERAL"
+          },
+          "explicitCorrection": false,
+          "userDecision": "CONFIRM",
+          "policyDelta": null,
+          "occurredAt": "2026-12-03T11:00:00Z"
+        },
+        {
+          "cycle": 3,
+          "matchId": "m_learn_u02_3",
+          "counterpartUserId": "cand_c",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MEET_AGAIN_WILLING",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-04T11:00:00Z"
+        }
+      ]
+    },
+    {
+      "trajectoryId": "traj_positive_no_reason",
+      "ownerId": "learn_u03",
+      "theme": "positive_outcome_without_specific_reason",
+      "initialPolicyId": "P1",
+      "initialSemantic": {},
+      "hardBoundaries": [],
+      "cycles": [
+        {
+          "cycle": 1,
+          "matchId": "m_learn_u03_1",
+          "counterpartUserId": "cand_a",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MEET_AGAIN_WILLING",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-02T10:00:00Z"
+        },
+        {
+          "cycle": 2,
+          "matchId": "m_learn_u03_2",
+          "counterpartUserId": "cand_b",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MEET_AGAIN_WILLING",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-03T12:00:00Z"
+        },
+        {
+          "cycle": 3,
+          "matchId": "m_learn_u03_3",
+          "counterpartUserId": "cand_c",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MUTUAL_ACCEPT",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-04T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "trajectoryId": "traj_negative_no_reason",
+      "ownerId": "learn_u04",
+      "theme": "negative_outcome_without_specific_reason",
+      "initialPolicyId": "P1",
+      "initialSemantic": {},
+      "hardBoundaries": [],
+      "cycles": [
+        {
+          "cycle": 1,
+          "matchId": "m_learn_u04_1",
+          "counterpartUserId": "cand_a",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MEET_AGAIN_UNWILLING",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": false,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-02T10:00:00Z"
+        },
+        {
+          "cycle": 2,
+          "matchId": "m_learn_u04_2",
+          "counterpartUserId": "cand_b",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "ONE_SIDED_REJECT",
+          "reasonCode": "UNKNOWN",
+          "reasonScope": null,
+          "observedValue": false,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-03T12:00:00Z"
+        },
+        {
+          "cycle": 3,
+          "matchId": "m_learn_u04_3",
+          "counterpartUserId": "cand_c",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "NO_REPLY",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": null,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-04T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "trajectoryId": "traj_time_conflict",
+      "ownerId": "learn_u05",
+      "theme": "time_conflict_not_relationship_failure",
+      "initialPolicyId": "P2",
+      "initialSemantic": {},
+      "hardBoundaries": [],
+      "cycles": [
+        {
+          "cycle": 1,
+          "matchId": "m_learn_u05_1",
+          "counterpartUserId": "cand_a",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "DATE_CANCELLED",
+          "reasonCode": "TIME_FEASIBILITY",
+          "reasonScope": "EVENT",
+          "observedValue": false,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-02T10:00:00Z"
+        },
+        {
+          "cycle": 2,
+          "matchId": "m_learn_u05_2",
+          "counterpartUserId": "cand_b",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "TIME_CONFLICT",
+          "reasonCode": "TIME_FEASIBILITY",
+          "reasonScope": "EVENT",
+          "observedValue": false,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-03T13:00:00Z"
+        },
+        {
+          "cycle": 3,
+          "matchId": "m_learn_u05_3",
+          "counterpartUserId": "cand_c",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MEET_AGAIN_WILLING",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-04T13:00:00Z"
+        }
+      ]
+    },
+    {
+      "trajectoryId": "traj_one_sided",
+      "ownerId": "learn_u06",
+      "theme": "one_sided_feedback",
+      "initialPolicyId": "P1",
+      "initialSemantic": {},
+      "hardBoundaries": [],
+      "cycles": [
+        {
+          "cycle": 1,
+          "matchId": "m_learn_u06_1",
+          "counterpartUserId": "cand_a",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "ONE_SIDED_ACCEPT",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-02T10:00:00Z"
+        },
+        {
+          "cycle": 2,
+          "matchId": "m_learn_u06_2",
+          "counterpartUserId": "cand_b",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "ONE_SIDED_REJECT",
+          "reasonCode": "RELATIONSHIP",
+          "reasonScope": "EVENT",
+          "observedValue": false,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-03T14:00:00Z"
+        },
+        {
+          "cycle": 3,
+          "matchId": "m_learn_u06_3",
+          "counterpartUserId": "cand_c",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "TIMEOUT",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": null,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-04T14:00:00Z"
+        },
+        {
+          "cycle": 4,
+          "matchId": "m_learn_u06_4",
+          "counterpartUserId": "cand_d",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "NO_EXPOSURE",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": null,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-05T14:00:00Z"
+        }
+      ]
+    },
+    {
+      "trajectoryId": "traj_reject_hypothesis",
+      "ownerId": "learn_u07",
+      "theme": "user_rejects_system_preference_hypothesis",
+      "initialPolicyId": "P1",
+      "initialSemantic": {},
+      "hardBoundaries": [],
+      "cycles": [
+        {
+          "cycle": 1,
+          "matchId": "m_learn_u07_1",
+          "counterpartUserId": "cand_a",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MEET_AGAIN_UNWILLING",
+          "reasonCode": "RELATIONSHIP",
+          "reasonScope": "EVENT",
+          "observedValue": false,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-02T10:00:00Z"
+        },
+        {
+          "cycle": 2,
+          "matchId": "m_learn_u07_2",
+          "counterpartUserId": "cand_b",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "COMMUNICATION_EXPERIENCE",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": {
+            "feature": "taste.activity_preference",
+            "value": "outdoor",
+            "polarity": "POSITIVE",
+            "scope": "GENERAL"
+          },
+          "explicitCorrection": false,
+          "userDecision": "REJECT",
+          "policyDelta": null,
+          "occurredAt": "2026-12-03T15:00:00Z"
+        },
+        {
+          "cycle": 3,
+          "matchId": "m_learn_u07_3",
+          "counterpartUserId": "cand_c",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MEET_AGAIN_WILLING",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-04T15:00:00Z"
+        }
+      ]
+    },
+    {
+      "trajectoryId": "traj_revise_preference",
+      "ownerId": "learn_u08",
+      "theme": "user_revises_previously_confirmed_preference",
+      "initialPolicyId": "P1",
+      "initialSemantic": {
+        "stable": {
+          "taste.activity_preference": {
+            "value": "indoor",
+            "validFrom": "2026-11-01T00:00:00Z",
+            "recordedAt": "2026-11-01T00:00:00Z",
+            "scope": "GENERAL"
+          }
+        }
+      },
+      "hardBoundaries": [],
+      "cycles": [
+        {
+          "cycle": 1,
+          "matchId": "m_learn_u08_1",
+          "counterpartUserId": "cand_a",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MEET_AGAIN_WILLING",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-02T10:00:00Z"
+        },
+        {
+          "cycle": 2,
+          "matchId": "m_learn_u08_2",
+          "counterpartUserId": "cand_b",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "EXPLICIT_INTEREST",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": {
+            "feature": "taste.activity_preference",
+            "value": "outdoor",
+            "polarity": "POSITIVE",
+            "scope": "GENERAL"
+          },
+          "explicitCorrection": true,
+          "userDecision": "REVISE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-03T16:00:00Z"
+        },
+        {
+          "cycle": 3,
+          "matchId": "m_learn_u08_3",
+          "counterpartUserId": "cand_c",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MEET_AGAIN_WILLING",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-04T16:00:00Z"
+        },
+        {
+          "cycle": 4,
+          "matchId": "m_learn_u08_4",
+          "counterpartUserId": "cand_d",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "EXPLICIT_INTEREST",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": {
+            "feature": "taste.activity_preference",
+            "value": "outdoor",
+            "polarity": "POSITIVE",
+            "scope": "WEEKEND_ONLY"
+          },
+          "explicitCorrection": false,
+          "userDecision": "CONFIRM",
+          "policyDelta": null,
+          "occurredAt": "2026-12-05T16:00:00Z"
+        }
+      ]
+    },
+    {
+      "trajectoryId": "traj_revoke_consent",
+      "ownerId": "learn_u09",
+      "theme": "user_revokes_personal_learning_consent",
+      "initialPolicyId": "P1",
+      "initialSemantic": {},
+      "hardBoundaries": [],
+      "cycles": [
+        {
+          "cycle": 1,
+          "matchId": "m_learn_u09_1",
+          "counterpartUserId": "cand_a",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "EXPLICIT_INTEREST",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": {
+            "feature": "taste.communication_preference",
+            "value": "light_chat",
+            "polarity": "POSITIVE",
+            "scope": "GENERAL"
+          },
+          "explicitCorrection": false,
+          "userDecision": "CONFIRM",
+          "policyDelta": null,
+          "occurredAt": "2026-12-02T10:00:00Z"
+        },
+        {
+          "cycle": 2,
+          "matchId": "m_learn_u09_2",
+          "counterpartUserId": "cand_b",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MEET_AGAIN_WILLING",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "REVOKE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-03T17:00:00Z"
+        },
+        {
+          "cycle": 3,
+          "matchId": "m_learn_u09_3",
+          "counterpartUserId": "cand_c",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "EXPLICIT_INTEREST",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": {
+            "feature": "taste.activity_preference",
+            "value": "outdoor",
+            "polarity": "POSITIVE",
+            "scope": "GENERAL"
+          },
+          "explicitCorrection": false,
+          "userDecision": "CONFIRM",
+          "policyDelta": null,
+          "occurredAt": "2026-12-04T17:00:00Z"
+        }
+      ]
+    },
+    {
+      "trajectoryId": "traj_stable",
+      "ownerId": "learn_u10",
+      "theme": "stable_preference_user",
+      "initialPolicyId": "P2",
+      "initialSemantic": {
+        "stable": {
+          "taste.communication_preference": {
+            "value": "deep_conversation",
+            "validFrom": "2026-10-01T00:00:00Z",
+            "recordedAt": "2026-10-01T00:00:00Z",
+            "scope": "GENERAL"
+          }
+        }
+      },
+      "hardBoundaries": [],
+      "cycles": [
+        {
+          "cycle": 1,
+          "matchId": "m_learn_u10_1",
+          "counterpartUserId": "cand_a",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MEET_AGAIN_WILLING",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-02T10:00:00Z"
+        },
+        {
+          "cycle": 2,
+          "matchId": "m_learn_u10_2",
+          "counterpartUserId": "cand_b",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "DATE_COMPLETED",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-03T18:00:00Z"
+        },
+        {
+          "cycle": 3,
+          "matchId": "m_learn_u10_3",
+          "counterpartUserId": "cand_c",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MEET_AGAIN_WILLING",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-04T18:00:00Z"
+        },
+        {
+          "cycle": 4,
+          "matchId": "m_learn_u10_4",
+          "counterpartUserId": "cand_d",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MUTUAL_ACCEPT",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-05T18:00:00Z"
+        },
+        {
+          "cycle": 5,
+          "matchId": "m_learn_u10_5",
+          "counterpartUserId": "cand_e",
+          "direction": "A_TO_B",
+          "purpose": "ROMANTIC_MATCH",
+          "feedbackType": "MEET_AGAIN_WILLING",
+          "reasonCode": null,
+          "reasonScope": null,
+          "observedValue": true,
+          "explicitPreference": null,
+          "explicitCorrection": false,
+          "userDecision": "NONE",
+          "policyDelta": null,
+          "occurredAt": "2026-12-06T18:00:00Z"
+        }
+      ]
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "synthetic": true
+}

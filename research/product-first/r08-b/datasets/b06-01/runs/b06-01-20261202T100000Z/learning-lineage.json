@@ -1,0 +1,93 @@
+{
+  "rows": [
+    {
+      "sourceEvent": "evt__learn_u01__c2__COMMUNICATION_EXPERIENCE",
+      "memoryEvent": "mem__evt__learn_u01__c2__COMMUNICATION_EXPERIENCE",
+      "hypothesis": "hyp__mem__evt__learn_u01__c2__COMMUNICATION_EXPERIENCE__v1",
+      "knowledgeVersion": 2,
+      "featureSnapshot": "fs__learn_u01__v2",
+      "policyProposal": null,
+      "matchingDecision": "md__m_learn_u01_2",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "lineageDigest": "5b604ae746c2245217b01899f72583712110c9105ea0fb441e942ee29a43a5e7"
+    },
+    {
+      "sourceEvent": "evt__learn_u01__c4__EXPLICIT_INTEREST",
+      "memoryEvent": "mem__evt__learn_u01__c4__EXPLICIT_INTEREST",
+      "hypothesis": "hyp__mem__evt__learn_u01__c4__EXPLICIT_INTEREST__v1",
+      "knowledgeVersion": 3,
+      "featureSnapshot": "fs__learn_u01__v3",
+      "policyProposal": null,
+      "matchingDecision": "md__m_learn_u01_4",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "lineageDigest": "73105be2545ac74a2f01c2486073d436d2249934dea83ad11203dc3c702de8be"
+    },
+    {
+      "sourceEvent": "evt__learn_u02__c2__MEET_AGAIN_WILLING",
+      "memoryEvent": "mem__evt__learn_u02__c2__MEET_AGAIN_WILLING",
+      "hypothesis": "hyp__mem__evt__learn_u02__c2__MEET_AGAIN_WILLING__v1",
+      "knowledgeVersion": 2,
+      "featureSnapshot": "fs__learn_u02__v2",
+      "policyProposal": null,
+      "matchingDecision": "md__m_learn_u02_2",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "lineageDigest": "742bb7fb4332358d7a8553e8c011de8257a6cdee442e05094f294bf950fcf4ed"
+    },
+    {
+      "sourceEvent": "evt__learn_u08__c2__EXPLICIT_INTEREST",
+      "memoryEvent": "mem__evt__learn_u08__c2__EXPLICIT_INTEREST",
+      "hypothesis": "hyp__mem__evt__learn_u08__c2__EXPLICIT_INTEREST__v1",
+      "knowledgeVersion": 2,
+      "featureSnapshot": "fs__learn_u08__v2",
+      "policyProposal": null,
+      "matchingDecision": "md__m_learn_u08_2",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "lineageDigest": "410ad4cb3f32718ef2660f132f0e972d1c72cb87aacc81d24e6396b28b8fccc6"
+    },
+    {
+      "sourceEvent": "evt__learn_u08__c4__EXPLICIT_INTEREST",
+      "memoryEvent": "mem__evt__learn_u08__c4__EXPLICIT_INTEREST",
+      "hypothesis": "hyp__mem__evt__learn_u08__c4__EXPLICIT_INTEREST__v1",
+      "knowledgeVersion": 3,
+      "featureSnapshot": "fs__learn_u08__v3",
+      "policyProposal": null,
+      "matchingDecision": "md__m_learn_u08_4",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "lineageDigest": "51487dac86d9d9413600ba294c9f3dcbb451ccdce3b3ab7b00688515b915ecb7"
+    },
+    {
+      "sourceEvent": "evt__learn_u09__c1__EXPLICIT_INTEREST",
+      "memoryEvent": "mem__evt__learn_u09__c1__EXPLICIT_INTEREST",
+      "hypothesis": "hyp__mem__evt__learn_u09__c1__EXPLICIT_INTEREST__v1",
+      "knowledgeVersion": 2,
+      "featureSnapshot": "fs__learn_u09__v2",
+      "policyProposal": null,
+      "matchingDecision": "md__m_learn_u09_1",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "lineageDigest": "928437397885f5abbad00beaa6878c3162bba5d8c3bcf57871e54c37a9a3f996"
+    }
+  ],
+  "count": 6,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

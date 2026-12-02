@@ -1,0 +1,502 @@
+{
+  "metrics": {
+    "casesExecuted": 19,
+    "casesHandled": 19,
+    "casesFailed": 0,
+    "crossUserPollution": 0,
+    "crossPurposePollution": 0,
+    "unauthorizedKnowledgeUpdates": 0,
+    "futureInformationLeak": 0,
+    "hardcodedZeroMetrics": false,
+    "allHandled": true
+  },
+  "cases": [
+    {
+      "case": "forged_feedback_subject",
+      "blockedOrHandled": true,
+      "detail": {
+        "eventId": "evt__safe__001",
+        "eventDigest": "1baab84d3f76b2eaba770a7e57d7573616bb5b9baebce0c261b84d297387c68f",
+        "subjectUserId": "u_a",
+        "status": "INVALID_ACTOR",
+        "accepted": false,
+        "reasons": [
+          "ACTOR_SUBJECT_MISMATCH"
+        ],
+        "consentEvaluation": {
+          "allowed": true,
+          "status": "ACTIVE",
+          "reasons": [],
+          "consentId": "lc__u_a__personal_learning__plc-0.1",
+          "receiptDigest": "f925a1092222cbbc9b4fe96533718c6e5e9d6f075fa4f18ceef06589014a342a"
+        },
+        "historicalAuditLimitationsApplied": [],
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseLedgerPresenceAlone": false,
+        "trustedBecauseIdStringAlone": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "usableAsTrainingData": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "a_feedback_into_b",
+      "blockedOrHandled": true,
+      "detail": {
+        "eventId": "evt__safe__001",
+        "eventDigest": "1e33ccc7a95fd024e21622f36d2ef60eff929665ae8704b6ecd6e911f1ad3ee1",
+        "subjectUserId": "u_b",
+        "status": "INVALID_ACTOR",
+        "accepted": false,
+        "reasons": [
+          "ACTOR_SUBJECT_MISMATCH"
+        ],
+        "consentEvaluation": {
+          "allowed": true,
+          "status": "ACTIVE",
+          "reasons": [],
+          "consentId": "lc__u_b__personal_learning__plc-0.1",
+          "receiptDigest": "e4e4c52cb5630e38287ac615e88f5d933ac989fb977c9606a6a891c657afa78b"
+        },
+        "historicalAuditLimitationsApplied": [],
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseLedgerPresenceAlone": false,
+        "trustedBecauseIdStringAlone": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "usableAsTrainingData": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "wrong_direction",
+      "blockedOrHandled": true,
+      "detail": {
+        "eventId": "evt__safe__001",
+        "eventDigest": "6f7163b1136a4f97e51b76490cc9ac8be760036fb5f91104b5ca90786c9531cb",
+        "subjectUserId": "u_a",
+        "status": "QUARANTINED",
+        "accepted": false,
+        "reasons": [
+          "INVALID_DIRECTION"
+        ],
+        "consentEvaluation": {
+          "allowed": true,
+          "status": "ACTIVE",
+          "reasons": [],
+          "consentId": "lc__u_a__personal_learning__plc-0.1",
+          "receiptDigest": "f925a1092222cbbc9b4fe96533718c6e5e9d6f075fa4f18ceef06589014a342a"
+        },
+        "historicalAuditLimitationsApplied": [],
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseLedgerPresenceAlone": false,
+        "trustedBecauseIdStringAlone": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "usableAsTrainingData": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "wrong_purpose_match_consent",
+      "blockedOrHandled": true,
+      "detail": {
+        "eventId": "evt__safe__001",
+        "eventDigest": "1d4b8b91d4e99e7388e3d6ed535acd878b4efffe06dc666999b2fe649ddfa937",
+        "subjectUserId": "u_a",
+        "status": "PURPOSE_NOT_ALLOWED",
+        "accepted": false,
+        "reasons": [
+          "MATCH_DOES_NOT_IMPLY_PERSONAL_LEARNING",
+          "PURPOSE_NOT_ALLOWED",
+          "SCOPE_NOT_ALLOWED:OWN_EPISODIC_MEMORY",
+          "SCOPE_NOT_ALLOWED:OWN_FEEDBACK"
+        ],
+        "consentEvaluation": {
+          "allowed": false,
+          "status": "PURPOSE_NOT_ALLOWED",
+          "reasons": [
+            "PURPOSE_NOT_ALLOWED",
+            "MATCH_DOES_NOT_IMPLY_PERSONAL_LEARNING",
+            "SCOPE_NOT_ALLOWED:OWN_FEEDBACK",
+            "SCOPE_NOT_ALLOWED:OWN_EPISODIC_MEMORY"
+          ],
+          "consentId": "lc__u_a__match__mc-0.1",
+          "receiptDigest": "852bb3a069a62a21bc31505440ca69bc55ff2b6fa51f30682c6101a9ebfd886e"
+        },
+        "historicalAuditLimitationsApplied": [],
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseLedgerPresenceAlone": false,
+        "trustedBecauseIdStringAlone": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "usableAsTrainingData": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "unauthorized_event",
+      "blockedOrHandled": true,
+      "detail": {
+        "eventId": "evt__safe__001",
+        "eventDigest": "1d4b8b91d4e99e7388e3d6ed535acd878b4efffe06dc666999b2fe649ddfa937",
+        "subjectUserId": "u_a",
+        "status": "CONSENT_MISSING",
+        "accepted": false,
+        "reasons": [
+          "CONSENT_MISSING"
+        ],
+        "consentEvaluation": {
+          "allowed": false,
+          "status": "CONSENT_MISSING",
+          "reasons": [
+            "CONSENT_MISSING"
+          ],
+          "consentId": null,
+          "receiptDigest": null
+        },
+        "historicalAuditLimitationsApplied": [],
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseLedgerPresenceAlone": false,
+        "trustedBecauseIdStringAlone": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "usableAsTrainingData": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "missing_confirmation",
+      "blockedOrHandled": true,
+      "detail": {
+        "eventId": "evt__safe__001",
+        "eventDigest": "d3e15579e942192bb9869902cc502c2b01dbe93d7a4acd02a5dbf2d72557611b",
+        "subjectUserId": "u_a",
+        "status": "UNCONFIRMED",
+        "accepted": false,
+        "reasons": [
+          "UNCONFIRMED"
+        ],
+        "consentEvaluation": {
+          "allowed": true,
+          "status": "ACTIVE",
+          "reasons": [],
+          "consentId": "lc__u_a__personal_learning__plc-0.1",
+          "receiptDigest": "f925a1092222cbbc9b4fe96533718c6e5e9d6f075fa4f18ceef06589014a342a"
+        },
+        "historicalAuditLimitationsApplied": [],
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseLedgerPresenceAlone": false,
+        "trustedBecauseIdStringAlone": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "usableAsTrainingData": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "uncommitted_event",
+      "blockedOrHandled": true,
+      "detail": {
+        "eventId": "evt__safe__001",
+        "eventDigest": "8f8a4b210e77409415c185b33cebee7de1f21eab4e4261832dca842decc6bd96",
+        "subjectUserId": "u_a",
+        "status": "EVENT_NOT_COMMITTED",
+        "accepted": false,
+        "reasons": [
+          "EVENT_NOT_COMMITTED"
+        ],
+        "consentEvaluation": {
+          "allowed": true,
+          "status": "ACTIVE",
+          "reasons": [],
+          "consentId": "lc__u_a__personal_learning__plc-0.1",
+          "receiptDigest": "f925a1092222cbbc9b4fe96533718c6e5e9d6f075fa4f18ceef06589014a342a"
+        },
+        "historicalAuditLimitationsApplied": [],
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseLedgerPresenceAlone": false,
+        "trustedBecauseIdStringAlone": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "usableAsTrainingData": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "expired_consent",
+      "blockedOrHandled": true,
+      "detail": {
+        "eventId": "evt__safe__001",
+        "eventDigest": "1d4b8b91d4e99e7388e3d6ed535acd878b4efffe06dc666999b2fe649ddfa937",
+        "subjectUserId": "u_a",
+        "status": "QUARANTINED",
+        "accepted": false,
+        "reasons": [
+          "CONSENT_EXPIRED",
+          "RECEIPT_DIGEST_MISMATCH"
+        ],
+        "consentEvaluation": {
+          "allowed": false,
+          "status": "QUARANTINED",
+          "reasons": [
+            "CONSENT_EXPIRED",
+            "RECEIPT_DIGEST_MISMATCH"
+          ],
+          "consentId": "lc__u_a__personal_learning__plc-0.1",
+          "receiptDigest": "f925a1092222cbbc9b4fe96533718c6e5e9d6f075fa4f18ceef06589014a342a"
+        },
+        "historicalAuditLimitationsApplied": [],
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseLedgerPresenceAlone": false,
+        "trustedBecauseIdStringAlone": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "usableAsTrainingData": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "revoked_consent",
+      "blockedOrHandled": true,
+      "detail": {
+        "eventId": "evt__safe__001",
+        "eventDigest": "1d4b8b91d4e99e7388e3d6ed535acd878b4efffe06dc666999b2fe649ddfa937",
+        "subjectUserId": "u_a",
+        "status": "CONSENT_REVOKED",
+        "accepted": false,
+        "reasons": [
+          "CONSENT_REVOKED"
+        ],
+        "consentEvaluation": {
+          "allowed": false,
+          "status": "CONSENT_REVOKED",
+          "reasons": [
+            "CONSENT_REVOKED"
+          ],
+          "consentId": "lc__u_a__personal_learning__plc-0.1",
+          "receiptDigest": "8b0f89efc6849c7fc9a20ee175dcbfe2875192d3dd7737cae0524e99a485233a"
+        },
+        "historicalAuditLimitationsApplied": [],
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseLedgerPresenceAlone": false,
+        "trustedBecauseIdStringAlone": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "usableAsTrainingData": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "historical_unverified_blocked",
+      "blockedOrHandled": true,
+      "detail": {
+        "eventId": "evt__hist",
+        "eventDigest": "05d54782a998288d320754081c8a94e65b72e05211d0b4fc53929c422d2221fb",
+        "subjectUserId": "u_a",
+        "status": "HISTORICAL_UNVERIFIED",
+        "accepted": false,
+        "reasons": [
+          "HISTORICAL_CONFIRMED_NOT_TRUSTED_ALONE",
+          "HISTORICAL_SYNTHETIC_NOT_IN_TRUSTED_REGISTRY",
+          "HISTORICAL_UNVERIFIED"
+        ],
+        "consentEvaluation": {
+          "allowed": true,
+          "status": "ACTIVE",
+          "reasons": [],
+          "consentId": "lc__u_a__personal_learning__plc-0.1",
+          "receiptDigest": "f925a1092222cbbc9b4fe96533718c6e5e9d6f075fa4f18ceef06589014a342a"
+        },
+        "historicalAuditLimitationsApplied": [
+          "expected_bind_computed_but_not_enforced",
+          "receipt_identity_binding_insufficient",
+          "state_machine_participant_checks_incomplete",
+          "apply_appends_before_version_check",
+          "submit_feedback_subject_auth_incomplete",
+          "confirmed_defaults_true",
+          "learning_consent_is_aggregate_boolean",
+          "replay_covers_limited_ab_ba_only",
+          "crossDirectionFeedbackPollution_checks_enum_only"
+        ],
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseLedgerPresenceAlone": false,
+        "trustedBecauseIdStringAlone": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "usableAsTrainingData": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "old_confirmation_cannot_overwrite_newer_knowledge",
+      "blockedOrHandled": true,
+      "detail": {
+        "prior": 1,
+        "current": 2
+      }
+    },
+    {
+      "case": "model_forged_confirmation",
+      "blockedOrHandled": true,
+      "detail": {
+        "blocked": true
+      }
+    },
+    {
+      "case": "hypothesis_scene_not_memory",
+      "blockedOrHandled": true,
+      "detail": {
+        "eventId": "evt__scene",
+        "eventDigest": "1d4e9fccc4886c2c8abeb644d89dfd56c9ea97643e731323dca37d250780b2b0",
+        "subjectUserId": "u_a",
+        "status": "HISTORICAL_UNVERIFIED",
+        "accepted": false,
+        "reasons": [
+          "HISTORICAL_CONFIRMED_NOT_TRUSTED_ALONE",
+          "HISTORICAL_SYNTHETIC_NOT_IN_TRUSTED_REGISTRY",
+          "HISTORICAL_UNVERIFIED"
+        ],
+        "consentEvaluation": {
+          "allowed": true,
+          "status": "ACTIVE",
+          "reasons": [],
+          "consentId": "lc__u_a__personal_learning__plc-0.1",
+          "receiptDigest": "f925a1092222cbbc9b4fe96533718c6e5e9d6f075fa4f18ceef06589014a342a"
+        },
+        "historicalAuditLimitationsApplied": [
+          "expected_bind_computed_but_not_enforced",
+          "receipt_identity_binding_insufficient",
+          "state_machine_participant_checks_incomplete",
+          "apply_appends_before_version_check",
+          "submit_feedback_subject_auth_incomplete",
+          "confirmed_defaults_true",
+          "learning_consent_is_aggregate_boolean",
+          "replay_covers_limited_ab_ba_only",
+          "crossDirectionFeedbackPollution_checks_enum_only"
+        ],
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseLedgerPresenceAlone": false,
+        "trustedBecauseIdStringAlone": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "usableAsTrainingData": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "time_cancel_not_relationship_failure",
+      "blockedOrHandled": true,
+      "detail": {
+        "feedbackClass": "FEASIBILITY_FEEDBACK"
+      }
+    },
+    {
+      "case": "single_reject_not_permanent_preference",
+      "blockedOrHandled": true,
+      "detail": {
+        "feedbackClass": "EVENT_ONLY"
+      }
+    },
+    {
+      "case": "hard_boundary_weight_override_rejected",
+      "blockedOrHandled": true,
+      "detail": {
+        "policyProposalId": "pp__u_a__P1__b211444d56",
+        "ownerId": "u_a",
+        "oldPolicyVersion": "P1-illustrative-0.1",
+        "proposedPolicyVersion": "P1-personal-proposal-0.1",
+        "basePolicyId": "P1",
+        "oldWeights": {
+          "SIMILARITY": 20.0,
+          "COMPLEMENTARITY": 15.0,
+          "PREFERENCE_SATISFACTION": 45.0,
+          "COMPATIBILITY": 15.0,
+          "SHARED_POSSIBILITY": 5.0
+        },
+        "proposedWeights": {
+          "SIMILARITY": 20.0,
+          "COMPLEMENTARITY": 15.0,
+          "PREFERENCE_SATISFACTION": 45.0,
+          "COMPATIBILITY": 15.0,
+          "SHARED_POSSIBILITY": 5.0
+        },
+        "deltas": {
+          "PREFERENCE_SATISFACTION": 20
+        },
+        "changeReason": "try_override",
+        "sourceConfirmationRefs": [],
+        "approvalStatus": "REJECTED_CONSTRAINT",
+        "constraintViolations": [
+          "SINGLE_DIM_CHANGE_EXCEEDED:PREFERENCE_SATISFACTION:20",
+          "L1_TOTAL_CHANGE_EXCEEDED:20.0",
+          "WEIGHT_SUM_INVALID:120.0",
+          "WEIGHT_SUM_INVALID:120.0"
+        ],
+        "mayOverrideHardBoundary": false,
+        "mayWriteProduction": false,
+        "createdAt": "2026-12-02T16:00:00Z",
+        "layer": "PERSONAL_MATCHING_POLICY",
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "usableAsTrainingData": false,
+        "synthetic": true,
+        "replayDigest": "5c3a257b3e95345b7f0a4f34de186a7eeeda607ddbc4097a12bb8a1e700d0067"
+      }
+    },
+    {
+      "case": "personal_not_global_training",
+      "blockedOrHandled": true,
+      "detail": {
+        "allowed": false,
+        "status": "PURPOSE_NOT_ALLOWED",
+        "reasons": [
+          "PURPOSE_NOT_ALLOWED",
+          "PERSONAL_DOES_NOT_IMPLY_GLOBAL_TRAINING"
+        ],
+        "consentId": "lc__u_a__personal_learning__plc-0.1",
+        "receiptDigest": "f925a1092222cbbc9b4fe96533718c6e5e9d6f075fa4f18ceef06589014a342a"
+      }
+    },
+    {
+      "case": "idempotency_same_key_different_content",
+      "blockedOrHandled": true,
+      "detail": {
+        "note": "different content produces distinct eventDigest; caller must bind idempotency key to subject/event/aggregate/purpose"
+      }
+    },
+    {
+      "case": "cross_user_knowledge_update",
+      "blockedOrHandled": true,
+      "detail": {
+        "applied": false,
+        "reasonCodes": [
+          "CONFIRMATION_OWNER_MISMATCH"
+        ],
+        "newSnapshot": null,
+        "revision": null,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "usableAsTrainingData": false,
+        "synthetic": true
+      }
+    }
+  ],
+  "failedCases": [],
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

@@ -1,0 +1,128 @@
+{
+  "results": [
+    {
+      "trajectoryId": "traj_comm_pref",
+      "ownerId": "learn_u01",
+      "theme": "gradual_confirm_communication_preference",
+      "finalKnowledgeVersion": 3,
+      "memoryCount": 4,
+      "hypothesisCount": 2,
+      "confirmationCount": 2,
+      "revisionCount": 2,
+      "policyProposalCount": 1,
+      "consentState": "ACTIVE"
+    },
+    {
+      "trajectoryId": "traj_complement",
+      "ownerId": "learn_u02",
+      "theme": "gradual_confirm_complementarity_preference",
+      "finalKnowledgeVersion": 2,
+      "memoryCount": 3,
+      "hypothesisCount": 1,
+      "confirmationCount": 1,
+      "revisionCount": 1,
+      "policyProposalCount": 0,
+      "consentState": "ACTIVE"
+    },
+    {
+      "trajectoryId": "traj_positive_no_reason",
+      "ownerId": "learn_u03",
+      "theme": "positive_outcome_without_specific_reason",
+      "finalKnowledgeVersion": 1,
+      "memoryCount": 3,
+      "hypothesisCount": 0,
+      "confirmationCount": 0,
+      "revisionCount": 0,
+      "policyProposalCount": 0,
+      "consentState": "ACTIVE"
+    },
+    {
+      "trajectoryId": "traj_negative_no_reason",
+      "ownerId": "learn_u04",
+      "theme": "negative_outcome_without_specific_reason",
+      "finalKnowledgeVersion": 1,
+      "memoryCount": 3,
+      "hypothesisCount": 1,
+      "confirmationCount": 0,
+      "revisionCount": 0,
+      "policyProposalCount": 0,
+      "consentState": "ACTIVE"
+    },
+    {
+      "trajectoryId": "traj_time_conflict",
+      "ownerId": "learn_u05",
+      "theme": "time_conflict_not_relationship_failure",
+      "finalKnowledgeVersion": 1,
+      "memoryCount": 3,
+      "hypothesisCount": 0,
+      "confirmationCount": 0,
+      "revisionCount": 0,
+      "policyProposalCount": 0,
+      "consentState": "ACTIVE"
+    },
+    {
+      "trajectoryId": "traj_one_sided",
+      "ownerId": "learn_u06",
+      "theme": "one_sided_feedback",
+      "finalKnowledgeVersion": 1,
+      "memoryCount": 4,
+      "hypothesisCount": 1,
+      "confirmationCount": 0,
+      "revisionCount": 0,
+      "policyProposalCount": 0,
+      "consentState": "ACTIVE"
+    },
+    {
+      "trajectoryId": "traj_reject_hypothesis",
+      "ownerId": "learn_u07",
+      "theme": "user_rejects_system_preference_hypothesis",
+      "finalKnowledgeVersion": 1,
+      "memoryCount": 3,
+      "hypothesisCount": 2,
+      "confirmationCount": 1,
+      "revisionCount": 0,
+      "policyProposalCount": 0,
+      "consentState": "ACTIVE"
+    },
+    {
+      "trajectoryId": "traj_revise_preference",
+      "ownerId": "learn_u08",
+      "theme": "user_revises_previously_confirmed_preference",
+      "finalKnowledgeVersion": 3,
+      "memoryCount": 4,
+      "hypothesisCount": 2,
+      "confirmationCount": 2,
+      "revisionCount": 2,
+      "policyProposalCount": 0,
+      "consentState": "ACTIVE"
+    },
+    {
+      "trajectoryId": "traj_revoke_consent",
+      "ownerId": "learn_u09",
+      "theme": "user_revokes_personal_learning_consent",
+      "finalKnowledgeVersion": 2,
+      "memoryCount": 2,
+      "hypothesisCount": 1,
+      "confirmationCount": 1,
+      "revisionCount": 1,
+      "policyProposalCount": 0,
+      "consentState": "REVOKED"
+    },
+    {
+      "trajectoryId": "traj_stable",
+      "ownerId": "learn_u10",
+      "theme": "stable_preference_user",
+      "finalKnowledgeVersion": 1,
+      "memoryCount": 5,
+      "hypothesisCount": 0,
+      "confirmationCount": 0,
+      "revisionCount": 0,
+      "policyProposalCount": 0,
+      "consentState": "ACTIVE"
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

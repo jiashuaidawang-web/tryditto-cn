@@ -1,0 +1,403 @@
+{
+  "rows": [
+    {
+      "hypothesisId": "hyp__mem__evt__learn_u01__c2__COMMUNICATION_EXPERIENCE__v1",
+      "ownerId": "learn_u01",
+      "sourceMemoryEventRefs": [
+        "mem__evt__learn_u01__c2__COMMUNICATION_EXPERIENCE"
+      ],
+      "sourceEvidenceRefs": [
+        "evt__learn_u01__c2__COMMUNICATION_EXPERIENCE",
+        "conf__evt__learn_u01__c2__COMMUNICATION_EXPERIENCE"
+      ],
+      "targetKnowledgeType": "Taste",
+      "targetFeature": "taste.communication_preference",
+      "proposedPreference": {
+        "feature": "taste.communication_preference",
+        "value": "deep_conversation",
+        "polarity": "POSITIVE",
+        "scope": "GENERAL"
+      },
+      "polarity": "POSITIVE",
+      "scope": "GENERAL",
+      "supportingObservations": [
+        "mem__evt__learn_u01__c2__COMMUNICATION_EXPERIENCE"
+      ],
+      "counterObservations": [],
+      "alternativeExplanations": [],
+      "confirmationRequired": true,
+      "hypothesisStatus": "CONFIRMED",
+      "createdAt": "2026-12-03T10:00:00Z",
+      "expiresAt": null,
+      "version": 2,
+      "layer": "PREFERENCE_HYPOTHESIS",
+      "isTrustedKnowledge": true,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "sourceDigest": "c6dfccd3504bbf076081d981901f7e08bc2a7b9421a49a773858a3bf1f268f26",
+      "transitionedAt": "2026-12-03T10:00:00Z"
+    },
+    {
+      "hypothesisId": "hyp__mem__evt__learn_u01__c4__EXPLICIT_INTEREST__v1",
+      "ownerId": "learn_u01",
+      "sourceMemoryEventRefs": [
+        "mem__evt__learn_u01__c4__EXPLICIT_INTEREST"
+      ],
+      "sourceEvidenceRefs": [
+        "evt__learn_u01__c4__EXPLICIT_INTEREST",
+        "conf__evt__learn_u01__c4__EXPLICIT_INTEREST"
+      ],
+      "targetKnowledgeType": "Taste",
+      "targetFeature": "taste.communication_preference",
+      "proposedPreference": {
+        "feature": "taste.communication_preference",
+        "value": "deep_conversation",
+        "polarity": "POSITIVE",
+        "scope": "GENERAL"
+      },
+      "polarity": "POSITIVE",
+      "scope": "GENERAL",
+      "supportingObservations": [
+        "mem__evt__learn_u01__c4__EXPLICIT_INTEREST"
+      ],
+      "counterObservations": [],
+      "alternativeExplanations": [],
+      "confirmationRequired": true,
+      "hypothesisStatus": "CONFIRMED",
+      "createdAt": "2026-12-05T10:00:00Z",
+      "expiresAt": null,
+      "version": 2,
+      "layer": "PREFERENCE_HYPOTHESIS",
+      "isTrustedKnowledge": true,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "sourceDigest": "d11bdb9aca46b73abe33830cc6fa797a9d7fcd1966d0f127368eba21369eb139",
+      "transitionedAt": "2026-12-05T10:00:00Z"
+    },
+    {
+      "hypothesisId": "hyp__mem__evt__learn_u02__c2__MEET_AGAIN_WILLING__v1",
+      "ownerId": "learn_u02",
+      "sourceMemoryEventRefs": [
+        "mem__evt__learn_u02__c2__MEET_AGAIN_WILLING"
+      ],
+      "sourceEvidenceRefs": [
+        "evt__learn_u02__c2__MEET_AGAIN_WILLING",
+        "conf__evt__learn_u02__c2__MEET_AGAIN_WILLING"
+      ],
+      "targetKnowledgeType": "Taste",
+      "targetFeature": "taste.complementarity_preference",
+      "proposedPreference": {
+        "feature": "taste.complementarity_preference",
+        "value": "skill_complement",
+        "polarity": "POSITIVE",
+        "scope": "GENERAL"
+      },
+      "polarity": "POSITIVE",
+      "scope": "GENERAL",
+      "supportingObservations": [
+        "mem__evt__learn_u02__c2__MEET_AGAIN_WILLING"
+      ],
+      "counterObservations": [],
+      "alternativeExplanations": [],
+      "confirmationRequired": true,
+      "hypothesisStatus": "CONFIRMED",
+      "createdAt": "2026-12-03T11:00:00Z",
+      "expiresAt": null,
+      "version": 2,
+      "layer": "PREFERENCE_HYPOTHESIS",
+      "isTrustedKnowledge": true,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "sourceDigest": "12518f2da06d4ddcf61977a2a1f6cd468b84601cc92253998fdb92ede8ac6003",
+      "transitionedAt": "2026-12-03T11:00:00Z"
+    },
+    {
+      "hypothesisId": "hyp__mem__evt__learn_u04__c2__ONE_SIDED_REJECT__v1",
+      "ownerId": "learn_u04",
+      "sourceMemoryEventRefs": [
+        "mem__evt__learn_u04__c2__ONE_SIDED_REJECT"
+      ],
+      "sourceEvidenceRefs": [
+        "evt__learn_u04__c2__ONE_SIDED_REJECT"
+      ],
+      "targetKnowledgeType": "Memory",
+      "targetFeature": "signal:UNKNOWN",
+      "proposedPreference": {
+        "kind": "UNSTRUCTURED_SIGNAL",
+        "reasonCode": "UNKNOWN",
+        "feedbackType": "ONE_SIDED_REJECT"
+      },
+      "polarity": "UNKNOWN",
+      "scope": "EVENT",
+      "supportingObservations": [
+        "mem__evt__learn_u04__c2__ONE_SIDED_REJECT"
+      ],
+      "counterObservations": [],
+      "alternativeExplanations": [
+        "insufficient_reason_detail"
+      ],
+      "confirmationRequired": true,
+      "hypothesisStatus": "NEEDS_CLARIFICATION",
+      "createdAt": "2026-12-03T12:00:00Z",
+      "expiresAt": null,
+      "version": 1,
+      "layer": "PREFERENCE_HYPOTHESIS",
+      "isTrustedKnowledge": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "sourceDigest": "d4485e5837d7be620b69215268e0fb3b464179a1f2ff7e77cf1c9ff7a2f99327"
+    },
+    {
+      "hypothesisId": "hyp__mem__evt__learn_u06__c2__ONE_SIDED_REJECT__v1",
+      "ownerId": "learn_u06",
+      "sourceMemoryEventRefs": [
+        "mem__evt__learn_u06__c2__ONE_SIDED_REJECT"
+      ],
+      "sourceEvidenceRefs": [
+        "evt__learn_u06__c2__ONE_SIDED_REJECT"
+      ],
+      "targetKnowledgeType": "Memory",
+      "targetFeature": "relationship_outcome_signal",
+      "proposedPreference": {
+        "kind": "EVENT_SCOPED_RELATIONSHIP_SIGNAL",
+        "feedbackType": "ONE_SIDED_REJECT",
+        "reasonCode": "RELATIONSHIP",
+        "notLongTermPreference": true
+      },
+      "polarity": "POSITIVE",
+      "scope": "EVENT",
+      "supportingObservations": [
+        "mem__evt__learn_u06__c2__ONE_SIDED_REJECT"
+      ],
+      "counterObservations": [],
+      "alternativeExplanations": [
+        "counterpart_specific",
+        "temporary_state",
+        "communication_mismatch",
+        "activity_context_only"
+      ],
+      "confirmationRequired": true,
+      "hypothesisStatus": "NEEDS_CLARIFICATION",
+      "createdAt": "2026-12-03T14:00:00Z",
+      "expiresAt": null,
+      "version": 1,
+      "layer": "PREFERENCE_HYPOTHESIS",
+      "isTrustedKnowledge": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "sourceDigest": "4d98dd0d050a4e31926c8ca05ac1b9d329170ee5b7a03546b430c69a1c97d3a7"
+    },
+    {
+      "hypothesisId": "hyp__mem__evt__learn_u07__c1__MEET_AGAIN_UNWILLING__v1",
+      "ownerId": "learn_u07",
+      "sourceMemoryEventRefs": [
+        "mem__evt__learn_u07__c1__MEET_AGAIN_UNWILLING"
+      ],
+      "sourceEvidenceRefs": [
+        "evt__learn_u07__c1__MEET_AGAIN_UNWILLING"
+      ],
+      "targetKnowledgeType": "Memory",
+      "targetFeature": "relationship_outcome_signal",
+      "proposedPreference": {
+        "kind": "EVENT_SCOPED_RELATIONSHIP_SIGNAL",
+        "feedbackType": "MEET_AGAIN_UNWILLING",
+        "reasonCode": "RELATIONSHIP",
+        "notLongTermPreference": true
+      },
+      "polarity": "NEGATIVE",
+      "scope": "EVENT",
+      "supportingObservations": [
+        "mem__evt__learn_u07__c1__MEET_AGAIN_UNWILLING"
+      ],
+      "counterObservations": [],
+      "alternativeExplanations": [
+        "counterpart_specific",
+        "temporary_state",
+        "communication_mismatch",
+        "activity_context_only"
+      ],
+      "confirmationRequired": true,
+      "hypothesisStatus": "NEEDS_CLARIFICATION",
+      "createdAt": "2026-12-02T10:00:00Z",
+      "expiresAt": null,
+      "version": 1,
+      "layer": "PREFERENCE_HYPOTHESIS",
+      "isTrustedKnowledge": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "sourceDigest": "7a969dfbe24bbcf918d43eaa666cb167965af7d3e1f9e9587ce0a3eb02558fa9"
+    },
+    {
+      "hypothesisId": "hyp__mem__evt__learn_u07__c2__COMMUNICATION_EXPERIENCE__v1",
+      "ownerId": "learn_u07",
+      "sourceMemoryEventRefs": [
+        "mem__evt__learn_u07__c2__COMMUNICATION_EXPERIENCE"
+      ],
+      "sourceEvidenceRefs": [
+        "evt__learn_u07__c2__COMMUNICATION_EXPERIENCE"
+      ],
+      "targetKnowledgeType": "Taste",
+      "targetFeature": "taste.activity_preference",
+      "proposedPreference": {
+        "feature": "taste.activity_preference",
+        "value": "outdoor",
+        "polarity": "POSITIVE",
+        "scope": "GENERAL"
+      },
+      "polarity": "POSITIVE",
+      "scope": "GENERAL",
+      "supportingObservations": [
+        "mem__evt__learn_u07__c2__COMMUNICATION_EXPERIENCE"
+      ],
+      "counterObservations": [],
+      "alternativeExplanations": [],
+      "confirmationRequired": true,
+      "hypothesisStatus": "REJECTED",
+      "createdAt": "2026-12-03T15:00:00Z",
+      "expiresAt": null,
+      "version": 2,
+      "layer": "PREFERENCE_HYPOTHESIS",
+      "isTrustedKnowledge": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "sourceDigest": "d33e8c86aed481b38ad76085054e1662805ef7480b51adf4ad4bf07d386173a4",
+      "transitionedAt": "2026-12-03T15:00:00Z"
+    },
+    {
+      "hypothesisId": "hyp__mem__evt__learn_u08__c2__EXPLICIT_INTEREST__v1",
+      "ownerId": "learn_u08",
+      "sourceMemoryEventRefs": [
+        "mem__evt__learn_u08__c2__EXPLICIT_INTEREST"
+      ],
+      "sourceEvidenceRefs": [
+        "evt__learn_u08__c2__EXPLICIT_INTEREST",
+        "conf__evt__learn_u08__c2__EXPLICIT_INTEREST"
+      ],
+      "targetKnowledgeType": "Taste",
+      "targetFeature": "taste.activity_preference",
+      "proposedPreference": {
+        "feature": "taste.activity_preference",
+        "value": "outdoor",
+        "polarity": "POSITIVE",
+        "scope": "GENERAL"
+      },
+      "polarity": "POSITIVE",
+      "scope": "GENERAL",
+      "supportingObservations": [
+        "mem__evt__learn_u08__c2__EXPLICIT_INTEREST"
+      ],
+      "counterObservations": [],
+      "alternativeExplanations": [],
+      "confirmationRequired": true,
+      "hypothesisStatus": "CONFIRMED",
+      "createdAt": "2026-12-03T16:00:00Z",
+      "expiresAt": null,
+      "version": 2,
+      "layer": "PREFERENCE_HYPOTHESIS",
+      "isTrustedKnowledge": true,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "sourceDigest": "d1711c41dc5bcb6a891ced4033387f2dd6073ebe17f525dca1a06ea6eef10569",
+      "transitionedAt": "2026-12-03T16:00:00Z"
+    },
+    {
+      "hypothesisId": "hyp__mem__evt__learn_u08__c4__EXPLICIT_INTEREST__v1",
+      "ownerId": "learn_u08",
+      "sourceMemoryEventRefs": [
+        "mem__evt__learn_u08__c4__EXPLICIT_INTEREST"
+      ],
+      "sourceEvidenceRefs": [
+        "evt__learn_u08__c4__EXPLICIT_INTEREST",
+        "conf__evt__learn_u08__c4__EXPLICIT_INTEREST"
+      ],
+      "targetKnowledgeType": "Taste",
+      "targetFeature": "taste.activity_preference",
+      "proposedPreference": {
+        "feature": "taste.activity_preference",
+        "value": "outdoor",
+        "polarity": "POSITIVE",
+        "scope": "WEEKEND_ONLY"
+      },
+      "polarity": "POSITIVE",
+      "scope": "WEEKEND_ONLY",
+      "supportingObservations": [
+        "mem__evt__learn_u08__c4__EXPLICIT_INTEREST"
+      ],
+      "counterObservations": [],
+      "alternativeExplanations": [],
+      "confirmationRequired": true,
+      "hypothesisStatus": "CONFIRMED",
+      "createdAt": "2026-12-05T16:00:00Z",
+      "expiresAt": null,
+      "version": 2,
+      "layer": "PREFERENCE_HYPOTHESIS",
+      "isTrustedKnowledge": true,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "sourceDigest": "e53d4bc5908cd34a44b4cb769d7ab47c1d4abd8ca63049884936ba450111c8e4",
+      "transitionedAt": "2026-12-05T16:00:00Z"
+    },
+    {
+      "hypothesisId": "hyp__mem__evt__learn_u09__c1__EXPLICIT_INTEREST__v1",
+      "ownerId": "learn_u09",
+      "sourceMemoryEventRefs": [
+        "mem__evt__learn_u09__c1__EXPLICIT_INTEREST"
+      ],
+      "sourceEvidenceRefs": [
+        "evt__learn_u09__c1__EXPLICIT_INTEREST",
+        "conf__evt__learn_u09__c1__EXPLICIT_INTEREST"
+      ],
+      "targetKnowledgeType": "Taste",
+      "targetFeature": "taste.communication_preference",
+      "proposedPreference": {
+        "feature": "taste.communication_preference",
+        "value": "light_chat",
+        "polarity": "POSITIVE",
+        "scope": "GENERAL"
+      },
+      "polarity": "POSITIVE",
+      "scope": "GENERAL",
+      "supportingObservations": [
+        "mem__evt__learn_u09__c1__EXPLICIT_INTEREST"
+      ],
+      "counterObservations": [],
+      "alternativeExplanations": [],
+      "confirmationRequired": true,
+      "hypothesisStatus": "CONFIRMED",
+      "createdAt": "2026-12-02T10:00:00Z",
+      "expiresAt": null,
+      "version": 2,
+      "layer": "PREFERENCE_HYPOTHESIS",
+      "isTrustedKnowledge": true,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "sourceDigest": "d7064536d998ecc9f005092ed7521fbcd5423937fcadabcb2cc328664f579821",
+      "transitionedAt": "2026-12-02T10:00:00Z"
+    }
+  ],
+  "count": 10,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

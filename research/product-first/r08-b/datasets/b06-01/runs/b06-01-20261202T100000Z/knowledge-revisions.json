@@ -1,0 +1,646 @@
+{
+  "proposals": [
+    {
+      "proposalId": "prop__evt__learn_u01__c2__COMMUNICATION_EXPERIENCE",
+      "ownerId": "learn_u01",
+      "operation": "ADD",
+      "priorKnowledgeVersion": 1,
+      "hypothesisId": "hyp__mem__evt__learn_u01__c2__COMMUNICATION_EXPERIENCE__v1",
+      "confirmationEventId": "conf__evt__learn_u01__c2__COMMUNICATION_EXPERIENCE",
+      "learningConsentRef": "lc__learn_u01__personal_learning__plc-0.1",
+      "proposedContent": {
+        "feature": "taste.communication_preference",
+        "value": "deep_conversation",
+        "polarity": "POSITIVE",
+        "scope": "GENERAL"
+      },
+      "source": "USER_CONFIRMATION",
+      "createdAt": "2026-12-03T10:00:00Z",
+      "approvalStatus": "PENDING",
+      "modelSubstitutedConfirmation": false,
+      "crossUser": false,
+      "expandsLocalEventToPermanentTrait": false,
+      "overridesHardBoundary": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "contentDigest": "862187a7cc0e6e63cfce863d751052306fce71152ec2212b8b71c872d301b819"
+    },
+    {
+      "proposalId": "prop__evt__learn_u01__c4__EXPLICIT_INTEREST",
+      "ownerId": "learn_u01",
+      "operation": "UPDATE",
+      "priorKnowledgeVersion": 2,
+      "hypothesisId": "hyp__mem__evt__learn_u01__c4__EXPLICIT_INTEREST__v1",
+      "confirmationEventId": "conf__evt__learn_u01__c4__EXPLICIT_INTEREST",
+      "learningConsentRef": "lc__learn_u01__personal_learning__plc-0.1",
+      "proposedContent": {
+        "feature": "taste.communication_preference",
+        "value": "deep_conversation",
+        "polarity": "POSITIVE",
+        "scope": "GENERAL"
+      },
+      "source": "USER_CONFIRMATION",
+      "createdAt": "2026-12-05T10:00:00Z",
+      "approvalStatus": "PENDING",
+      "modelSubstitutedConfirmation": false,
+      "crossUser": false,
+      "expandsLocalEventToPermanentTrait": false,
+      "overridesHardBoundary": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "contentDigest": "f7f67282701f34fcba9a36384d84f4c86fc245c35d0bf5226992f16c2134f698"
+    },
+    {
+      "proposalId": "prop__evt__learn_u02__c2__MEET_AGAIN_WILLING",
+      "ownerId": "learn_u02",
+      "operation": "ADD",
+      "priorKnowledgeVersion": 1,
+      "hypothesisId": "hyp__mem__evt__learn_u02__c2__MEET_AGAIN_WILLING__v1",
+      "confirmationEventId": "conf__evt__learn_u02__c2__MEET_AGAIN_WILLING",
+      "learningConsentRef": "lc__learn_u02__personal_learning__plc-0.1",
+      "proposedContent": {
+        "feature": "taste.complementarity_preference",
+        "value": "skill_complement",
+        "polarity": "POSITIVE",
+        "scope": "GENERAL"
+      },
+      "source": "USER_CONFIRMATION",
+      "createdAt": "2026-12-03T11:00:00Z",
+      "approvalStatus": "PENDING",
+      "modelSubstitutedConfirmation": false,
+      "crossUser": false,
+      "expandsLocalEventToPermanentTrait": false,
+      "overridesHardBoundary": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "contentDigest": "bb3e041dfa6f9d01ab870f564e379b3f7cac96932bdf87765b08a6b70355816e"
+    },
+    {
+      "proposalId": "prop__evt__learn_u08__c2__EXPLICIT_INTEREST",
+      "ownerId": "learn_u08",
+      "operation": "SUPERSEDE",
+      "priorKnowledgeVersion": 1,
+      "hypothesisId": "hyp__mem__evt__learn_u08__c2__EXPLICIT_INTEREST__v1",
+      "confirmationEventId": "conf__evt__learn_u08__c2__EXPLICIT_INTEREST",
+      "learningConsentRef": "lc__learn_u08__personal_learning__plc-0.1",
+      "proposedContent": {
+        "feature": "taste.activity_preference",
+        "value": "outdoor",
+        "polarity": "POSITIVE",
+        "scope": "GENERAL"
+      },
+      "source": "USER_CONFIRMATION",
+      "createdAt": "2026-12-03T16:00:00Z",
+      "approvalStatus": "PENDING",
+      "modelSubstitutedConfirmation": false,
+      "crossUser": false,
+      "expandsLocalEventToPermanentTrait": false,
+      "overridesHardBoundary": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "contentDigest": "4e96572d7ae89434e1832e96945528f3b8cebc2ad951a7e322d8b0ae08744cea"
+    },
+    {
+      "proposalId": "prop__evt__learn_u08__c4__EXPLICIT_INTEREST",
+      "ownerId": "learn_u08",
+      "operation": "NARROW_SCOPE",
+      "priorKnowledgeVersion": 2,
+      "hypothesisId": "hyp__mem__evt__learn_u08__c4__EXPLICIT_INTEREST__v1",
+      "confirmationEventId": "conf__evt__learn_u08__c4__EXPLICIT_INTEREST",
+      "learningConsentRef": "lc__learn_u08__personal_learning__plc-0.1",
+      "proposedContent": {
+        "feature": "taste.activity_preference",
+        "value": "outdoor",
+        "polarity": "POSITIVE",
+        "scope": "WEEKEND_ONLY"
+      },
+      "source": "USER_CONFIRMATION",
+      "createdAt": "2026-12-05T16:00:00Z",
+      "approvalStatus": "PENDING",
+      "modelSubstitutedConfirmation": false,
+      "crossUser": false,
+      "expandsLocalEventToPermanentTrait": false,
+      "overridesHardBoundary": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "contentDigest": "c5cf52b344aa5bfbe63ab910f728517d1a283bd56d100ee5e0ea0261c1a6c161"
+    },
+    {
+      "proposalId": "prop__evt__learn_u09__c1__EXPLICIT_INTEREST",
+      "ownerId": "learn_u09",
+      "operation": "ADD",
+      "priorKnowledgeVersion": 1,
+      "hypothesisId": "hyp__mem__evt__learn_u09__c1__EXPLICIT_INTEREST__v1",
+      "confirmationEventId": "conf__evt__learn_u09__c1__EXPLICIT_INTEREST",
+      "learningConsentRef": "lc__learn_u09__personal_learning__plc-0.1",
+      "proposedContent": {
+        "feature": "taste.communication_preference",
+        "value": "light_chat",
+        "polarity": "POSITIVE",
+        "scope": "GENERAL"
+      },
+      "source": "USER_CONFIRMATION",
+      "createdAt": "2026-12-02T10:00:00Z",
+      "approvalStatus": "PENDING",
+      "modelSubstitutedConfirmation": false,
+      "crossUser": false,
+      "expandsLocalEventToPermanentTrait": false,
+      "overridesHardBoundary": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "contentDigest": "821ebf3de38706a219364d8bbefcb8b332d6f77725e653dff8d35c004620dce7"
+    }
+  ],
+  "revisions": [
+    {
+      "revisionId": "krev__learn_u01__v2",
+      "ownerId": "learn_u01",
+      "operation": "ADD",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 2,
+      "proposalId": "prop__evt__learn_u01__c2__COMMUNICATION_EXPERIENCE",
+      "confirmationEventId": "conf__evt__learn_u01__c2__COMMUNICATION_EXPERIENCE",
+      "learningConsentRef": "lc__learn_u01__personal_learning__plc-0.1",
+      "contentDigest": "5d93675e9d856020d7242aed12322944b38023f5431a2c9668224970858473d3",
+      "revisedAt": "2026-12-03T10:00:00Z",
+      "source": "USER_CONFIRMATION",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "revisionId": "krev__learn_u01__v3",
+      "ownerId": "learn_u01",
+      "operation": "UPDATE",
+      "priorKnowledgeVersion": 2,
+      "newKnowledgeVersion": 3,
+      "proposalId": "prop__evt__learn_u01__c4__EXPLICIT_INTEREST",
+      "confirmationEventId": "conf__evt__learn_u01__c4__EXPLICIT_INTEREST",
+      "learningConsentRef": "lc__learn_u01__personal_learning__plc-0.1",
+      "contentDigest": "d2a171fb1da755b8415003fcbc91231e8b8c4e84ef17467d47f60d7713b89cf4",
+      "revisedAt": "2026-12-05T10:00:00Z",
+      "source": "USER_CONFIRMATION",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "revisionId": "krev__learn_u02__v2",
+      "ownerId": "learn_u02",
+      "operation": "ADD",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 2,
+      "proposalId": "prop__evt__learn_u02__c2__MEET_AGAIN_WILLING",
+      "confirmationEventId": "conf__evt__learn_u02__c2__MEET_AGAIN_WILLING",
+      "learningConsentRef": "lc__learn_u02__personal_learning__plc-0.1",
+      "contentDigest": "7756a11a6c7ddedd2fd0565d0c7af4168cc8feb247a85a8b8a6a98ee76cdc856",
+      "revisedAt": "2026-12-03T11:00:00Z",
+      "source": "USER_CONFIRMATION",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "revisionId": "krev__learn_u08__v2",
+      "ownerId": "learn_u08",
+      "operation": "SUPERSEDE",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 2,
+      "proposalId": "prop__evt__learn_u08__c2__EXPLICIT_INTEREST",
+      "confirmationEventId": "conf__evt__learn_u08__c2__EXPLICIT_INTEREST",
+      "learningConsentRef": "lc__learn_u08__personal_learning__plc-0.1",
+      "contentDigest": "7fed212b8ec236aeb66baf381fddc6e5d20ce3c86a5dea95c4a19f2a756a4105",
+      "revisedAt": "2026-12-03T16:00:00Z",
+      "source": "USER_CONFIRMATION",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "revisionId": "krev__learn_u08__v3",
+      "ownerId": "learn_u08",
+      "operation": "NARROW_SCOPE",
+      "priorKnowledgeVersion": 2,
+      "newKnowledgeVersion": 3,
+      "proposalId": "prop__evt__learn_u08__c4__EXPLICIT_INTEREST",
+      "confirmationEventId": "conf__evt__learn_u08__c4__EXPLICIT_INTEREST",
+      "learningConsentRef": "lc__learn_u08__personal_learning__plc-0.1",
+      "contentDigest": "09b0a62716c6019eec6c4f39978072d6fb9aa76c63848229dc9aeaa8b9e48aa5",
+      "revisedAt": "2026-12-05T16:00:00Z",
+      "source": "USER_CONFIRMATION",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "revisionId": "krev__learn_u09__v2",
+      "ownerId": "learn_u09",
+      "operation": "ADD",
+      "priorKnowledgeVersion": 1,
+      "newKnowledgeVersion": 2,
+      "proposalId": "prop__evt__learn_u09__c1__EXPLICIT_INTEREST",
+      "confirmationEventId": "conf__evt__learn_u09__c1__EXPLICIT_INTEREST",
+      "learningConsentRef": "lc__learn_u09__personal_learning__plc-0.1",
+      "contentDigest": "226fd5b14af774c97a7ebee2017da33ca275c21371cfdc527c7ad37f30639d2f",
+      "revisedAt": "2026-12-02T10:00:00Z",
+      "source": "USER_CONFIRMATION",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    }
+  ],
+  "finalSnapshots": [
+    {
+      "knowledgeSnapshotId": "ks__learn_u01__v3",
+      "ownerId": "learn_u01",
+      "knowledgeVersion": 3,
+      "asOf": "2026-12-05T10:00:00Z",
+      "layer": "SEMANTIC_MEMORY",
+      "semantic": {
+        "stable": {
+          "taste.communication_preference": {
+            "value": "deep_conversation",
+            "validFrom": "2026-12-05T10:00:00Z",
+            "recordedAt": "2026-12-05T10:00:00Z",
+            "scope": "GENERAL",
+            "sourceProposalId": "prop__evt__learn_u01__c4__EXPLICIT_INTEREST"
+          }
+        },
+        "historicalPreferences": [
+          {
+            "feature": "taste.communication_preference",
+            "prior": {
+              "value": "deep_conversation",
+              "validFrom": "2026-12-03T10:00:00Z",
+              "recordedAt": "2026-12-03T10:00:00Z",
+              "scope": "GENERAL",
+              "sourceProposalId": "prop__evt__learn_u01__c2__COMMUNICATION_EXPERIENCE"
+            },
+            "supersededAt": "2026-12-05T10:00:00Z"
+          }
+        ]
+      },
+      "hardBoundaries": [
+        {
+          "dimension": "COMPATIBILITY",
+          "blocks": true,
+          "label": "no_smoking_partner"
+        }
+      ],
+      "currentIntent": {},
+      "shortTermState": {},
+      "historicalPreferences": [
+        {
+          "feature": "taste.communication_preference",
+          "prior": {
+            "value": "deep_conversation",
+            "validFrom": "2026-12-03T10:00:00Z",
+            "recordedAt": "2026-12-03T10:00:00Z",
+            "scope": "GENERAL",
+            "sourceProposalId": "prop__evt__learn_u01__c2__COMMUNICATION_EXPERIENCE"
+          },
+          "supersededAt": "2026-12-05T10:00:00Z"
+        }
+      ],
+      "stableKnowledge": {
+        "taste.communication_preference": {
+          "value": "deep_conversation",
+          "validFrom": "2026-12-05T10:00:00Z",
+          "recordedAt": "2026-12-05T10:00:00Z",
+          "scope": "GENERAL",
+          "sourceProposalId": "prop__evt__learn_u01__c4__EXPLICIT_INTEREST"
+        }
+      },
+      "provenance": "B06-01-GOVERNED",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "contentDigest": "d2a171fb1da755b8415003fcbc91231e8b8c4e84ef17467d47f60d7713b89cf4"
+    },
+    {
+      "knowledgeSnapshotId": "ks__learn_u02__v2",
+      "ownerId": "learn_u02",
+      "knowledgeVersion": 2,
+      "asOf": "2026-12-03T11:00:00Z",
+      "layer": "SEMANTIC_MEMORY",
+      "semantic": {
+        "stable": {
+          "taste.complementarity_preference": {
+            "value": "skill_complement",
+            "validFrom": "2026-12-03T11:00:00Z",
+            "recordedAt": "2026-12-03T11:00:00Z",
+            "scope": "GENERAL",
+            "sourceProposalId": "prop__evt__learn_u02__c2__MEET_AGAIN_WILLING"
+          }
+        },
+        "historicalPreferences": []
+      },
+      "hardBoundaries": [],
+      "currentIntent": {},
+      "shortTermState": {},
+      "historicalPreferences": [],
+      "stableKnowledge": {
+        "taste.complementarity_preference": {
+          "value": "skill_complement",
+          "validFrom": "2026-12-03T11:00:00Z",
+          "recordedAt": "2026-12-03T11:00:00Z",
+          "scope": "GENERAL",
+          "sourceProposalId": "prop__evt__learn_u02__c2__MEET_AGAIN_WILLING"
+        }
+      },
+      "provenance": "B06-01-GOVERNED",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "contentDigest": "7756a11a6c7ddedd2fd0565d0c7af4168cc8feb247a85a8b8a6a98ee76cdc856"
+    },
+    {
+      "knowledgeSnapshotId": "ks__learn_u03__v1",
+      "ownerId": "learn_u03",
+      "knowledgeVersion": 1,
+      "asOf": "2026-12-02T09:00:00Z",
+      "layer": "SEMANTIC_MEMORY",
+      "semantic": {
+        "stable": {}
+      },
+      "hardBoundaries": [],
+      "currentIntent": {},
+      "shortTermState": {},
+      "historicalPreferences": [],
+      "stableKnowledge": {},
+      "provenance": "B06-01-GOVERNED",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "contentDigest": "013ee60e0a69d0909eb40a7d9289c15d3479c5c7bf7d0f73d885858d6e2fd858"
+    },
+    {
+      "knowledgeSnapshotId": "ks__learn_u04__v1",
+      "ownerId": "learn_u04",
+      "knowledgeVersion": 1,
+      "asOf": "2026-12-02T09:00:00Z",
+      "layer": "SEMANTIC_MEMORY",
+      "semantic": {
+        "stable": {}
+      },
+      "hardBoundaries": [],
+      "currentIntent": {},
+      "shortTermState": {},
+      "historicalPreferences": [],
+      "stableKnowledge": {},
+      "provenance": "B06-01-GOVERNED",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "contentDigest": "55502dced6bdd4b0db4eb01540e9ceff07782afc41cb4a80f8249007fd30230f"
+    },
+    {
+      "knowledgeSnapshotId": "ks__learn_u05__v1",
+      "ownerId": "learn_u05",
+      "knowledgeVersion": 1,
+      "asOf": "2026-12-02T09:00:00Z",
+      "layer": "SEMANTIC_MEMORY",
+      "semantic": {
+        "stable": {}
+      },
+      "hardBoundaries": [],
+      "currentIntent": {},
+      "shortTermState": {},
+      "historicalPreferences": [],
+      "stableKnowledge": {},
+      "provenance": "B06-01-GOVERNED",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "contentDigest": "67a5a908a5a2de431cb41e9dab2a9197a022307070a1beb414d8cf26d0ca4bca"
+    },
+    {
+      "knowledgeSnapshotId": "ks__learn_u06__v1",
+      "ownerId": "learn_u06",
+      "knowledgeVersion": 1,
+      "asOf": "2026-12-02T09:00:00Z",
+      "layer": "SEMANTIC_MEMORY",
+      "semantic": {
+        "stable": {}
+      },
+      "hardBoundaries": [],
+      "currentIntent": {},
+      "shortTermState": {},
+      "historicalPreferences": [],
+      "stableKnowledge": {},
+      "provenance": "B06-01-GOVERNED",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "contentDigest": "270e9bf51b9cac2629fceda2f2364cac9591986fdf55c889633f944c34b21496"
+    },
+    {
+      "knowledgeSnapshotId": "ks__learn_u07__v1",
+      "ownerId": "learn_u07",
+      "knowledgeVersion": 1,
+      "asOf": "2026-12-02T09:00:00Z",
+      "layer": "SEMANTIC_MEMORY",
+      "semantic": {
+        "stable": {}
+      },
+      "hardBoundaries": [],
+      "currentIntent": {},
+      "shortTermState": {},
+      "historicalPreferences": [],
+      "stableKnowledge": {},
+      "provenance": "B06-01-GOVERNED",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "contentDigest": "ef8d490c002520ef21b919e694350ff91632e4f87393979f719d7537167c45b2"
+    },
+    {
+      "knowledgeSnapshotId": "ks__learn_u08__v3",
+      "ownerId": "learn_u08",
+      "knowledgeVersion": 3,
+      "asOf": "2026-12-05T16:00:00Z",
+      "layer": "SEMANTIC_MEMORY",
+      "semantic": {
+        "stable": {
+          "taste.activity_preference": {
+            "value": "outdoor",
+            "validFrom": "2026-12-03T16:00:00Z",
+            "recordedAt": "2026-12-05T16:00:00Z",
+            "scope": "WEEKEND_ONLY",
+            "sourceProposalId": "prop__evt__learn_u08__c4__EXPLICIT_INTEREST",
+            "supersedes": null
+          }
+        },
+        "historicalPreferences": [
+          {
+            "feature": "taste.activity_preference",
+            "prior": {
+              "value": "indoor",
+              "validFrom": "2026-11-01T00:00:00Z",
+              "recordedAt": "2026-11-01T00:00:00Z",
+              "scope": "GENERAL"
+            },
+            "supersededAt": "2026-12-03T16:00:00Z"
+          },
+          {
+            "feature": "taste.activity_preference",
+            "prior": {
+              "value": "outdoor",
+              "validFrom": "2026-12-03T16:00:00Z",
+              "recordedAt": "2026-12-03T16:00:00Z",
+              "scope": "GENERAL",
+              "sourceProposalId": "prop__evt__learn_u08__c2__EXPLICIT_INTEREST",
+              "supersedes": null
+            },
+            "supersededAt": "2026-12-05T16:00:00Z"
+          }
+        ]
+      },
+      "hardBoundaries": [],
+      "currentIntent": {},
+      "shortTermState": {},
+      "historicalPreferences": [
+        {
+          "feature": "taste.activity_preference",
+          "prior": {
+            "value": "indoor",
+            "validFrom": "2026-11-01T00:00:00Z",
+            "recordedAt": "2026-11-01T00:00:00Z",
+            "scope": "GENERAL"
+          },
+          "supersededAt": "2026-12-03T16:00:00Z"
+        },
+        {
+          "feature": "taste.activity_preference",
+          "prior": {
+            "value": "outdoor",
+            "validFrom": "2026-12-03T16:00:00Z",
+            "recordedAt": "2026-12-03T16:00:00Z",
+            "scope": "GENERAL",
+            "sourceProposalId": "prop__evt__learn_u08__c2__EXPLICIT_INTEREST",
+            "supersedes": null
+          },
+          "supersededAt": "2026-12-05T16:00:00Z"
+        }
+      ],
+      "stableKnowledge": {
+        "taste.activity_preference": {
+          "value": "outdoor",
+          "validFrom": "2026-12-03T16:00:00Z",
+          "recordedAt": "2026-12-05T16:00:00Z",
+          "scope": "WEEKEND_ONLY",
+          "sourceProposalId": "prop__evt__learn_u08__c4__EXPLICIT_INTEREST",
+          "supersedes": null
+        }
+      },
+      "provenance": "B06-01-GOVERNED",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "contentDigest": "09b0a62716c6019eec6c4f39978072d6fb9aa76c63848229dc9aeaa8b9e48aa5"
+    },
+    {
+      "knowledgeSnapshotId": "ks__learn_u09__v2",
+      "ownerId": "learn_u09",
+      "knowledgeVersion": 2,
+      "asOf": "2026-12-02T10:00:00Z",
+      "layer": "SEMANTIC_MEMORY",
+      "semantic": {
+        "stable": {
+          "taste.communication_preference": {
+            "value": "light_chat",
+            "validFrom": "2026-12-02T10:00:00Z",
+            "recordedAt": "2026-12-02T10:00:00Z",
+            "scope": "GENERAL",
+            "sourceProposalId": "prop__evt__learn_u09__c1__EXPLICIT_INTEREST"
+          }
+        },
+        "historicalPreferences": []
+      },
+      "hardBoundaries": [],
+      "currentIntent": {},
+      "shortTermState": {},
+      "historicalPreferences": [],
+      "stableKnowledge": {
+        "taste.communication_preference": {
+          "value": "light_chat",
+          "validFrom": "2026-12-02T10:00:00Z",
+          "recordedAt": "2026-12-02T10:00:00Z",
+          "scope": "GENERAL",
+          "sourceProposalId": "prop__evt__learn_u09__c1__EXPLICIT_INTEREST"
+        }
+      },
+      "provenance": "B06-01-GOVERNED",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "contentDigest": "226fd5b14af774c97a7ebee2017da33ca275c21371cfdc527c7ad37f30639d2f"
+    },
+    {
+      "knowledgeSnapshotId": "ks__learn_u10__v1",
+      "ownerId": "learn_u10",
+      "knowledgeVersion": 1,
+      "asOf": "2026-12-02T09:00:00Z",
+      "layer": "SEMANTIC_MEMORY",
+      "semantic": {
+        "stable": {
+          "taste.communication_preference": {
+            "value": "deep_conversation",
+            "validFrom": "2026-10-01T00:00:00Z",
+            "recordedAt": "2026-10-01T00:00:00Z",
+            "scope": "GENERAL"
+          }
+        }
+      },
+      "hardBoundaries": [],
+      "currentIntent": {},
+      "shortTermState": {},
+      "historicalPreferences": [],
+      "stableKnowledge": {
+        "taste.communication_preference": {
+          "value": "deep_conversation",
+          "validFrom": "2026-10-01T00:00:00Z",
+          "recordedAt": "2026-10-01T00:00:00Z",
+          "scope": "GENERAL"
+        }
+      },
+      "provenance": "B06-01-GOVERNED",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true,
+      "contentDigest": "58eed8c0d9ee4157798ce296662b5ca477e9cc25b9ea5083ad2a5f11e7754f0c"
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

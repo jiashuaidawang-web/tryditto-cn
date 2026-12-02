@@ -1,0 +1,50 @@
+{
+  "historicalEventsInLedger": 108,
+  "historicalFeedbackRows": 4,
+  "historicalAcceptedForLearning": 0,
+  "historicalIsolated": 4,
+  "gateStatusCounts": {
+    "ACCEPTED_RESEARCH_EVENT": 34,
+    "CONSENT_REVOKED": 1
+  },
+  "acceptedResearchEvents": 34,
+  "memoryEvents": 34,
+  "preferenceHypotheses": 10,
+  "hypothesisStatusCounts": {
+    "CONFIRMED": 6,
+    "NEEDS_CLARIFICATION": 3,
+    "REJECTED": 1
+  },
+  "userConfirmations": 6,
+  "rejectedHypotheses": 1,
+  "clarificationQuestions": 9,
+  "knowledgeAdditions": 3,
+  "knowledgeRevisions": 3,
+  "knowledgeRetractions": 0,
+  "policyProposals": 1,
+  "policySyntheticApprovals": 1,
+  "duplicateEventDedup": 0,
+  "crossUserPollution": 0,
+  "crossPurposePollution": 0,
+  "unauthorizedKnowledgeUpdates": 0,
+  "futureInformationLeak": 0,
+  "contaminationAllHandled": true,
+  "feedbackClassCounts": {
+    "EVENT_ONLY": 19,
+    "EXPLICIT_CONFIRMED_PREFERENCE": 6,
+    "NEEDS_CLARIFICATION": 1,
+    "NO_LEARNING_SIGNAL": 3,
+    "FEASIBILITY_FEEDBACK": 2,
+    "PREFERENCE_HYPOTHESIS": 2,
+    "EXPLICIT_KNOWLEDGE_CORRECTION": 1
+  },
+  "cacheInvalidationChecks": 31,
+  "replayOkCount": 10,
+  "externalModelCalls": 0,
+  "claimsRealUserLearningAccuracy": false,
+  "claimsRealMatchQualityGain": false,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

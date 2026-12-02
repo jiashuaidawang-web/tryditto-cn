@@ -1,0 +1,556 @@
+{
+  "rows": [
+    {
+      "ownerId": "learn_u01",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u01",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "INVALIDATED",
+          "observed": "INVALIDATED",
+          "ok": true,
+          "reason": "KNOWLEDGE_CHANGED"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u01",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u01",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "INVALIDATED",
+          "observed": "INVALIDATED",
+          "ok": true,
+          "reason": "KNOWLEDGE_CHANGED"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u02",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u02",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "INVALIDATED",
+          "observed": "INVALIDATED",
+          "ok": true,
+          "reason": "KNOWLEDGE_CHANGED"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u02",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u03",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u03",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u03",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u04",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u04",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u05",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u05",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u05",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u06",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u06",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u06",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u07",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u08",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u08",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "INVALIDATED",
+          "observed": "INVALIDATED",
+          "ok": true,
+          "reason": "KNOWLEDGE_CHANGED"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u08",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u08",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "INVALIDATED",
+          "observed": "INVALIDATED",
+          "ok": true,
+          "reason": "KNOWLEDGE_CHANGED"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u09",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "INVALIDATED",
+          "observed": "INVALIDATED",
+          "ok": true,
+          "reason": "KNOWLEDGE_CHANGED"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u09",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "INVALIDATED",
+          "observed": "INVALIDATED",
+          "ok": true,
+          "reason": "CONSENT_REVOKED"
+        },
+        {
+          "cacheClass": "LEARNING_CONSUMPTION",
+          "expected": "INVALIDATED",
+          "observed": "INVALIDATED",
+          "ok": true,
+          "reason": "CONSENT_REVOKED"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u10",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u10",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u10",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u10",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    },
+    {
+      "ownerId": "learn_u10",
+      "checks": [
+        {
+          "cacheClass": "RELATIONSHIP_INFERENCE",
+          "expected": "REUSED",
+          "observed": "REUSED",
+          "ok": true,
+          "reason": "NO_RELEVANT_KNOWLEDGE_CHANGE"
+        }
+      ],
+      "allOk": true,
+      "realEmbeddingCalls": 0,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false,
+      "synthetic": true
+    }
+  ],
+  "count": 30,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

@@ -1,0 +1,33 @@
+{
+  "document": "B06-01 Experiment Protocol",
+  "runId": "b06-01-20261202T100000Z",
+  "schemaVersion": "b06-01-personal-learning-0.1",
+  "baselineCommit": "df9558a046d1bd5c55f395e21bdfd22ae0719419",
+  "externalModelCallHardLimit": 0,
+  "externalModelCalls": 0,
+  "hypotheses": [
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "H6",
+    "H7",
+    "H8"
+  ],
+  "arms": [
+    "L0_STATIC",
+    "L1_MEMORY",
+    "L2_CONFIRMED_KNOWLEDGE",
+    "L2_POLICY_PROPOSAL"
+  ],
+  "trajectoryCount": 10,
+  "b05HistoricalTrusted": false,
+  "independentLearningGate": true,
+  "doesNotTrainModel": true,
+  "doesNotModifyProduction": true,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}
