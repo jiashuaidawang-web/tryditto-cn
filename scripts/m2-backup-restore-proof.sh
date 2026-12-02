@@ -136,9 +136,26 @@ exec > >(tee -a "$LOG") 2>&1
 
 echo "m2-backup-restore-proof start maintenance=$PGDATABASE source=$SOURCE_DB restore=$RESTORE_DB"
 
-create_db() {
+# TEMPLATE clone needs no other sessions on the maintenance DB.
+echo "Terminating other sessions on maintenance database $PGDATABASE"
+psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$PGDATABASE" -v ON_ERROR_STOP=1 <<SQL >/dev/null
+SELECT pg_terminate_backend(pid)
+FROM pg_stat_activity
+WHERE datname = current_database()
+  AND pid <> pg_backend_pid();
+SQL
+
+create_db_from_template() {
   local name="$1"
-  # Use psql CREATE DATABASE against the migrated maintenance DB (createdb -d is invalid).
+  if ! psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$PGDATABASE" -v ON_ERROR_STOP=1 \
+      -c "CREATE DATABASE \"${name}\" TEMPLATE \"${PGDATABASE}\""; then
+    announce_blocked "CREATE DATABASE TEMPLATE failed for $name (template=$PGDATABASE user=$PGUSER host=$PGHOST)"
+    exit 2
+  fi
+}
+
+create_empty_db() {
+  local name="$1"
   if ! psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$PGDATABASE" -v ON_ERROR_STOP=1 \
       -c "CREATE DATABASE \"${name}\""; then
     announce_blocked "CREATE DATABASE failed for $name (maintenance=$PGDATABASE user=$PGUSER host=$PGHOST)"
@@ -146,22 +163,12 @@ create_db() {
   fi
 }
 
-create_db "$SOURCE_DB"
+echo "Cloning migrated schema into source via TEMPLATE $PGDATABASE -> $SOURCE_DB"
+create_db_from_template "$SOURCE_DB"
 CREATED_SOURCE=1
-create_db "$RESTORE_DB"
+echo "Creating blank restore target $RESTORE_DB"
+create_empty_db "$RESTORE_DB"
 CREATED_RESTORE=1
-
-echo "Copying schema from $PGDATABASE into $SOURCE_DB"
-if ! pg_dump -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" --schema-only --no-owner --no-acl -d "$PGDATABASE" \
-  | psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$SOURCE_DB" -v ON_ERROR_STOP=1 >/dev/null; then
-  announce_blocked "schema copy into $SOURCE_DB failed. Connected database may be unmigrated."
-  exit 2
-fi
-if ! pg_dump -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" --data-only --no-owner --table=flyway_schema_history -d "$PGDATABASE" \
-  | psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$SOURCE_DB" -v ON_ERROR_STOP=1 >/dev/null; then
-  announce_blocked "could not copy flyway_schema_history into $SOURCE_DB"
-  exit 2
-fi
 
 MARKER=910002
 SNAP=91000201
