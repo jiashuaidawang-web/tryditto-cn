@@ -7,7 +7,7 @@ Status: **R10-M2_EXECUTION_COMPLETE_PENDING_FINAL_AUDIT** (pending ChatGPT final
 | Item | Value |
 | --- | --- |
 | Engineering start | `b31f01fd51b161852926e80b52524746b42e3588` |
-| Final HEAD | `3073b29090c9a367096878b194daadaa599964cd` |
+| Final HEAD (green FINAL software) | `d5aa57c9b47e5ececbaad5fb05ce345ce9e9461e` |
 | Branch | `feature/v5-r10-m2-trusted-user-knowledge` |
 | Architecture | `98dea7abe36c993a94f17c40b77567fad0da7b5e` / `ditto-v5-architecture-v1.0` |
 | Worktree | `.worktrees/v5-r10-m2` |
@@ -31,17 +31,15 @@ Semantic Accuracy=`UNRESOLVED` · Product Effectiveness=`NOT_RUN` · Production 
 
 ## CI
 
-FINAL delta is waiting for a new Actions run. Placeholder until that run exists:
-
 | Field | Value |
 | --- | --- |
-| runId | `CI_URL_PENDING` |
-| testedCommit | `CI_URL_PENDING` |
-| URL | `CI_URL_PENDING` |
-| Result | not run for this FINAL delta |
+| runId | `46934084730` |
+| testedCommit | `d5aa57c9b47e5ececbaad5fb05ce345ce9e9461e` |
+| URL | https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/46934084730 |
+| Result | success (six V5 jobs) |
 | Jobs | domain-compile-tests, postgres-flyway-it (Flyway through V30, ITs, backup proof), frontend-build, consents-browser-e2e, knowledge-browser-e2e, safety-gates-report |
 
-Prior pre-FINAL green run remains run `46903039722` at `3073b29090c9a367096878b194daadaa599964cd`. It stopped at V29 and does not prove this hardening.
+Prior pre-FINAL green run (V29 only): `46903039722` at `3073b29090c9a367096878b194daadaa599964cd`.
 
 Not ACCEPTED by this agent.
 

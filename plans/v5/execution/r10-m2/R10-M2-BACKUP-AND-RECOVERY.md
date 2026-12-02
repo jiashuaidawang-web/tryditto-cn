@@ -31,12 +31,12 @@ No real user data. No production DB copy. No unauthorized cloud resources.
 
 `scripts/m2-backup-restore-proof.sh`:
 
-- Exits **2** with `CLEAR_BLOCKED` when `DATABASE_URL` and `TEST_DB_URL` are both unset, when `createdb` fails, or when the connected schema is not Flyway head 30. That is not a pass.
-- Requires source and restore names to differ. Names containing `prod`, `production`, `main`, or `live` are refused. The script does not treat the substring `test` as permission to destroy an existing database.
-- Default names are `m2proof_src_*` and `m2proof_dst_*`, or `M2_PROOF_SOURCE_DB` / `M2_PROOF_RESTORE_DB` when both are set. Neither may be the connected database.
-- Copies schema (and `flyway_schema_history` rows) into the source database, inserts synthetic user `910002` plus one frozen snapshot, `pg_dump -Fc`, restores into the other empty database, and checks revision-head count, snapshot count, `frozen_body`, and Flyway head 30.
-- Drops only the databases it created, in an EXIT trap.
-- A successful restore still does not authorize new MATCH consumption. Callers re-check CURRENT consent and snapshot validity.
+- Exits **2** with `CLEAR_BLOCKED` when URLs are unset, CREATE DATABASE fails, restore fails, or Flyway head ≠ 30. That is not a pass. Emits `::error title=m2-backup-restore::…` annotations.
+- Requires source ≠ restore. Exact/token production-like names are refused. Does **not** treat substring `test` as destroy permission. Does **not** use `*prod*` (false-positive on `m2proof`).
+- Default names `m2proof_src_*` / `m2proof_dst_*`. Neither may equal the connected maintenance DB.
+- Clones the migrated maintenance DB via `CREATE DATABASE … TEMPLATE`, seeds synthetic user `910002` + frozen snapshot, plain `pg_dump`, resets `public` on the blank target, restores with `ON_ERROR_STOP`, strips PG17-only `SET transaction_timeout` when client > server.
+- Drops only DBs it created (EXIT trap). Restore does not authorize new MATCH consumption.
+- CI evidence: run `46934084730` / commit `d5aa57c9b47e5ececbaad5fb05ce345ce9e9461e` — backup step success after ITs.
 
 `postgres-flyway-it` runs this script after the application integration tests, with `DATABASE_URL` set from `TEST_DB_URL` and the CI Postgres superuser. `createdb` is available in that service. If a future runner cannot create databases, the job fails with exit 2 instead of going green.
 

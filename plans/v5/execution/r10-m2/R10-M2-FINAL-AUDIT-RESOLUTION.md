@@ -4,7 +4,8 @@ Status after this delivery (pending ChatGPT final audit): **`R10-M2_EXECUTION_CO
 
 Not `ACCEPTED`. Not merged to `feature/v5-engineering`. M3 not started.
 
-CI for this FINAL delta: `CI_URL_PENDING` (not run in this change set).
+CI for this FINAL delta: runId `46934084730`, testedCommit `d5aa57c9b47e5ececbaad5fb05ce345ce9e9461e`,
+https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/46934084730 (six V5 jobs green).
 
 ## Finding → fix map
 
@@ -57,7 +58,6 @@ Knowledge and proposal screens show Chinese/English predicate titles and value s
 
 ## Remaining limits
 
-- This document does not record a green GitHub Actions run. URL stays `CI_URL_PENDING` until that run exists.
 - Z covers concurrent confirm of one proposal. Separate races (answer-edit vs confirm, revoke vs snapshot create, delete vs snapshot create) remain residual engineering debt for a follow-up hardening pass if ChatGPT requires them before ACCEPTED.
 - Restore proves an isolated engineering dump. It does not prove production encryption, retention, or RTO/RPO.
 - Semantic Accuracy=`UNRESOLVED`. Product Effectiveness=`NOT_RUN`. Production Release=`NO-GO`. `publishesMatch=false`.

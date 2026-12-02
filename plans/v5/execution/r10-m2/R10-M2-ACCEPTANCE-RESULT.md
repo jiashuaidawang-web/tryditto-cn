@@ -30,13 +30,15 @@
 
 ## CI evidence
 
-FINAL delta (V30, authority IT, backup proof) is not yet on a recorded Actions run.
+FINAL green run (V30 + A–Z IT + backup proof + knowledge E2E):
 
-- runId `CI_URL_PENDING`
-- testedCommit `CI_URL_PENDING`
-- URL `CI_URL_PENDING`
+- runId `46934084730`
+- testedCommit `d5aa57c9b47e5ececbaad5fb05ce345ce9e9461e`
+- URL https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/46934084730
 
-Prior pre-FINAL green run (V29, before this hardening): run `46903039722`, commit `3073b29090c9a367096878b194daadaa599964cd`. That run does not prove V30.
+Jobs: domain-compile-tests, postgres-flyway-it (incl. backup proof), frontend-build, consents-browser-e2e, knowledge-browser-e2e, safety-gates-report — all success.
+
+Prior pre-FINAL green run (V29 only): run `46903039722`, commit `3073b29090c9a367096878b194daadaa599964cd`.
 
 ## Production blockers remain
 
