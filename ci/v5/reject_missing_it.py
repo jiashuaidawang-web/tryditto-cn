@@ -152,6 +152,9 @@ required = {
         "concurrentGrantsKeepSingleLatestPointer",
         "eraseRevokesWritableUnderCallerTransaction",
     ],
+    "PurposeConsentAuthorityIT": [
+        "threeWayBindingAndLegacyGateCounterExamples",
+    ],
 }
 surefire_required = {
     "ProfileExtractionParserTest": [

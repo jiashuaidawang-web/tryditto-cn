@@ -234,20 +234,30 @@ public class PurposeConsentService {
     }
 
     /**
-     * Status-only convenience. Does <strong>not</strong> authorize scoped data consumption.
-     * Prefer {@link #authorize(ConsentConsumptionRequest)} / {@link #authorizeCurrentConsumption}.
-     * {@code asOf} is ignored for CURRENT semantics — server clock is used; clients cannot rewind revoke.
+     * Status-only projection probe. Does <strong>not</strong> authorize scoped data consumption.
+     * M2+ must call {@link #authorizeCurrentConsumption} / {@link #authorize} with CURRENT.
      */
     public Optional<ConsentDenyReason> checkConsumable(long userId, ConsentPurpose purpose, Instant asOf) {
         return statusOnlyDeny(userId, purpose);
     }
 
-    public boolean allows(long userId, ConsentPurpose purpose, Instant asOf) {
-        return checkConsumable(userId, purpose, asOf).isEmpty();
+    /** Status-only alias. Empty deny ≠ CURRENT consumption allow. */
+    public boolean statusAllows(long userId, ConsentPurpose purpose) {
+        return checkConsumable(userId, purpose, null).isEmpty();
     }
 
     /**
-     * Authoritative consumption / historical / integrity evaluation for M2+.
+     * @deprecated Status-only; never a scoped consumption gate. Prefer {@link #statusAllows}
+     *             or {@link #authorizeCurrentConsumption}.
+     */
+    @Deprecated
+    public boolean allows(long userId, ConsentPurpose purpose, Instant asOf) {
+        return statusAllows(userId, purpose);
+    }
+
+    /**
+     * Authoritative evaluation for M2+. Only {@link ConsentEvaluationMode#CURRENT} with non-empty
+     * required scopes (except MATCH) may authorize new data consumption.
      */
     public ConsentDecision authorize(ConsentConsumptionRequest request) {
         if (request == null) {
@@ -262,24 +272,44 @@ public class PurposeConsentService {
         };
     }
 
-    /** Full current consumption gate: account + purpose + scopes + projection + authoritative receipt. */
+    /** Sole formal CURRENT consumption gate for V5 purpose data (and MATCH pool eligibility). */
     public ConsentDecision authorizeCurrentConsumption(
             long subjectUserId, ConsentPurpose purpose, List<String> requiredScopes, String context) {
         return authorize(ConsentConsumptionRequest.current(subjectUserId, purpose, requiredScopes, context));
     }
 
     /**
-     * Verifies a receipt for new consumption — must also pass current binding.
-     * Prefer {@link #authorize(ConsentConsumptionRequest)} with CURRENT + expectedReceiptId.
+     * Receipt/staleness probe only — <strong>never</strong> a CURRENT consumption allow.
+     * Even when the receipt matches the current projection, returns {@link ConsentDenyReason#NOT_CONSUMPTION_GATE}.
+     * Use {@link #authorizeCurrentConsumption} for real data use.
      */
     public Optional<ConsentDenyReason> checkReceiptForNewConsumption(
             long userId, ConsentPurpose purpose, String receiptId, Instant asOf) {
-        ConsentDecision decision = authorize(new ConsentConsumptionRequest(
-                userId, purpose, List.of(), receiptId, null, null, "legacy-receipt-check",
-                ConsentEvaluationMode.CURRENT, asOf));
-        // Use empty scopes → force scope deny unless we special-case. For legacy API,
-        // bind receipt without requiring scopes when required list is empty-by-legacy.
-        return checkReceiptForNewConsumptionInternal(userId, purpose, receiptId, serverClockOr(asOf));
+        Instant now = Times.millis(clock.instant());
+        ConsentEligibility eligibility = basicEligibility(userId);
+        if (!eligibility.accountAllowsConsumption()) {
+            return Optional.of(ConsentDenyReason.ACCOUNT_INACTIVE);
+        }
+        Optional<ConsentReceipt> found = store.findReceipt(receiptId);
+        if (found.isEmpty()) return Optional.of(ConsentDenyReason.MISSING_RECEIPT);
+        ConsentReceipt receipt = found.get();
+        if (receipt.userId() != userId) return Optional.of(ConsentDenyReason.SUBJECT_MISMATCH);
+        if (receipt.purpose() != purpose) return Optional.of(ConsentDenyReason.PURPOSE_MISMATCH);
+        Optional<ConsentDenyReason> receiptDeny =
+                PurposeConsentPolicy.denyReasonForReceipt(receipt, purpose, now, receipt.receiptDigest());
+        if (receiptDeny.isPresent()) return receiptDeny;
+        PurposeConsent current = store.current(userId, purpose);
+        if (PurposeConsentPolicy.oldReceiptCannotBypassCurrentRevoke(current, receipt, now)) {
+            if (current.status() == ConsentStatus.REVOKED) return Optional.of(ConsentDenyReason.REVOKED);
+            if (current.consentVersion() > receipt.consentVersion()
+                    || (current.currentReceiptId() != null
+                    && !current.currentReceiptId().equals(receiptId))) {
+                return Optional.of(ConsentDenyReason.STALE_RECEIPT);
+            }
+            return PurposeConsentPolicy.denyReason(current, now).or(() -> Optional.of(ConsentDenyReason.STALE_RECEIPT));
+        }
+        // Never Optional.empty() — that would look like a consumption allow.
+        return Optional.of(ConsentDenyReason.NOT_CONSUMPTION_GATE);
     }
 
     @Transactional
@@ -415,26 +445,10 @@ public class PurposeConsentService {
             return ConsentDecision.deny(bind.get(), ConsentEvaluationMode.CURRENT, asOf, null);
         }
 
-        // DEV policy must not authorize production consumption.
-        Optional<ConsentPolicyCatalog.Policy> policy =
-                policies.find(purpose, current.policyVersion() == null ? "" : current.policyVersion());
-        if (policy.isPresent()) {
-            if (!policy.get().digestIntegrityOk()) {
-                return ConsentDecision.deny(ConsentDenyReason.POLICY_MISMATCH, ConsentEvaluationMode.CURRENT,
-                        asOf, "stored digest mismatch");
-            }
-            if (policy.get().markedDev() && policies.productionRuntime()) {
-                return ConsentDecision.deny(ConsentDenyReason.DEV_POLICY_FORBIDDEN, ConsentEvaluationMode.CURRENT,
-                        asOf, null);
-            }
-            if (!policy.get().active()) {
-                // Conservative fail-closed for consumption when formal policy is inactive.
-                return ConsentDecision.deny(ConsentDenyReason.POLICY_NOT_ALLOWED, ConsentEvaluationMode.CURRENT,
-                        asOf, "policy inactive");
-            }
-        } else if (current.policyVersion() != null) {
-            return ConsentDecision.deny(ConsentDenyReason.POLICY_NOT_ALLOWED, ConsentEvaluationMode.CURRENT,
-                    asOf, "policy missing");
+        Optional<ConsentDenyReason> triple =
+                bindAuthoritativePolicy(current, receipt, request.requiredDataScopes(), asOf);
+        if (triple.isPresent()) {
+            return ConsentDecision.deny(triple.get(), ConsentEvaluationMode.CURRENT, asOf, null);
         }
 
         return ConsentDecision.allow(ConsentEvaluationMode.CURRENT, asOf,
@@ -511,42 +525,8 @@ public class PurposeConsentService {
                     "integrity-only; not a current consumption allow");
         }
         // Integrity verified — still not a current consumption allow.
-        return new ConsentDecision(false, ConsentDenyReason.UNKNOWN, ConsentEvaluationMode.RECEIPT_INTEGRITY,
-                asOf, receipt.receiptId(), receipt.receiptDigest(), receipt.consentVersion(),
-                "integrity_ok_not_current_allow");
-    }
-
-    private Optional<ConsentDenyReason> checkReceiptForNewConsumptionInternal(
-            long userId, ConsentPurpose purpose, String receiptId, Instant asOf) {
-        ConsentEligibility eligibility = basicEligibility(userId);
-        if (!eligibility.accountAllowsConsumption()) {
-            return Optional.of(ConsentDenyReason.ACCOUNT_INACTIVE);
-        }
-        Optional<ConsentReceipt> found = store.findReceipt(receiptId);
-        if (found.isEmpty()) return Optional.of(ConsentDenyReason.MISSING_RECEIPT);
-        ConsentReceipt receipt = found.get();
-        if (receipt.userId() != userId) return Optional.of(ConsentDenyReason.SUBJECT_MISMATCH);
-        if (receipt.purpose() != purpose) return Optional.of(ConsentDenyReason.PURPOSE_MISMATCH);
-        Optional<ConsentDenyReason> receiptDeny =
-                PurposeConsentPolicy.denyReasonForReceipt(receipt, purpose, asOf, receipt.receiptDigest());
-        if (receiptDeny.isPresent()) return receiptDeny;
-        PurposeConsent current = store.current(userId, purpose);
-        if (PurposeConsentPolicy.oldReceiptCannotBypassCurrentRevoke(current, receipt, asOf)) {
-            if (current.status() == ConsentStatus.REVOKED) return Optional.of(ConsentDenyReason.REVOKED);
-            if (current.consentVersion() > receipt.consentVersion()
-                    || (current.currentReceiptId() != null
-                    && !current.currentReceiptId().equals(receiptId))) {
-                return Optional.of(ConsentDenyReason.STALE_RECEIPT);
-            }
-            return PurposeConsentPolicy.denyReason(current, asOf);
-        }
-        if (!PurposeConsentPolicy.allows(current, asOf)) {
-            return PurposeConsentPolicy.denyReason(current, asOf);
-        }
-        if (!ConsentDataScope.sameSet(current.allowedDataScopes(), receipt.allowedDataScopes())) {
-            return Optional.of(ConsentDenyReason.RECEIPT_BINDING_MISMATCH);
-        }
-        return Optional.empty();
+        return ConsentDecision.deny(ConsentDenyReason.NOT_CONSUMPTION_GATE, ConsentEvaluationMode.RECEIPT_INTEGRITY,
+                asOf, "integrity_ok_not_current_allow");
     }
 
     private Optional<ConsentDenyReason> bindCurrent(
@@ -561,6 +541,23 @@ public class PurposeConsentService {
             return Optional.of(ConsentDenyReason.RECEIPT_BINDING_MISMATCH);
         }
         if (!ConsentDataScope.sameSet(current.allowedDataScopes(), receipt.allowedDataScopes())) {
+            return Optional.of(ConsentDenyReason.RECEIPT_BINDING_MISMATCH);
+        }
+        // Projection ↔ receipt policy/statement fields must agree before consulting catalog.
+        if (current.policyVersion() == null || current.policyVersion().isBlank()
+                || receipt.policyVersion() == null || receipt.policyVersion().isBlank()) {
+            return Optional.of(ConsentDenyReason.POLICY_NOT_ALLOWED);
+        }
+        if (!current.policyVersion().equals(receipt.policyVersion())) {
+            return Optional.of(ConsentDenyReason.RECEIPT_BINDING_MISMATCH);
+        }
+        if (current.statementDigest() == null
+                || !current.statementDigest().matches("(?i)^[0-9a-f]{64}$")
+                || receipt.statementDigest() == null
+                || !receipt.statementDigest().matches("(?i)^[0-9a-f]{64}$")) {
+            return Optional.of(ConsentDenyReason.POLICY_MISMATCH);
+        }
+        if (!current.statementDigest().equalsIgnoreCase(receipt.statementDigest())) {
             return Optional.of(ConsentDenyReason.RECEIPT_BINDING_MISMATCH);
         }
         Optional<ConsentDenyReason> receiptDeny = PurposeConsentPolicy.denyReasonForReceipt(
@@ -578,6 +575,39 @@ public class PurposeConsentService {
                 && request.expectedConsentVersion() != current.consentVersion()) {
             return Optional.of(ConsentDenyReason.STALE_RECEIPT);
         }
+        return Optional.empty();
+    }
+
+    /**
+     * Third authority: catalog policy must exist, match stored/computed digests, match the receipt's
+     * confirmed statementDigest, be active, and constrain scopes (with receipt scopes).
+     */
+    private Optional<ConsentDenyReason> bindAuthoritativePolicy(
+            PurposeConsent current, ConsentReceipt receipt, List<String> required, Instant asOf) {
+        Optional<ConsentPolicyCatalog.Policy> found =
+                policies.find(current.purpose(), current.policyVersion());
+        if (found.isEmpty()) {
+            return Optional.of(ConsentDenyReason.POLICY_NOT_ALLOWED);
+        }
+        ConsentPolicyCatalog.Policy policy = found.get();
+        if (!policy.digestIntegrityOk()) {
+            return Optional.of(ConsentDenyReason.POLICY_MISMATCH);
+        }
+        if (!policy.storedStatementDigest().equalsIgnoreCase(receipt.statementDigest())) {
+            return Optional.of(ConsentDenyReason.POLICY_MISMATCH);
+        }
+        if (!policy.active()) {
+            return Optional.of(ConsentDenyReason.POLICY_NOT_ALLOWED);
+        }
+        if (policy.markedDev() && policies.productionRuntime()) {
+            return Optional.of(ConsentDenyReason.DEV_POLICY_FORBIDDEN);
+        }
+        Optional<ConsentDenyReason> vsReceipt =
+                PurposeConsentPolicy.denyScopes(required, receipt.allowedDataScopes());
+        if (vsReceipt.isPresent()) return vsReceipt;
+        Optional<ConsentDenyReason> vsPolicy =
+                PurposeConsentPolicy.denyScopes(required, policy.allowedDataScopes());
+        if (vsPolicy.isPresent()) return vsPolicy;
         return Optional.empty();
     }
 
@@ -605,10 +635,6 @@ public class PurposeConsentService {
             failAfterReceiptForTest = false;
             throw new IllegalStateException("forced consent write failure for IT");
         }
-    }
-
-    private Instant serverClockOr(Instant asOf) {
-        return Times.millis(clock.instant());
     }
 
     private String accountStatus(long userId) {

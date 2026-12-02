@@ -90,9 +90,18 @@ public class ConsentPolicyCatalog {
                 rs.getObject("allowed_scopes"), rs.getBoolean("marked_dev"), rs.getBoolean("active")));
     }
 
+    /** IT-only override: {@code true}/{@code false} force production detection; {@code null} clears. */
+    private volatile Boolean productionRuntimeOverride;
+
     public boolean productionRuntime() {
+        if (productionRuntimeOverride != null) return productionRuntimeOverride;
         return ProductIntegrationGate.production(
                 String.join(",", environment.getActiveProfiles()), integrationEnvironment);
+    }
+
+    /** IT hook — forces production-runtime policy isolation without starting a prod profile. */
+    public void overrideProductionRuntimeForTest(Boolean forced) {
+        this.productionRuntimeOverride = forced;
     }
 
     /** Rejects client digests that do not match stored statement authority. Fail-closed. */

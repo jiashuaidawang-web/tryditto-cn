@@ -24,5 +24,7 @@ public enum ConsentDenyReason {
     HISTORICAL_UNVERIFIED,
     DEV_POLICY_FORBIDDEN,
     AS_OF_FORBIDDEN,
-    SUBJECT_MISMATCH
+    SUBJECT_MISMATCH,
+    /** Legacy status/receipt helpers must never be treated as CURRENT consumption allow. */
+    NOT_CONSUMPTION_GATE
 }
