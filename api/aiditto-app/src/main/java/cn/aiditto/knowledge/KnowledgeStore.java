@@ -12,6 +12,7 @@ import org.springframework.stereotype.Component;
 import java.sql.Timestamp;
 import java.time.Instant;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.Optional;
 
@@ -103,8 +104,8 @@ public class KnowledgeStore {
     public Optional<ProposalRow> findProposal(long proposalId) {
         List<ProposalRow> rows = jdbc.query("""
                 SELECT proposal_id, user_id, base_revision, target_claim_key, dimension, canonical_predicate,
-                       candidate_json::text, evidence_ids::text, evidence_digests::text, mapping_version,
-                       proposal_digest, digest_version, proposal_state, source, question_id,
+                       candidate_json, evidence_ids::text, evidence_digests::text, mapping_version,
+                       TRIM(proposal_digest) AS proposal_digest, digest_version, proposal_state, source, question_id,
                        created_at, expires_at, decided_at
                 FROM v5_knowledge_proposal WHERE proposal_id = ?
                 """, proposalMapper(), proposalId);
@@ -114,8 +115,8 @@ public class KnowledgeStore {
     public Optional<ProposalRow> findPendingByKey(long userId, String claimKey) {
         List<ProposalRow> rows = jdbc.query("""
                 SELECT proposal_id, user_id, base_revision, target_claim_key, dimension, canonical_predicate,
-                       candidate_json::text, evidence_ids::text, evidence_digests::text, mapping_version,
-                       proposal_digest, digest_version, proposal_state, source, question_id,
+                       candidate_json, evidence_ids::text, evidence_digests::text, mapping_version,
+                       TRIM(proposal_digest) AS proposal_digest, digest_version, proposal_state, source, question_id,
                        created_at, expires_at, decided_at
                 FROM v5_knowledge_proposal
                 WHERE user_id = ? AND target_claim_key = ? AND proposal_state = 'PENDING'
@@ -129,11 +130,12 @@ public class KnowledgeStore {
                   proposal_id, user_id, base_revision, target_claim_key, dimension, canonical_predicate,
                   candidate_json, evidence_ids, evidence_digests, mapping_version, proposal_digest,
                   digest_version, proposal_state, source, question_id, created_at, expires_at, decided_at)
-                VALUES (?,?,?,?,?,?,CAST(? AS JSONB),CAST(? AS JSONB),CAST(? AS JSONB),?,?,?,?,?,?,?,?,?)
+                VALUES (?,?,?,?,?,?,?,CAST(? AS JSONB),CAST(? AS JSONB),?,?,?,?,?,?,?,?,?)
                 """,
                 row.proposalId(), row.userId(), row.baseRevision(), row.targetClaimKey(), row.dimension(),
                 row.canonicalPredicate(), row.candidateJson(), row.evidenceIdsJson(), row.evidenceDigestsJson(),
-                row.mappingVersion(), row.proposalDigest(), row.digestVersion(), row.proposalState().name(),
+                row.mappingVersion(), row.proposalDigest().toLowerCase(Locale.ROOT), row.digestVersion(),
+                row.proposalState().name(),
                 row.source(), row.questionId(), Timestamp.from(row.createdAt()),
                 row.expiresAt() == null ? null : Timestamp.from(row.expiresAt()), null);
     }
@@ -159,8 +161,8 @@ public class KnowledgeStore {
         if (stateOrNull == null || stateOrNull.isBlank()) {
             return jdbc.query("""
                     SELECT proposal_id, user_id, base_revision, target_claim_key, dimension, canonical_predicate,
-                           candidate_json::text, evidence_ids::text, evidence_digests::text, mapping_version,
-                           proposal_digest, digest_version, proposal_state, source, question_id,
+                           candidate_json, evidence_ids::text, evidence_digests::text, mapping_version,
+                           TRIM(proposal_digest) AS proposal_digest, digest_version, proposal_state, source, question_id,
                            created_at, expires_at, decided_at
                     FROM v5_knowledge_proposal WHERE user_id = ?
                     ORDER BY created_at DESC
@@ -168,8 +170,8 @@ public class KnowledgeStore {
         }
         return jdbc.query("""
                 SELECT proposal_id, user_id, base_revision, target_claim_key, dimension, canonical_predicate,
-                       candidate_json::text, evidence_ids::text, evidence_digests::text, mapping_version,
-                       proposal_digest, digest_version, proposal_state, source, question_id,
+                       candidate_json, evidence_ids::text, evidence_digests::text, mapping_version,
+                       TRIM(proposal_digest) AS proposal_digest, digest_version, proposal_state, source, question_id,
                        created_at, expires_at, decided_at
                 FROM v5_knowledge_proposal WHERE user_id = ? AND proposal_state = ?
                 ORDER BY created_at DESC

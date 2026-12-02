@@ -144,7 +144,8 @@ CREATE TABLE IF NOT EXISTS v5_knowledge_proposal (
   target_claim_key     VARCHAR(160) NOT NULL,
   dimension            VARCHAR(32)  NOT NULL,
   canonical_predicate  VARCHAR(128) NOT NULL,
-  candidate_json       JSONB        NOT NULL,
+  -- TEXT (not JSONB): proposal digest hashes this exact UTF-8; JSONB::text reorders keys.
+  candidate_json       TEXT         NOT NULL,
   evidence_ids         JSONB        NOT NULL,
   evidence_digests     JSONB        NOT NULL,
   mapping_version      VARCHAR(32)  NOT NULL,

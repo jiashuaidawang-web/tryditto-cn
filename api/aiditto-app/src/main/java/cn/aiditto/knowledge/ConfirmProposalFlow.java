@@ -190,12 +190,11 @@ public class ConfirmProposalFlow {
         List<Long> evidenceIds = Json.read(proposal.evidenceIdsJson(), List.class).stream()
                 .map(o -> ((Number) o).longValue()).toList();
         List<String> evidenceDigests = Json.readStringList(proposal.evidenceDigestsJson());
-        // Must match create-time Json.canonicalWrite — never hash raw JSONB::text.
-        String candidateCanonical = Json.canonicalWrite(Json.readMap(proposal.candidateJson()));
+        // candidate_json is immutable TEXT written at create-time (exact digest input).
         return KnowledgeDigests.proposalDigest(
                 proposal.proposalId(), proposal.userId(), proposal.baseRevision(),
                 proposal.targetClaimKey(), proposal.dimension(), proposal.canonicalPredicate(),
-                candidateCanonical, evidenceIds, evidenceDigests, proposal.mappingVersion());
+                proposal.candidateJson(), evidenceIds, evidenceDigests, proposal.mappingVersion());
     }
 
     private void maybeFailForTest() {
