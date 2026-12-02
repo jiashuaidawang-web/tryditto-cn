@@ -106,12 +106,14 @@ cleanup() {
 }
 trap cleanup EXIT
 
-if ! createdb -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$PGDATABASE" "$SOURCE_DB"; then
+# createdb has no -d switch (that is psql). It connects via PGDATABASE / default DB.
+# Keep PGDATABASE as the migrated maintenance DB so CREATEDB runs against a real peer.
+if ! createdb -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" "$SOURCE_DB"; then
   echo "CLEAR_BLOCKED: createdb failed for source database $SOURCE_DB. Not treating this as PASS."
   exit 2
 fi
 CREATED_SOURCE=1
-if ! createdb -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$PGDATABASE" "$RESTORE_DB"; then
+if ! createdb -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" "$RESTORE_DB"; then
   echo "CLEAR_BLOCKED: createdb failed for restore database $RESTORE_DB. Not treating this as PASS."
   exit 2
 fi
