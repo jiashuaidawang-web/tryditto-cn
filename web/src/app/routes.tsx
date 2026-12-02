@@ -59,7 +59,6 @@ const guarded: [string, ReactNode][] = [
   ['/deep-info', <DeepInfoPage />],
   ['/blocklist', <BlocklistPage />],
   ['/matching-consent', <MatchingConsentPage />],
-  ['/consents', <ConsentsPage />],
   ['/account', <AccountPage />],
   ['/voice', <VoicePage />],
   ['/reveal/:matchId', <RevealPage />],
@@ -74,6 +73,8 @@ export function appRoutes() {
       {guarded.map(([path, el]) => (
         <Route key={path} path={path} element={<Onboarded>{el}</Onboarded>} />
       ))}
+      {/* Consent center is reachable after login without full onboarding (purpose gates ≠ match pool). */}
+      <Route path="/consents" element={<RequireLogin><ConsentsPage /></RequireLogin>} />
       <Route path="/demo" element={<DemoPage />} />
     </>
   );
