@@ -13,8 +13,8 @@ Volatile facts only. Long-lived constraints: root `AGENTS.md`, `.cursor/rules/`,
 | Last accepted | **R10-M1_ACCEPTED_WITH_RECORDED_LIMITATIONS** |
 | Next | **R10-M2** Onboarding → Trusted User Knowledge — wait for ChatGPT prompt |
 | Do not | Blind continue old **M02**; force-push; move architecture tag; prod match |
-| Engineering parent | `feature/v5-engineering` (FF-integrating M1; see tip after merge) |
-| M1 branch | `feature/v5-r10-m1-identity-consent` @ `ad08c93` (+ docs tip) |
+| Engineering parent | `feature/v5-engineering` @ `f4fee53` (FF from M1; eng CI `46873307267` success) |
+| M1 branch | `feature/v5-r10-m1-identity-consent` @ same tip; product tested `ad08c93` |
 | Research contract | `research/r08-b-model-validation` @ locked SHA above |
 | Production matching | **NO-GO** / `LEGACY_ONLY` |
 | Semantic Accuracy | `UNRESOLVED` |

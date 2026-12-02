@@ -42,9 +42,13 @@ Core business retained; two final gate defects required before eng integrate:
 
 ## Engineering integration
 
-- Target: `feature/v5-engineering` (was `26f3a2f`)  
-- Method: fast-forward only; no force-push; no research merge; architecture tag untouched  
-- See PROJECT-STATUS for post-merge eng SHA + eng CI  
+| Field | Value |
+| --- | --- |
+| Prior eng HEAD | `26f3a2f535a2d638a81498a9f9168086f12533fe` |
+| Method | Fast-forward only (`26f3a2f` → `f4fee53`); no force-push; no research merge |
+| Eng tip | `f4fee53db8fb27ee69b1454610d668a775a6ab24` |
+| Eng CI | `46873307267` **success** — https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/46873307267 |
+| Architecture tag | Untouched (`98dea7a` / `ditto-v5-architecture-v1.0`) |
 
 ## Next
 
