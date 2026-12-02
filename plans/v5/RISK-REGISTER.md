@@ -53,8 +53,8 @@ Architecture V1.0 lock does **not** mark these CLOSED. Unique R09 mapping also l
 | R09-41 | Performance | Medium | M6 | OPEN |
 | R09-42 | Privacy | High | M1+ | OPEN |
 | R09-43 | Ops | Medium | M7+ | OPEN |
-| R09-44 | Flyway V26 collision | Critical | M0 | OPEN — reconciliation designed; runtime migrate BLOCKED locally |
-| R09-45 | CI missing v5 branches | High | M0 | OPEN — gap documented; workflow change pending approval |
+| R09-44 | Flyway V26 collision | Critical | M0 | OPEN — design + isolated blank migrate/validate PASS in CI; **production history NOT_VERIFIED** |
+| R09-45 | CI missing v5 branches | High | M0 | Mitigated on work branch — `v5-ci.yml` green on `feature/v5-*`; eng mainline after merge |
 | R09-46 | Message Ditto = alerts today | High | M3 | OPEN |
 | R09-47 | demo-mode / SMS | High | M1/prod | OPEN |
 | R09-48 | Flywheel S vs DMM S | Medium | docs+impl | OPEN |

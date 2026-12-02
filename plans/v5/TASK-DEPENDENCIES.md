@@ -6,7 +6,7 @@ Statuses: TODO | READY | DOING | REVIEW | DONE | BLOCKED | DEFERRED
 
 | taskId | title | status | dependencies |
 | --- | --- | --- | --- |
-| V5-R10-M0 | Architecture sync & safety rebaseline | DOING | Architecture V1.0 lock |
+| V5-R10-M0 | Architecture sync & safety rebaseline | REVIEW | Architecture V1.0 lock |
 | V5-R10-M1 | Identity / eligibility / purpose consent | BLOCKED | M0 independent audit + start permit |
 
 ## M00

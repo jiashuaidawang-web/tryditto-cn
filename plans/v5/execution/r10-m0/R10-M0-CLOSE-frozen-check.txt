@@ -1,0 +1,16 @@
+parent=5e2f0e2
+m0_start=75f7ff7
+ci_tested=d45bcbc
+head=d45bcbcf277a2cd1643125709264e476e4b77b66
+api/aiditto-app/src/main/java/cn/aiditto/match/WeekRunner.java parent_diff=0 m0_diff=0
+api/aiditto-domain/src/main/java/cn/aiditto/domain/matching/Scorer.java parent_diff=0 m0_diff=0
+api/aiditto-domain/src/main/java/cn/aiditto/domain/matching/MatchingSolver.java parent_diff=0 m0_diff=0
+api/aiditto-domain/src/main/java/cn/aiditto/domain/matching/BlossomMatcher.java parent_diff=0 m0_diff=0
+migration_files_changed_vs_parent:
+business_java_changed_vs_parent:
+allowed_paths_this_close:
+.github/workflows/v5-ci.yml
+ci/v5/.gitignore
+ci/v5/flyway-tool/pom.xml
+ci/v5/flyway_blank_migrate_validate.sh
+ci/v5/reject_missing_it.py

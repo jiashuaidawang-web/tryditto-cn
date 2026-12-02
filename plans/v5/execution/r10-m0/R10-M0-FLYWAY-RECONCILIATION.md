@@ -43,7 +43,18 @@ Stop. Inspect `flyway_schema_history` (script checksum, description, success). C
 
 ## M0 runtime verification
 
-Local agent host: Docker/psql absent; TCP `127.0.0.1:5432` closed → **B10 BLOCKED**.  
-CI path: `v4-ci.yml` provisions `postgres:16` / `aiditto_s01_test`, but does **not** trigger on `feature/v5-*` (R09-45).
+### Local (75f7ff7)
 
-Blank-test success must never be claimed as production compatibility.
+Docker/psql absent; TCP `127.0.0.1:5432` closed → B10 BLOCKED locally (historical).
+
+### CI CLOSE (d45bcbc / run 46838563130)
+
+`ci/v5/flyway_blank_migrate_validate.sh` on GHA `postgres:16` / `aiditto_s01_test`:
+
+- Blank migrate of engineering chain including `V26__v5_knowledge_foundation.sql` → success  
+- `flyway validate` → success  
+- Tables present: `v5_evidence`, `v5_claim`, `v5_knowledge_snapshot`  
+- Research `shadow_run` / `shadow_pair` absent  
+- Re-checked by `safety-gates-report` against uploaded artifacts  
+
+This verifies **scenario A** (blank isolated DB) only. Production history remains **NOT_VERIFIED**.

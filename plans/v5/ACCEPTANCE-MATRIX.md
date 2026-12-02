@@ -13,7 +13,7 @@ Never conflate these gates. Architecture V1.0 lock does **not** close engineerin
 
 | Gate | Status |
 | --- | --- |
-| Engineering (M00/M01 scaffold + R10-M0) | R10-M0 pending independent audit |
+| Engineering (M00/M01 scaffold + R10-M0) | R10-M0_EXECUTION_COMPLETE_PENDING_AUDIT (CI 46838563130) |
 | Model Intelligence | PARTIAL — development evidence only |
 | Product Effectiveness | NOT_RUN |
 | Production Release | NO-GO |
@@ -90,8 +90,8 @@ Engineering status column below is **OPEN / NOT_RUN** unless a later milestone c
 | R09-41 | Performance | Solvable budgets; no silent truncate | Decision | M6 | Perf notes | Reports | OPEN | Solve |
 | R09-42 | Privacy | Erasure/withdraw paths | Privacy | M1/M8/M10 | No false forgotten | Process | OPEN | Prod |
 | R09-43 | Ops | Observability without secret leakage | Ops | M7+ | Log policy | Review | OPEN | Ops |
-| R09-44 | Flyway V26 collision | Eng knowledge V26 wins; research shadow needs new version after history check | DB | M0 design | Reconciliation doc; no checksum rewrite | This M0 report | OPEN (design) | Merge/migrate |
-| R09-45 | CI branch coverage | v4-ci lacks v5 branches | CI | M0 | Workflow change pending approval OR documented compensation | Gap analysis | OPEN | Eng quality gate |
+| R09-44 | Flyway V26 collision | Eng knowledge V26 wins; research shadow needs new version after history check | DB | M0 | Reconciliation + isolated CI migrate/validate | CLOSE report + artifacts | OPEN (prod history NOT_VERIFIED; isolation A PASS) | Merge/migrate |
+| R09-45 | CI branch coverage | v5-ci.yml covers feature/v5-* | CI | M0 | Actual green run on work branch | run 46838563130 | Mitigated (eng mainline after merge) | Eng quality gate |
 | R09-46 | Message Ditto | Home alerts ≠ chat | FE | M3 | Real chat loop | Product claim | OPEN | Message Ditto claim |
 | R09-47 | demo-mode / SMS | Prod must close demo; carrier SMS | Auth | M1/prod | Prod config+carrier | Config review | OPEN | Prod auth |
 | R09-48 | S-ladder collision | Flywheel S ≠ DMM S | Learning docs | docs+impl | Separate fields | Review | OPEN | Learning claims |

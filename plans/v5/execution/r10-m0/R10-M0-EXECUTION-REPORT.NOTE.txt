@@ -1,0 +1,1 @@
+Superseded for Exit B by R10-M0-CLOSE-REPORT.md after CI run 46838563130. This file preserves the PARTIAL local receipt narrative.
