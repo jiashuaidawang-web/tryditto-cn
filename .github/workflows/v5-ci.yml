@@ -45,6 +45,10 @@ jobs:
             java -version 2>&1
             mvn -version
           } | tee ci-meta/java-maven.txt
+      - name: Flyway guard negative tests
+        run: |
+          set -euo pipefail
+          python3 ci/v5/test_flyway_guard_negatives.py | tee ci-meta/flyway-guard-negatives.txt
       - name: Compile the reactor
         working-directory: api
         run: mvn -B -DskipTests compile -pl aiditto-app -am
@@ -344,14 +348,20 @@ jobs:
             echo "domain-compile-tests=${{ needs.domain-compile-tests.result }}"
             echo "postgres-flyway-it=${{ needs.postgres-flyway-it.result }}"
             echo "frontend-build=${{ needs.frontend-build.result }}"
-            echo "qdrant-isolation=NOT_RUN (intentionally omitted from V5 M0; retained on V4 CI)"
-            echo "match-lab-e2e=NOT_RUN (intentionally omitted from V5 M0; V4 workflow retains it)"
-            echo "paid_model_calls=0"
-            echo "formal_training=0"
-            echo "real_embedding_calls=0"
-            echo "production_match_publish=0"
-            echo "integration_default=LEGACY_ONLY"
-            echo "v5_pilot=fail-closed"
+            echo "qdrant-isolation=NOT_RUN"
+            echo "qdrant-isolation-class=DECLARED_NOT_EXECUTED"
+            echo "qdrant-isolation-note=M0 accepted without Qdrant IT; mandatory before first vector capability use and no later than R10-M4 exit. Prior attempt 46837519099 failed on Maven Central HTTP 429 (NOT_RUN), not vector logic."
+            echo "match-lab-e2e=NOT_RUN"
+            echo "match-lab-e2e-class=DECLARED_NOT_EXECUTED"
+            echo "paid_model_calls=CONFIG_VERIFIED_DEFAULT_FALSE"
+            echo "formal_training=DECLARED_NOT_EXECUTED"
+            echo "real_embedding_calls=DECLARED_NOT_EXECUTED"
+            echo "production_match_publish=CONFIG_VERIFIED_FAIL_CLOSED"
+            echo "integration_default=CONFIG_VERIFIED:LEGACY_ONLY"
+            echo "v5_pilot=CONFIG_VERIFIED:fail-closed"
+            echo "ledger_runtime=DECLARED_NOT_EXECUTED"
+            echo "evidence_classes=CONFIG_VERIFIED|TEST_VERIFIED|DECLARED_NOT_EXECUTED|MEASURED_ZERO"
+            echo "note=Values above are not MEASURED_ZERO; no runtime call ledger was executed this job."
           } | tee collected-reports/v5-run.txt
           python3 - <<'PY'
           import pathlib, sys
@@ -366,11 +376,30 @@ jobs:
           if missing:
               print("ACCEPTANCE_BLOCKED " + ", ".join(missing))
               sys.exit(1)
-          # Flyway evidence must have been uploaded from the IT job
+          for banned in (
+              "paid_model_calls=0",
+              "formal_training=0",
+              "real_embedding_calls=0",
+              "production_match_publish=0",
+              "MEASURED_ZERO",
+          ):
+              # Allow the evidence_classes legend line only.
+              if banned == "MEASURED_ZERO":
+                  if any(line.startswith("MEASURED_ZERO=") or "=MEASURED_ZERO" in line for line in text.splitlines() if not line.startswith("evidence_classes=")):
+                      print("ACCEPTANCE_BLOCKED forged MEASURED_ZERO claim")
+                      sys.exit(1)
+                  continue
+              if banned in text:
+                  print(f"ACCEPTANCE_BLOCKED forged zero claim: {banned}")
+                  sys.exit(1)
           hist = list(pathlib.Path("collected-reports").rglob("flyway-schema-history.txt"))
           tables = list(pathlib.Path("collected-reports").rglob("flyway-v26-table-names.txt"))
+          guard = list(pathlib.Path("collected-reports").rglob("flyway-guard-negatives.txt"))
           if not hist or not tables:
               print("ACCEPTANCE_BLOCKED missing flyway evidence artifacts")
+              sys.exit(1)
+          if not guard:
+              print("ACCEPTANCE_BLOCKED missing flyway guard negative-test evidence")
               sys.exit(1)
           names = tables[0].read_text().split()
           for need in ("v5_evidence", "v5_claim", "v5_knowledge_snapshot"):

@@ -1,13 +1,15 @@
 #!/usr/bin/env bash
 # Isolated blank-DB Flyway migrate + validate for V5 CI (R10-M0 B10).
-# Requires TEST_DB_URL / TEST_DB_USER / TEST_DB_PASSWORD.
-# Refuses any database name other than aiditto_s01_test (TestDatabaseGuard contract).
+# Destructive DROP SCHEMA CASCADE is allowed only after flyway_guard.py accepts
+# GitHub Actions V5 CI identity (or an explicit disposable-DB override) and only
+# against aiditto_s01_test. psql and Flyway must share the same host/port/database.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 META="${CI_META_DIR:-$ROOT/ci-meta}"
 MIG_DIR="$ROOT/api/aiditto-app/src/main/resources/db/migration"
 TOOL_DIR="$ROOT/ci/v5/flyway-tool"
+GUARD="$ROOT/ci/v5/flyway_guard.py"
 
 mkdir -p "$META"
 
@@ -15,30 +17,50 @@ mkdir -p "$META"
 : "${TEST_DB_USER:?TEST_DB_USER is required}"
 : "${TEST_DB_PASSWORD:?TEST_DB_PASSWORD is required}"
 
-python3 - <<'PY' "$TEST_DB_URL"
-import sys
-url = sys.argv[1].strip()
-prefix = "jdbc:postgresql://"
-if not url.startswith(prefix):
-    raise SystemExit("TEST_DB_URL must be a PostgreSQL JDBC URL")
-if "@" in url[len(prefix):]:
-    raise SystemExit("TEST_DB_URL must not embed credentials")
-rest = url[len(prefix):]
-hostport, _, path = rest.partition("/")
-host = hostport.split(":")[0].lower()
-db = path.split("?", 1)[0]
-if host not in {"localhost", "127.0.0.1", "::1", "postgres"}:
-    raise SystemExit(f"host {host!r} is not an allowed test host")
-if db != "aiditto_s01_test":
-    raise SystemExit(f"Refusing database {db!r}; expected aiditto_s01_test")
-print(f"guard_ok host={host} database={db}")
+python3 "$GUARD" require-ci | tee "$META/flyway-guard-ci.txt"
+eval "$(python3 "$GUARD" parse-url "$TEST_DB_URL" | sed -n 's/^host=/JDBC_HOST=/p;s/^psql_host=/PGHOST=/p;s/^port=/PGPORT=/p;s/^database=/PGDATABASE=/p')"
+: "${PGHOST:?}"
+: "${PGPORT:?}"
+: "${PGDATABASE:?}"
+export TEST_DB_URL PGHOST PGPORT PGDATABASE
+
+python3 - <<PY
+import importlib.util, os, pathlib
+guard_path = pathlib.Path(r"""$GUARD""").resolve()
+spec = importlib.util.spec_from_file_location("flyway_guard", guard_path)
+mod = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(mod)
+target = mod.parse_jdbc_url(os.environ["TEST_DB_URL"])
+mod.assert_psql_matches_jdbc(target, os.environ["PGHOST"], int(os.environ["PGPORT"]), os.environ["PGDATABASE"])
+print(f"connection_context_ok jdbc_host={target.host} psql_host={os.environ['PGHOST']} port={target.port} db={target.database}")
 PY
 
+export PGUSER="$TEST_DB_USER"
 export PGPASSWORD="$TEST_DB_PASSWORD"
-psql -h 127.0.0.1 -U "$TEST_DB_USER" -d aiditto_s01_test -v ON_ERROR_STOP=1 -c "SELECT version();" \
+# Force every psql invocation onto the guarded context (ignore caller PG* overrides after this).
+export PGHOST PGPORT PGDATABASE
+
+{
+  echo "jdbc_url_redacted=jdbc:postgresql://${JDBC_HOST}:${PGPORT}/${PGDATABASE}"
+  echo "psql_host=${PGHOST}"
+  echo "psql_port=${PGPORT}"
+  echo "psql_db=${PGDATABASE}"
+  echo "psql_user=${PGUSER}"
+} | tee "$META/flyway-connection-context.txt"
+
+psql -v ON_ERROR_STOP=1 -c "SELECT current_database() AS db, inet_server_addr() AS addr, inet_server_port() AS port, version();" \
   | tee "$META/flyway-postgres-version.txt"
-# Ensure blank public/sim for this verification (disposable CI DB only).
-psql -h 127.0.0.1 -U "$TEST_DB_USER" -d aiditto_s01_test -v ON_ERROR_STOP=1 <<'SQL'
+
+# Confirm live session identity matches guard before any DROP.
+psql -v ON_ERROR_STOP=1 -Atc "SELECT current_database();" | tee "$META/flyway-live-db.txt"
+LIVE_DB="$(tr -d '[:space:]' < "$META/flyway-live-db.txt")"
+if [ "$LIVE_DB" != "aiditto_s01_test" ]; then
+  echo "Refusing DROP SCHEMA: live database is '$LIVE_DB'" >&2
+  exit 1
+fi
+
+# Disposable CI DB only — guarded above.
+psql -v ON_ERROR_STOP=1 <<'SQL'
 DROP SCHEMA IF EXISTS public CASCADE;
 DROP SCHEMA IF EXISTS sim CASCADE;
 CREATE SCHEMA public;
@@ -70,13 +92,13 @@ if [ "$MIG_EXIT" != 0 ]; then
   exit "$MIG_EXIT"
 fi
 
-psql -h 127.0.0.1 -U "$TEST_DB_USER" -d aiditto_s01_test -v ON_ERROR_STOP=1 -c \
+psql -v ON_ERROR_STOP=1 -c \
   "SELECT installed_rank, version, description, type, script, checksum, success
    FROM flyway_schema_history
    ORDER BY installed_rank;" \
   | tee "$META/flyway-schema-history.txt"
 
-psql -h 127.0.0.1 -U "$TEST_DB_USER" -d aiditto_s01_test -v ON_ERROR_STOP=1 -Atc \
+psql -v ON_ERROR_STOP=1 -Atc \
   "SELECT version || '|' || description || '|' || script || '|' || COALESCE(checksum::text,'') || '|' || success
    FROM flyway_schema_history ORDER BY installed_rank;" \
   > "$META/flyway-schema-history.tsv"
@@ -97,16 +119,14 @@ if "v5_knowledge_foundation" not in v26[0][2]:
     raise SystemExit(f"V26 script is not knowledge foundation: {v26[0][2]}")
 if any("shadow_match" in s for s in scripts):
     raise SystemExit("research shadow V26 must not be present on engineering chain")
-if not all(r[4] == "t" or r[4] == "true" or r[4] == "True" for r in rows):
-    # psql -At success is t/f for boolean
+if not all(r[4] in {"t", "true", "True"} for r in rows):
     bad = [r for r in rows if r[4] not in {"t", "true", "True"}]
     raise SystemExit(f"unsuccessful migrations: {bad}")
 print("v26_script_ok", v26[0][2], "checksum", v26[0][3])
 PY
 
-psql -h 127.0.0.1 -U "$TEST_DB_USER" -d aiditto_s01_test -v ON_ERROR_STOP=1 -c "\dt public.v5_*" \
-  | tee "$META/flyway-v26-tables.txt"
-psql -h 127.0.0.1 -U "$TEST_DB_USER" -d aiditto_s01_test -v ON_ERROR_STOP=1 -Atc \
+psql -v ON_ERROR_STOP=1 -c "\dt public.v5_*" | tee "$META/flyway-v26-tables.txt"
+psql -v ON_ERROR_STOP=1 -Atc \
   "SELECT tablename FROM pg_tables WHERE schemaname='public' AND tablename IN
    ('v5_evidence','v5_claim','v5_knowledge_snapshot','shadow_run','shadow_pair')
    ORDER BY 1;" | tee "$META/flyway-v26-table-names.txt"
@@ -137,7 +157,6 @@ if [ "$VAL_EXIT" != 0 ]; then
   exit "$VAL_EXIT"
 fi
 
-# Re-migrate must be a no-op (already applied).
 echo "=== flyway migrate (idempotent) ===" | tee -a "$META/flyway-migrate.log"
 set +e
 flyway_cmd migrate >>"$META/flyway-migrate.log" 2>&1
