@@ -54,7 +54,8 @@ Architecture V1.0 lock does **not** mark these CLOSED. Unique R09 mapping also l
 | R09-42 | Privacy | High | M1+ | OPEN |
 | R09-43 | Ops | Medium | M7+ | OPEN |
 | R09-44 | Flyway V26 collision | Critical | M0 | OPEN — design + isolated blank migrate/validate PASS in CI; **production history NOT_VERIFIED** |
-| R09-45 | CI missing v5 branches | High | M0 | Mitigated on work branch — `v5-ci.yml` green on `feature/v5-*`; eng mainline after merge |
+| R09-45 | CI missing v5 branches | High | M0 | Mitigated — `v5-ci.yml` green on work branch; integrate to eng mainline this acceptance |
+| R09-QDRANT | V4QdrantIsolationIT not executed on V5 | High | ≤M4 | OPEN / NOT_RUN — prior 429 evidence retained; mandatory before first vector use |
 | R09-46 | Message Ditto = alerts today | High | M3 | OPEN |
 | R09-47 | demo-mode / SMS | High | M1/prod | OPEN |
 | R09-48 | Flywheel S vs DMM S | Medium | docs+impl | OPEN |

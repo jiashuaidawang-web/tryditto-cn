@@ -9,7 +9,7 @@ Volatile facts only. Long-lived constraints: root `AGENTS.md`, `.cursor/rules/`,
 | Architecture | **Ditto V5 Production Architecture V1.0** (`ARCHITECTURE_V1.0_LOCKED`) |
 | Architecture SHA | `98dea7abe36c993a94f17c40b77567fad0da7b5e` / tag `ditto-v5-architecture-v1.0` |
 | Current milestone | **R10-M0** Architecture Sync & Safety Rebaseline |
-| Current task | R10-M0 CLOSE — Exit A/B **PASS** via V5 CI run 46838563130 @ `d45bcbc`; overall **R10-M0_EXECUTION_COMPLETE_PENDING_AUDIT** |
+| Current task | **R10-M0_ACCEPTED_WITH_RECORDED_LIMITATIONS** (CI `46845079048` @ `38a6b7e`); next candidate **R10-M1** (needs separate start permit) |
 | Last completed control-plane milestones | M00 control plane; M01 foundation **scaffold** (consumers empty) |
 | Next milestone candidate | **R10-M1** Identity / Eligibility / Purpose Consent — **blocked** until M0 audit + start permit |
 | Do not | Blind continue old **M02** as default next task (maps to R10-M2 later) |

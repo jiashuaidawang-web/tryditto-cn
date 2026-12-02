@@ -2,14 +2,13 @@
 
 | Field | Value |
 | --- | --- |
-| Prior (75f7ff7) | R10-M0_PARTIAL — Exit B PARTIAL (B09/B10 BLOCKED; B12 OPEN) |
-| Exit A | **PASS** |
-| Exit B | **PASS** (CI run 46838563130 @ `d45bcbc`) |
-| Overall (agent) | **R10-M0_EXECUTION_COMPLETE_PENDING_AUDIT** |
-| Self-declared ACCEPTED? | **No** — ChatGPT independent audit required |
-| testedCommit | `d45bcbcf277a2cd1643125709264e476e4b77b66` |
-| CI URL | https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/46838563130 |
+| Formal status | **R10-M0_ACCEPTED_WITH_RECORDED_LIMITATIONS** |
+| Authority | ChatGPT audit + Project Owner integration authorization (this task) |
+| Record | [R10-M0-INDEPENDENT-ACCEPTANCE.md](R10-M0-INDEPENDENT-ACCEPTANCE.md) |
+| testedCommit | `38a6b7e4835d709c69a0630826621f8b4790d1fa` |
+| CI | https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/46845079048 |
+| Exit A / B | PASS / PASS |
 
 ## Stop conditions (still true)
 
-ARCHITECTURE_V1.0_LOCKED · R08-B CLOSED_WITH_LIMITATIONS · Semantic Accuracy UNRESOLVED · Product Effectiveness NOT_RUN · Production Release NO-GO · publishesMatch=false · finalRecommendation=false · usableAsTrainingData=false · external model/embedding/training 0 · prod migrate 0 · prod match publish 0 · no R10-M1 · no R09 expansion · no auto-merge to `feature/v5-engineering`
+ARCHITECTURE_V1.0_LOCKED · Semantic Accuracy UNRESOLVED · Product Effectiveness NOT_RUN · Production Release NO-GO · publishesMatch/finalRecommendation/usableAsTrainingData=false · no M1 business code without new prompt · Qdrant/MatchLab E2E NOT_RUN · prod Flyway history NOT_VERIFIED

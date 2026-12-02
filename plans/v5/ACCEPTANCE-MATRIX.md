@@ -13,7 +13,7 @@ Never conflate these gates. Architecture V1.0 lock does **not** close engineerin
 
 | Gate | Status |
 | --- | --- |
-| Engineering (M00/M01 scaffold + R10-M0) | R10-M0_EXECUTION_COMPLETE_PENDING_AUDIT (CI 46838563130) |
+| Engineering (M00/M01 scaffold + R10-M0) | **R10-M0_ACCEPTED_WITH_RECORDED_LIMITATIONS** (CI 46845079048 @ `38a6b7e`) |
 | Model Intelligence | PARTIAL — development evidence only |
 | Product Effectiveness | NOT_RUN |
 | Production Release | NO-GO |
