@@ -269,6 +269,103 @@ export async function getConsentPolicy(purpose: Exclude<PurposeName, 'MATCH'>): 
   };
 }
 
+// ───────────────────────── V5 Knowledge (R10-M2) ─────────────────────────
+
+export interface KnowledgeClaim {
+  claimId: number;
+  dimension: string;
+  canonicalPredicate: string;
+  confirmationState: string;
+  epistemicState: string;
+  lifecycleState: string;
+  valueStatus?: string;
+  ownerScope?: string;
+  targetScope?: string;
+  objectText?: string;
+  revision: number;
+  questionId?: string;
+}
+
+export interface KnowledgeProposal {
+  proposalId: number;
+  baseRevision: number;
+  proposalDigest: string;
+  proposalState: string;
+  dimension: string;
+  canonicalPredicate: string;
+  candidate: Record<string, unknown>;
+  evidenceIds?: unknown;
+  questionId?: string;
+  pending?: boolean;
+}
+
+export async function listKnowledgeClaims(params?: {
+  dimension?: string;
+  confirmationState?: string;
+}): Promise<{ items: KnowledgeClaim[]; knowledgeRevision: number }> {
+  const q = new URLSearchParams();
+  if (params?.dimension) q.set('dimension', params.dimension);
+  if (params?.confirmationState) q.set('confirmationState', params.confirmationState);
+  const suffix = q.toString() ? `?${q}` : '';
+  if (!MOCK_API) return http('GET', `/api/v5/me/knowledge/claims${suffix}`);
+  return { items: [], knowledgeRevision: 0 };
+}
+
+export async function listKnowledgeProposals(state?: string): Promise<{
+  items: KnowledgeProposal[];
+  knowledgeRevision: number;
+}> {
+  const suffix = state ? `?state=${encodeURIComponent(state)}` : '';
+  if (!MOCK_API) return http('GET', `/api/v5/me/knowledge/proposals${suffix}`);
+  return { items: [], knowledgeRevision: 0 };
+}
+
+export async function getKnowledgeProposal(proposalId: number | string): Promise<KnowledgeProposal> {
+  if (!MOCK_API) return http('GET', `/api/v5/me/knowledge/proposals/${proposalId}`);
+  throw new ApiError(404, 'NOT_FOUND', 'mock proposal missing');
+}
+
+export async function confirmKnowledgeProposal(
+  proposalId: number | string,
+  baseRevision: number,
+  proposalDigest: string,
+  idempotencyKey: string,
+): Promise<Record<string, unknown>> {
+  if (!MOCK_API) {
+    return http(
+      'POST',
+      `/api/v5/me/knowledge/proposals/${proposalId}/confirm`,
+      { baseRevision, proposalDigest },
+      undefined,
+      { 'Idempotency-Key': idempotencyKey },
+    );
+  }
+  throw new ApiError(404, 'NOT_FOUND', 'mock');
+}
+
+export async function rejectKnowledgeProposal(
+  proposalId: number | string,
+  baseRevision: number,
+  proposalDigest: string,
+  idempotencyKey: string,
+): Promise<Record<string, unknown>> {
+  if (!MOCK_API) {
+    return http(
+      'POST',
+      `/api/v5/me/knowledge/proposals/${proposalId}/reject`,
+      { baseRevision, proposalDigest },
+      undefined,
+      { 'Idempotency-Key': idempotencyKey },
+    );
+  }
+  throw new ApiError(404, 'NOT_FOUND', 'mock');
+}
+
+export async function ingestOnboardingKnowledge(): Promise<Record<string, unknown>> {
+  if (!MOCK_API) return http('POST', '/api/v5/me/knowledge/ingest-onboarding');
+  return { proposalsCreated: 0 };
+}
+
 export async function putPurposeConsent(
   purpose: Exclude<PurposeName, 'MATCH'>,
   status: 'GRANTED' | 'REVOKED',

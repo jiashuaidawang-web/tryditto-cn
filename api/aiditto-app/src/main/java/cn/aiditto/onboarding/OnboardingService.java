@@ -14,6 +14,7 @@ import cn.aiditto.domain.questionnaire.QuestionSpec;
 import cn.aiditto.domain.questionnaire.QuestionType;
 import cn.aiditto.infra.clock.ClockConfig;
 import cn.aiditto.infra.web.Times;
+import cn.aiditto.knowledge.OnboardingConfirmFlow;
 import cn.aiditto.photo.PhotoService;
 import cn.aiditto.place.PlaceService;
 import cn.aiditto.profile.ProfileProjection;
@@ -55,12 +56,13 @@ public class OnboardingService {
     private final UserLock userLock;
     private final cn.aiditto.match.PublishGuard publishGuard;
     private final IsolatedProfileSync isolatedProfiles;
+    private final OnboardingConfirmFlow knowledgeIngest;
 
     public OnboardingService(AnswerStore store, QuestionCatalog catalog, AccountService accounts, UserMapper users,
                              EmailCodeService emails, PhotoService photos, PlaceService places,
                              ProfileProjection projection, ApplicationEventPublisher events, Clock clock,
                              UserLock userLock, cn.aiditto.match.PublishGuard publishGuard,
-                             IsolatedProfileSync isolatedProfiles) {
+                             IsolatedProfileSync isolatedProfiles, OnboardingConfirmFlow knowledgeIngest) {
         this.store = store;
         this.catalog = catalog;
         this.accounts = accounts;
@@ -74,6 +76,7 @@ public class OnboardingService {
         this.userLock = userLock;
         this.publishGuard = publishGuard;
         this.isolatedProfiles = isolatedProfiles;
+        this.knowledgeIngest = knowledgeIngest;
     }
 
     /** {@code value == null} removes the answer (stale hobby branches, cleared optional fields). */
@@ -157,6 +160,7 @@ public class OnboardingService {
         users.update(null, up);
         projection.write(userId, answers, photos.countActive(userId, "profile"));
         isolatedProfiles.projectStored(userId);
+        knowledgeIngest.ingestAuthoritativeAnswers(userId);
         events.publishEvent(new ProfileWrittenEvent(userId, "complete"));
         publishGuard.releaseUser(userId, now);
     }
@@ -173,6 +177,8 @@ public class OnboardingService {
     }
 
     private void afterWrite(User u, long userId) {
+        // V5 knowledge ingest runs for in-progress and completed onboarding so evidence is continuous.
+        knowledgeIngest.ingestAuthoritativeAnswers(userId);
         if (!u.onboarded()) return;
         projection.write(userId, store.load(userId), photos.countActive(userId, "profile"));
         isolatedProfiles.projectStored(userId);

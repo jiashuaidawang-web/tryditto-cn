@@ -15,6 +15,8 @@ const C = {
   consentSub: t('Grant or revoke whether Ditto may consider you for matches.', '授权或撤回见一面是否可以把你放进匹配池。'),
   consents: t('Consent center', '授权中心'),
   consentsSub: t('Matching, personal learning, and global training — managed separately.', '匹配、个人学习与全局训练，分别管理。'),
+  knowledge: t('Knowledge center', '知识中心'),
+  knowledgeSub: t('See, confirm, or reject what Ditto understands about you.', '查看、确认或否定见一面对你的理解。'),
 };
 
 /** `/you` (03-you.png, 09 §10.1): three cards — Profile (photo thumbs), Deep Info, Blocklist. */
@@ -47,6 +49,9 @@ export function YouPage() {
         </NavCard>
         <NavCard title={pick(C.consents, lang)} onClick={() => go('/consents')}>
           <span className="mt-[6px] block truncate text-[14px] leading-5 text-white/90">{pick(C.consentsSub, lang)}</span>
+        </NavCard>
+        <NavCard title={pick(C.knowledge, lang)} onClick={() => go('/knowledge')}>
+          <span className="mt-[6px] block truncate text-[14px] leading-5 text-white/90">{pick(C.knowledgeSub, lang)}</span>
         </NavCard>
       </div>
     </AppScreen>

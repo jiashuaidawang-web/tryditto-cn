@@ -14,8 +14,8 @@
 | R09-FINAL 基线 | `f9fff8b4f88df9492df4fa8b373aa95ce2e613b2` |
 | 深化包 | `b4382b00d3129aac865fbf898ff048e2fd58e9a8` |
 | R08-B 冻结 | `71f0c3dbd7594b7de6a06882655c6a66bb9d7030` |
-| 工程父提交 | `26f3a2f535a2d638a81498a9f9168086f12533fe` (`feature/v5-engineering`) |
-| 本工作分支 | `feature/v5-r10-m1-identity-consent` |
+| 工程父提交 | `b31f01fd51b161852926e80b52524746b42e3588` (`feature/v5-engineering`) |
+| 本工作分支 | `feature/v5-r10-m2-trusted-user-knowledge` |
 
 GitHub（锁定 commit）：  
 https://github.com/jiashuaidawang-web/tryditto-cn/tree/98dea7abe36c993a94f17c40b77567fad0da7b5e/research/product-first/r09
@@ -44,9 +44,9 @@ Semantic Accuracy=`UNRESOLVED` · Product Effectiveness=`NOT_RUN` · Production 
 
 | 项 | 值 |
 | --- | --- |
-| 当前任务 | **R10-M1** |
-| 下一候选 | R10-M2（须 M1 独立审计 + 开工许可） |
-| 禁止 | 盲续旧 M02；自动进 M2；生产匹配；付费模型；生产迁移；自封 ACCEPTED |
+| 当前任务 | **R10-M2** |
+| 下一候选 | R10-M3（须 M2 独立审计 + 开工许可） |
+| 禁止 | 盲续旧 M02；自动进 M3；生产匹配；付费模型；生产迁移；自封 ACCEPTED |
 
 ## M00 / M01 诚实表述
 
@@ -68,4 +68,4 @@ Semantic Accuracy=`UNRESOLVED` · Product Effectiveness=`NOT_RUN` · Production 
 
 ## 工程证据
 
-`plans/v5/execution/r10-m0/` · `plans/v5/execution/r10-m1/`
+`plans/v5/execution/r10-m0/` · `plans/v5/execution/r10-m1/` · `plans/v5/execution/r10-m2/`

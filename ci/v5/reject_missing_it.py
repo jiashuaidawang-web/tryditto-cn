@@ -155,6 +155,10 @@ required = {
     "PurposeConsentAuthorityIT": [
         "threeWayBindingAndLegacyGateCounterExamples",
     ],
+    "TrustedUserKnowledgeIT": [
+        "onboardingToTrustedKnowledgeMatrix",
+        "flywayV29TablesExist",
+    ],
 }
 surefire_required = {
     "ProfileExtractionParserTest": [
