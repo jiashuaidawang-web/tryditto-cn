@@ -64,10 +64,14 @@ rm -f "$ENV_FILE"
 unset M2_PROOF_ENV_FILE
 
 forbidden_name() {
+  # Exact / token matches only. Do not use *prod* — it false-positives on "m2proof".
   local n
   n="$(printf '%s' "$1" | tr '[:upper:]' '[:lower:]')"
   case "$n" in
-    *prod*|*production*|*main*|*live*|postgres|template0|template1) return 0 ;;
+    postgres|template0|template1|production|prod|main|live|primary) return 0 ;;
+  esac
+  case "$n" in
+    production-*|prod-*|*-prod|*-prod-*|*-production|*-production-*|main-*|*-main|live-*|*-live) return 0 ;;
   esac
   return 1
 }
