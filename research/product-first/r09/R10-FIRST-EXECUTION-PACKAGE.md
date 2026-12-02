@@ -1,11 +1,11 @@
 # R10 首个执行包
 
-状态：**未执行**。本文只定义包。等待负责人确认 V1.0 候选并另行批准开工后，才能在工程分支执行。  
-R09-FINAL 只完善本合同，**不**执行本包，不改 `plans/v5`，不改应用代码。
+状态：V1.0 已锁定；本包由 Owner 批准启动。**双出口合同（§10）优先于本文任何旧段落。**  
+旧表述若与「仅 diff 代替测试」或「风险只到 37」冲突，以 §10 为准。
 
 包名：R10-M0「R09 架构同步与安全基线」  
 英文标识：`R10-M0 R09 Architecture Sync & Safety Rebaseline`  
-决议引用：`R09-ARCHITECTURE-REVIEW-DECISION.md` · `R09-PRODUCTION-ARCHITECTURE-V1.0.md`
+决议引用：`R09-ARCHITECTURE-REVIEW-DECISION.md` · `R09-PRODUCTION-ARCHITECTURE-V1.0.md` · `R09-V1.0-OWNER-APPROVAL.md`
 
 ## 1. 为什么不是直接做 M02，也不是「M01 复核 + 知识确认切片」
 
@@ -18,7 +18,7 @@ R09-FINAL 只完善本合同，**不**执行本包，不改 `plans/v5`，不改�
 | M00 | 计划、分支政策、研究暂停指针已在 | 控制面可复用 |
 | M01 | 包骨架、`ModelGateway` 门面、`/matching-consent` 页面调用现成 `/api/me/matching-consent`、V26 知识表 | 消费者为空。`KnowledgeTrust` 只是纯函数 |
 | 提交说明 | `feat(v5): establish M00 control plane and M01 foundation scaffold` | 脚手架，不是知识产品 |
-| 研究收口 | `71f0c3d`，三门分别为 `UNRESOLVED` / `NOT_RUN` / `NO-GO` | 计划文件里没有 R09-01…37，也没有 B06-02 A–L |
+| 研究收口 | `71f0c3d` / R09 V1.0 LOCKED | 计划须同步 R09-01…50 完整索引（不得止于 37） |
 | 网关 | 付费默认关，无成本账本 | R09-05 未满足 |
 
 若直接做旧 M02 的知识确认切片，确认路径会在验收矩阵写入 R09-16（过期修订）和 R09-17（提案摘要）之前落地，V26 的空表会被说成已经接线。那比「先同步计划」更早把未审计的语义冻进数据库。
@@ -63,7 +63,7 @@ R09-FINAL 只完善本合同，**不**执行本包，不改 `plans/v5`，不改�
 | 文件 | 动作 |
 | --- | --- |
 | `plans/v5/PROJECT-STATUS.md` | 当前任务改为 R10-M0；写明 M01 是脚手架；链到 r09 |
-| `plans/v5/ACCEPTANCE-MATRIX.md` | 保留原四门，补上 R08-B 三门现值与 R09-01…37 未验收行 |
+| `plans/v5/ACCEPTANCE-MATRIX.md` | 保留原四门，补上 R08-B 三门现值与 **R09-01…50** 未验收索引 |
 | `plans/v5/ARCHITECTURE.md` | 指向 r09 合同、页面、安全、部署，声明其取代「直接 M02」的叙述 |
 | `plans/v5/RESEARCH-BACKLOG.md` | 收入 R09 需求指针，不复制冻结报告全文 |
 | `plans/v5/RISK-REGISTER.md` | 收入 R09-38…43 与「盲 M02」风险 |
@@ -106,7 +106,7 @@ R09-FINAL 只完善本合同，**不**执行本包，不改 `plans/v5`，不改�
 | --- | --- |
 | 范围 | `git diff --stat` 仅 `plans/v5/**` |
 | 禁止类 | diff 为空：`WeekRunner`、`Scorer`、`MatchingSolver`、`Blossom`、Flyway 历史、r08-b 冻结报告 |
-| 回归 | 在工程分支按仓库惯例跑已有 `ModelGatewayTest` 与领域测试，证明计划编辑未碰代码后测试仍与父提交相同。若未改 `api/`，可以只做 diff 证明而不必为文档重跑全量 IT。审查者若要求重跑，使用 `api/` 下带 `-am` 的命令，仍不打开付费 |
+| 回归 | **出口 B 优先**：必须实际执行 `ModelGatewayTest`、`KnowledgeTrustTest`、`ProductIntegrationModeTest` 及可安全运行的相关回归；记录命令/退出码/数量。仅 `git diff` **不能**代替出口 B。计划-only 编辑仍须有实际核验证据。`api/` 下带 `-am`；不打开付费 |
 | 文案 | 计划中不出现「生产匹配已启用」「语义已通过」「M02 ready」作为当前状态 |
 
 ## 10. 双出口完成标准（R09-FINAL 增强）

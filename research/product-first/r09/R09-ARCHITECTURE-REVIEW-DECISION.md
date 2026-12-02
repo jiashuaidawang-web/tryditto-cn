@@ -1,14 +1,16 @@
 # R09 Architecture Review Decision
 
-版本：`r09-architecture-review-decision-1.0-candidate`  
+版本：`r09-architecture-review-decision-1.0`  
 日期：`2026-12-02`  
-状态：`ARCHITECTURE_REVIEWED_PENDING_OWNER_APPROVAL`  
+状态：**`ARCHITECTURE_V1.0_LOCKED`**  
 研究分支：`research/r08-b-model-validation`  
 评审输入 HEAD：`b4382b00d3129aac865fbf898ff048e2fd58e9a8`  
-R08-B 冻结：`71f0c3dbd7594b7de6a06882655c6a66bb9d7030`
+R09-FINAL 待批准基线：`f9fff8b4f88df9492df4fa8b373aa95ce2e613b2`  
+R08-B 冻结：`71f0c3dbd7594b7de6a06882655c6a66bb9d7030`  
+批准记录：`R09-V1.0-OWNER-APPROVAL.md`
 
-本文件记录 ChatGPT 已同意、待负责人确认的**长期架构决议**。  
-决议成立 ≠ 风险已修复 ≠ 生产能力已实现 ≠ 负责人已批准 V1.0 锁定。
+本文件记录 ChatGPT 已同意、并由 **Project Owner** 正式批准的长期架构决议。  
+决议成立 ≠ 风险已修复 ≠ 生产能力已实现 ≠ 生产发布批准。
 
 门禁（不变）：
 
@@ -145,8 +147,8 @@ R10-M10 **不是**开始收集历史的阶段。M2…M9 必须按阶段沉淀权
 | 项 | 结论 |
 | --- | --- |
 | ChatGPT 架构原则 | **同意**（见 §1–7） |
-| 负责人批准 V1.0 锁定 | **未批准**（等待） |
-| 本文件效力 | 候选锁定输入；状态见文首 |
-| 下一阶段 | 负责人确认后 → `ARCHITECTURE_V1.0_LOCKED` → R10-M0（仍不在本轮执行） |
+| 负责人批准 V1.0 锁定 | **已批准**（见 `R09-V1.0-OWNER-APPROVAL.md`） |
+| 本文件效力 | V1.0 正式决议 |
+| 下一阶段 | R10-M0（出口 A/B）；审计通过前不得进 R10-M1 |
 
-`ARCHITECTURE_REVIEWED_PENDING_OWNER_APPROVAL`
+`ARCHITECTURE_V1.0_LOCKED`

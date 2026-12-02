@@ -1,14 +1,16 @@
 # R09 Unified Production Architecture
 
-状态：`ARCHITECTURE_REVIEWED_PENDING_OWNER_APPROVAL`  
+状态：**`ARCHITECTURE_V1.0_LOCKED`**  
 研究分支：`research/r08-b-model-validation`  
-工程分支：`feature/v5-engineering` @ `5e2f0e2`（远端存在；开工重核）  
+工程分支：`feature/v5-engineering` @ `5e2f0e2`（R10-M0 工作分支另建；开工重核）  
 研究基线：`71f0c3dbd7594b7de6a06882655c6a66bb9d7030`  
 深化包冻结点：`b4382b00d3129aac865fbf898ff048e2fd58e9a8`  
+R09-FINAL 基线：`f9fff8b4f88df9492df4fa8b373aa95ce2e613b2`  
+批准记录：[R09-V1.0-OWNER-APPROVAL.md](R09-V1.0-OWNER-APPROVAL.md)  
 R08-B：`CLOSED_WITH_LIMITATIONS`  
 门禁：Semantic Accuracy=`UNRESOLVED` · Product Effectiveness=`NOT_RUN` · Production Release=`NO-GO` · `publishesMatch=false` · `finalRecommendation=false` · `usableAsTrainingData=false`
 
-本目录为架构设计与资产审计。**不**启用生产匹配，**不**训练，**不**重跑 B03–B06，**不**执行 R10-M0。负责人确认前不得宣布 `ARCHITECTURE_V1.0_LOCKED`。
+本目录为正式架构合同与资产审计。**不**启用生产匹配，**不**训练，**不**重跑 B03–B06。R09 自主扩写已停止。R10-M0 在工程工作分支执行；审计前不得进 R10-M1。
 
 ## 证据等级
 
@@ -27,6 +29,7 @@ R08-B：`CLOSED_WITH_LIMITATIONS`
 | [R09-ARCHITECTURE-REVIEW-DECISION.md](R09-ARCHITECTURE-REVIEW-DECISION.md) | 核心架构评审决议 |
 | [R09-PRODUCTION-ARCHITECTURE-V1.0.md](R09-PRODUCTION-ARCHITECTURE-V1.0.md) | 生产架构总纲候选 |
 | [R09-V1.0-BASELINE-MANIFEST.md](R09-V1.0-BASELINE-MANIFEST.md) | 文档摘要与锁定清单 |
+| [R09-V1.0-OWNER-APPROVAL.md](R09-V1.0-OWNER-APPROVAL.md) | 负责人正式批准记录 |
 
 ## 交付索引（24 份深化稿，保留）
 

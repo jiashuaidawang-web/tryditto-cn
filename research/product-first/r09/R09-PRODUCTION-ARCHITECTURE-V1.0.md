@@ -1,14 +1,16 @@
 # Ditto V5 Production Architecture V1.0（候选）
 
-版本：`v5-production-architecture-1.0-candidate`  
+版本：`v5-production-architecture-1.0`  
 日期：`2026-12-02`  
-状态：`ARCHITECTURE_REVIEWED_PENDING_OWNER_APPROVAL`  
+状态：**`ARCHITECTURE_V1.0_LOCKED`**  
 基线文档集 HEAD：`b4382b00d3129aac865fbf898ff048e2fd58e9a8`  
+R09-FINAL 基线：`f9fff8b4f88df9492df4fa8b373aa95ce2e613b2`  
 决议文件：[R09-ARCHITECTURE-REVIEW-DECISION.md](R09-ARCHITECTURE-REVIEW-DECISION.md)  
-清单文件：[R09-V1.0-BASELINE-MANIFEST.md](R09-V1.0-BASELINE-MANIFEST.md)
+清单文件：[R09-V1.0-BASELINE-MANIFEST.md](R09-V1.0-BASELINE-MANIFEST.md)  
+批准记录：[R09-V1.0-OWNER-APPROVAL.md](R09-V1.0-OWNER-APPROVAL.md)
 
-本文是**正式架构总纲候选**：引用既有 24 份深化设计，不重复展开全部细节。  
-负责人确认前不得改称 `ARCHITECTURE_V1.0_LOCKED`。
+本文是 **Ditto V5 正式架构总纲 V1.0**：引用既有深化设计，不重复展开全部细节。  
+架构锁定 ≠ 生产发布；门禁仍为 NO-GO。
 
 门禁：Semantic Accuracy=`UNRESOLVED` · Product Effectiveness=`NOT_RUN` · Production Release=`NO-GO` · `publishesMatch=false` · `finalRecommendation=false` · `usableAsTrainingData=false`
 
