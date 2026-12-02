@@ -1,0 +1,52 @@
+{
+  "nUsers": 160,
+  "nDecisions": 720,
+  "nExposures": 457,
+  "nFeatureSnapshots": 1440,
+  "nLabels": 5760,
+  "nSamples": 5760,
+  "nEligibleResearchSamples": 4167,
+  "nExclusions": 1593,
+  "labelStatusHistogram": {
+    "POSITIVE": 607,
+    "NEGATIVE": 167,
+    "NOT_APPLICABLE": 1249,
+    "NOT_EXPOSED": 2127,
+    "UNKNOWN": 678,
+    "CENSORED": 797,
+    "IMMATURE": 135
+  },
+  "maturityHistogram": {
+    "MATURE": 4581,
+    "CENSORED": 797,
+    "IMMATURE": 382
+  },
+  "targetHistogram": {
+    "DMM_01_DIRECTIONAL_ACCEPTANCE": 1440,
+    "DMM_02_MUTUAL_ACCEPTANCE": 720,
+    "DMM_03_DATE_CONVERSION": 720,
+    "DMM_04_RELATIONSHIP_CONTINUATION": 1440,
+    "DMM_05_PERSONALIZED_CANDIDATE_RANKING": 1440
+  },
+  "gateStatusHistogram": {
+    "ACCEPTED_RESEARCH_TRAINING_EVIDENCE": 566,
+    "CONSENT_MISSING": 154
+  },
+  "futureKnowledgeLeakCount": 0,
+  "userSplitSampleLoss": 1452,
+  "pairOverlapCount": 0,
+  "contaminationAllHandled": true,
+  "futureInformationLeakFromSuite": 0,
+  "datasetDigestStable": true,
+  "replayOk": true,
+  "revocationRebuildRemoved": 80,
+  "externalModelCalls": 0,
+  "formalModelTraining": 0,
+  "realEmbeddingCalls": 0,
+  "claimsRealProductEffect": false,
+  "claimsTrainedDittoModel": false,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

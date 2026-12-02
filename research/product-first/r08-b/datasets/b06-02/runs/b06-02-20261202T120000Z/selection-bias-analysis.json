@@ -1,0 +1,23 @@
+{
+  "observedOnlyEvaluation": true,
+  "nSelected": 255,
+  "nNotSelected": 465,
+  "nExposures": 457,
+  "selectedNotExposed": 2,
+  "selectedTrueDoesNotImplyExposed": true,
+  "unselectedTreatedAsNegativeCount": 0,
+  "unselectedAsNegativeForbidden": true,
+  "propensityAvailableCount": 78,
+  "propensityMissingCount": 642,
+  "randomizedDesignCount": 0,
+  "fabricatedPropensity": false,
+  "deterministicHistoryNotDisguisedAsRandom": true,
+  "ipsApplicable": false,
+  "ipsDemo": null,
+  "offPolicyEffect": "OFF_POLICY_EFFECT_UNRESOLVED",
+  "claimsRealPolicyCausalEffect": false,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

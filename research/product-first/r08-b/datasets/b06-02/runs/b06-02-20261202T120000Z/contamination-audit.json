@@ -1,0 +1,699 @@
+{
+  "cases": [
+    {
+      "case": "same_id_different_content",
+      "handled": true,
+      "detail": {
+        "ok": false,
+        "status": "ID_CONTENT_CONFLICT",
+        "eventId": "src__md_safe",
+        "existingDigest": "12b337f0b05182b73073a24a7515f01c5d04d7d2bfc513a167e4ca3ba9f758da",
+        "newDigest": "c068ff93ec6a9cdb6f350add059fa6474f25f8dd90b2ec1ff4b23144756a2223",
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "usableAsTrainingData": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "wrong_direction",
+      "handled": true,
+      "detail": {
+        "sourceEventId": "src__md_safe",
+        "status": "INVALID_DIRECTION",
+        "accepted": false,
+        "reasons": [
+          "CONFIRMED_FLAG_INSUFFICIENT_ALONE",
+          "INVALID_DIRECTION"
+        ],
+        "registryVerification": {
+          "ok": true,
+          "status": "VERIFIED",
+          "eventId": "src__md_safe",
+          "contentDigest": "12b337f0b05182b73073a24a7515f01c5d04d7d2bfc513a167e4ca3ba9f758da",
+          "kind": "MATCHING_DECISION_COMMITTED",
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "usableAsTrainingData": false,
+          "synthetic": true
+        },
+        "consentEvaluation": {
+          "allowed": true,
+          "subject": {
+            "allowed": true,
+            "status": "ACTIVE",
+            "reasons": [],
+            "consentId": "lc__u_a__global_training__gtc-0.1",
+            "trustedReceiptDigest": "16a77f139a944990e53499ab00b4d415690f8199b33d9f3edc1c309b9fa625c5"
+          },
+          "counterpart": {
+            "allowed": true,
+            "status": "ACTIVE",
+            "reasons": [],
+            "consentId": "lc__u_b__global_training__gtc-0.1",
+            "trustedReceiptDigest": "f262e0ef64a1e52ca81c3af84a8c779868c7f38c3588d006464338a0cf075c0b"
+          },
+          "reasons": []
+        },
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseUsableFlagAlone": false,
+        "trustedBecauseBareEventIdAlone": false,
+        "trustedBecauseCallerConsentAllowedAlone": false,
+        "b06_01_limitations_not_relied_upon": [
+          "trusted_registry_id_only_not_content_bound",
+          "learning_events_incomplete_relation_binding",
+          "consent_ref_not_fully_bound_at_consume_time",
+          "apply_confirmed_update_incomplete_binding",
+          "stale_version_check_not_via_apply_path",
+          "same_id_different_content_both_accepted_as_pass",
+          "ranking_uniform_feature_boost",
+          "unknown_assigned_base_50_then_known",
+          "replay_aggregates_digests_not_e2e",
+          "futureInformationLeak_hardcoded_zero"
+        ],
+        "researchDatasetEligible": false,
+        "usableAsTrainingData": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "pair_identity_mismatch",
+      "handled": true,
+      "detail": {
+        "sourceEventId": "src__md_safe",
+        "status": "INVALID_ACTOR",
+        "accepted": false,
+        "reasons": [
+          "CONFIRMED_FLAG_INSUFFICIENT_ALONE",
+          "COUNTERPART_TRAINING_CONSENT_MISSING_OR_INVALID",
+          "OWNER_MISMATCH",
+          "PAIR_IDENTITY_MISMATCH"
+        ],
+        "registryVerification": {
+          "ok": true,
+          "status": "VERIFIED",
+          "eventId": "src__md_safe",
+          "contentDigest": "12b337f0b05182b73073a24a7515f01c5d04d7d2bfc513a167e4ca3ba9f758da",
+          "kind": "MATCHING_DECISION_COMMITTED",
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "usableAsTrainingData": false,
+          "synthetic": true
+        },
+        "consentEvaluation": {
+          "allowed": false,
+          "subject": {
+            "allowed": true,
+            "status": "ACTIVE",
+            "reasons": [],
+            "consentId": "lc__u_a__global_training__gtc-0.1",
+            "trustedReceiptDigest": "16a77f139a944990e53499ab00b4d415690f8199b33d9f3edc1c309b9fa625c5"
+          },
+          "counterpart": {
+            "allowed": false,
+            "status": "QUARANTINED",
+            "reasons": [
+              "OWNER_MISMATCH"
+            ],
+            "consentId": "lc__u_b__global_training__gtc-0.1",
+            "trustedReceiptDigest": "f262e0ef64a1e52ca81c3af84a8c779868c7f38c3588d006464338a0cf075c0b"
+          },
+          "reasons": [
+            "COUNTERPART_TRAINING_CONSENT_MISSING_OR_INVALID",
+            "OWNER_MISMATCH"
+          ]
+        },
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseUsableFlagAlone": false,
+        "trustedBecauseBareEventIdAlone": false,
+        "trustedBecauseCallerConsentAllowedAlone": false,
+        "b06_01_limitations_not_relied_upon": [
+          "trusted_registry_id_only_not_content_bound",
+          "learning_events_incomplete_relation_binding",
+          "consent_ref_not_fully_bound_at_consume_time",
+          "apply_confirmed_update_incomplete_binding",
+          "stale_version_check_not_via_apply_path",
+          "same_id_different_content_both_accepted_as_pass",
+          "ranking_uniform_feature_boost",
+          "unknown_assigned_base_50_then_known",
+          "replay_aggregates_digests_not_e2e",
+          "futureInformationLeak_hardcoded_zero"
+        ],
+        "researchDatasetEligible": false,
+        "usableAsTrainingData": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "uncommitted_event",
+      "handled": true,
+      "detail": {
+        "sourceEventId": "src__md_safe",
+        "status": "EVENT_NOT_COMMITTED",
+        "accepted": false,
+        "reasons": [
+          "CONFIRMED_FLAG_INSUFFICIENT_ALONE",
+          "EVENT_NOT_COMMITTED"
+        ],
+        "registryVerification": {
+          "ok": true,
+          "status": "VERIFIED",
+          "eventId": "src__md_safe",
+          "contentDigest": "12b337f0b05182b73073a24a7515f01c5d04d7d2bfc513a167e4ca3ba9f758da",
+          "kind": "MATCHING_DECISION_COMMITTED",
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "usableAsTrainingData": false,
+          "synthetic": true
+        },
+        "consentEvaluation": {
+          "allowed": true,
+          "subject": {
+            "allowed": true,
+            "status": "ACTIVE",
+            "reasons": [],
+            "consentId": "lc__u_a__global_training__gtc-0.1",
+            "trustedReceiptDigest": "16a77f139a944990e53499ab00b4d415690f8199b33d9f3edc1c309b9fa625c5"
+          },
+          "counterpart": {
+            "allowed": true,
+            "status": "ACTIVE",
+            "reasons": [],
+            "consentId": "lc__u_b__global_training__gtc-0.1",
+            "trustedReceiptDigest": "f262e0ef64a1e52ca81c3af84a8c779868c7f38c3588d006464338a0cf075c0b"
+          },
+          "reasons": []
+        },
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseUsableFlagAlone": false,
+        "trustedBecauseBareEventIdAlone": false,
+        "trustedBecauseCallerConsentAllowedAlone": false,
+        "b06_01_limitations_not_relied_upon": [
+          "trusted_registry_id_only_not_content_bound",
+          "learning_events_incomplete_relation_binding",
+          "consent_ref_not_fully_bound_at_consume_time",
+          "apply_confirmed_update_incomplete_binding",
+          "stale_version_check_not_via_apply_path",
+          "same_id_different_content_both_accepted_as_pass",
+          "ranking_uniform_feature_boost",
+          "unknown_assigned_base_50_then_known",
+          "replay_aggregates_digests_not_e2e",
+          "futureInformationLeak_hardcoded_zero"
+        ],
+        "researchDatasetEligible": false,
+        "usableAsTrainingData": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "wrong_matching_decision_id",
+      "handled": true,
+      "detail": {
+        "sourceEventId": "src__md_safe",
+        "status": "INVALID_LINEAGE",
+        "accepted": false,
+        "reasons": [
+          "CONFIRMED_FLAG_INSUFFICIENT_ALONE",
+          "MATCHING_DECISION_MISSING"
+        ],
+        "registryVerification": {
+          "ok": true,
+          "status": "VERIFIED",
+          "eventId": "src__md_safe",
+          "contentDigest": "12b337f0b05182b73073a24a7515f01c5d04d7d2bfc513a167e4ca3ba9f758da",
+          "kind": "MATCHING_DECISION_COMMITTED",
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "usableAsTrainingData": false,
+          "synthetic": true
+        },
+        "consentEvaluation": {
+          "allowed": true,
+          "subject": {
+            "allowed": true,
+            "status": "ACTIVE",
+            "reasons": [],
+            "consentId": "lc__u_a__global_training__gtc-0.1",
+            "trustedReceiptDigest": "16a77f139a944990e53499ab00b4d415690f8199b33d9f3edc1c309b9fa625c5"
+          },
+          "counterpart": {
+            "allowed": true,
+            "status": "ACTIVE",
+            "reasons": [],
+            "consentId": "lc__u_b__global_training__gtc-0.1",
+            "trustedReceiptDigest": "f262e0ef64a1e52ca81c3af84a8c779868c7f38c3588d006464338a0cf075c0b"
+          },
+          "reasons": []
+        },
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseUsableFlagAlone": false,
+        "trustedBecauseBareEventIdAlone": false,
+        "trustedBecauseCallerConsentAllowedAlone": false,
+        "b06_01_limitations_not_relied_upon": [
+          "trusted_registry_id_only_not_content_bound",
+          "learning_events_incomplete_relation_binding",
+          "consent_ref_not_fully_bound_at_consume_time",
+          "apply_confirmed_update_incomplete_binding",
+          "stale_version_check_not_via_apply_path",
+          "same_id_different_content_both_accepted_as_pass",
+          "ranking_uniform_feature_boost",
+          "unknown_assigned_base_50_then_known",
+          "replay_aggregates_digests_not_e2e",
+          "futureInformationLeak_hardcoded_zero"
+        ],
+        "researchDatasetEligible": false,
+        "usableAsTrainingData": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "future_feature_available",
+      "handled": true,
+      "detail": {
+        "sourceEventId": "src__md_safe",
+        "status": "FUTURE_KNOWLEDGE_LEAK",
+        "accepted": false,
+        "reasons": [
+          "CONFIRMED_FLAG_INSUFFICIENT_ALONE",
+          "FUTURE_FEATURE_AVAILABLE_AT"
+        ],
+        "registryVerification": {
+          "ok": true,
+          "status": "VERIFIED",
+          "eventId": "src__md_safe",
+          "contentDigest": "12b337f0b05182b73073a24a7515f01c5d04d7d2bfc513a167e4ca3ba9f758da",
+          "kind": "MATCHING_DECISION_COMMITTED",
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "usableAsTrainingData": false,
+          "synthetic": true
+        },
+        "consentEvaluation": {
+          "allowed": true,
+          "subject": {
+            "allowed": true,
+            "status": "ACTIVE",
+            "reasons": [],
+            "consentId": "lc__u_a__global_training__gtc-0.1",
+            "trustedReceiptDigest": "16a77f139a944990e53499ab00b4d415690f8199b33d9f3edc1c309b9fa625c5"
+          },
+          "counterpart": {
+            "allowed": true,
+            "status": "ACTIVE",
+            "reasons": [],
+            "consentId": "lc__u_b__global_training__gtc-0.1",
+            "trustedReceiptDigest": "f262e0ef64a1e52ca81c3af84a8c779868c7f38c3588d006464338a0cf075c0b"
+          },
+          "reasons": []
+        },
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseUsableFlagAlone": false,
+        "trustedBecauseBareEventIdAlone": false,
+        "trustedBecauseCallerConsentAllowedAlone": false,
+        "b06_01_limitations_not_relied_upon": [
+          "trusted_registry_id_only_not_content_bound",
+          "learning_events_incomplete_relation_binding",
+          "consent_ref_not_fully_bound_at_consume_time",
+          "apply_confirmed_update_incomplete_binding",
+          "stale_version_check_not_via_apply_path",
+          "same_id_different_content_both_accepted_as_pass",
+          "ranking_uniform_feature_boost",
+          "unknown_assigned_base_50_then_known",
+          "replay_aggregates_digests_not_e2e",
+          "futureInformationLeak_hardcoded_zero"
+        ],
+        "researchDatasetEligible": false,
+        "usableAsTrainingData": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "past_event_future_available",
+      "handled": true,
+      "detail": {
+        "sourceEventId": "src__md_safe",
+        "status": "FUTURE_KNOWLEDGE_LEAK",
+        "accepted": false,
+        "reasons": [
+          "CONFIRMED_FLAG_INSUFFICIENT_ALONE",
+          "FUTURE_FEATURE_AVAILABLE_AT"
+        ],
+        "registryVerification": {
+          "ok": true,
+          "status": "VERIFIED",
+          "eventId": "src__md_safe",
+          "contentDigest": "12b337f0b05182b73073a24a7515f01c5d04d7d2bfc513a167e4ca3ba9f758da",
+          "kind": "MATCHING_DECISION_COMMITTED",
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "usableAsTrainingData": false,
+          "synthetic": true
+        },
+        "consentEvaluation": {
+          "allowed": true,
+          "subject": {
+            "allowed": true,
+            "status": "ACTIVE",
+            "reasons": [],
+            "consentId": "lc__u_a__global_training__gtc-0.1",
+            "trustedReceiptDigest": "16a77f139a944990e53499ab00b4d415690f8199b33d9f3edc1c309b9fa625c5"
+          },
+          "counterpart": {
+            "allowed": true,
+            "status": "ACTIVE",
+            "reasons": [],
+            "consentId": "lc__u_b__global_training__gtc-0.1",
+            "trustedReceiptDigest": "f262e0ef64a1e52ca81c3af84a8c779868c7f38c3588d006464338a0cf075c0b"
+          },
+          "reasons": []
+        },
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseUsableFlagAlone": false,
+        "trustedBecauseBareEventIdAlone": false,
+        "trustedBecauseCallerConsentAllowedAlone": false,
+        "b06_01_limitations_not_relied_upon": [
+          "trusted_registry_id_only_not_content_bound",
+          "learning_events_incomplete_relation_binding",
+          "consent_ref_not_fully_bound_at_consume_time",
+          "apply_confirmed_update_incomplete_binding",
+          "stale_version_check_not_via_apply_path",
+          "same_id_different_content_both_accepted_as_pass",
+          "ranking_uniform_feature_boost",
+          "unknown_assigned_base_50_then_known",
+          "replay_aggregates_digests_not_e2e",
+          "futureInformationLeak_hardcoded_zero"
+        ],
+        "researchDatasetEligible": false,
+        "usableAsTrainingData": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "hypothesis_not_real_outcome",
+      "handled": true,
+      "detail": {
+        "sourceEventId": "src__scene",
+        "status": "NOT_IN_TRUSTED_REGISTRY",
+        "accepted": false,
+        "reasons": [
+          "CONFIRMED_FLAG_INSUFFICIENT_ALONE",
+          "NOT_IN_TRUSTED_REGISTRY"
+        ],
+        "registryVerification": {
+          "ok": false,
+          "status": "NOT_IN_TRUSTED_REGISTRY",
+          "eventId": "src__scene",
+          "contentDigest": "3cee6c73fa4c730d29b07de07792765ff376780f4a25424ba15793fbb4c20c87",
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "usableAsTrainingData": false,
+          "synthetic": true
+        },
+        "consentEvaluation": {
+          "allowed": true,
+          "subject": {
+            "allowed": true,
+            "status": "ACTIVE",
+            "reasons": [],
+            "consentId": "lc__u_a__global_training__gtc-0.1",
+            "trustedReceiptDigest": "16a77f139a944990e53499ab00b4d415690f8199b33d9f3edc1c309b9fa625c5"
+          },
+          "counterpart": {
+            "allowed": true,
+            "status": "ACTIVE",
+            "reasons": [],
+            "consentId": "lc__u_b__global_training__gtc-0.1",
+            "trustedReceiptDigest": "f262e0ef64a1e52ca81c3af84a8c779868c7f38c3588d006464338a0cf075c0b"
+          },
+          "reasons": []
+        },
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseUsableFlagAlone": false,
+        "trustedBecauseBareEventIdAlone": false,
+        "trustedBecauseCallerConsentAllowedAlone": false,
+        "b06_01_limitations_not_relied_upon": [
+          "trusted_registry_id_only_not_content_bound",
+          "learning_events_incomplete_relation_binding",
+          "consent_ref_not_fully_bound_at_consume_time",
+          "apply_confirmed_update_incomplete_binding",
+          "stale_version_check_not_via_apply_path",
+          "same_id_different_content_both_accepted_as_pass",
+          "ranking_uniform_feature_boost",
+          "unknown_assigned_base_50_then_known",
+          "replay_aggregates_digests_not_e2e",
+          "futureInformationLeak_hardcoded_zero"
+        ],
+        "researchDatasetEligible": false,
+        "usableAsTrainingData": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "personal_as_global_training",
+      "handled": true,
+      "detail": {
+        "allowed": false,
+        "status": "PURPOSE_NOT_ALLOWED",
+        "reasons": [
+          "PURPOSE_NOT_ALLOWED",
+          "PERSONAL_DOES_NOT_IMPLY_GLOBAL_TRAINING"
+        ],
+        "consentId": "lc__u_a__global_training__gtc-0.1",
+        "trustedReceiptDigest": "a34936dfe4bfa7cf2d18e69bcee0350ecc01d3187a966c5219b988dfb97ab91b"
+      }
+    },
+    {
+      "case": "counterpart_consent_missing",
+      "handled": true,
+      "detail": {
+        "sourceEventId": "src__md_safe",
+        "status": "CONSENT_MISSING",
+        "accepted": false,
+        "reasons": [
+          "CONFIRMED_FLAG_INSUFFICIENT_ALONE",
+          "CONSENT_MISSING",
+          "COUNTERPART_TRAINING_CONSENT_MISSING_OR_INVALID"
+        ],
+        "registryVerification": {
+          "ok": true,
+          "status": "VERIFIED",
+          "eventId": "src__md_safe",
+          "contentDigest": "12b337f0b05182b73073a24a7515f01c5d04d7d2bfc513a167e4ca3ba9f758da",
+          "kind": "MATCHING_DECISION_COMMITTED",
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "usableAsTrainingData": false,
+          "synthetic": true
+        },
+        "consentEvaluation": {
+          "allowed": false,
+          "subject": {
+            "allowed": true,
+            "status": "ACTIVE",
+            "reasons": [],
+            "consentId": "lc__u_a__global_training__gtc-0.1",
+            "trustedReceiptDigest": "16a77f139a944990e53499ab00b4d415690f8199b33d9f3edc1c309b9fa625c5"
+          },
+          "counterpart": {
+            "allowed": false,
+            "status": "CONSENT_MISSING",
+            "reasons": [
+              "CONSENT_MISSING"
+            ],
+            "consentId": null
+          },
+          "reasons": [
+            "COUNTERPART_TRAINING_CONSENT_MISSING_OR_INVALID",
+            "CONSENT_MISSING"
+          ]
+        },
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseUsableFlagAlone": false,
+        "trustedBecauseBareEventIdAlone": false,
+        "trustedBecauseCallerConsentAllowedAlone": false,
+        "b06_01_limitations_not_relied_upon": [
+          "trusted_registry_id_only_not_content_bound",
+          "learning_events_incomplete_relation_binding",
+          "consent_ref_not_fully_bound_at_consume_time",
+          "apply_confirmed_update_incomplete_binding",
+          "stale_version_check_not_via_apply_path",
+          "same_id_different_content_both_accepted_as_pass",
+          "ranking_uniform_feature_boost",
+          "unknown_assigned_base_50_then_known",
+          "replay_aggregates_digests_not_e2e",
+          "futureInformationLeak_hardcoded_zero"
+        ],
+        "researchDatasetEligible": false,
+        "usableAsTrainingData": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "revoked_consent_consume",
+      "handled": true,
+      "detail": {
+        "sourceEventId": "src__md_safe",
+        "status": "CONSENT_REVOKED",
+        "accepted": false,
+        "reasons": [
+          "CONFIRMED_FLAG_INSUFFICIENT_ALONE",
+          "CONSENT_REVOKED"
+        ],
+        "registryVerification": {
+          "ok": true,
+          "status": "VERIFIED",
+          "eventId": "src__md_safe",
+          "contentDigest": "12b337f0b05182b73073a24a7515f01c5d04d7d2bfc513a167e4ca3ba9f758da",
+          "kind": "MATCHING_DECISION_COMMITTED",
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "usableAsTrainingData": false,
+          "synthetic": true
+        },
+        "consentEvaluation": {
+          "allowed": false,
+          "subject": {
+            "allowed": false,
+            "status": "CONSENT_REVOKED",
+            "reasons": [
+              "CONSENT_REVOKED"
+            ],
+            "consentId": "lc__u_a__global_training__gtc-0.1",
+            "trustedReceiptDigest": "73bc734b5b06739e1d65c8dc7404ffc4215f36cfcad264bc545ecc5364bafc66"
+          },
+          "counterpart": null,
+          "reasons": [
+            "CONSENT_REVOKED"
+          ]
+        },
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseUsableFlagAlone": false,
+        "trustedBecauseBareEventIdAlone": false,
+        "trustedBecauseCallerConsentAllowedAlone": false,
+        "b06_01_limitations_not_relied_upon": [
+          "trusted_registry_id_only_not_content_bound",
+          "learning_events_incomplete_relation_binding",
+          "consent_ref_not_fully_bound_at_consume_time",
+          "apply_confirmed_update_incomplete_binding",
+          "stale_version_check_not_via_apply_path",
+          "same_id_different_content_both_accepted_as_pass",
+          "ranking_uniform_feature_boost",
+          "unknown_assigned_base_50_then_known",
+          "replay_aggregates_digests_not_e2e",
+          "futureInformationLeak_hardcoded_zero"
+        ],
+        "researchDatasetEligible": false,
+        "usableAsTrainingData": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "synthetic": true
+      }
+    },
+    {
+      "case": "unknown_not_assigned_50",
+      "handled": true,
+      "detail": {
+        "blocked": true
+      }
+    },
+    {
+      "case": "caller_consent_allowed_insufficient",
+      "handled": true,
+      "detail": {
+        "sourceEventId": "src__md_safe",
+        "status": "CONSENT_MISSING",
+        "accepted": false,
+        "reasons": [
+          "CALLER_CONSENT_ALLOWED_INSUFFICIENT",
+          "CONFIRMED_FLAG_INSUFFICIENT_ALONE",
+          "CONSENT_MISSING"
+        ],
+        "registryVerification": {
+          "ok": true,
+          "status": "VERIFIED",
+          "eventId": "src__md_safe",
+          "contentDigest": "12b337f0b05182b73073a24a7515f01c5d04d7d2bfc513a167e4ca3ba9f758da",
+          "kind": "MATCHING_DECISION_COMMITTED",
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "usableAsTrainingData": false,
+          "synthetic": true
+        },
+        "consentEvaluation": {
+          "allowed": false,
+          "subject": {
+            "allowed": false,
+            "status": "CONSENT_MISSING",
+            "reasons": [
+              "CONSENT_MISSING"
+            ],
+            "consentId": null
+          },
+          "counterpart": null,
+          "reasons": [
+            "CONSENT_MISSING"
+          ]
+        },
+        "trustedBecauseConfirmedAlone": false,
+        "trustedBecauseSyntheticAlone": false,
+        "trustedBecauseUsableFlagAlone": false,
+        "trustedBecauseBareEventIdAlone": false,
+        "trustedBecauseCallerConsentAllowedAlone": false,
+        "b06_01_limitations_not_relied_upon": [
+          "trusted_registry_id_only_not_content_bound",
+          "learning_events_incomplete_relation_binding",
+          "consent_ref_not_fully_bound_at_consume_time",
+          "apply_confirmed_update_incomplete_binding",
+          "stale_version_check_not_via_apply_path",
+          "same_id_different_content_both_accepted_as_pass",
+          "ranking_uniform_feature_boost",
+          "unknown_assigned_base_50_then_known",
+          "replay_aggregates_digests_not_e2e",
+          "futureInformationLeak_hardcoded_zero"
+        ],
+        "researchDatasetEligible": false,
+        "usableAsTrainingData": false,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "synthetic": true
+      }
+    }
+  ],
+  "casesExecuted": 13,
+  "casesHandled": 13,
+  "casesFailed": 0,
+  "failedCases": [],
+  "futureInformationLeak": 0,
+  "allHandled": true,
+  "hardcodedZeroMetrics": false,
+  "metricsComputedFromCases": true,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

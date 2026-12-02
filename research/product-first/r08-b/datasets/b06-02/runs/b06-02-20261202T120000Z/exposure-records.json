@@ -1,0 +1,3208 @@
+{
+  "rows": [
+    {
+      "exposureEventId": "exp__md__period_0__0000__g0036__g0048__g0036",
+      "matchingDecisionId": "md__period_0__0000__g0036__g0048",
+      "subjectUserId": "g0036",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0000__g0036__g0048__g0048",
+      "matchingDecisionId": "md__period_0__0000__g0036__g0048",
+      "subjectUserId": "g0048",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0005__g0094__g0104__g0094",
+      "matchingDecisionId": "md__period_0__0005__g0094__g0104",
+      "subjectUserId": "g0094",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0005__g0094__g0104__g0104",
+      "matchingDecisionId": "md__period_0__0005__g0094__g0104",
+      "subjectUserId": "g0104",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0008__g0034__g0154__g0034",
+      "matchingDecisionId": "md__period_0__0008__g0034__g0154",
+      "subjectUserId": "g0034",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0008__g0034__g0154__g0154",
+      "matchingDecisionId": "md__period_0__0008__g0034__g0154",
+      "subjectUserId": "g0154",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0013__g0011__g0006__g0011",
+      "matchingDecisionId": "md__period_0__0013__g0011__g0006",
+      "subjectUserId": "g0011",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0013__g0011__g0006__g0006",
+      "matchingDecisionId": "md__period_0__0013__g0011__g0006",
+      "subjectUserId": "g0006",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0014__g0077__g0109__g0077",
+      "matchingDecisionId": "md__period_0__0014__g0077__g0109",
+      "subjectUserId": "g0077",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0014__g0077__g0109__g0109",
+      "matchingDecisionId": "md__period_0__0014__g0077__g0109",
+      "subjectUserId": "g0109",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0019__g0102__g0032__g0102",
+      "matchingDecisionId": "md__period_0__0019__g0102__g0032",
+      "subjectUserId": "g0102",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0019__g0102__g0032__g0032",
+      "matchingDecisionId": "md__period_0__0019__g0102__g0032",
+      "subjectUserId": "g0032",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0021__g0001__g0073__g0001",
+      "matchingDecisionId": "md__period_0__0021__g0001__g0073",
+      "subjectUserId": "g0001",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0021__g0001__g0073__g0073",
+      "matchingDecisionId": "md__period_0__0021__g0001__g0073",
+      "subjectUserId": "g0073",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0022__g0109__g0151__g0109",
+      "matchingDecisionId": "md__period_0__0022__g0109__g0151",
+      "subjectUserId": "g0109",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0022__g0109__g0151__g0151",
+      "matchingDecisionId": "md__period_0__0022__g0109__g0151",
+      "subjectUserId": "g0151",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0029__g0052__g0152__g0052",
+      "matchingDecisionId": "md__period_0__0029__g0052__g0152",
+      "subjectUserId": "g0052",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0029__g0052__g0152__g0152",
+      "matchingDecisionId": "md__period_0__0029__g0052__g0152",
+      "subjectUserId": "g0152",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0032__g0123__g0127__g0123",
+      "matchingDecisionId": "md__period_0__0032__g0123__g0127",
+      "subjectUserId": "g0123",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0032__g0123__g0127__g0127",
+      "matchingDecisionId": "md__period_0__0032__g0123__g0127",
+      "subjectUserId": "g0127",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0034__g0045__g0140__g0045",
+      "matchingDecisionId": "md__period_0__0034__g0045__g0140",
+      "subjectUserId": "g0045",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0034__g0045__g0140__g0140",
+      "matchingDecisionId": "md__period_0__0034__g0045__g0140",
+      "subjectUserId": "g0140",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0036__g0084__g0128__g0084",
+      "matchingDecisionId": "md__period_0__0036__g0084__g0128",
+      "subjectUserId": "g0084",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0036__g0084__g0128__g0128",
+      "matchingDecisionId": "md__period_0__0036__g0084__g0128",
+      "subjectUserId": "g0128",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0038__g0101__g0070__g0101",
+      "matchingDecisionId": "md__period_0__0038__g0101__g0070",
+      "subjectUserId": "g0101",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0038__g0101__g0070__g0070",
+      "matchingDecisionId": "md__period_0__0038__g0101__g0070",
+      "subjectUserId": "g0070",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0039__g0105__g0107__g0105",
+      "matchingDecisionId": "md__period_0__0039__g0105__g0107",
+      "subjectUserId": "g0105",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0039__g0105__g0107__g0107",
+      "matchingDecisionId": "md__period_0__0039__g0105__g0107",
+      "subjectUserId": "g0107",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0040__g0075__g0073__g0075",
+      "matchingDecisionId": "md__period_0__0040__g0075__g0073",
+      "subjectUserId": "g0075",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0040__g0075__g0073__g0073",
+      "matchingDecisionId": "md__period_0__0040__g0075__g0073",
+      "subjectUserId": "g0073",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0050__g0026__g0151__g0026",
+      "matchingDecisionId": "md__period_0__0050__g0026__g0151",
+      "subjectUserId": "g0026",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0050__g0026__g0151__g0151",
+      "matchingDecisionId": "md__period_0__0050__g0026__g0151",
+      "subjectUserId": "g0151",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0059__g0101__g0105__g0101",
+      "matchingDecisionId": "md__period_0__0059__g0101__g0105",
+      "subjectUserId": "g0101",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0059__g0101__g0105__g0105",
+      "matchingDecisionId": "md__period_0__0059__g0101__g0105",
+      "subjectUserId": "g0105",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0065__g0129__g0158__g0129",
+      "matchingDecisionId": "md__period_0__0065__g0129__g0158",
+      "subjectUserId": "g0129",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0065__g0129__g0158__g0158",
+      "matchingDecisionId": "md__period_0__0065__g0129__g0158",
+      "subjectUserId": "g0158",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0066__g0055__g0082__g0055",
+      "matchingDecisionId": "md__period_0__0066__g0055__g0082",
+      "subjectUserId": "g0055",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0066__g0055__g0082__g0082",
+      "matchingDecisionId": "md__period_0__0066__g0055__g0082",
+      "subjectUserId": "g0082",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0068__g0054__g0123__g0123",
+      "matchingDecisionId": "md__period_0__0068__g0054__g0123",
+      "subjectUserId": "g0123",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0069__g0109__g0059__g0059",
+      "matchingDecisionId": "md__period_0__0069__g0109__g0059",
+      "subjectUserId": "g0059",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0073__g0061__g0075__g0061",
+      "matchingDecisionId": "md__period_0__0073__g0061__g0075",
+      "subjectUserId": "g0061",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0073__g0061__g0075__g0075",
+      "matchingDecisionId": "md__period_0__0073__g0061__g0075",
+      "subjectUserId": "g0075",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0075__g0124__g0109__g0124",
+      "matchingDecisionId": "md__period_0__0075__g0124__g0109",
+      "subjectUserId": "g0124",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0075__g0124__g0109__g0109",
+      "matchingDecisionId": "md__period_0__0075__g0124__g0109",
+      "subjectUserId": "g0109",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0079__g0107__g0012__g0107",
+      "matchingDecisionId": "md__period_0__0079__g0107__g0012",
+      "subjectUserId": "g0107",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0079__g0107__g0012__g0012",
+      "matchingDecisionId": "md__period_0__0079__g0107__g0012",
+      "subjectUserId": "g0012",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0080__g0130__g0114__g0130",
+      "matchingDecisionId": "md__period_0__0080__g0130__g0114",
+      "subjectUserId": "g0130",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0080__g0130__g0114__g0114",
+      "matchingDecisionId": "md__period_0__0080__g0130__g0114",
+      "subjectUserId": "g0114",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0088__g0069__g0086__g0086",
+      "matchingDecisionId": "md__period_0__0088__g0069__g0086",
+      "subjectUserId": "g0086",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0090__g0158__g0055__g0055",
+      "matchingDecisionId": "md__period_0__0090__g0158__g0055",
+      "subjectUserId": "g0055",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0091__g0014__g0033__g0014",
+      "matchingDecisionId": "md__period_0__0091__g0014__g0033",
+      "subjectUserId": "g0014",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0091__g0014__g0033__g0033",
+      "matchingDecisionId": "md__period_0__0091__g0014__g0033",
+      "subjectUserId": "g0033",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0092__g0106__g0113__g0106",
+      "matchingDecisionId": "md__period_0__0092__g0106__g0113",
+      "subjectUserId": "g0106",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0092__g0106__g0113__g0113",
+      "matchingDecisionId": "md__period_0__0092__g0106__g0113",
+      "subjectUserId": "g0113",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0093__g0112__g0002__g0112",
+      "matchingDecisionId": "md__period_0__0093__g0112__g0002",
+      "subjectUserId": "g0112",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0093__g0112__g0002__g0002",
+      "matchingDecisionId": "md__period_0__0093__g0112__g0002",
+      "subjectUserId": "g0002",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0094__g0004__g0126__g0126",
+      "matchingDecisionId": "md__period_0__0094__g0004__g0126",
+      "subjectUserId": "g0126",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0095__g0083__g0076__g0083",
+      "matchingDecisionId": "md__period_0__0095__g0083__g0076",
+      "subjectUserId": "g0083",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0095__g0083__g0076__g0076",
+      "matchingDecisionId": "md__period_0__0095__g0083__g0076",
+      "subjectUserId": "g0076",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0096__g0062__g0085__g0062",
+      "matchingDecisionId": "md__period_0__0096__g0062__g0085",
+      "subjectUserId": "g0062",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0096__g0062__g0085__g0085",
+      "matchingDecisionId": "md__period_0__0096__g0062__g0085",
+      "subjectUserId": "g0085",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0098__g0090__g0055__g0090",
+      "matchingDecisionId": "md__period_0__0098__g0090__g0055",
+      "subjectUserId": "g0090",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0098__g0090__g0055__g0055",
+      "matchingDecisionId": "md__period_0__0098__g0090__g0055",
+      "subjectUserId": "g0055",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0099__g0090__g0131__g0090",
+      "matchingDecisionId": "md__period_0__0099__g0090__g0131",
+      "subjectUserId": "g0090",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0099__g0090__g0131__g0131",
+      "matchingDecisionId": "md__period_0__0099__g0090__g0131",
+      "subjectUserId": "g0131",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0101__g0046__g0104__g0046",
+      "matchingDecisionId": "md__period_0__0101__g0046__g0104",
+      "subjectUserId": "g0046",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0101__g0046__g0104__g0104",
+      "matchingDecisionId": "md__period_0__0101__g0046__g0104",
+      "subjectUserId": "g0104",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0102__g0102__g0074__g0102",
+      "matchingDecisionId": "md__period_0__0102__g0102__g0074",
+      "subjectUserId": "g0102",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0102__g0102__g0074__g0074",
+      "matchingDecisionId": "md__period_0__0102__g0102__g0074",
+      "subjectUserId": "g0074",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0103__g0137__g0121__g0137",
+      "matchingDecisionId": "md__period_0__0103__g0137__g0121",
+      "subjectUserId": "g0137",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0103__g0137__g0121__g0121",
+      "matchingDecisionId": "md__period_0__0103__g0137__g0121",
+      "subjectUserId": "g0121",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0104__g0012__g0114__g0012",
+      "matchingDecisionId": "md__period_0__0104__g0012__g0114",
+      "subjectUserId": "g0012",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0104__g0012__g0114__g0114",
+      "matchingDecisionId": "md__period_0__0104__g0012__g0114",
+      "subjectUserId": "g0114",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0105__g0070__g0138__g0070",
+      "matchingDecisionId": "md__period_0__0105__g0070__g0138",
+      "subjectUserId": "g0070",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0105__g0070__g0138__g0138",
+      "matchingDecisionId": "md__period_0__0105__g0070__g0138",
+      "subjectUserId": "g0138",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0110__g0115__g0011__g0115",
+      "matchingDecisionId": "md__period_0__0110__g0115__g0011",
+      "subjectUserId": "g0115",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0110__g0115__g0011__g0011",
+      "matchingDecisionId": "md__period_0__0110__g0115__g0011",
+      "subjectUserId": "g0011",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0111__g0035__g0082__g0035",
+      "matchingDecisionId": "md__period_0__0111__g0035__g0082",
+      "subjectUserId": "g0035",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0111__g0035__g0082__g0082",
+      "matchingDecisionId": "md__period_0__0111__g0035__g0082",
+      "subjectUserId": "g0082",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0116__g0129__g0143__g0129",
+      "matchingDecisionId": "md__period_0__0116__g0129__g0143",
+      "subjectUserId": "g0129",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0116__g0129__g0143__g0143",
+      "matchingDecisionId": "md__period_0__0116__g0129__g0143",
+      "subjectUserId": "g0143",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0120__g0045__g0069__g0045",
+      "matchingDecisionId": "md__period_0__0120__g0045__g0069",
+      "subjectUserId": "g0045",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0120__g0045__g0069__g0069",
+      "matchingDecisionId": "md__period_0__0120__g0045__g0069",
+      "subjectUserId": "g0069",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0121__g0027__g0079__g0027",
+      "matchingDecisionId": "md__period_0__0121__g0027__g0079",
+      "subjectUserId": "g0027",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0121__g0027__g0079__g0079",
+      "matchingDecisionId": "md__period_0__0121__g0027__g0079",
+      "subjectUserId": "g0079",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0122__g0116__g0051__g0116",
+      "matchingDecisionId": "md__period_0__0122__g0116__g0051",
+      "subjectUserId": "g0116",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0122__g0116__g0051__g0051",
+      "matchingDecisionId": "md__period_0__0122__g0116__g0051",
+      "subjectUserId": "g0051",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0127__g0098__g0067__g0067",
+      "matchingDecisionId": "md__period_0__0127__g0098__g0067",
+      "subjectUserId": "g0067",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0129__g0150__g0069__g0150",
+      "matchingDecisionId": "md__period_0__0129__g0150__g0069",
+      "subjectUserId": "g0150",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0129__g0150__g0069__g0069",
+      "matchingDecisionId": "md__period_0__0129__g0150__g0069",
+      "subjectUserId": "g0069",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0130__g0057__g0060__g0057",
+      "matchingDecisionId": "md__period_0__0130__g0057__g0060",
+      "subjectUserId": "g0057",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0130__g0057__g0060__g0060",
+      "matchingDecisionId": "md__period_0__0130__g0057__g0060",
+      "subjectUserId": "g0060",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0135__g0089__g0064__g0089",
+      "matchingDecisionId": "md__period_0__0135__g0089__g0064",
+      "subjectUserId": "g0089",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0137__g0031__g0154__g0154",
+      "matchingDecisionId": "md__period_0__0137__g0031__g0154",
+      "subjectUserId": "g0154",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0138__g0000__g0117__g0000",
+      "matchingDecisionId": "md__period_0__0138__g0000__g0117",
+      "subjectUserId": "g0000",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0138__g0000__g0117__g0117",
+      "matchingDecisionId": "md__period_0__0138__g0000__g0117",
+      "subjectUserId": "g0117",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0143__g0111__g0156__g0111",
+      "matchingDecisionId": "md__period_0__0143__g0111__g0156",
+      "subjectUserId": "g0111",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0143__g0111__g0156__g0156",
+      "matchingDecisionId": "md__period_0__0143__g0111__g0156",
+      "subjectUserId": "g0156",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0144__g0151__g0058__g0151",
+      "matchingDecisionId": "md__period_0__0144__g0151__g0058",
+      "subjectUserId": "g0151",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0144__g0151__g0058__g0058",
+      "matchingDecisionId": "md__period_0__0144__g0151__g0058",
+      "subjectUserId": "g0058",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0148__g0099__g0074__g0099",
+      "matchingDecisionId": "md__period_0__0148__g0099__g0074",
+      "subjectUserId": "g0099",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0148__g0099__g0074__g0074",
+      "matchingDecisionId": "md__period_0__0148__g0099__g0074",
+      "subjectUserId": "g0074",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0149__g0099__g0006__g0099",
+      "matchingDecisionId": "md__period_0__0149__g0099__g0006",
+      "subjectUserId": "g0099",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0149__g0099__g0006__g0006",
+      "matchingDecisionId": "md__period_0__0149__g0099__g0006",
+      "subjectUserId": "g0006",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0150__g0126__g0038__g0126",
+      "matchingDecisionId": "md__period_0__0150__g0126__g0038",
+      "subjectUserId": "g0126",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0153__g0090__g0145__g0090",
+      "matchingDecisionId": "md__period_0__0153__g0090__g0145",
+      "subjectUserId": "g0090",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0153__g0090__g0145__g0145",
+      "matchingDecisionId": "md__period_0__0153__g0090__g0145",
+      "subjectUserId": "g0145",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0155__g0069__g0020__g0069",
+      "matchingDecisionId": "md__period_0__0155__g0069__g0020",
+      "subjectUserId": "g0069",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0155__g0069__g0020__g0020",
+      "matchingDecisionId": "md__period_0__0155__g0069__g0020",
+      "subjectUserId": "g0020",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0156__g0060__g0119__g0060",
+      "matchingDecisionId": "md__period_0__0156__g0060__g0119",
+      "subjectUserId": "g0060",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0157__g0066__g0141__g0066",
+      "matchingDecisionId": "md__period_0__0157__g0066__g0141",
+      "subjectUserId": "g0066",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0157__g0066__g0141__g0141",
+      "matchingDecisionId": "md__period_0__0157__g0066__g0141",
+      "subjectUserId": "g0141",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0158__g0018__g0027__g0018",
+      "matchingDecisionId": "md__period_0__0158__g0018__g0027",
+      "subjectUserId": "g0018",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0158__g0018__g0027__g0027",
+      "matchingDecisionId": "md__period_0__0158__g0018__g0027",
+      "subjectUserId": "g0027",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0159__g0118__g0046__g0118",
+      "matchingDecisionId": "md__period_0__0159__g0118__g0046",
+      "subjectUserId": "g0118",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0159__g0118__g0046__g0046",
+      "matchingDecisionId": "md__period_0__0159__g0118__g0046",
+      "subjectUserId": "g0046",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0168__g0068__g0019__g0068",
+      "matchingDecisionId": "md__period_0__0168__g0068__g0019",
+      "subjectUserId": "g0068",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0168__g0068__g0019__g0019",
+      "matchingDecisionId": "md__period_0__0168__g0068__g0019",
+      "subjectUserId": "g0019",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0172__g0049__g0018__g0049",
+      "matchingDecisionId": "md__period_0__0172__g0049__g0018",
+      "subjectUserId": "g0049",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0172__g0049__g0018__g0018",
+      "matchingDecisionId": "md__period_0__0172__g0049__g0018",
+      "subjectUserId": "g0018",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0177__g0099__g0070__g0099",
+      "matchingDecisionId": "md__period_0__0177__g0099__g0070",
+      "subjectUserId": "g0099",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0177__g0099__g0070__g0070",
+      "matchingDecisionId": "md__period_0__0177__g0099__g0070",
+      "subjectUserId": "g0070",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0178__g0031__g0144__g0031",
+      "matchingDecisionId": "md__period_0__0178__g0031__g0144",
+      "subjectUserId": "g0031",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0179__g0051__g0035__g0051",
+      "matchingDecisionId": "md__period_0__0179__g0051__g0035",
+      "subjectUserId": "g0051",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_0__0179__g0051__g0035__g0035",
+      "matchingDecisionId": "md__period_0__0179__g0051__g0035",
+      "subjectUserId": "g0035",
+      "exposedAt": "2026-09-21T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0001__g0021__g0026__g0021",
+      "matchingDecisionId": "md__period_1__0001__g0021__g0026",
+      "subjectUserId": "g0021",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0001__g0021__g0026__g0026",
+      "matchingDecisionId": "md__period_1__0001__g0021__g0026",
+      "subjectUserId": "g0026",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0004__g0107__g0011__g0107",
+      "matchingDecisionId": "md__period_1__0004__g0107__g0011",
+      "subjectUserId": "g0107",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0004__g0107__g0011__g0011",
+      "matchingDecisionId": "md__period_1__0004__g0107__g0011",
+      "subjectUserId": "g0011",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0008__g0064__g0058__g0064",
+      "matchingDecisionId": "md__period_1__0008__g0064__g0058",
+      "subjectUserId": "g0064",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0008__g0064__g0058__g0058",
+      "matchingDecisionId": "md__period_1__0008__g0064__g0058",
+      "subjectUserId": "g0058",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0010__g0086__g0127__g0086",
+      "matchingDecisionId": "md__period_1__0010__g0086__g0127",
+      "subjectUserId": "g0086",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0010__g0086__g0127__g0127",
+      "matchingDecisionId": "md__period_1__0010__g0086__g0127",
+      "subjectUserId": "g0127",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0012__g0043__g0068__g0043",
+      "matchingDecisionId": "md__period_1__0012__g0043__g0068",
+      "subjectUserId": "g0043",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0012__g0043__g0068__g0068",
+      "matchingDecisionId": "md__period_1__0012__g0043__g0068",
+      "subjectUserId": "g0068",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0021__g0086__g0156__g0086",
+      "matchingDecisionId": "md__period_1__0021__g0086__g0156",
+      "subjectUserId": "g0086",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0021__g0086__g0156__g0156",
+      "matchingDecisionId": "md__period_1__0021__g0086__g0156",
+      "subjectUserId": "g0156",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0027__g0027__g0066__g0027",
+      "matchingDecisionId": "md__period_1__0027__g0027__g0066",
+      "subjectUserId": "g0027",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0027__g0027__g0066__g0066",
+      "matchingDecisionId": "md__period_1__0027__g0027__g0066",
+      "subjectUserId": "g0066",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0029__g0152__g0151__g0151",
+      "matchingDecisionId": "md__period_1__0029__g0152__g0151",
+      "subjectUserId": "g0151",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0030__g0086__g0146__g0146",
+      "matchingDecisionId": "md__period_1__0030__g0086__g0146",
+      "subjectUserId": "g0146",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0032__g0145__g0070__g0145",
+      "matchingDecisionId": "md__period_1__0032__g0145__g0070",
+      "subjectUserId": "g0145",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0032__g0145__g0070__g0070",
+      "matchingDecisionId": "md__period_1__0032__g0145__g0070",
+      "subjectUserId": "g0070",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0033__g0111__g0096__g0111",
+      "matchingDecisionId": "md__period_1__0033__g0111__g0096",
+      "subjectUserId": "g0111",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0033__g0111__g0096__g0096",
+      "matchingDecisionId": "md__period_1__0033__g0111__g0096",
+      "subjectUserId": "g0096",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0034__g0076__g0006__g0076",
+      "matchingDecisionId": "md__period_1__0034__g0076__g0006",
+      "subjectUserId": "g0076",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0034__g0076__g0006__g0006",
+      "matchingDecisionId": "md__period_1__0034__g0076__g0006",
+      "subjectUserId": "g0006",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0036__g0109__g0127__g0109",
+      "matchingDecisionId": "md__period_1__0036__g0109__g0127",
+      "subjectUserId": "g0109",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0036__g0109__g0127__g0127",
+      "matchingDecisionId": "md__period_1__0036__g0109__g0127",
+      "subjectUserId": "g0127",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0037__g0137__g0150__g0137",
+      "matchingDecisionId": "md__period_1__0037__g0137__g0150",
+      "subjectUserId": "g0137",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0037__g0137__g0150__g0150",
+      "matchingDecisionId": "md__period_1__0037__g0137__g0150",
+      "subjectUserId": "g0150",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0044__g0082__g0122__g0122",
+      "matchingDecisionId": "md__period_1__0044__g0082__g0122",
+      "subjectUserId": "g0122",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0045__g0072__g0102__g0072",
+      "matchingDecisionId": "md__period_1__0045__g0072__g0102",
+      "subjectUserId": "g0072",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0045__g0072__g0102__g0102",
+      "matchingDecisionId": "md__period_1__0045__g0072__g0102",
+      "subjectUserId": "g0102",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0046__g0042__g0061__g0042",
+      "matchingDecisionId": "md__period_1__0046__g0042__g0061",
+      "subjectUserId": "g0042",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0046__g0042__g0061__g0061",
+      "matchingDecisionId": "md__period_1__0046__g0042__g0061",
+      "subjectUserId": "g0061",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0047__g0041__g0007__g0041",
+      "matchingDecisionId": "md__period_1__0047__g0041__g0007",
+      "subjectUserId": "g0041",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0047__g0041__g0007__g0007",
+      "matchingDecisionId": "md__period_1__0047__g0041__g0007",
+      "subjectUserId": "g0007",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0048__g0080__g0079__g0080",
+      "matchingDecisionId": "md__period_1__0048__g0080__g0079",
+      "subjectUserId": "g0080",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0048__g0080__g0079__g0079",
+      "matchingDecisionId": "md__period_1__0048__g0080__g0079",
+      "subjectUserId": "g0079",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0050__g0073__g0098__g0073",
+      "matchingDecisionId": "md__period_1__0050__g0073__g0098",
+      "subjectUserId": "g0073",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0050__g0073__g0098__g0098",
+      "matchingDecisionId": "md__period_1__0050__g0073__g0098",
+      "subjectUserId": "g0098",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0052__g0150__g0010__g0150",
+      "matchingDecisionId": "md__period_1__0052__g0150__g0010",
+      "subjectUserId": "g0150",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0052__g0150__g0010__g0010",
+      "matchingDecisionId": "md__period_1__0052__g0150__g0010",
+      "subjectUserId": "g0010",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0059__g0048__g0004__g0004",
+      "matchingDecisionId": "md__period_1__0059__g0048__g0004",
+      "subjectUserId": "g0004",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0070__g0159__g0021__g0159",
+      "matchingDecisionId": "md__period_1__0070__g0159__g0021",
+      "subjectUserId": "g0159",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0070__g0159__g0021__g0021",
+      "matchingDecisionId": "md__period_1__0070__g0159__g0021",
+      "subjectUserId": "g0021",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0072__g0121__g0147__g0121",
+      "matchingDecisionId": "md__period_1__0072__g0121__g0147",
+      "subjectUserId": "g0121",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0072__g0121__g0147__g0147",
+      "matchingDecisionId": "md__period_1__0072__g0121__g0147",
+      "subjectUserId": "g0147",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0073__g0029__g0063__g0063",
+      "matchingDecisionId": "md__period_1__0073__g0029__g0063",
+      "subjectUserId": "g0063",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0081__g0062__g0008__g0062",
+      "matchingDecisionId": "md__period_1__0081__g0062__g0008",
+      "subjectUserId": "g0062",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0081__g0062__g0008__g0008",
+      "matchingDecisionId": "md__period_1__0081__g0062__g0008",
+      "subjectUserId": "g0008",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0082__g0154__g0069__g0154",
+      "matchingDecisionId": "md__period_1__0082__g0154__g0069",
+      "subjectUserId": "g0154",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0082__g0154__g0069__g0069",
+      "matchingDecisionId": "md__period_1__0082__g0154__g0069",
+      "subjectUserId": "g0069",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0083__g0077__g0142__g0077",
+      "matchingDecisionId": "md__period_1__0083__g0077__g0142",
+      "subjectUserId": "g0077",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0083__g0077__g0142__g0142",
+      "matchingDecisionId": "md__period_1__0083__g0077__g0142",
+      "subjectUserId": "g0142",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0086__g0005__g0145__g0145",
+      "matchingDecisionId": "md__period_1__0086__g0005__g0145",
+      "subjectUserId": "g0145",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0089__g0156__g0004__g0004",
+      "matchingDecisionId": "md__period_1__0089__g0156__g0004",
+      "subjectUserId": "g0004",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0090__g0125__g0062__g0125",
+      "matchingDecisionId": "md__period_1__0090__g0125__g0062",
+      "subjectUserId": "g0125",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0090__g0125__g0062__g0062",
+      "matchingDecisionId": "md__period_1__0090__g0125__g0062",
+      "subjectUserId": "g0062",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0093__g0115__g0096__g0115",
+      "matchingDecisionId": "md__period_1__0093__g0115__g0096",
+      "subjectUserId": "g0115",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0093__g0115__g0096__g0096",
+      "matchingDecisionId": "md__period_1__0093__g0115__g0096",
+      "subjectUserId": "g0096",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0094__g0066__g0062__g0066",
+      "matchingDecisionId": "md__period_1__0094__g0066__g0062",
+      "subjectUserId": "g0066",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0094__g0066__g0062__g0062",
+      "matchingDecisionId": "md__period_1__0094__g0066__g0062",
+      "subjectUserId": "g0062",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0095__g0123__g0052__g0123",
+      "matchingDecisionId": "md__period_1__0095__g0123__g0052",
+      "subjectUserId": "g0123",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0095__g0123__g0052__g0052",
+      "matchingDecisionId": "md__period_1__0095__g0123__g0052",
+      "subjectUserId": "g0052",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0097__g0083__g0088__g0083",
+      "matchingDecisionId": "md__period_1__0097__g0083__g0088",
+      "subjectUserId": "g0083",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0097__g0083__g0088__g0088",
+      "matchingDecisionId": "md__period_1__0097__g0083__g0088",
+      "subjectUserId": "g0088",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0098__g0046__g0137__g0046",
+      "matchingDecisionId": "md__period_1__0098__g0046__g0137",
+      "subjectUserId": "g0046",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0098__g0046__g0137__g0137",
+      "matchingDecisionId": "md__period_1__0098__g0046__g0137",
+      "subjectUserId": "g0137",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0099__g0071__g0046__g0046",
+      "matchingDecisionId": "md__period_1__0099__g0071__g0046",
+      "subjectUserId": "g0046",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0100__g0025__g0125__g0025",
+      "matchingDecisionId": "md__period_1__0100__g0025__g0125",
+      "subjectUserId": "g0025",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0100__g0025__g0125__g0125",
+      "matchingDecisionId": "md__period_1__0100__g0025__g0125",
+      "subjectUserId": "g0125",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0104__g0149__g0006__g0149",
+      "matchingDecisionId": "md__period_1__0104__g0149__g0006",
+      "subjectUserId": "g0149",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0104__g0149__g0006__g0006",
+      "matchingDecisionId": "md__period_1__0104__g0149__g0006",
+      "subjectUserId": "g0006",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0105__g0158__g0112__g0158",
+      "matchingDecisionId": "md__period_1__0105__g0158__g0112",
+      "subjectUserId": "g0158",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0105__g0158__g0112__g0112",
+      "matchingDecisionId": "md__period_1__0105__g0158__g0112",
+      "subjectUserId": "g0112",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0110__g0084__g0069__g0084",
+      "matchingDecisionId": "md__period_1__0110__g0084__g0069",
+      "subjectUserId": "g0084",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0110__g0084__g0069__g0069",
+      "matchingDecisionId": "md__period_1__0110__g0084__g0069",
+      "subjectUserId": "g0069",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0113__g0042__g0024__g0042",
+      "matchingDecisionId": "md__period_1__0113__g0042__g0024",
+      "subjectUserId": "g0042",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0113__g0042__g0024__g0024",
+      "matchingDecisionId": "md__period_1__0113__g0042__g0024",
+      "subjectUserId": "g0024",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0116__g0135__g0068__g0135",
+      "matchingDecisionId": "md__period_1__0116__g0135__g0068",
+      "subjectUserId": "g0135",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0116__g0135__g0068__g0068",
+      "matchingDecisionId": "md__period_1__0116__g0135__g0068",
+      "subjectUserId": "g0068",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0117__g0158__g0028__g0028",
+      "matchingDecisionId": "md__period_1__0117__g0158__g0028",
+      "subjectUserId": "g0028",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0123__g0152__g0079__g0152",
+      "matchingDecisionId": "md__period_1__0123__g0152__g0079",
+      "subjectUserId": "g0152",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0123__g0152__g0079__g0079",
+      "matchingDecisionId": "md__period_1__0123__g0152__g0079",
+      "subjectUserId": "g0079",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0124__g0061__g0129__g0061",
+      "matchingDecisionId": "md__period_1__0124__g0061__g0129",
+      "subjectUserId": "g0061",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0125__g0115__g0109__g0115",
+      "matchingDecisionId": "md__period_1__0125__g0115__g0109",
+      "subjectUserId": "g0115",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0125__g0115__g0109__g0109",
+      "matchingDecisionId": "md__period_1__0125__g0115__g0109",
+      "subjectUserId": "g0109",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0127__g0031__g0126__g0031",
+      "matchingDecisionId": "md__period_1__0127__g0031__g0126",
+      "subjectUserId": "g0031",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0131__g0089__g0138__g0089",
+      "matchingDecisionId": "md__period_1__0131__g0089__g0138",
+      "subjectUserId": "g0089",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0131__g0089__g0138__g0138",
+      "matchingDecisionId": "md__period_1__0131__g0089__g0138",
+      "subjectUserId": "g0138",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0133__g0015__g0144__g0015",
+      "matchingDecisionId": "md__period_1__0133__g0015__g0144",
+      "subjectUserId": "g0015",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0137__g0023__g0004__g0023",
+      "matchingDecisionId": "md__period_1__0137__g0023__g0004",
+      "subjectUserId": "g0023",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0137__g0023__g0004__g0004",
+      "matchingDecisionId": "md__period_1__0137__g0023__g0004",
+      "subjectUserId": "g0004",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0157__g0092__g0074__g0092",
+      "matchingDecisionId": "md__period_1__0157__g0092__g0074",
+      "subjectUserId": "g0092",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0157__g0092__g0074__g0074",
+      "matchingDecisionId": "md__period_1__0157__g0092__g0074",
+      "subjectUserId": "g0074",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0162__g0094__g0137__g0094",
+      "matchingDecisionId": "md__period_1__0162__g0094__g0137",
+      "subjectUserId": "g0094",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0162__g0094__g0137__g0137",
+      "matchingDecisionId": "md__period_1__0162__g0094__g0137",
+      "subjectUserId": "g0137",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0164__g0102__g0055__g0102",
+      "matchingDecisionId": "md__period_1__0164__g0102__g0055",
+      "subjectUserId": "g0102",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0164__g0102__g0055__g0055",
+      "matchingDecisionId": "md__period_1__0164__g0102__g0055",
+      "subjectUserId": "g0055",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0165__g0059__g0046__g0059",
+      "matchingDecisionId": "md__period_1__0165__g0059__g0046",
+      "subjectUserId": "g0059",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0165__g0059__g0046__g0046",
+      "matchingDecisionId": "md__period_1__0165__g0059__g0046",
+      "subjectUserId": "g0046",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0170__g0112__g0047__g0112",
+      "matchingDecisionId": "md__period_1__0170__g0112__g0047",
+      "subjectUserId": "g0112",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0170__g0112__g0047__g0047",
+      "matchingDecisionId": "md__period_1__0170__g0112__g0047",
+      "subjectUserId": "g0047",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0171__g0048__g0139__g0048",
+      "matchingDecisionId": "md__period_1__0171__g0048__g0139",
+      "subjectUserId": "g0048",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0171__g0048__g0139__g0139",
+      "matchingDecisionId": "md__period_1__0171__g0048__g0139",
+      "subjectUserId": "g0139",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0174__g0071__g0043__g0071",
+      "matchingDecisionId": "md__period_1__0174__g0071__g0043",
+      "subjectUserId": "g0071",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_1__0174__g0071__g0043__g0043",
+      "matchingDecisionId": "md__period_1__0174__g0071__g0043",
+      "subjectUserId": "g0043",
+      "exposedAt": "2026-10-12T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0001__g0109__g0078__g0078",
+      "matchingDecisionId": "md__period_2__0001__g0109__g0078",
+      "subjectUserId": "g0078",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0002__g0113__g0042__g0113",
+      "matchingDecisionId": "md__period_2__0002__g0113__g0042",
+      "subjectUserId": "g0113",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0002__g0113__g0042__g0042",
+      "matchingDecisionId": "md__period_2__0002__g0113__g0042",
+      "subjectUserId": "g0042",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0004__g0120__g0023__g0023",
+      "matchingDecisionId": "md__period_2__0004__g0120__g0023",
+      "subjectUserId": "g0023",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0006__g0056__g0016__g0056",
+      "matchingDecisionId": "md__period_2__0006__g0056__g0016",
+      "subjectUserId": "g0056",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0013__g0106__g0065__g0106",
+      "matchingDecisionId": "md__period_2__0013__g0106__g0065",
+      "subjectUserId": "g0106",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0013__g0106__g0065__g0065",
+      "matchingDecisionId": "md__period_2__0013__g0106__g0065",
+      "subjectUserId": "g0065",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0016__g0131__g0097__g0131",
+      "matchingDecisionId": "md__period_2__0016__g0131__g0097",
+      "subjectUserId": "g0131",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0018__g0051__g0029__g0051",
+      "matchingDecisionId": "md__period_2__0018__g0051__g0029",
+      "subjectUserId": "g0051",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0018__g0051__g0029__g0029",
+      "matchingDecisionId": "md__period_2__0018__g0051__g0029",
+      "subjectUserId": "g0029",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0020__g0053__g0123__g0053",
+      "matchingDecisionId": "md__period_2__0020__g0053__g0123",
+      "subjectUserId": "g0053",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0020__g0053__g0123__g0123",
+      "matchingDecisionId": "md__period_2__0020__g0053__g0123",
+      "subjectUserId": "g0123",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0022__g0138__g0153__g0138",
+      "matchingDecisionId": "md__period_2__0022__g0138__g0153",
+      "subjectUserId": "g0138",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0022__g0138__g0153__g0153",
+      "matchingDecisionId": "md__period_2__0022__g0138__g0153",
+      "subjectUserId": "g0153",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0027__g0031__g0136__g0031",
+      "matchingDecisionId": "md__period_2__0027__g0031__g0136",
+      "subjectUserId": "g0031",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0028__g0043__g0005__g0043",
+      "matchingDecisionId": "md__period_2__0028__g0043__g0005",
+      "subjectUserId": "g0043",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0028__g0043__g0005__g0005",
+      "matchingDecisionId": "md__period_2__0028__g0043__g0005",
+      "subjectUserId": "g0005",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0031__g0141__g0066__g0141",
+      "matchingDecisionId": "md__period_2__0031__g0141__g0066",
+      "subjectUserId": "g0141",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0031__g0141__g0066__g0066",
+      "matchingDecisionId": "md__period_2__0031__g0141__g0066",
+      "subjectUserId": "g0066",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0032__g0007__g0048__g0048",
+      "matchingDecisionId": "md__period_2__0032__g0007__g0048",
+      "subjectUserId": "g0048",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0036__g0099__g0085__g0099",
+      "matchingDecisionId": "md__period_2__0036__g0099__g0085",
+      "subjectUserId": "g0099",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0036__g0099__g0085__g0085",
+      "matchingDecisionId": "md__period_2__0036__g0099__g0085",
+      "subjectUserId": "g0085",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0037__g0038__g0063__g0038",
+      "matchingDecisionId": "md__period_2__0037__g0038__g0063",
+      "subjectUserId": "g0038",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0037__g0038__g0063__g0063",
+      "matchingDecisionId": "md__period_2__0037__g0038__g0063",
+      "subjectUserId": "g0063",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0041__g0121__g0080__g0121",
+      "matchingDecisionId": "md__period_2__0041__g0121__g0080",
+      "subjectUserId": "g0121",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0041__g0121__g0080__g0080",
+      "matchingDecisionId": "md__period_2__0041__g0121__g0080",
+      "subjectUserId": "g0080",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0043__g0070__g0133__g0070",
+      "matchingDecisionId": "md__period_2__0043__g0070__g0133",
+      "subjectUserId": "g0070",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0043__g0070__g0133__g0133",
+      "matchingDecisionId": "md__period_2__0043__g0070__g0133",
+      "subjectUserId": "g0133",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0045__g0156__g0089__g0089",
+      "matchingDecisionId": "md__period_2__0045__g0156__g0089",
+      "subjectUserId": "g0089",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0048__g0148__g0073__g0148",
+      "matchingDecisionId": "md__period_2__0048__g0148__g0073",
+      "subjectUserId": "g0148",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0048__g0148__g0073__g0073",
+      "matchingDecisionId": "md__period_2__0048__g0148__g0073",
+      "subjectUserId": "g0073",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0049__g0088__g0009__g0088",
+      "matchingDecisionId": "md__period_2__0049__g0088__g0009",
+      "subjectUserId": "g0088",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0049__g0088__g0009__g0009",
+      "matchingDecisionId": "md__period_2__0049__g0088__g0009",
+      "subjectUserId": "g0009",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0050__g0022__g0155__g0022",
+      "matchingDecisionId": "md__period_2__0050__g0022__g0155",
+      "subjectUserId": "g0022",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0050__g0022__g0155__g0155",
+      "matchingDecisionId": "md__period_2__0050__g0022__g0155",
+      "subjectUserId": "g0155",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0053__g0011__g0040__g0011",
+      "matchingDecisionId": "md__period_2__0053__g0011__g0040",
+      "subjectUserId": "g0011",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0053__g0011__g0040__g0040",
+      "matchingDecisionId": "md__period_2__0053__g0011__g0040",
+      "subjectUserId": "g0040",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0057__g0103__g0022__g0103",
+      "matchingDecisionId": "md__period_2__0057__g0103__g0022",
+      "subjectUserId": "g0103",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0057__g0103__g0022__g0022",
+      "matchingDecisionId": "md__period_2__0057__g0103__g0022",
+      "subjectUserId": "g0022",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0058__g0009__g0140__g0009",
+      "matchingDecisionId": "md__period_2__0058__g0009__g0140",
+      "subjectUserId": "g0009",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0058__g0009__g0140__g0140",
+      "matchingDecisionId": "md__period_2__0058__g0009__g0140",
+      "subjectUserId": "g0140",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0060__g0151__g0081__g0151",
+      "matchingDecisionId": "md__period_2__0060__g0151__g0081",
+      "subjectUserId": "g0151",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0068__g0102__g0015__g0102",
+      "matchingDecisionId": "md__period_2__0068__g0102__g0015",
+      "subjectUserId": "g0102",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0068__g0102__g0015__g0015",
+      "matchingDecisionId": "md__period_2__0068__g0102__g0015",
+      "subjectUserId": "g0015",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0070__g0090__g0013__g0090",
+      "matchingDecisionId": "md__period_2__0070__g0090__g0013",
+      "subjectUserId": "g0090",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0070__g0090__g0013__g0013",
+      "matchingDecisionId": "md__period_2__0070__g0090__g0013",
+      "subjectUserId": "g0013",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0073__g0071__g0113__g0071",
+      "matchingDecisionId": "md__period_2__0073__g0071__g0113",
+      "subjectUserId": "g0071",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0073__g0071__g0113__g0113",
+      "matchingDecisionId": "md__period_2__0073__g0071__g0113",
+      "subjectUserId": "g0113",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0074__g0026__g0133__g0026",
+      "matchingDecisionId": "md__period_2__0074__g0026__g0133",
+      "subjectUserId": "g0026",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0074__g0026__g0133__g0133",
+      "matchingDecisionId": "md__period_2__0074__g0026__g0133",
+      "subjectUserId": "g0133",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0076__g0121__g0064__g0121",
+      "matchingDecisionId": "md__period_2__0076__g0121__g0064",
+      "subjectUserId": "g0121",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0077__g0063__g0040__g0063",
+      "matchingDecisionId": "md__period_2__0077__g0063__g0040",
+      "subjectUserId": "g0063",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0077__g0063__g0040__g0040",
+      "matchingDecisionId": "md__period_2__0077__g0063__g0040",
+      "subjectUserId": "g0040",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0079__g0022__g0037__g0022",
+      "matchingDecisionId": "md__period_2__0079__g0022__g0037",
+      "subjectUserId": "g0022",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0079__g0022__g0037__g0037",
+      "matchingDecisionId": "md__period_2__0079__g0022__g0037",
+      "subjectUserId": "g0037",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0088__g0056__g0092__g0056",
+      "matchingDecisionId": "md__period_2__0088__g0056__g0092",
+      "subjectUserId": "g0056",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0088__g0056__g0092__g0092",
+      "matchingDecisionId": "md__period_2__0088__g0056__g0092",
+      "subjectUserId": "g0092",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0091__g0043__g0022__g0043",
+      "matchingDecisionId": "md__period_2__0091__g0043__g0022",
+      "subjectUserId": "g0043",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0091__g0043__g0022__g0022",
+      "matchingDecisionId": "md__period_2__0091__g0043__g0022",
+      "subjectUserId": "g0022",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0092__g0022__g0119__g0022",
+      "matchingDecisionId": "md__period_2__0092__g0022__g0119",
+      "subjectUserId": "g0022",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0092__g0022__g0119__g0119",
+      "matchingDecisionId": "md__period_2__0092__g0022__g0119",
+      "subjectUserId": "g0119",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0093__g0113__g0114__g0113",
+      "matchingDecisionId": "md__period_2__0093__g0113__g0114",
+      "subjectUserId": "g0113",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0093__g0113__g0114__g0114",
+      "matchingDecisionId": "md__period_2__0093__g0113__g0114",
+      "subjectUserId": "g0114",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0095__g0033__g0057__g0057",
+      "matchingDecisionId": "md__period_2__0095__g0033__g0057",
+      "subjectUserId": "g0057",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0096__g0126__g0141__g0126",
+      "matchingDecisionId": "md__period_2__0096__g0126__g0141",
+      "subjectUserId": "g0126",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0096__g0126__g0141__g0141",
+      "matchingDecisionId": "md__period_2__0096__g0126__g0141",
+      "subjectUserId": "g0141",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0097__g0142__g0066__g0142",
+      "matchingDecisionId": "md__period_2__0097__g0142__g0066",
+      "subjectUserId": "g0142",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0097__g0142__g0066__g0066",
+      "matchingDecisionId": "md__period_2__0097__g0142__g0066",
+      "subjectUserId": "g0066",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0100__g0021__g0065__g0021",
+      "matchingDecisionId": "md__period_2__0100__g0021__g0065",
+      "subjectUserId": "g0021",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0100__g0021__g0065__g0065",
+      "matchingDecisionId": "md__period_2__0100__g0021__g0065",
+      "subjectUserId": "g0065",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0102__g0013__g0088__g0013",
+      "matchingDecisionId": "md__period_2__0102__g0013__g0088",
+      "subjectUserId": "g0013",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0102__g0013__g0088__g0088",
+      "matchingDecisionId": "md__period_2__0102__g0013__g0088",
+      "subjectUserId": "g0088",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0108__g0012__g0095__g0012",
+      "matchingDecisionId": "md__period_2__0108__g0012__g0095",
+      "subjectUserId": "g0012",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0108__g0012__g0095__g0095",
+      "matchingDecisionId": "md__period_2__0108__g0012__g0095",
+      "subjectUserId": "g0095",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0109__g0139__g0069__g0139",
+      "matchingDecisionId": "md__period_2__0109__g0139__g0069",
+      "subjectUserId": "g0139",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0109__g0139__g0069__g0069",
+      "matchingDecisionId": "md__period_2__0109__g0139__g0069",
+      "subjectUserId": "g0069",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0110__g0008__g0124__g0008",
+      "matchingDecisionId": "md__period_2__0110__g0008__g0124",
+      "subjectUserId": "g0008",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0110__g0008__g0124__g0124",
+      "matchingDecisionId": "md__period_2__0110__g0008__g0124",
+      "subjectUserId": "g0124",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0114__g0124__g0154__g0154",
+      "matchingDecisionId": "md__period_2__0114__g0124__g0154",
+      "subjectUserId": "g0154",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0121__g0082__g0078__g0078",
+      "matchingDecisionId": "md__period_2__0121__g0082__g0078",
+      "subjectUserId": "g0078",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0124__g0037__g0132__g0037",
+      "matchingDecisionId": "md__period_2__0124__g0037__g0132",
+      "subjectUserId": "g0037",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0124__g0037__g0132__g0132",
+      "matchingDecisionId": "md__period_2__0124__g0037__g0132",
+      "subjectUserId": "g0132",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0132__g0020__g0041__g0020",
+      "matchingDecisionId": "md__period_2__0132__g0020__g0041",
+      "subjectUserId": "g0020",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0132__g0020__g0041__g0041",
+      "matchingDecisionId": "md__period_2__0132__g0020__g0041",
+      "subjectUserId": "g0041",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0141__g0037__g0087__g0037",
+      "matchingDecisionId": "md__period_2__0141__g0037__g0087",
+      "subjectUserId": "g0037",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0141__g0037__g0087__g0087",
+      "matchingDecisionId": "md__period_2__0141__g0037__g0087",
+      "subjectUserId": "g0087",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0144__g0096__g0146__g0096",
+      "matchingDecisionId": "md__period_2__0144__g0096__g0146",
+      "subjectUserId": "g0096",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0144__g0096__g0146__g0146",
+      "matchingDecisionId": "md__period_2__0144__g0096__g0146",
+      "subjectUserId": "g0146",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0146__g0026__g0024__g0026",
+      "matchingDecisionId": "md__period_2__0146__g0026__g0024",
+      "subjectUserId": "g0026",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0146__g0026__g0024__g0024",
+      "matchingDecisionId": "md__period_2__0146__g0026__g0024",
+      "subjectUserId": "g0024",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0149__g0021__g0103__g0021",
+      "matchingDecisionId": "md__period_2__0149__g0021__g0103",
+      "subjectUserId": "g0021",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0149__g0021__g0103__g0103",
+      "matchingDecisionId": "md__period_2__0149__g0021__g0103",
+      "subjectUserId": "g0103",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0150__g0070__g0043__g0070",
+      "matchingDecisionId": "md__period_2__0150__g0070__g0043",
+      "subjectUserId": "g0070",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0150__g0070__g0043__g0043",
+      "matchingDecisionId": "md__period_2__0150__g0070__g0043",
+      "subjectUserId": "g0043",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0151__g0109__g0091__g0109",
+      "matchingDecisionId": "md__period_2__0151__g0109__g0091",
+      "subjectUserId": "g0109",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0151__g0109__g0091__g0091",
+      "matchingDecisionId": "md__period_2__0151__g0109__g0091",
+      "subjectUserId": "g0091",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0153__g0117__g0054__g0117",
+      "matchingDecisionId": "md__period_2__0153__g0117__g0054",
+      "subjectUserId": "g0117",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0153__g0117__g0054__g0054",
+      "matchingDecisionId": "md__period_2__0153__g0117__g0054",
+      "subjectUserId": "g0054",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0162__g0037__g0025__g0037",
+      "matchingDecisionId": "md__period_2__0162__g0037__g0025",
+      "subjectUserId": "g0037",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0162__g0037__g0025__g0025",
+      "matchingDecisionId": "md__period_2__0162__g0037__g0025",
+      "subjectUserId": "g0025",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0171__g0057__g0025__g0057",
+      "matchingDecisionId": "md__period_2__0171__g0057__g0025",
+      "subjectUserId": "g0057",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0171__g0057__g0025__g0025",
+      "matchingDecisionId": "md__period_2__0171__g0057__g0025",
+      "subjectUserId": "g0025",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0172__g0048__g0032__g0048",
+      "matchingDecisionId": "md__period_2__0172__g0048__g0032",
+      "subjectUserId": "g0048",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0172__g0048__g0032__g0032",
+      "matchingDecisionId": "md__period_2__0172__g0048__g0032",
+      "subjectUserId": "g0032",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0174__g0159__g0079__g0079",
+      "matchingDecisionId": "md__period_2__0174__g0159__g0079",
+      "subjectUserId": "g0079",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0179__g0050__g0087__g0050",
+      "matchingDecisionId": "md__period_2__0179__g0050__g0087",
+      "subjectUserId": "g0050",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_2__0179__g0050__g0087__g0087",
+      "matchingDecisionId": "md__period_2__0179__g0050__g0087",
+      "subjectUserId": "g0087",
+      "exposedAt": "2026-11-02T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0000__g0004__g0059__g0004",
+      "matchingDecisionId": "md__period_3__0000__g0004__g0059",
+      "subjectUserId": "g0004",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0002__g0002__g0144__g0002",
+      "matchingDecisionId": "md__period_3__0002__g0002__g0144",
+      "subjectUserId": "g0002",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0002__g0002__g0144__g0144",
+      "matchingDecisionId": "md__period_3__0002__g0002__g0144",
+      "subjectUserId": "g0144",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0005__g0026__g0068__g0026",
+      "matchingDecisionId": "md__period_3__0005__g0026__g0068",
+      "subjectUserId": "g0026",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0005__g0026__g0068__g0068",
+      "matchingDecisionId": "md__period_3__0005__g0026__g0068",
+      "subjectUserId": "g0068",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0009__g0019__g0118__g0019",
+      "matchingDecisionId": "md__period_3__0009__g0019__g0118",
+      "subjectUserId": "g0019",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0009__g0019__g0118__g0118",
+      "matchingDecisionId": "md__period_3__0009__g0019__g0118",
+      "subjectUserId": "g0118",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0010__g0029__g0107__g0029",
+      "matchingDecisionId": "md__period_3__0010__g0029__g0107",
+      "subjectUserId": "g0029",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0010__g0029__g0107__g0107",
+      "matchingDecisionId": "md__period_3__0010__g0029__g0107",
+      "subjectUserId": "g0107",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0012__g0158__g0025__g0158",
+      "matchingDecisionId": "md__period_3__0012__g0158__g0025",
+      "subjectUserId": "g0158",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0012__g0158__g0025__g0025",
+      "matchingDecisionId": "md__period_3__0012__g0158__g0025",
+      "subjectUserId": "g0025",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0014__g0031__g0129__g0031",
+      "matchingDecisionId": "md__period_3__0014__g0031__g0129",
+      "subjectUserId": "g0031",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0014__g0031__g0129__g0129",
+      "matchingDecisionId": "md__period_3__0014__g0031__g0129",
+      "subjectUserId": "g0129",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0018__g0013__g0004__g0013",
+      "matchingDecisionId": "md__period_3__0018__g0013__g0004",
+      "subjectUserId": "g0013",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0018__g0013__g0004__g0004",
+      "matchingDecisionId": "md__period_3__0018__g0013__g0004",
+      "subjectUserId": "g0004",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0021__g0080__g0017__g0080",
+      "matchingDecisionId": "md__period_3__0021__g0080__g0017",
+      "subjectUserId": "g0080",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0021__g0080__g0017__g0017",
+      "matchingDecisionId": "md__period_3__0021__g0080__g0017",
+      "subjectUserId": "g0017",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0033__g0027__g0148__g0027",
+      "matchingDecisionId": "md__period_3__0033__g0027__g0148",
+      "subjectUserId": "g0027",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0033__g0027__g0148__g0148",
+      "matchingDecisionId": "md__period_3__0033__g0027__g0148",
+      "subjectUserId": "g0148",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0034__g0019__g0102__g0019",
+      "matchingDecisionId": "md__period_3__0034__g0019__g0102",
+      "subjectUserId": "g0019",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0034__g0019__g0102__g0102",
+      "matchingDecisionId": "md__period_3__0034__g0019__g0102",
+      "subjectUserId": "g0102",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0035__g0083__g0051__g0083",
+      "matchingDecisionId": "md__period_3__0035__g0083__g0051",
+      "subjectUserId": "g0083",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0035__g0083__g0051__g0051",
+      "matchingDecisionId": "md__period_3__0035__g0083__g0051",
+      "subjectUserId": "g0051",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0036__g0140__g0044__g0140",
+      "matchingDecisionId": "md__period_3__0036__g0140__g0044",
+      "subjectUserId": "g0140",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0036__g0140__g0044__g0044",
+      "matchingDecisionId": "md__period_3__0036__g0140__g0044",
+      "subjectUserId": "g0044",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0038__g0114__g0054__g0114",
+      "matchingDecisionId": "md__period_3__0038__g0114__g0054",
+      "subjectUserId": "g0114",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0040__g0022__g0039__g0022",
+      "matchingDecisionId": "md__period_3__0040__g0022__g0039",
+      "subjectUserId": "g0022",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0040__g0022__g0039__g0039",
+      "matchingDecisionId": "md__period_3__0040__g0022__g0039",
+      "subjectUserId": "g0039",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0044__g0114__g0036__g0114",
+      "matchingDecisionId": "md__period_3__0044__g0114__g0036",
+      "subjectUserId": "g0114",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0044__g0114__g0036__g0036",
+      "matchingDecisionId": "md__period_3__0044__g0114__g0036",
+      "subjectUserId": "g0036",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0045__g0067__g0121__g0067",
+      "matchingDecisionId": "md__period_3__0045__g0067__g0121",
+      "subjectUserId": "g0067",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0045__g0067__g0121__g0121",
+      "matchingDecisionId": "md__period_3__0045__g0067__g0121",
+      "subjectUserId": "g0121",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0049__g0026__g0046__g0026",
+      "matchingDecisionId": "md__period_3__0049__g0026__g0046",
+      "subjectUserId": "g0026",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0049__g0026__g0046__g0046",
+      "matchingDecisionId": "md__period_3__0049__g0026__g0046",
+      "subjectUserId": "g0046",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0051__g0135__g0027__g0135",
+      "matchingDecisionId": "md__period_3__0051__g0135__g0027",
+      "subjectUserId": "g0135",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0051__g0135__g0027__g0027",
+      "matchingDecisionId": "md__period_3__0051__g0135__g0027",
+      "subjectUserId": "g0027",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0057__g0150__g0080__g0080",
+      "matchingDecisionId": "md__period_3__0057__g0150__g0080",
+      "subjectUserId": "g0080",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0059__g0004__g0156__g0004",
+      "matchingDecisionId": "md__period_3__0059__g0004__g0156",
+      "subjectUserId": "g0004",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0059__g0004__g0156__g0156",
+      "matchingDecisionId": "md__period_3__0059__g0004__g0156",
+      "subjectUserId": "g0156",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0064__g0096__g0010__g0096",
+      "matchingDecisionId": "md__period_3__0064__g0096__g0010",
+      "subjectUserId": "g0096",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0064__g0096__g0010__g0010",
+      "matchingDecisionId": "md__period_3__0064__g0096__g0010",
+      "subjectUserId": "g0010",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0065__g0031__g0014__g0031",
+      "matchingDecisionId": "md__period_3__0065__g0031__g0014",
+      "subjectUserId": "g0031",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0065__g0031__g0014__g0014",
+      "matchingDecisionId": "md__period_3__0065__g0031__g0014",
+      "subjectUserId": "g0014",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0067__g0143__g0041__g0143",
+      "matchingDecisionId": "md__period_3__0067__g0143__g0041",
+      "subjectUserId": "g0143",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0070__g0067__g0137__g0067",
+      "matchingDecisionId": "md__period_3__0070__g0067__g0137",
+      "subjectUserId": "g0067",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0070__g0067__g0137__g0137",
+      "matchingDecisionId": "md__period_3__0070__g0067__g0137",
+      "subjectUserId": "g0137",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0072__g0117__g0010__g0010",
+      "matchingDecisionId": "md__period_3__0072__g0117__g0010",
+      "subjectUserId": "g0010",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0075__g0120__g0136__g0120",
+      "matchingDecisionId": "md__period_3__0075__g0120__g0136",
+      "subjectUserId": "g0120",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0075__g0120__g0136__g0136",
+      "matchingDecisionId": "md__period_3__0075__g0120__g0136",
+      "subjectUserId": "g0136",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0080__g0005__g0153__g0005",
+      "matchingDecisionId": "md__period_3__0080__g0005__g0153",
+      "subjectUserId": "g0005",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0080__g0005__g0153__g0153",
+      "matchingDecisionId": "md__period_3__0080__g0005__g0153",
+      "subjectUserId": "g0153",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0088__g0088__g0002__g0002",
+      "matchingDecisionId": "md__period_3__0088__g0088__g0002",
+      "subjectUserId": "g0002",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0091__g0066__g0118__g0066",
+      "matchingDecisionId": "md__period_3__0091__g0066__g0118",
+      "subjectUserId": "g0066",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0091__g0066__g0118__g0118",
+      "matchingDecisionId": "md__period_3__0091__g0066__g0118",
+      "subjectUserId": "g0118",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0092__g0088__g0086__g0088",
+      "matchingDecisionId": "md__period_3__0092__g0088__g0086",
+      "subjectUserId": "g0088",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0092__g0088__g0086__g0086",
+      "matchingDecisionId": "md__period_3__0092__g0088__g0086",
+      "subjectUserId": "g0086",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0094__g0099__g0106__g0106",
+      "matchingDecisionId": "md__period_3__0094__g0099__g0106",
+      "subjectUserId": "g0106",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0095__g0130__g0142__g0130",
+      "matchingDecisionId": "md__period_3__0095__g0130__g0142",
+      "subjectUserId": "g0130",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0095__g0130__g0142__g0142",
+      "matchingDecisionId": "md__period_3__0095__g0130__g0142",
+      "subjectUserId": "g0142",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0096__g0015__g0141__g0015",
+      "matchingDecisionId": "md__period_3__0096__g0015__g0141",
+      "subjectUserId": "g0015",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0096__g0015__g0141__g0141",
+      "matchingDecisionId": "md__period_3__0096__g0015__g0141",
+      "subjectUserId": "g0141",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0104__g0011__g0048__g0011",
+      "matchingDecisionId": "md__period_3__0104__g0011__g0048",
+      "subjectUserId": "g0011",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0104__g0011__g0048__g0048",
+      "matchingDecisionId": "md__period_3__0104__g0011__g0048",
+      "subjectUserId": "g0048",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0107__g0042__g0077__g0042",
+      "matchingDecisionId": "md__period_3__0107__g0042__g0077",
+      "subjectUserId": "g0042",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0107__g0042__g0077__g0077",
+      "matchingDecisionId": "md__period_3__0107__g0042__g0077",
+      "subjectUserId": "g0077",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0110__g0136__g0018__g0136",
+      "matchingDecisionId": "md__period_3__0110__g0136__g0018",
+      "subjectUserId": "g0136",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0110__g0136__g0018__g0018",
+      "matchingDecisionId": "md__period_3__0110__g0136__g0018",
+      "subjectUserId": "g0018",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0112__g0117__g0135__g0117",
+      "matchingDecisionId": "md__period_3__0112__g0117__g0135",
+      "subjectUserId": "g0117",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0112__g0117__g0135__g0135",
+      "matchingDecisionId": "md__period_3__0112__g0117__g0135",
+      "subjectUserId": "g0135",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0113__g0063__g0073__g0063",
+      "matchingDecisionId": "md__period_3__0113__g0063__g0073",
+      "subjectUserId": "g0063",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0113__g0063__g0073__g0073",
+      "matchingDecisionId": "md__period_3__0113__g0063__g0073",
+      "subjectUserId": "g0073",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0115__g0149__g0058__g0149",
+      "matchingDecisionId": "md__period_3__0115__g0149__g0058",
+      "subjectUserId": "g0149",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0115__g0149__g0058__g0058",
+      "matchingDecisionId": "md__period_3__0115__g0149__g0058",
+      "subjectUserId": "g0058",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0117__g0074__g0031__g0074",
+      "matchingDecisionId": "md__period_3__0117__g0074__g0031",
+      "subjectUserId": "g0074",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0117__g0074__g0031__g0031",
+      "matchingDecisionId": "md__period_3__0117__g0074__g0031",
+      "subjectUserId": "g0031",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0118__g0126__g0051__g0126",
+      "matchingDecisionId": "md__period_3__0118__g0126__g0051",
+      "subjectUserId": "g0126",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0118__g0126__g0051__g0051",
+      "matchingDecisionId": "md__period_3__0118__g0126__g0051",
+      "subjectUserId": "g0051",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0121__g0064__g0091__g0064",
+      "matchingDecisionId": "md__period_3__0121__g0064__g0091",
+      "subjectUserId": "g0064",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0121__g0064__g0091__g0091",
+      "matchingDecisionId": "md__period_3__0121__g0064__g0091",
+      "subjectUserId": "g0091",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0127__g0024__g0038__g0024",
+      "matchingDecisionId": "md__period_3__0127__g0024__g0038",
+      "subjectUserId": "g0024",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0127__g0024__g0038__g0038",
+      "matchingDecisionId": "md__period_3__0127__g0024__g0038",
+      "subjectUserId": "g0038",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0128__g0073__g0065__g0073",
+      "matchingDecisionId": "md__period_3__0128__g0073__g0065",
+      "subjectUserId": "g0073",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0128__g0073__g0065__g0065",
+      "matchingDecisionId": "md__period_3__0128__g0073__g0065",
+      "subjectUserId": "g0065",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0129__g0104__g0118__g0104",
+      "matchingDecisionId": "md__period_3__0129__g0104__g0118",
+      "subjectUserId": "g0104",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0129__g0104__g0118__g0118",
+      "matchingDecisionId": "md__period_3__0129__g0104__g0118",
+      "subjectUserId": "g0118",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0131__g0105__g0088__g0088",
+      "matchingDecisionId": "md__period_3__0131__g0105__g0088",
+      "subjectUserId": "g0088",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0133__g0106__g0014__g0106",
+      "matchingDecisionId": "md__period_3__0133__g0106__g0014",
+      "subjectUserId": "g0106",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0133__g0106__g0014__g0014",
+      "matchingDecisionId": "md__period_3__0133__g0106__g0014",
+      "subjectUserId": "g0014",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0138__g0103__g0037__g0103",
+      "matchingDecisionId": "md__period_3__0138__g0103__g0037",
+      "subjectUserId": "g0103",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0138__g0103__g0037__g0037",
+      "matchingDecisionId": "md__period_3__0138__g0103__g0037",
+      "subjectUserId": "g0037",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0140__g0033__g0153__g0033",
+      "matchingDecisionId": "md__period_3__0140__g0033__g0153",
+      "subjectUserId": "g0033",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0140__g0033__g0153__g0153",
+      "matchingDecisionId": "md__period_3__0140__g0033__g0153",
+      "subjectUserId": "g0153",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0143__g0120__g0043__g0120",
+      "matchingDecisionId": "md__period_3__0143__g0120__g0043",
+      "subjectUserId": "g0120",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0143__g0120__g0043__g0043",
+      "matchingDecisionId": "md__period_3__0143__g0120__g0043",
+      "subjectUserId": "g0043",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0144__g0056__g0066__g0056",
+      "matchingDecisionId": "md__period_3__0144__g0056__g0066",
+      "subjectUserId": "g0056",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0145__g0103__g0081__g0103",
+      "matchingDecisionId": "md__period_3__0145__g0103__g0081",
+      "subjectUserId": "g0103",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0145__g0103__g0081__g0081",
+      "matchingDecisionId": "md__period_3__0145__g0103__g0081",
+      "subjectUserId": "g0081",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0149__g0152__g0015__g0152",
+      "matchingDecisionId": "md__period_3__0149__g0152__g0015",
+      "subjectUserId": "g0152",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0149__g0152__g0015__g0015",
+      "matchingDecisionId": "md__period_3__0149__g0152__g0015",
+      "subjectUserId": "g0015",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0151__g0018__g0104__g0018",
+      "matchingDecisionId": "md__period_3__0151__g0018__g0104",
+      "subjectUserId": "g0018",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0151__g0018__g0104__g0104",
+      "matchingDecisionId": "md__period_3__0151__g0018__g0104",
+      "subjectUserId": "g0104",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0153__g0139__g0133__g0133",
+      "matchingDecisionId": "md__period_3__0153__g0139__g0133",
+      "subjectUserId": "g0133",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0155__g0081__g0090__g0081",
+      "matchingDecisionId": "md__period_3__0155__g0081__g0090",
+      "subjectUserId": "g0081",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0155__g0081__g0090__g0090",
+      "matchingDecisionId": "md__period_3__0155__g0081__g0090",
+      "subjectUserId": "g0090",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0159__g0034__g0131__g0034",
+      "matchingDecisionId": "md__period_3__0159__g0034__g0131",
+      "subjectUserId": "g0034",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0159__g0034__g0131__g0131",
+      "matchingDecisionId": "md__period_3__0159__g0034__g0131",
+      "subjectUserId": "g0131",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0163__g0157__g0097__g0157",
+      "matchingDecisionId": "md__period_3__0163__g0157__g0097",
+      "subjectUserId": "g0157",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0163__g0157__g0097__g0097",
+      "matchingDecisionId": "md__period_3__0163__g0157__g0097",
+      "subjectUserId": "g0097",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0168__g0145__g0104__g0145",
+      "matchingDecisionId": "md__period_3__0168__g0145__g0104",
+      "subjectUserId": "g0145",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0168__g0145__g0104__g0104",
+      "matchingDecisionId": "md__period_3__0168__g0145__g0104",
+      "subjectUserId": "g0104",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0169__g0026__g0077__g0077",
+      "matchingDecisionId": "md__period_3__0169__g0026__g0077",
+      "subjectUserId": "g0077",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0171__g0120__g0053__g0120",
+      "matchingDecisionId": "md__period_3__0171__g0120__g0053",
+      "subjectUserId": "g0120",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0171__g0120__g0053__g0053",
+      "matchingDecisionId": "md__period_3__0171__g0120__g0053",
+      "subjectUserId": "g0053",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0173__g0141__g0002__g0141",
+      "matchingDecisionId": "md__period_3__0173__g0141__g0002",
+      "subjectUserId": "g0141",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0173__g0141__g0002__g0002",
+      "matchingDecisionId": "md__period_3__0173__g0141__g0002",
+      "subjectUserId": "g0002",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0174__g0075__g0105__g0075",
+      "matchingDecisionId": "md__period_3__0174__g0075__g0105",
+      "subjectUserId": "g0075",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0174__g0075__g0105__g0105",
+      "matchingDecisionId": "md__period_3__0174__g0075__g0105",
+      "subjectUserId": "g0105",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0177__g0087__g0102__g0087",
+      "matchingDecisionId": "md__period_3__0177__g0087__g0102",
+      "subjectUserId": "g0087",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0178__g0071__g0047__g0047",
+      "matchingDecisionId": "md__period_3__0178__g0071__g0047",
+      "subjectUserId": "g0047",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0179__g0047__g0086__g0047",
+      "matchingDecisionId": "md__period_3__0179__g0047__g0086",
+      "subjectUserId": "g0047",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    },
+    {
+      "exposureEventId": "exp__md__period_3__0179__g0047__g0086__g0086",
+      "matchingDecisionId": "md__period_3__0179__g0047__g0086",
+      "subjectUserId": "g0086",
+      "exposedAt": "2026-11-23T14:00:00Z",
+      "surface": "INVITATION_CARD"
+    }
+  ],
+  "count": 457,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

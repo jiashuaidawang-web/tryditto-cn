@@ -1,0 +1,29 @@
+{
+  "replayMode": "END_TO_END_FROM_FROZEN_EVENTS",
+  "notDigestAggregationOnly": true,
+  "notCountOnly": true,
+  "notFixedPass": true,
+  "sampleCount": 5760,
+  "eligibleCount": 4167,
+  "exclusionCount": 1593,
+  "labelStatusHistogram": {
+    "POSITIVE": 607,
+    "NEGATIVE": 167,
+    "NOT_APPLICABLE": 1249,
+    "NOT_EXPOSED": 2127,
+    "UNKNOWN": 678,
+    "CENSORED": 797,
+    "IMMATURE": 135
+  },
+  "sampleIdsDigest": "d9c65c486d2fc6af3399951336ce017e9f41a9e1f5c60a17628bda32d80a5669",
+  "exclusionReasonsDigest": "f8095483d1fd5f1fbf0694792b1d5f86f57afb62af638d44394acbc300d71796",
+  "splitMembersDigest": "b303df562118dde60f719905ef8a04bf8686f24f5ed70ca89105f9e9207b634e",
+  "datasetDigest": "221c4749e8535a4a482aae1e92e94b1eb6f3b04bb5e81629fa0b1817cf731a58",
+  "comparedContent": true,
+  "replayOk": true,
+  "mismatches": [],
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

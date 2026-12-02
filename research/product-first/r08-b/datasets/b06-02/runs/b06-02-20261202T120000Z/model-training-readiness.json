@@ -1,0 +1,22 @@
+{
+  "formalModelTraining": 0,
+  "externalModelCalls": 0,
+  "realEmbeddingCalls": 0,
+  "dmmTasksDefined": [
+    "DMM_01_DIRECTIONAL_ACCEPTANCE",
+    "DMM_02_MUTUAL_ACCEPTANCE",
+    "DMM_03_DATE_CONVERSION",
+    "DMM_04_RELATIONSHIP_CONTINUATION",
+    "DMM_05_PERSONALIZED_CANDIDATE_RANKING"
+  ],
+  "datasetResearchOnly": true,
+  "usableAsTrainingData": false,
+  "productionRelease": "NO-GO",
+  "semanticAccuracy": "UNRESOLVED",
+  "productEffectiveness": "NOT_RUN",
+  "s0_to_s4_roadmapDocumented": true,
+  "modelRegistryContractDocumented": true,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "synthetic": true
+}

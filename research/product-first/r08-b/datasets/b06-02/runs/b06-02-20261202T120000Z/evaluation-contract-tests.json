@@ -1,0 +1,14 @@
+{
+  "preconstructedOnly": true,
+  "n": 8,
+  "rocAuc": 1.0,
+  "brierScore": 0.11156250000000001,
+  "logLoss": 0.385644556239183,
+  "ndcgAt5": 1.0,
+  "claimsRealModelPerformance": false,
+  "formalModelTraining": 0,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

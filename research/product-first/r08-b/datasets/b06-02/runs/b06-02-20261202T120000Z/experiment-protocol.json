@@ -1,0 +1,16 @@
+{
+  "document": "B06-02 Experiment Protocol",
+  "runId": "b06-02-20261202T120000Z",
+  "schemaVersion": "b06-02-global-learning-0.1",
+  "baselineCommit": "bdd8386c33a639f05844fcf4184d22aac3c8bcb6",
+  "seed": 20261202,
+  "externalModelCallHardLimit": 0,
+  "formalModelTraining": 0,
+  "independentTrainingGate": true,
+  "doesNotRelyOnB0601Safety": true,
+  "b06_01_limitations_logged_to_r09": true,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

@@ -1,0 +1,14 @@
+{
+  "temporalDupTrain": [],
+  "temporalDupTest": [],
+  "userSharedUsers": [],
+  "userSampleLoss": 1452,
+  "pairOverlapCount": 0,
+  "futureKnowledgeLeakCount": 0,
+  "futureKnowledgeLeaks": [],
+  "metricsComputedNotHardcoded": true,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

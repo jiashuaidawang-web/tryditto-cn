@@ -1,0 +1,24 @@
+{
+  "b05_03": {
+    "events": 108,
+    "feedback": 4,
+    "acceptedForGlobalTraining": 0,
+    "isolated": 112,
+    "reason": "B05_03_AUDIT_LIMITATIONS_AND_NO_GLOBAL_TRAINING_CONSENT"
+  },
+  "b06_01": {
+    "acceptedLearningEvents": 34,
+    "memories": 34,
+    "hypotheses": 10,
+    "confirmations": 6,
+    "acceptedForGlobalTraining": 0,
+    "isolated": 84,
+    "reason": "SYNTHETIC_PERSONAL_LEARNING_NOT_GLOBAL_TRAINING_AUTHORIZED"
+  },
+  "fabricatedHistoricalRealUserConsent": false,
+  "rewroteHistoricalRuns": false,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false,
+  "synthetic": true
+}

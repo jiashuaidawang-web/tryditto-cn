@@ -74,7 +74,7 @@
 | --- | --- |
 | publishesMatch | false |
 | finalRecommendation | false |
-| dataset built this round | false |
+| dataset built this round | research-only synthetic in B06-02; usableAsTrainingData=false |
 | model training | false |
 
 `publishesMatch=false`. `finalRecommendation=false`.
