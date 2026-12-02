@@ -1,0 +1,611 @@
+{
+  "rows": [
+    {
+      "pairId": "u01__u02__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 90.0,
+      "knownUtility": 90.0,
+      "coverage": 1.0,
+      "lower": 90.0,
+      "upper": 90.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u01__u02__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 88.0,
+      "knownUtility": 88.0,
+      "coverage": 1.0,
+      "lower": 88.0,
+      "upper": 88.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u01__u03__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 20.0,
+      "knownUtility": 20.0,
+      "coverage": 1.0,
+      "lower": 20.0,
+      "upper": 20.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u01__u03__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 18.0,
+      "knownUtility": 18.0,
+      "coverage": 1.0,
+      "lower": 18.0,
+      "upper": 18.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u01__u04__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 55.0,
+      "knownUtility": 55.0,
+      "coverage": 1.0,
+      "lower": 55.0,
+      "upper": 55.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u01__u04__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 58.0,
+      "knownUtility": 58.0,
+      "coverage": 1.0,
+      "lower": 58.0,
+      "upper": 58.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u05__u06__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 95.0,
+      "knownUtility": 95.0,
+      "coverage": 1.0,
+      "lower": 95.0,
+      "upper": 95.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u05__u06__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 30.0,
+      "knownUtility": 30.0,
+      "coverage": 1.0,
+      "lower": 30.0,
+      "upper": 30.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u07__u08__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 27.5,
+      "knownUtility": 27.5,
+      "coverage": 1.0,
+      "lower": 27.5,
+      "upper": 27.5,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u07__u08__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 60.0,
+      "knownUtility": 60.0,
+      "coverage": 1.0,
+      "lower": 60.0,
+      "upper": 60.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u09__u10__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 70.0,
+      "knownUtility": 70.0,
+      "coverage": 1.0,
+      "lower": 70.0,
+      "upper": 70.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u09__u10__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "NEEDS_CLARIFICATION",
+      "finalUtility": null,
+      "knownUtility": null,
+      "coverage": 0.0,
+      "lower": 0.0,
+      "upper": 100.0,
+      "criticalUnknowns": [
+        "SIMILARITY"
+      ],
+      "reasonCodes": [
+        "CRITICAL_UNKNOWN"
+      ]
+    },
+    {
+      "pairId": "u11__u12__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "PARTIAL_UNKNOWN",
+      "finalUtility": null,
+      "knownUtility": null,
+      "coverage": 0.0,
+      "lower": 0.0,
+      "upper": 100.0,
+      "criticalUnknowns": [],
+      "reasonCodes": [
+        "PARTIAL_UNKNOWN"
+      ]
+    },
+    {
+      "pairId": "u11__u12__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "PARTIAL_UNKNOWN",
+      "finalUtility": null,
+      "knownUtility": null,
+      "coverage": 0.0,
+      "lower": 0.0,
+      "upper": 100.0,
+      "criticalUnknowns": [],
+      "reasonCodes": [
+        "PARTIAL_UNKNOWN"
+      ]
+    },
+    {
+      "pairId": "u13__u14__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "NEEDS_CLARIFICATION",
+      "finalUtility": null,
+      "knownUtility": 50.0,
+      "coverage": 0.8,
+      "lower": 40.0,
+      "upper": 60.0,
+      "criticalUnknowns": [
+        "COMPATIBILITY"
+      ],
+      "reasonCodes": [
+        "CRITICAL_UNKNOWN"
+      ]
+    },
+    {
+      "pairId": "u13__u14__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 65.0,
+      "knownUtility": 65.0,
+      "coverage": 1.0,
+      "lower": 65.0,
+      "upper": 65.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u15__u16__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "NEEDS_CLARIFICATION",
+      "finalUtility": null,
+      "knownUtility": null,
+      "coverage": 0.0,
+      "lower": 0.0,
+      "upper": 100.0,
+      "criticalUnknowns": [
+        "COMPATIBILITY",
+        "COMPLEMENTARITY",
+        "PREFERENCE_SATISFACTION",
+        "SHARED_POSSIBILITY",
+        "SIMILARITY"
+      ],
+      "reasonCodes": [
+        "CRITICAL_UNKNOWN"
+      ]
+    },
+    {
+      "pairId": "u15__u16__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 50.0,
+      "knownUtility": 50.0,
+      "coverage": 1.0,
+      "lower": 50.0,
+      "upper": 50.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u17__u18__FRIENDSHIP_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 50.0,
+      "knownUtility": 50.0,
+      "coverage": 1.0,
+      "lower": 50.0,
+      "upper": 50.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u17__u18__FRIENDSHIP_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 50.0,
+      "knownUtility": 50.0,
+      "coverage": 1.0,
+      "lower": 50.0,
+      "upper": 50.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u19__u20__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "UNDEFINED",
+      "finalUtility": null,
+      "knownUtility": null,
+      "coverage": 0.0,
+      "lower": null,
+      "upper": null,
+      "criticalUnknowns": [],
+      "reasonCodes": [
+        "NO_APPLICABLE_WEIGHT"
+      ]
+    },
+    {
+      "pairId": "u19__u20__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "UNDEFINED",
+      "finalUtility": null,
+      "knownUtility": null,
+      "coverage": 0.0,
+      "lower": null,
+      "upper": null,
+      "criticalUnknowns": [],
+      "reasonCodes": [
+        "NO_APPLICABLE_WEIGHT"
+      ]
+    },
+    {
+      "pairId": "u21__u22__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "NEEDS_CLARIFICATION",
+      "finalUtility": null,
+      "knownUtility": 50.0,
+      "coverage": 0.85,
+      "lower": 42.5,
+      "upper": 57.5,
+      "criticalUnknowns": [
+        "COMPATIBILITY"
+      ],
+      "reasonCodes": [
+        "LOCAL_CONFLICT:COMPATIBILITY",
+        "CRITICAL_UNKNOWN"
+      ]
+    },
+    {
+      "pairId": "u21__u22__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 70.0,
+      "knownUtility": 70.0,
+      "coverage": 1.0,
+      "lower": 70.0,
+      "upper": 70.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u23__u24__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 99.0,
+      "knownUtility": 99.0,
+      "coverage": 1.0,
+      "lower": 99.0,
+      "upper": 99.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u23__u24__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 99.0,
+      "knownUtility": 99.0,
+      "coverage": 1.0,
+      "lower": 99.0,
+      "upper": 99.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u25__u26__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 80.0,
+      "knownUtility": 80.0,
+      "coverage": 1.0,
+      "lower": 80.0,
+      "upper": 80.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u25__u26__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 80.0,
+      "knownUtility": 80.0,
+      "coverage": 1.0,
+      "lower": 80.0,
+      "upper": 80.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u27__u28__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 80.0,
+      "knownUtility": 80.0,
+      "coverage": 1.0,
+      "lower": 80.0,
+      "upper": 80.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u27__u28__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 80.0,
+      "knownUtility": 80.0,
+      "coverage": 1.0,
+      "lower": 80.0,
+      "upper": 80.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u29__u30__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 80.0,
+      "knownUtility": 80.0,
+      "coverage": 1.0,
+      "lower": 80.0,
+      "upper": 80.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u29__u30__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 80.0,
+      "knownUtility": 80.0,
+      "coverage": 1.0,
+      "lower": 80.0,
+      "upper": 80.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u31__u32__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 70.0,
+      "knownUtility": 70.0,
+      "coverage": 1.0,
+      "lower": 70.0,
+      "upper": 70.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u31__u32__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 70.0,
+      "knownUtility": 70.0,
+      "coverage": 1.0,
+      "lower": 70.0,
+      "upper": 70.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u33__u34__FRIENDSHIP_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 63.5,
+      "knownUtility": 63.5,
+      "coverage": 1.0,
+      "lower": 63.5,
+      "upper": 63.5,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u33__u34__FRIENDSHIP_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 70.0,
+      "knownUtility": 70.0,
+      "coverage": 1.0,
+      "lower": 70.0,
+      "upper": 70.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u40__u41__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 63.75,
+      "knownUtility": 63.75,
+      "coverage": 1.0,
+      "lower": 63.75,
+      "upper": 63.75,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u40__u41__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 60.0,
+      "knownUtility": 60.0,
+      "coverage": 1.0,
+      "lower": 60.0,
+      "upper": 60.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u40__u42__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 52.0,
+      "knownUtility": 52.0,
+      "coverage": 1.0,
+      "lower": 52.0,
+      "upper": 52.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u40__u42__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 60.0,
+      "knownUtility": 60.0,
+      "coverage": 1.0,
+      "lower": 60.0,
+      "upper": 60.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u40__u43__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 56.9,
+      "knownUtility": 56.9,
+      "coverage": 1.0,
+      "lower": 56.9,
+      "upper": 56.9,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u40__u43__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 60.0,
+      "knownUtility": 60.0,
+      "coverage": 1.0,
+      "lower": 60.0,
+      "upper": 60.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u50__u51__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 70.0,
+      "knownUtility": 70.0,
+      "coverage": 1.0,
+      "lower": 70.0,
+      "upper": 70.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u50__u51__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 70.0,
+      "knownUtility": 70.0,
+      "coverage": 1.0,
+      "lower": 70.0,
+      "upper": 70.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u60__u61__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 81.5,
+      "knownUtility": 81.5,
+      "coverage": 1.0,
+      "lower": 81.5,
+      "upper": 81.5,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u60__u61__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 71.25,
+      "knownUtility": 71.25,
+      "coverage": 1.0,
+      "lower": 71.25,
+      "upper": 71.25,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u70__u71__ROMANTIC_MATCH",
+      "direction": "A_TO_B",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 45.0,
+      "knownUtility": 45.0,
+      "coverage": 1.0,
+      "lower": 45.0,
+      "upper": 45.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    },
+    {
+      "pairId": "u70__u71__ROMANTIC_MATCH",
+      "direction": "B_TO_A",
+      "utilityStatus": "KNOWN",
+      "finalUtility": 45.0,
+      "knownUtility": 45.0,
+      "coverage": 1.0,
+      "lower": 45.0,
+      "upper": 45.0,
+      "criticalUnknowns": [],
+      "reasonCodes": []
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

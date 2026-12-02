@@ -1,0 +1,607 @@
+{
+  "rows": [
+    {
+      "directionalUtilityId": "du__u01__u02__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u01__u02__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u01__u02__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u01__u02__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u01__u03__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u01__u03__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u01__u03__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u01__u03__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u01__u04__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u01__u04__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u01__u04__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u01__u04__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u05__u06__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u05__u06__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u05__u06__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u05__u06__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u07__u08__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u07__u08__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u07__u08__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u07__u08__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u09__u10__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u09__u10__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u09__u10__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u09__u10__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u11__u12__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u11__u12__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u11__u12__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u11__u12__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u13__u14__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u13__u14__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u13__u14__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u13__u14__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u15__u16__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u15__u16__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u15__u16__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u15__u16__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u17__u18__FRIENDSHIP_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u17__u18__FRIENDSHIP_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u17__u18__FRIENDSHIP_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u17__u18__FRIENDSHIP_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u19__u20__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u19__u20__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u19__u20__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u19__u20__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u21__u22__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u21__u22__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u21__u22__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u21__u22__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u23__u24__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u23__u24__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u23__u24__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u23__u24__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u25__u26__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u25__u26__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u25__u26__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u25__u26__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u27__u28__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u27__u28__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u27__u28__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u27__u28__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u29__u30__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u29__u30__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u29__u30__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u29__u30__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u31__u32__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u31__u32__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u31__u32__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u31__u32__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u33__u34__FRIENDSHIP_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u33__u34__FRIENDSHIP_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u33__u34__FRIENDSHIP_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u33__u34__FRIENDSHIP_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u40__u41__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u40__u41__ROMANTIC_MATCH__B_TO_A__P2-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u40__u41__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u40__u41__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u40__u42__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u40__u42__ROMANTIC_MATCH__B_TO_A__P3-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u40__u42__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u40__u42__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u40__u43__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u40__u43__ROMANTIC_MATCH__B_TO_A__P4-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u40__u43__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u40__u43__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u50__u51__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u50__u51__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u50__u51__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u50__u51__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u60__u61__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u60__u61__ROMANTIC_MATCH__B_TO_A__P3-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u60__u61__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u60__u61__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u70__u71__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u70__u71__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "replayOk": true,
+      "mismatches": [],
+      "historicalSnapshotPreserved": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "directionalUtilityId": "du__u70__u71__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "futureSnapshotId": "fs__u70__u71__ROMANTIC_MATCH__A_TO_B__future",
+      "mayRewriteHistoricalUtility": false,
+      "mustReplayWithHistoricalSnapshot": true,
+      "futureKnowledgeRejected": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    }
+  ],
+  "allReplayOk": true,
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

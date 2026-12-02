@@ -1,0 +1,3999 @@
+{
+  "records": [
+    {
+      "directionalUtilityId": "du__u01__u02__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u01__u02__ROMANTIC_MATCH",
+      "subjectUserId": "u01",
+      "counterpartUserId": "u02",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u01__u02__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 90.0,
+        "COMPLEMENTARITY": 90.0,
+        "PREFERENCE_SATISFACTION": 90.0,
+        "COMPATIBILITY": 90.0,
+        "SHARED_POSSIBILITY": 90.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 90.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 90.0,
+      "utilityUpperBound": 90.0,
+      "finalUtility": 90.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "9c4ae27cee47b2623c990de64f1fbcb14ad3459b5770f28233221dc1aaab618a"
+    },
+    {
+      "directionalUtilityId": "du__u01__u02__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u01__u02__ROMANTIC_MATCH",
+      "subjectUserId": "u02",
+      "counterpartUserId": "u01",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u01__u02__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 88.0,
+        "COMPLEMENTARITY": 88.0,
+        "PREFERENCE_SATISFACTION": 88.0,
+        "COMPATIBILITY": 88.0,
+        "SHARED_POSSIBILITY": 88.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 88.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 88.0,
+      "utilityUpperBound": 88.0,
+      "finalUtility": 88.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "bb24fefc1407960c59176da3a4b2bc18c02fea75dd09b95266d32062d484bdf2"
+    },
+    {
+      "directionalUtilityId": "du__u01__u03__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u01__u03__ROMANTIC_MATCH",
+      "subjectUserId": "u01",
+      "counterpartUserId": "u03",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u01__u03__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 20.0,
+        "PREFERENCE_SATISFACTION": 20.0,
+        "COMPATIBILITY": 20.0,
+        "SHARED_POSSIBILITY": 20.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 20.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 20.0,
+      "utilityUpperBound": 20.0,
+      "finalUtility": 20.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "2cdced84b50540a2094fd4a6890134748795bb1582e000927f960aeeaa6c498c"
+    },
+    {
+      "directionalUtilityId": "du__u01__u03__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u01__u03__ROMANTIC_MATCH",
+      "subjectUserId": "u03",
+      "counterpartUserId": "u01",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u01__u03__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 18.0,
+        "COMPLEMENTARITY": 18.0,
+        "PREFERENCE_SATISFACTION": 18.0,
+        "COMPATIBILITY": 18.0,
+        "SHARED_POSSIBILITY": 18.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 18.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 18.0,
+      "utilityUpperBound": 18.0,
+      "finalUtility": 18.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "d83d5e1705ab61b8e643849e1e1a0e7bdf9d546ed45a871781f66e620c6bf377"
+    },
+    {
+      "directionalUtilityId": "du__u01__u04__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u01__u04__ROMANTIC_MATCH",
+      "subjectUserId": "u01",
+      "counterpartUserId": "u04",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u01__u04__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 55.0,
+        "COMPLEMENTARITY": 55.0,
+        "PREFERENCE_SATISFACTION": 55.0,
+        "COMPATIBILITY": 55.0,
+        "SHARED_POSSIBILITY": 55.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 55.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 55.0,
+      "utilityUpperBound": 55.0,
+      "finalUtility": 55.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "90928cb39f0b511f8df70fb35bbdbd53e281d39524ac6dfdc9e4e801f3f44a80"
+    },
+    {
+      "directionalUtilityId": "du__u01__u04__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u01__u04__ROMANTIC_MATCH",
+      "subjectUserId": "u04",
+      "counterpartUserId": "u01",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u01__u04__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 58.0,
+        "COMPLEMENTARITY": 58.0,
+        "PREFERENCE_SATISFACTION": 58.0,
+        "COMPATIBILITY": 58.0,
+        "SHARED_POSSIBILITY": 58.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 58.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 58.0,
+      "utilityUpperBound": 58.0,
+      "finalUtility": 58.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "6fea5689810f1523b91d862c1162901890a17a348a26c762cbe08bb7378f0e64"
+    },
+    {
+      "directionalUtilityId": "du__u05__u06__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u05__u06__ROMANTIC_MATCH",
+      "subjectUserId": "u05",
+      "counterpartUserId": "u06",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u05__u06__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 95.0,
+        "COMPLEMENTARITY": 95.0,
+        "PREFERENCE_SATISFACTION": 95.0,
+        "COMPATIBILITY": 95.0,
+        "SHARED_POSSIBILITY": 95.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 95.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 95.0,
+      "utilityUpperBound": 95.0,
+      "finalUtility": 95.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "37d0ab99c492c1ddb8dcbde02dc1afbf05b763a55287ea088ee3061478777fd3"
+    },
+    {
+      "directionalUtilityId": "du__u05__u06__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u05__u06__ROMANTIC_MATCH",
+      "subjectUserId": "u06",
+      "counterpartUserId": "u05",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u05__u06__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 30.0,
+        "COMPLEMENTARITY": 30.0,
+        "PREFERENCE_SATISFACTION": 30.0,
+        "COMPATIBILITY": 30.0,
+        "SHARED_POSSIBILITY": 30.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 30.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 30.0,
+      "utilityUpperBound": 30.0,
+      "finalUtility": 30.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "5985299516b1c7918cd6c784a47d9039a87098e99762d7687385f507e6318964"
+    },
+    {
+      "directionalUtilityId": "du__u07__u08__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u07__u08__ROMANTIC_MATCH",
+      "subjectUserId": "u07",
+      "counterpartUserId": "u08",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u07__u08__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 50.0,
+        "COMPLEMENTARITY": 50.0,
+        "PREFERENCE_SATISFACTION": 0.0,
+        "COMPATIBILITY": 50.0,
+        "SHARED_POSSIBILITY": 50.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 27.5,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 27.5,
+      "utilityUpperBound": 27.5,
+      "finalUtility": 27.5,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "45e30fc8feb178fb16753cfde173b960b09eed2237e595230e38f0797c5dd318"
+    },
+    {
+      "directionalUtilityId": "du__u07__u08__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u07__u08__ROMANTIC_MATCH",
+      "subjectUserId": "u08",
+      "counterpartUserId": "u07",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u07__u08__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 60.0,
+        "COMPLEMENTARITY": 60.0,
+        "PREFERENCE_SATISFACTION": 60.0,
+        "COMPATIBILITY": 60.0,
+        "SHARED_POSSIBILITY": 60.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 60.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 60.0,
+      "utilityUpperBound": 60.0,
+      "finalUtility": 60.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "cd762da797fc514435c82785376c9e883550dc9b52a658e67d8e3665942c7ac1"
+    },
+    {
+      "directionalUtilityId": "du__u09__u10__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u09__u10__ROMANTIC_MATCH",
+      "subjectUserId": "u09",
+      "counterpartUserId": "u10",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u09__u10__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 70.0,
+        "COMPLEMENTARITY": 70.0,
+        "PREFERENCE_SATISFACTION": 70.0,
+        "COMPATIBILITY": 70.0,
+        "SHARED_POSSIBILITY": 70.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 70.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 70.0,
+      "utilityUpperBound": 70.0,
+      "finalUtility": 70.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "e15adeffe3056714e20dc578186f5244ce5a5392c448f8cceadfd532c8b03245"
+    },
+    {
+      "directionalUtilityId": "du__u09__u10__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u09__u10__ROMANTIC_MATCH",
+      "subjectUserId": "u10",
+      "counterpartUserId": "u09",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u09__u10__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": null,
+        "COMPLEMENTARITY": null,
+        "PREFERENCE_SATISFACTION": null,
+        "COMPATIBILITY": null,
+        "SHARED_POSSIBILITY": null
+      },
+      "featureStatuses": {
+        "SIMILARITY": "UNKNOWN",
+        "COMPLEMENTARITY": "UNKNOWN",
+        "PREFERENCE_SATISFACTION": "UNKNOWN",
+        "COMPATIBILITY": "UNKNOWN",
+        "SHARED_POSSIBILITY": "UNKNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": false,
+        "COMPLEMENTARITY": false,
+        "PREFERENCE_SATISFACTION": false,
+        "COMPATIBILITY": false,
+        "SHARED_POSSIBILITY": false
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": null,
+      "knownWeightCoverage": 0.0,
+      "utilityLowerBound": 0.0,
+      "utilityUpperBound": 100.0,
+      "finalUtility": null,
+      "reasonCodes": [
+        "CRITICAL_UNKNOWN"
+      ],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "88351f949621da52d7cd013736a2faa0a410c192a827ced1f3cbf2630cd13fe1"
+    },
+    {
+      "directionalUtilityId": "du__u11__u12__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u11__u12__ROMANTIC_MATCH",
+      "subjectUserId": "u11",
+      "counterpartUserId": "u12",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u11__u12__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": null,
+        "COMPLEMENTARITY": null,
+        "PREFERENCE_SATISFACTION": null,
+        "COMPATIBILITY": null,
+        "SHARED_POSSIBILITY": null
+      },
+      "featureStatuses": {
+        "SIMILARITY": "UNKNOWN",
+        "COMPLEMENTARITY": "UNKNOWN",
+        "PREFERENCE_SATISFACTION": "UNKNOWN",
+        "COMPATIBILITY": "UNKNOWN",
+        "SHARED_POSSIBILITY": "UNKNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": false,
+        "COMPLEMENTARITY": false,
+        "PREFERENCE_SATISFACTION": false,
+        "COMPATIBILITY": false,
+        "SHARED_POSSIBILITY": false
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": null,
+      "knownWeightCoverage": 0.0,
+      "utilityLowerBound": 0.0,
+      "utilityUpperBound": 100.0,
+      "finalUtility": null,
+      "reasonCodes": [
+        "PARTIAL_UNKNOWN"
+      ],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "37cc22fd3238a1133ea0b1d4224d1be507845d2dcd4ced25ef0b1eca90408ce0"
+    },
+    {
+      "directionalUtilityId": "du__u11__u12__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u11__u12__ROMANTIC_MATCH",
+      "subjectUserId": "u12",
+      "counterpartUserId": "u11",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u11__u12__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": null,
+        "COMPLEMENTARITY": null,
+        "PREFERENCE_SATISFACTION": null,
+        "COMPATIBILITY": null,
+        "SHARED_POSSIBILITY": null
+      },
+      "featureStatuses": {
+        "SIMILARITY": "UNKNOWN",
+        "COMPLEMENTARITY": "UNKNOWN",
+        "PREFERENCE_SATISFACTION": "UNKNOWN",
+        "COMPATIBILITY": "UNKNOWN",
+        "SHARED_POSSIBILITY": "UNKNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": false,
+        "COMPLEMENTARITY": false,
+        "PREFERENCE_SATISFACTION": false,
+        "COMPATIBILITY": false,
+        "SHARED_POSSIBILITY": false
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": null,
+      "knownWeightCoverage": 0.0,
+      "utilityLowerBound": 0.0,
+      "utilityUpperBound": 100.0,
+      "finalUtility": null,
+      "reasonCodes": [
+        "PARTIAL_UNKNOWN"
+      ],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "9f2ddef47ee182e02e3d45565eed3c697c91216c392d8e784be64466be75e7e2"
+    },
+    {
+      "directionalUtilityId": "du__u13__u14__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u13__u14__ROMANTIC_MATCH",
+      "subjectUserId": "u13",
+      "counterpartUserId": "u14",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u13__u14__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 50.0,
+        "COMPLEMENTARITY": 50.0,
+        "PREFERENCE_SATISFACTION": 50.0,
+        "COMPATIBILITY": null,
+        "SHARED_POSSIBILITY": null
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "UNKNOWN",
+        "SHARED_POSSIBILITY": "UNKNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": false,
+        "SHARED_POSSIBILITY": false
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 50.0,
+      "knownWeightCoverage": 0.8,
+      "utilityLowerBound": 40.0,
+      "utilityUpperBound": 60.0,
+      "finalUtility": null,
+      "reasonCodes": [
+        "CRITICAL_UNKNOWN"
+      ],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "6e9b15f88a14a5bb2d0a7fa1e8b411086fea9a68175465e87821884f7b2abc86"
+    },
+    {
+      "directionalUtilityId": "du__u13__u14__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u13__u14__ROMANTIC_MATCH",
+      "subjectUserId": "u14",
+      "counterpartUserId": "u13",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u13__u14__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 65.0,
+        "COMPLEMENTARITY": 65.0,
+        "PREFERENCE_SATISFACTION": 65.0,
+        "COMPATIBILITY": 65.0,
+        "SHARED_POSSIBILITY": 65.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 65.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 65.0,
+      "utilityUpperBound": 65.0,
+      "finalUtility": 65.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "144d92ea85569424a54de86011523d68c7fdc851d9b7b5b528b0c949169e8f49"
+    },
+    {
+      "directionalUtilityId": "du__u15__u16__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u15__u16__ROMANTIC_MATCH",
+      "subjectUserId": "u15",
+      "counterpartUserId": "u16",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u15__u16__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": null,
+        "COMPLEMENTARITY": null,
+        "PREFERENCE_SATISFACTION": null,
+        "COMPATIBILITY": null,
+        "SHARED_POSSIBILITY": null
+      },
+      "featureStatuses": {
+        "SIMILARITY": "UNKNOWN",
+        "COMPLEMENTARITY": "UNKNOWN",
+        "PREFERENCE_SATISFACTION": "UNKNOWN",
+        "COMPATIBILITY": "UNKNOWN",
+        "SHARED_POSSIBILITY": "UNKNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": false,
+        "COMPLEMENTARITY": false,
+        "PREFERENCE_SATISFACTION": false,
+        "COMPATIBILITY": false,
+        "SHARED_POSSIBILITY": false
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": null,
+      "knownWeightCoverage": 0.0,
+      "utilityLowerBound": 0.0,
+      "utilityUpperBound": 100.0,
+      "finalUtility": null,
+      "reasonCodes": [
+        "CRITICAL_UNKNOWN"
+      ],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "de5c2a3c269446e6f1b38d69b34b3ab28fd02d55789fee7980a82515fb586613"
+    },
+    {
+      "directionalUtilityId": "du__u15__u16__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u15__u16__ROMANTIC_MATCH",
+      "subjectUserId": "u16",
+      "counterpartUserId": "u15",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u15__u16__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 50.0,
+        "COMPLEMENTARITY": 50.0,
+        "PREFERENCE_SATISFACTION": 50.0,
+        "COMPATIBILITY": 50.0,
+        "SHARED_POSSIBILITY": 50.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 50.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 50.0,
+      "utilityUpperBound": 50.0,
+      "finalUtility": 50.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "e8cf3631c4e3e58b405277d1c181c173ce2ceeeb57ee60217f86e285a4b491b1"
+    },
+    {
+      "directionalUtilityId": "du__u17__u18__FRIENDSHIP_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u17__u18__FRIENDSHIP_MATCH",
+      "subjectUserId": "u17",
+      "counterpartUserId": "u18",
+      "direction": "A_TO_B",
+      "purpose": "FRIENDSHIP_MATCH",
+      "featureSnapshotId": "fs__u17__u18__FRIENDSHIP_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 50.0,
+        "COMPLEMENTARITY": 50.0,
+        "PREFERENCE_SATISFACTION": 50.0,
+        "COMPATIBILITY": 50.0,
+        "SHARED_POSSIBILITY": null
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "NOT_APPLICABLE"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": false
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": false
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 50.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 50.0,
+      "utilityUpperBound": 50.0,
+      "finalUtility": 50.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "b397a838aa614c9ae9a7e96428c10b01a5353274ac474ecfd5c7b3841b971df2"
+    },
+    {
+      "directionalUtilityId": "du__u17__u18__FRIENDSHIP_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u17__u18__FRIENDSHIP_MATCH",
+      "subjectUserId": "u18",
+      "counterpartUserId": "u17",
+      "direction": "B_TO_A",
+      "purpose": "FRIENDSHIP_MATCH",
+      "featureSnapshotId": "fs__u17__u18__FRIENDSHIP_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 50.0,
+        "COMPLEMENTARITY": 50.0,
+        "PREFERENCE_SATISFACTION": 50.0,
+        "COMPATIBILITY": 50.0,
+        "SHARED_POSSIBILITY": null
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "NOT_APPLICABLE"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": false
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": false
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 50.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 50.0,
+      "utilityUpperBound": 50.0,
+      "finalUtility": 50.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "3d3435e84ce8eb490e06eedcb551a542a4a1a8faeffd416f6bb46762bd71bea4"
+    },
+    {
+      "directionalUtilityId": "du__u19__u20__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u19__u20__ROMANTIC_MATCH",
+      "subjectUserId": "u19",
+      "counterpartUserId": "u20",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u19__u20__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": null,
+        "COMPLEMENTARITY": null,
+        "PREFERENCE_SATISFACTION": null,
+        "COMPATIBILITY": null,
+        "SHARED_POSSIBILITY": null
+      },
+      "featureStatuses": {
+        "SIMILARITY": "NOT_APPLICABLE",
+        "COMPLEMENTARITY": "NOT_APPLICABLE",
+        "PREFERENCE_SATISFACTION": "NOT_APPLICABLE",
+        "COMPATIBILITY": "NOT_APPLICABLE",
+        "SHARED_POSSIBILITY": "NOT_APPLICABLE"
+      },
+      "knownMask": {
+        "SIMILARITY": false,
+        "COMPLEMENTARITY": false,
+        "PREFERENCE_SATISFACTION": false,
+        "COMPATIBILITY": false,
+        "SHARED_POSSIBILITY": false
+      },
+      "applicableMask": {
+        "SIMILARITY": false,
+        "COMPLEMENTARITY": false,
+        "PREFERENCE_SATISFACTION": false,
+        "COMPATIBILITY": false,
+        "SHARED_POSSIBILITY": false
+      },
+      "evidenceRefs": [],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": null,
+      "knownWeightCoverage": 0.0,
+      "utilityLowerBound": null,
+      "utilityUpperBound": null,
+      "finalUtility": null,
+      "reasonCodes": [
+        "NO_APPLICABLE_WEIGHT"
+      ],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "b55e8923f3ded19682764c1dede664f23b0d22b04baede44d8a6ac31eb96a3d5"
+    },
+    {
+      "directionalUtilityId": "du__u19__u20__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u19__u20__ROMANTIC_MATCH",
+      "subjectUserId": "u20",
+      "counterpartUserId": "u19",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u19__u20__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": null,
+        "COMPLEMENTARITY": null,
+        "PREFERENCE_SATISFACTION": null,
+        "COMPATIBILITY": null,
+        "SHARED_POSSIBILITY": null
+      },
+      "featureStatuses": {
+        "SIMILARITY": "NOT_APPLICABLE",
+        "COMPLEMENTARITY": "NOT_APPLICABLE",
+        "PREFERENCE_SATISFACTION": "NOT_APPLICABLE",
+        "COMPATIBILITY": "NOT_APPLICABLE",
+        "SHARED_POSSIBILITY": "NOT_APPLICABLE"
+      },
+      "knownMask": {
+        "SIMILARITY": false,
+        "COMPLEMENTARITY": false,
+        "PREFERENCE_SATISFACTION": false,
+        "COMPATIBILITY": false,
+        "SHARED_POSSIBILITY": false
+      },
+      "applicableMask": {
+        "SIMILARITY": false,
+        "COMPLEMENTARITY": false,
+        "PREFERENCE_SATISFACTION": false,
+        "COMPATIBILITY": false,
+        "SHARED_POSSIBILITY": false
+      },
+      "evidenceRefs": [],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": null,
+      "knownWeightCoverage": 0.0,
+      "utilityLowerBound": null,
+      "utilityUpperBound": null,
+      "finalUtility": null,
+      "reasonCodes": [
+        "NO_APPLICABLE_WEIGHT"
+      ],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "edabc4d07979ede2b8ead5d4c4ad3b40e2b049af15c9e80761f795ea0f5b3fcf"
+    },
+    {
+      "directionalUtilityId": "du__u21__u22__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u21__u22__ROMANTIC_MATCH",
+      "subjectUserId": "u21",
+      "counterpartUserId": "u22",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u21__u22__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 50.0,
+        "COMPLEMENTARITY": 50.0,
+        "PREFERENCE_SATISFACTION": 50.0,
+        "COMPATIBILITY": null,
+        "SHARED_POSSIBILITY": 50.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "CONFLICT",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": false,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1",
+        "syn-ev-conflict"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 50.0,
+      "knownWeightCoverage": 0.85,
+      "utilityLowerBound": 42.5,
+      "utilityUpperBound": 57.5,
+      "finalUtility": null,
+      "reasonCodes": [
+        "LOCAL_CONFLICT:COMPATIBILITY",
+        "CRITICAL_UNKNOWN"
+      ],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "2a4b9ad0ba5b9b366c4759f94b238b0b0a6c47657e63c75b1896e45fcb2f3edc"
+    },
+    {
+      "directionalUtilityId": "du__u21__u22__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u21__u22__ROMANTIC_MATCH",
+      "subjectUserId": "u22",
+      "counterpartUserId": "u21",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u21__u22__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 70.0,
+        "COMPLEMENTARITY": 70.0,
+        "PREFERENCE_SATISFACTION": 70.0,
+        "COMPATIBILITY": 70.0,
+        "SHARED_POSSIBILITY": 70.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 70.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 70.0,
+      "utilityUpperBound": 70.0,
+      "finalUtility": 70.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "1c701ae4defd737c0c8ce01b8e535ace44f46b18fd7a774970209a842415a85a"
+    },
+    {
+      "directionalUtilityId": "du__u23__u24__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u23__u24__ROMANTIC_MATCH",
+      "subjectUserId": "u23",
+      "counterpartUserId": "u24",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u23__u24__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 99.0,
+        "COMPLEMENTARITY": 99.0,
+        "PREFERENCE_SATISFACTION": 99.0,
+        "COMPATIBILITY": 99.0,
+        "SHARED_POSSIBILITY": 99.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 99.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 99.0,
+      "utilityUpperBound": 99.0,
+      "finalUtility": 99.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "2b87f0b418453411b4c10892dc522bb7e83e4a9cc130a49980abc90efa316ce5"
+    },
+    {
+      "directionalUtilityId": "du__u23__u24__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u23__u24__ROMANTIC_MATCH",
+      "subjectUserId": "u24",
+      "counterpartUserId": "u23",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u23__u24__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 99.0,
+        "COMPLEMENTARITY": 99.0,
+        "PREFERENCE_SATISFACTION": 99.0,
+        "COMPATIBILITY": 99.0,
+        "SHARED_POSSIBILITY": 99.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 99.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 99.0,
+      "utilityUpperBound": 99.0,
+      "finalUtility": 99.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "91811497ddb5bc7c6f38573c82161eab7d1335bdbc4e1d3602581f7733f7a343"
+    },
+    {
+      "directionalUtilityId": "du__u25__u26__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u25__u26__ROMANTIC_MATCH",
+      "subjectUserId": "u25",
+      "counterpartUserId": "u26",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u25__u26__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 80.0,
+        "COMPLEMENTARITY": 80.0,
+        "PREFERENCE_SATISFACTION": 80.0,
+        "COMPATIBILITY": 80.0,
+        "SHARED_POSSIBILITY": 80.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 80.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 80.0,
+      "utilityUpperBound": 80.0,
+      "finalUtility": 80.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "0ab519dc2da7f3bbc051e1c8919fa308a50d57fb3253939e5f47e0ba75edece7"
+    },
+    {
+      "directionalUtilityId": "du__u25__u26__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u25__u26__ROMANTIC_MATCH",
+      "subjectUserId": "u26",
+      "counterpartUserId": "u25",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u25__u26__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 80.0,
+        "COMPLEMENTARITY": 80.0,
+        "PREFERENCE_SATISFACTION": 80.0,
+        "COMPATIBILITY": 80.0,
+        "SHARED_POSSIBILITY": 80.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 80.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 80.0,
+      "utilityUpperBound": 80.0,
+      "finalUtility": 80.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "688de2a783fd68a6c7e81157a103f2a975e15a562ed6ec803403f3b2e07bf6e4"
+    },
+    {
+      "directionalUtilityId": "du__u27__u28__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u27__u28__ROMANTIC_MATCH",
+      "subjectUserId": "u27",
+      "counterpartUserId": "u28",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u27__u28__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 80.0,
+        "COMPLEMENTARITY": 80.0,
+        "PREFERENCE_SATISFACTION": 80.0,
+        "COMPATIBILITY": 80.0,
+        "SHARED_POSSIBILITY": 80.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 80.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 80.0,
+      "utilityUpperBound": 80.0,
+      "finalUtility": 80.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "159706a65b5443c49be898c81a239cb48fb76f506240ad0113ca8482ceca6490"
+    },
+    {
+      "directionalUtilityId": "du__u27__u28__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u27__u28__ROMANTIC_MATCH",
+      "subjectUserId": "u28",
+      "counterpartUserId": "u27",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u27__u28__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 80.0,
+        "COMPLEMENTARITY": 80.0,
+        "PREFERENCE_SATISFACTION": 80.0,
+        "COMPATIBILITY": 80.0,
+        "SHARED_POSSIBILITY": 80.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 80.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 80.0,
+      "utilityUpperBound": 80.0,
+      "finalUtility": 80.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "98e2be674239e67d8fb448f42a97780fcae667558b87c019f436c1d2f20f29f9"
+    },
+    {
+      "directionalUtilityId": "du__u29__u30__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u29__u30__ROMANTIC_MATCH",
+      "subjectUserId": "u29",
+      "counterpartUserId": "u30",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u29__u30__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 80.0,
+        "COMPLEMENTARITY": 80.0,
+        "PREFERENCE_SATISFACTION": 80.0,
+        "COMPATIBILITY": 80.0,
+        "SHARED_POSSIBILITY": 80.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 80.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 80.0,
+      "utilityUpperBound": 80.0,
+      "finalUtility": 80.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "b0bdbe9d8e4723d2e704125fc9e341bcc7a0e36cf012d7f54e44aaa2c4bf5be5"
+    },
+    {
+      "directionalUtilityId": "du__u29__u30__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u29__u30__ROMANTIC_MATCH",
+      "subjectUserId": "u30",
+      "counterpartUserId": "u29",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u29__u30__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 80.0,
+        "COMPLEMENTARITY": 80.0,
+        "PREFERENCE_SATISFACTION": 80.0,
+        "COMPATIBILITY": 80.0,
+        "SHARED_POSSIBILITY": 80.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 80.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 80.0,
+      "utilityUpperBound": 80.0,
+      "finalUtility": 80.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "7d0be3b46dd8c8da652651f289321197128ea8cb5ee3ffdaa391db59cbe524ff"
+    },
+    {
+      "directionalUtilityId": "du__u31__u32__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u31__u32__ROMANTIC_MATCH",
+      "subjectUserId": "u31",
+      "counterpartUserId": "u32",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u31__u32__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 70.0,
+        "COMPLEMENTARITY": 70.0,
+        "PREFERENCE_SATISFACTION": 70.0,
+        "COMPATIBILITY": 70.0,
+        "SHARED_POSSIBILITY": 70.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 70.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 70.0,
+      "utilityUpperBound": 70.0,
+      "finalUtility": 70.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "b7991838babbecd6ced59f3c0128f9fdf89bb3c7c4bca6af808ace4040ec4a1e"
+    },
+    {
+      "directionalUtilityId": "du__u31__u32__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u31__u32__ROMANTIC_MATCH",
+      "subjectUserId": "u32",
+      "counterpartUserId": "u31",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u31__u32__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 70.0,
+        "COMPLEMENTARITY": 70.0,
+        "PREFERENCE_SATISFACTION": 70.0,
+        "COMPATIBILITY": 70.0,
+        "SHARED_POSSIBILITY": 70.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 70.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 70.0,
+      "utilityUpperBound": 70.0,
+      "finalUtility": 70.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "d42a35ac248a724f43f1ba83f16411ee61b4aca01b9f12fa291baed5a8e37f7a"
+    },
+    {
+      "directionalUtilityId": "du__u33__u34__FRIENDSHIP_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u33__u34__FRIENDSHIP_MATCH",
+      "subjectUserId": "u33",
+      "counterpartUserId": "u34",
+      "direction": "A_TO_B",
+      "purpose": "FRIENDSHIP_MATCH",
+      "featureSnapshotId": "fs__u33__u34__FRIENDSHIP_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 50.0,
+        "COMPLEMENTARITY": 50.0,
+        "PREFERENCE_SATISFACTION": 80.0,
+        "COMPATIBILITY": 50.0,
+        "SHARED_POSSIBILITY": 50.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 63.5,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 63.5,
+      "utilityUpperBound": 63.5,
+      "finalUtility": 63.5,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "be3144c2a29dd9397cd746bff8f57f6888a5a3ca99cbbc7757c821bdb22bda4a"
+    },
+    {
+      "directionalUtilityId": "du__u33__u34__FRIENDSHIP_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u33__u34__FRIENDSHIP_MATCH",
+      "subjectUserId": "u34",
+      "counterpartUserId": "u33",
+      "direction": "B_TO_A",
+      "purpose": "FRIENDSHIP_MATCH",
+      "featureSnapshotId": "fs__u33__u34__FRIENDSHIP_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 70.0,
+        "COMPLEMENTARITY": 70.0,
+        "PREFERENCE_SATISFACTION": 70.0,
+        "COMPATIBILITY": 70.0,
+        "SHARED_POSSIBILITY": 70.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 70.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 70.0,
+      "utilityUpperBound": 70.0,
+      "finalUtility": 70.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "09c53f446eaf111bd7537632715ab73748ff6d6fa177788f48f7d4b5126c2484"
+    },
+    {
+      "directionalUtilityId": "du__u40__u41__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u40__u41__ROMANTIC_MATCH",
+      "subjectUserId": "u40",
+      "counterpartUserId": "u41",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u40__u41__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 40.0,
+        "COMPLEMENTARITY": 30.0,
+        "PREFERENCE_SATISFACTION": 95.0,
+        "COMPATIBILITY": 50.0,
+        "SHARED_POSSIBILITY": 20.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 63.75,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 63.75,
+      "utilityUpperBound": 63.75,
+      "finalUtility": 63.75,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "1601838c7662481d97d5169084e7c8d6f1346ef607e3f4a966eb439ecb8c2953"
+    },
+    {
+      "directionalUtilityId": "du__u40__u41__ROMANTIC_MATCH__B_TO_A__P2-illustrative-0.1",
+      "pairId": "u40__u41__ROMANTIC_MATCH",
+      "subjectUserId": "u41",
+      "counterpartUserId": "u40",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u40__u41__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 60.0,
+        "COMPLEMENTARITY": 60.0,
+        "PREFERENCE_SATISFACTION": 60.0,
+        "COMPATIBILITY": 60.0,
+        "SHARED_POSSIBILITY": 60.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P2",
+      "policyVersion": "P2-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 40.0,
+        "COMPLEMENTARITY": 10.0,
+        "PREFERENCE_SATISFACTION": 20.0,
+        "COMPATIBILITY": 20.0,
+        "SHARED_POSSIBILITY": 10.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 60.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 60.0,
+      "utilityUpperBound": 60.0,
+      "finalUtility": 60.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "18cf19c1b781ca931f71b709279e3065c9bfc45ed497d2cef652ca63ddefe9dc"
+    },
+    {
+      "directionalUtilityId": "du__u40__u42__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u40__u42__ROMANTIC_MATCH",
+      "subjectUserId": "u40",
+      "counterpartUserId": "u42",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u40__u42__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 35.0,
+        "COMPLEMENTARITY": 95.0,
+        "PREFERENCE_SATISFACTION": 40.0,
+        "COMPATIBILITY": 55.0,
+        "SHARED_POSSIBILITY": 90.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 52.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 52.0,
+      "utilityUpperBound": 52.0,
+      "finalUtility": 52.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "10ded55f641fe1ac74dbcd1879b0cd0278ef1124c2d0351b1093daf60812449e"
+    },
+    {
+      "directionalUtilityId": "du__u40__u42__ROMANTIC_MATCH__B_TO_A__P3-illustrative-0.1",
+      "pairId": "u40__u42__ROMANTIC_MATCH",
+      "subjectUserId": "u42",
+      "counterpartUserId": "u40",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u40__u42__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 60.0,
+        "COMPLEMENTARITY": 60.0,
+        "PREFERENCE_SATISFACTION": 60.0,
+        "COMPATIBILITY": 60.0,
+        "SHARED_POSSIBILITY": 60.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P3",
+      "policyVersion": "P3-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 10.0,
+        "COMPLEMENTARITY": 35.0,
+        "PREFERENCE_SATISFACTION": 15.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 25.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 60.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 60.0,
+      "utilityUpperBound": 60.0,
+      "finalUtility": 60.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "e0268d7a58fab3cfa64e44ae951607fca3debff4d4c708eb80a20605d909e77d"
+    },
+    {
+      "directionalUtilityId": "du__u40__u43__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u40__u43__ROMANTIC_MATCH",
+      "subjectUserId": "u40",
+      "counterpartUserId": "u43",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u40__u43__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 92.0,
+        "COMPLEMENTARITY": 40.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 70.0,
+        "SHARED_POSSIBILITY": 35.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 56.9,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 56.9,
+      "utilityUpperBound": 56.9,
+      "finalUtility": 56.9,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "f41fb96c3d7b1983eb1a7cf8bb04a21be2252bbbf217f60659b988876f035508"
+    },
+    {
+      "directionalUtilityId": "du__u40__u43__ROMANTIC_MATCH__B_TO_A__P4-illustrative-0.1",
+      "pairId": "u40__u43__ROMANTIC_MATCH",
+      "subjectUserId": "u43",
+      "counterpartUserId": "u40",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u40__u43__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 60.0,
+        "COMPLEMENTARITY": 60.0,
+        "PREFERENCE_SATISFACTION": 60.0,
+        "COMPATIBILITY": 60.0,
+        "SHARED_POSSIBILITY": 60.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P4",
+      "policyVersion": "P4-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 15.0,
+        "COMPLEMENTARITY": 20.0,
+        "PREFERENCE_SATISFACTION": 15.0,
+        "COMPATIBILITY": 20.0,
+        "SHARED_POSSIBILITY": 30.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 60.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 60.0,
+      "utilityUpperBound": 60.0,
+      "finalUtility": 60.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "665e9dfd838386c7193f3ce80580e54e980a8ef53e9a0dcd4ceccc41c9fd63f4"
+    },
+    {
+      "directionalUtilityId": "du__u50__u51__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u50__u51__ROMANTIC_MATCH",
+      "subjectUserId": "u50",
+      "counterpartUserId": "u51",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u50__u51__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 70.0,
+        "COMPLEMENTARITY": 70.0,
+        "PREFERENCE_SATISFACTION": 70.0,
+        "COMPATIBILITY": 70.0,
+        "SHARED_POSSIBILITY": 70.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 70.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 70.0,
+      "utilityUpperBound": 70.0,
+      "finalUtility": 70.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "81a139c43250e1506707c0c054dcefd80910a829e5022211ea01258a93f66f27"
+    },
+    {
+      "directionalUtilityId": "du__u50__u51__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u50__u51__ROMANTIC_MATCH",
+      "subjectUserId": "u51",
+      "counterpartUserId": "u50",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u50__u51__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 70.0,
+        "COMPLEMENTARITY": 70.0,
+        "PREFERENCE_SATISFACTION": 70.0,
+        "COMPATIBILITY": 70.0,
+        "SHARED_POSSIBILITY": 70.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 70.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 70.0,
+      "utilityUpperBound": 70.0,
+      "finalUtility": 70.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "91f538d54008c0a0d15c34c45abf452de18f24941b690d86f127f1eafd1ceabb"
+    },
+    {
+      "directionalUtilityId": "du__u60__u61__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u60__u61__ROMANTIC_MATCH",
+      "subjectUserId": "u60",
+      "counterpartUserId": "u61",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u60__u61__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 80.0,
+        "COMPLEMENTARITY": 70.0,
+        "PREFERENCE_SATISFACTION": 90.0,
+        "COMPATIBILITY": 75.0,
+        "SHARED_POSSIBILITY": 65.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "A1",
+        "B1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 81.5,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 81.5,
+      "utilityUpperBound": 81.5,
+      "finalUtility": 81.5,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-e2e",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "d74f092e0b6e515a5ee7c2f1c060d71e54966522dfa0833de2681459b7ed8ec6"
+    },
+    {
+      "directionalUtilityId": "du__u60__u61__ROMANTIC_MATCH__B_TO_A__P3-illustrative-0.1",
+      "pairId": "u60__u61__ROMANTIC_MATCH",
+      "subjectUserId": "u61",
+      "counterpartUserId": "u60",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u60__u61__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 78.0,
+        "COMPLEMENTARITY": 72.0,
+        "PREFERENCE_SATISFACTION": 85.0,
+        "COMPATIBILITY": 70.0,
+        "SHARED_POSSIBILITY": 60.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "A1",
+        "B1"
+      ],
+      "policyId": "P3",
+      "policyVersion": "P3-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 10.0,
+        "COMPLEMENTARITY": 35.0,
+        "PREFERENCE_SATISFACTION": 15.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 25.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 71.25,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 71.25,
+      "utilityUpperBound": 71.25,
+      "finalUtility": 71.25,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-e2e",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "d3155db5ccdf1330ef7b1977807ed21b626c5a26d281c0605b0f6fbd1813c530"
+    },
+    {
+      "directionalUtilityId": "du__u70__u71__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+      "pairId": "u70__u71__ROMANTIC_MATCH",
+      "subjectUserId": "u70",
+      "counterpartUserId": "u71",
+      "direction": "A_TO_B",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u70__u71__ROMANTIC_MATCH__A_TO_B",
+      "featureValues": {
+        "SIMILARITY": 45.0,
+        "COMPLEMENTARITY": 45.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 45.0,
+        "SHARED_POSSIBILITY": 45.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 45.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 45.0,
+      "utilityUpperBound": 45.0,
+      "finalUtility": 45.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-o-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "6aa12dcee2d14790402a7158f9cdcae312dfcaf5c06f29b263bb85461f3fe3b6"
+    },
+    {
+      "directionalUtilityId": "du__u70__u71__ROMANTIC_MATCH__B_TO_A__P1-illustrative-0.1",
+      "pairId": "u70__u71__ROMANTIC_MATCH",
+      "subjectUserId": "u71",
+      "counterpartUserId": "u70",
+      "direction": "B_TO_A",
+      "purpose": "ROMANTIC_MATCH",
+      "featureSnapshotId": "fs__u70__u71__ROMANTIC_MATCH__B_TO_A",
+      "featureValues": {
+        "SIMILARITY": 45.0,
+        "COMPLEMENTARITY": 45.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 45.0,
+        "SHARED_POSSIBILITY": 45.0
+      },
+      "featureStatuses": {
+        "SIMILARITY": "KNOWN",
+        "COMPLEMENTARITY": "KNOWN",
+        "PREFERENCE_SATISFACTION": "KNOWN",
+        "COMPATIBILITY": "KNOWN",
+        "SHARED_POSSIBILITY": "KNOWN"
+      },
+      "knownMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "applicableMask": {
+        "SIMILARITY": true,
+        "COMPLEMENTARITY": true,
+        "PREFERENCE_SATISFACTION": true,
+        "COMPATIBILITY": true,
+        "SHARED_POSSIBILITY": true
+      },
+      "evidenceRefs": [
+        "syn-ev-1"
+      ],
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "policyWeights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "mappingVersion": "b05-01-feature-map-0.1",
+      "knownUtility": 45.0,
+      "knownWeightCoverage": 1.0,
+      "utilityLowerBound": 45.0,
+      "utilityUpperBound": 45.0,
+      "finalUtility": 45.0,
+      "reasonCodes": [],
+      "computedAt": "2026-12-02T04:00:00Z",
+      "snapshotAsOf": "snap-c-1",
+      "synthetic": true,
+      "learningConsent": false,
+      "usableAsTrainingData": false,
+      "matchingRunId": "matching-run-b05-01-synthetic",
+      "matchingDecisionId": null,
+      "matchExposureEventId": null,
+      "feedbackEventId": null,
+      "reservedLinks": {
+        "MatchingRun": "matching-run-b05-01-synthetic",
+        "MatchingDecision": null,
+        "MatchExposureEvent": null,
+        "FeedbackEvent": null
+      },
+      "b06Placeholders": {
+        "feedbackOccurredAt": null,
+        "feedbackRecordedAt": null,
+        "observationWindow": null,
+        "sampleMaturity": "NOT_APPLICABLE_SYNTHETIC",
+        "selectionProbability": null,
+        "exposureProbability": null,
+        "trainingPurposeConsent": false
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "sourceDigest": "0bf4a76c893b2bbcae09061e0ffa78112ac08682875dcc28eb139f5eff1f152e"
+    }
+  ],
+  "count": 48,
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

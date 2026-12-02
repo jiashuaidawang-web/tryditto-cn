@@ -1,0 +1,96 @@
+{
+  "registryVersion": "b05-01-policy-registry-0.1",
+  "status": "ILLUSTRATIVE_NOT_LOCKED",
+  "policies": {
+    "P1": {
+      "policyId": "P1",
+      "policyVersion": "P1-illustrative-0.1",
+      "status": "ILLUSTRATIVE_NOT_LOCKED",
+      "weights": {
+        "SIMILARITY": 20.0,
+        "COMPLEMENTARITY": 15.0,
+        "PREFERENCE_SATISFACTION": 45.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 5.0
+      },
+      "weightSum": 100.0,
+      "allowedPurposes": [
+        "ROMANTIC_MATCH",
+        "FRIENDSHIP_MATCH"
+      ],
+      "mayOverrideHardBoundary": false,
+      "mayBypassAuthorization": false,
+      "note": "Research template only. Not a personality label.",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    "P2": {
+      "policyId": "P2",
+      "policyVersion": "P2-illustrative-0.1",
+      "status": "ILLUSTRATIVE_NOT_LOCKED",
+      "weights": {
+        "SIMILARITY": 40.0,
+        "COMPLEMENTARITY": 10.0,
+        "PREFERENCE_SATISFACTION": 20.0,
+        "COMPATIBILITY": 20.0,
+        "SHARED_POSSIBILITY": 10.0
+      },
+      "weightSum": 100.0,
+      "allowedPurposes": [
+        "ROMANTIC_MATCH",
+        "FRIENDSHIP_MATCH"
+      ],
+      "mayOverrideHardBoundary": false,
+      "mayBypassAuthorization": false,
+      "note": "Research template only. Not a personality label.",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    "P3": {
+      "policyId": "P3",
+      "policyVersion": "P3-illustrative-0.1",
+      "status": "ILLUSTRATIVE_NOT_LOCKED",
+      "weights": {
+        "SIMILARITY": 10.0,
+        "COMPLEMENTARITY": 35.0,
+        "PREFERENCE_SATISFACTION": 15.0,
+        "COMPATIBILITY": 15.0,
+        "SHARED_POSSIBILITY": 25.0
+      },
+      "weightSum": 100.0,
+      "allowedPurposes": [
+        "ROMANTIC_MATCH",
+        "FRIENDSHIP_MATCH"
+      ],
+      "mayOverrideHardBoundary": false,
+      "mayBypassAuthorization": false,
+      "note": "Research template only. Not a personality label.",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    "P4": {
+      "policyId": "P4",
+      "policyVersion": "P4-illustrative-0.1",
+      "status": "ILLUSTRATIVE_NOT_LOCKED",
+      "weights": {
+        "SIMILARITY": 15.0,
+        "COMPLEMENTARITY": 20.0,
+        "PREFERENCE_SATISFACTION": 15.0,
+        "COMPATIBILITY": 20.0,
+        "SHARED_POSSIBILITY": 30.0
+      },
+      "weightSum": 100.0,
+      "allowedPurposes": [
+        "ROMANTIC_MATCH",
+        "FRIENDSHIP_MATCH"
+      ],
+      "mayOverrideHardBoundary": false,
+      "mayBypassAuthorization": false,
+      "note": "Research template only. Not a personality label.",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    }
+  },
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

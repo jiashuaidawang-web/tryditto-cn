@@ -1,0 +1,148 @@
+{
+  "rankings": {
+    "u40-multi-candidate": {
+      "P1": [
+        {
+          "ownerId": "u40",
+          "candidateId": "u41",
+          "pairId": "u40__u41__ROMANTIC_MATCH",
+          "policyId": "P1",
+          "utilityA": 63.75,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-pref",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 1
+        },
+        {
+          "ownerId": "u40",
+          "candidateId": "u43",
+          "pairId": "u40__u43__ROMANTIC_MATCH",
+          "policyId": "P1",
+          "utilityA": 56.9,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-sim",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 2
+        },
+        {
+          "ownerId": "u40",
+          "candidateId": "u42",
+          "pairId": "u40__u42__ROMANTIC_MATCH",
+          "policyId": "P1",
+          "utilityA": 52.0,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-comp",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 3
+        }
+      ],
+      "P2": [
+        {
+          "ownerId": "u40",
+          "candidateId": "u43",
+          "pairId": "u40__u43__ROMANTIC_MATCH",
+          "policyId": "P2",
+          "utilityA": 67.3,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-sim",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 1
+        },
+        {
+          "ownerId": "u40",
+          "candidateId": "u42",
+          "pairId": "u40__u42__ROMANTIC_MATCH",
+          "policyId": "P2",
+          "utilityA": 51.5,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-comp",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 2
+        },
+        {
+          "ownerId": "u40",
+          "candidateId": "u41",
+          "pairId": "u40__u41__ROMANTIC_MATCH",
+          "policyId": "P2",
+          "utilityA": 50.0,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-pref",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 3
+        }
+      ],
+      "P3": [
+        {
+          "ownerId": "u40",
+          "candidateId": "u42",
+          "pairId": "u40__u42__ROMANTIC_MATCH",
+          "policyId": "P3",
+          "utilityA": 73.5,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-comp",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 1
+        },
+        {
+          "ownerId": "u40",
+          "candidateId": "u43",
+          "pairId": "u40__u43__ROMANTIC_MATCH",
+          "policyId": "P3",
+          "utilityA": 49.2,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-sim",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 2
+        },
+        {
+          "ownerId": "u40",
+          "candidateId": "u41",
+          "pairId": "u40__u41__ROMANTIC_MATCH",
+          "policyId": "P3",
+          "utilityA": 41.25,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-pref",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 3
+        }
+      ],
+      "P4": [
+        {
+          "ownerId": "u40",
+          "candidateId": "u42",
+          "pairId": "u40__u42__ROMANTIC_MATCH",
+          "policyId": "P4",
+          "utilityA": 68.25,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-comp",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 1
+        },
+        {
+          "ownerId": "u40",
+          "candidateId": "u43",
+          "pairId": "u40__u43__ROMANTIC_MATCH",
+          "policyId": "P4",
+          "utilityA": 53.05,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-sim",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 2
+        },
+        {
+          "ownerId": "u40",
+          "candidateId": "u41",
+          "pairId": "u40__u41__ROMANTIC_MATCH",
+          "policyId": "P4",
+          "utilityA": 42.25,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-pref",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 3
+        }
+      ]
+    }
+  },
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

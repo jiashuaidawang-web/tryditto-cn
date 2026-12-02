@@ -1,20 +1,22 @@
 # B05 Experiment Protocol Draft
 
-版本：`b05-experiment-protocol-draft-0.1`  
+版本：`b05-experiment-protocol-draft-0.2`  
 日期：`2026-12-02`  
-状态：`DRAFT` / `NOT_EXECUTED`  
-批准执行：`false`。本轮外部模型调用：`0`。  
+状态：`B05-01_EXECUTED` / `B05-02_NOT_EXECUTED` / `B05-03_NOT_EXECUTED`  
+B05-01 已批准并离线执行（见 `B05-01-EXPERIMENT-PROTOCOL.md`，run `b05-01-20261202T040000Z`）。B05-02/B05-03 仍未批准执行。本轮外部模型调用：`0`。  
 不修改生产 Java，不改 `WeekRunner`、`Scorer`、`MatchingSolver`、`Blossom`，不改历史 Flyway 与已冻结 B04 运行产物。
 
 ```
 {
-  "approvedForExecution": false,
+  "approvedForExecution": {"B05-01": true, "B05-02": false, "B05-03": false},
   "externalModelCallsThisRound": 0,
   "formalB05OptimizerExecution": false,
   "b06Experiments": false,
   "modelTraining": false,
   "productionCodeChanges": false,
-  "arms": ["B05-01", "B05-02", "B05-03"]
+  "arms": ["B05-01", "B05-02", "B05-03"],
+  "imbalanceLambdaExecuted": 0.25,
+  "defaultArmCandidate": "HARMONIC"
 }
 ```
 

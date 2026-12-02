@@ -1,0 +1,273 @@
+{
+  "runId": "b05-01-20261202T040000Z",
+  "runDir": "datasets/b05-01/runs/b05-01-20261202T040000Z",
+  "pairCount": 24,
+  "directionCount": 48,
+  "researchEligibleEdgesDefaultArm": 4,
+  "rankings": {
+    "u40-multi-candidate": {
+      "P1": [
+        {
+          "ownerId": "u40",
+          "candidateId": "u41",
+          "pairId": "u40__u41__ROMANTIC_MATCH",
+          "policyId": "P1",
+          "utilityA": 63.75,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-pref",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 1
+        },
+        {
+          "ownerId": "u40",
+          "candidateId": "u43",
+          "pairId": "u40__u43__ROMANTIC_MATCH",
+          "policyId": "P1",
+          "utilityA": 56.9,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-sim",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 2
+        },
+        {
+          "ownerId": "u40",
+          "candidateId": "u42",
+          "pairId": "u40__u42__ROMANTIC_MATCH",
+          "policyId": "P1",
+          "utilityA": 52.0,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-comp",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 3
+        }
+      ],
+      "P2": [
+        {
+          "ownerId": "u40",
+          "candidateId": "u43",
+          "pairId": "u40__u43__ROMANTIC_MATCH",
+          "policyId": "P2",
+          "utilityA": 67.3,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-sim",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 1
+        },
+        {
+          "ownerId": "u40",
+          "candidateId": "u42",
+          "pairId": "u40__u42__ROMANTIC_MATCH",
+          "policyId": "P2",
+          "utilityA": 51.5,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-comp",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 2
+        },
+        {
+          "ownerId": "u40",
+          "candidateId": "u41",
+          "pairId": "u40__u41__ROMANTIC_MATCH",
+          "policyId": "P2",
+          "utilityA": 50.0,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-pref",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 3
+        }
+      ],
+      "P3": [
+        {
+          "ownerId": "u40",
+          "candidateId": "u42",
+          "pairId": "u40__u42__ROMANTIC_MATCH",
+          "policyId": "P3",
+          "utilityA": 73.5,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-comp",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 1
+        },
+        {
+          "ownerId": "u40",
+          "candidateId": "u43",
+          "pairId": "u40__u43__ROMANTIC_MATCH",
+          "policyId": "P3",
+          "utilityA": 49.2,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-sim",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 2
+        },
+        {
+          "ownerId": "u40",
+          "candidateId": "u41",
+          "pairId": "u40__u41__ROMANTIC_MATCH",
+          "policyId": "P3",
+          "utilityA": 41.25,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-pref",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 3
+        }
+      ],
+      "P4": [
+        {
+          "ownerId": "u40",
+          "candidateId": "u42",
+          "pairId": "u40__u42__ROMANTIC_MATCH",
+          "policyId": "P4",
+          "utilityA": 68.25,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-comp",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 1
+        },
+        {
+          "ownerId": "u40",
+          "candidateId": "u43",
+          "pairId": "u40__u43__ROMANTIC_MATCH",
+          "policyId": "P4",
+          "utilityA": 53.05,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-sim",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 2
+        },
+        {
+          "ownerId": "u40",
+          "candidateId": "u41",
+          "pairId": "u40__u41__ROMANTIC_MATCH",
+          "policyId": "P4",
+          "utilityA": 42.25,
+          "utilityStatusA": "KNOWN",
+          "caseId": "rank-cand-pref",
+          "rankingGroup": "u40-multi-candidate",
+          "rank": 3
+        }
+      ]
+    }
+  },
+  "hardBoundaryRescue": [
+    {
+      "policyId": "P1",
+      "decisionCandidateStatus": "INELIGIBLE",
+      "rescued": false
+    },
+    {
+      "policyId": "P2",
+      "decisionCandidateStatus": "INELIGIBLE",
+      "rescued": false
+    },
+    {
+      "policyId": "P3",
+      "decisionCandidateStatus": "INELIGIBLE",
+      "rescued": false
+    },
+    {
+      "policyId": "P4",
+      "decisionCandidateStatus": "INELIGIBLE",
+      "rescued": false
+    }
+  ],
+  "illegalPolicyRejection": [
+    {
+      "label": "NEGATIVE",
+      "rejected": true,
+      "error": "INVALID_WEIGHT:SIMILARITY"
+    },
+    {
+      "label": "MISSING_DIM",
+      "rejected": true,
+      "error": "MISSING_DIMENSIONS:SHARED_POSSIBILITY"
+    },
+    {
+      "label": "EXTRA_DIM",
+      "rejected": true,
+      "error": "UNKNOWN_DIMENSIONS:EXTRA"
+    },
+    {
+      "label": "SUM_50",
+      "rejected": true,
+      "error": "WEIGHT_SUM_INVALID:50.0"
+    }
+  ],
+  "policyChangeCreatesNewRecord": {
+    "originalRecordId": "du__u01__u02__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+    "newRecordId": "du__u01__u02__ROMANTIC_MATCH__A_TO_B__P3-illustrative-0.1",
+    "changed": true,
+    "historicalNotOverwritten": true
+  },
+  "aggregationsSample95_30": {
+    "u": 95,
+    "v": 30,
+    "lambda": 0.25,
+    "arms": {
+      "ARITHMETIC": {
+        "arm": "ARITHMETIC",
+        "pairUtility": 62.5,
+        "status": "KNOWN",
+        "reasonCodes": [],
+        "u": 95,
+        "v": 30,
+        "lambda": null,
+        "formulaStatus": "UNVERIFIED",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "GEOMETRIC": {
+        "arm": "GEOMETRIC",
+        "pairUtility": 53.38539126015655,
+        "status": "KNOWN",
+        "reasonCodes": [],
+        "u": 95,
+        "v": 30,
+        "lambda": null,
+        "formulaStatus": "UNVERIFIED",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "HARMONIC": {
+        "arm": "HARMONIC",
+        "pairUtility": 45.6,
+        "status": "KNOWN",
+        "reasonCodes": [],
+        "u": 95,
+        "v": 30,
+        "lambda": null,
+        "formulaStatus": "UNVERIFIED",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "MIN": {
+        "arm": "MIN",
+        "pairUtility": 30,
+        "status": "KNOWN",
+        "reasonCodes": [],
+        "u": 95,
+        "v": 30,
+        "lambda": null,
+        "formulaStatus": "UNVERIFIED",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "IMBALANCE_PENALTY": {
+        "arm": "IMBALANCE_PENALTY",
+        "pairUtility": 46.25,
+        "status": "KNOWN",
+        "reasonCodes": [],
+        "u": 95,
+        "v": 30,
+        "lambda": 0.25,
+        "formulaStatus": "UNVERIFIED",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      }
+    },
+    "publishesMatch": false,
+    "finalRecommendation": false
+  },
+  "externalModelCalls": 0,
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

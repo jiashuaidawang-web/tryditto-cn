@@ -1,0 +1,1769 @@
+{
+  "results": [
+    {
+      "pairId": "u01__u02__ROMANTIC_MATCH",
+      "caseId": "bi-high",
+      "tags": [
+        "bidirectional_high",
+        "legal"
+      ],
+      "u": 90.0,
+      "v": 88.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 89.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 90.0,
+          "v": 88.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 88.99438184514796,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 90.0,
+          "v": 88.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 88.98876404494382,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 90.0,
+          "v": 88.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 88.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 90.0,
+          "v": 88.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 88.5,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 90.0,
+          "v": 88.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u01__u03__ROMANTIC_MATCH",
+      "caseId": "bi-low",
+      "tags": [
+        "bidirectional_low",
+        "legal"
+      ],
+      "u": 20.0,
+      "v": 18.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 19.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 20.0,
+          "v": 18.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 18.973665961010276,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 20.0,
+          "v": 18.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 18.94736842105263,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 20.0,
+          "v": 18.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 18.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 20.0,
+          "v": 18.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 18.5,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 20.0,
+          "v": 18.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u01__u04__ROMANTIC_MATCH",
+      "caseId": "bi-mid",
+      "tags": [
+        "bidirectional_mid",
+        "legal"
+      ],
+      "u": 55.0,
+      "v": 58.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 56.5,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 55.0,
+          "v": 58.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 56.480084985771754,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 55.0,
+          "v": 58.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 56.46017699115044,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 55.0,
+          "v": 58.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 55.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 55.0,
+          "v": 58.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 55.75,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 55.0,
+          "v": 58.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u05__u06__ROMANTIC_MATCH",
+      "caseId": "one-sided-high",
+      "tags": [
+        "one_sided_high",
+        "imbalance",
+        "legal"
+      ],
+      "u": 95.0,
+      "v": 30.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 62.5,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 95.0,
+          "v": 30.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 53.38539126015655,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 95.0,
+          "v": 30.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 45.6,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 95.0,
+          "v": 30.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 30.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 95.0,
+          "v": 30.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 46.25,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 95.0,
+          "v": 30.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u07__u08__ROMANTIC_MATCH",
+      "caseId": "known-zero",
+      "tags": [
+        "known_zero",
+        "legal"
+      ],
+      "u": 27.5,
+      "v": 60.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 43.75,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 27.5,
+          "v": 60.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 40.620192023179804,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 27.5,
+          "v": 60.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 37.714285714285715,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 27.5,
+          "v": 60.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 27.5,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 27.5,
+          "v": 60.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 35.625,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 27.5,
+          "v": 60.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u09__u10__ROMANTIC_MATCH",
+      "caseId": "one-side-unknown",
+      "tags": [
+        "one_side_unknown"
+      ],
+      "u": 70.0,
+      "v": null,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": 70.0,
+          "v": null,
+          "lambda": null
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": 70.0,
+          "v": null,
+          "lambda": null
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": 70.0,
+          "v": null,
+          "lambda": null
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": 70.0,
+          "v": null,
+          "lambda": null
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": 70.0,
+          "v": null,
+          "lambda": 0.25
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u11__u12__ROMANTIC_MATCH",
+      "caseId": "both-unknown",
+      "tags": [
+        "both_unknown"
+      ],
+      "u": null,
+      "v": null,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": null,
+          "lambda": null
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": null,
+          "lambda": null
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": null,
+          "lambda": null
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": null,
+          "lambda": null
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": null,
+          "lambda": 0.25
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u13__u14__ROMANTIC_MATCH",
+      "caseId": "partial-unknown",
+      "tags": [
+        "partial_unknown"
+      ],
+      "u": null,
+      "v": 65.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": 65.0,
+          "lambda": null
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": 65.0,
+          "lambda": null
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": 65.0,
+          "lambda": null
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": 65.0,
+          "lambda": null
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": 65.0,
+          "lambda": 0.25
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u15__u16__ROMANTIC_MATCH",
+      "caseId": "all-features-unknown-a",
+      "tags": [
+        "all_features_unknown"
+      ],
+      "u": null,
+      "v": 50.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": 50.0,
+          "lambda": null
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": 50.0,
+          "lambda": null
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": 50.0,
+          "lambda": null
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": 50.0,
+          "lambda": null
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": 50.0,
+          "lambda": 0.25
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u17__u18__FRIENDSHIP_MATCH",
+      "caseId": "partial-na",
+      "tags": [
+        "partial_not_applicable",
+        "legal"
+      ],
+      "u": 50.0,
+      "v": 50.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 50.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 50.0,
+          "v": 50.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 50.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 50.0,
+          "v": 50.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 50.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 50.0,
+          "v": 50.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 50.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 50.0,
+          "v": 50.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 50.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 50.0,
+          "v": 50.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u19__u20__ROMANTIC_MATCH",
+      "caseId": "all-na",
+      "tags": [
+        "all_not_applicable"
+      ],
+      "u": null,
+      "v": null,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": null,
+          "lambda": null
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": null,
+          "lambda": null
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": null,
+          "lambda": null
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": null,
+          "lambda": null
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": null,
+          "lambda": 0.25
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u21__u22__ROMANTIC_MATCH",
+      "caseId": "local-conflict",
+      "tags": [
+        "local_conflict"
+      ],
+      "u": null,
+      "v": 70.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": 70.0,
+          "lambda": null
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": 70.0,
+          "lambda": null
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": 70.0,
+          "lambda": null
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": 70.0,
+          "lambda": null
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": null,
+          "status": "UNDEFINED",
+          "reasonCodes": [
+            "DIRECTION_UTILITY_UNDEFINED"
+          ],
+          "u": null,
+          "v": 70.0,
+          "lambda": 0.25
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u23__u24__ROMANTIC_MATCH",
+      "caseId": "hard-boundary",
+      "tags": [
+        "hard_boundary"
+      ],
+      "u": 99.0,
+      "v": 99.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 99.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 99.0,
+          "v": 99.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 99.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 99.0,
+          "v": 99.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 99.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 99.0,
+          "v": 99.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 99.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 99.0,
+          "v": 99.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 99.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 99.0,
+          "v": 99.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u25__u26__ROMANTIC_MATCH",
+      "caseId": "purpose-incompatible",
+      "tags": [
+        "purpose_incompatible"
+      ],
+      "u": 80.0,
+      "v": 80.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 80.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 80.0,
+          "v": 80.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 80.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 80.0,
+          "v": 80.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 80.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 80.0,
+          "v": 80.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 80.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 80.0,
+          "v": 80.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 80.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 80.0,
+          "v": 80.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u27__u28__ROMANTIC_MATCH",
+      "caseId": "consent-revoked",
+      "tags": [
+        "authorization_revoked"
+      ],
+      "u": 80.0,
+      "v": 80.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 80.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 80.0,
+          "v": 80.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 80.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 80.0,
+          "v": 80.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 80.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 80.0,
+          "v": 80.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 80.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 80.0,
+          "v": 80.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 80.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 80.0,
+          "v": 80.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u29__u30__ROMANTIC_MATCH",
+      "caseId": "snapshot-expired",
+      "tags": [
+        "snapshot_expired"
+      ],
+      "u": 80.0,
+      "v": 80.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 80.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 80.0,
+          "v": 80.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 80.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 80.0,
+          "v": 80.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 80.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 80.0,
+          "v": 80.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 80.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 80.0,
+          "v": 80.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 80.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 80.0,
+          "v": 80.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u31__u32__ROMANTIC_MATCH",
+      "caseId": "wrong-direction",
+      "tags": [
+        "wrong_direction"
+      ],
+      "u": 70.0,
+      "v": 70.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 70.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 70.0,
+          "v": 70.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 70.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 70.0,
+          "v": 70.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 70.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 70.0,
+          "v": 70.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 70.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 70.0,
+          "v": 70.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 70.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 70.0,
+          "v": 70.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u33__u34__FRIENDSHIP_MATCH",
+      "caseId": "cross-purpose",
+      "tags": [
+        "cross_purpose_feature"
+      ],
+      "u": 63.5,
+      "v": 70.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 66.75,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 63.5,
+          "v": 70.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 66.67083320313314,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 63.5,
+          "v": 70.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 66.59176029962546,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 63.5,
+          "v": 70.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 63.5,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 63.5,
+          "v": 70.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 65.125,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 63.5,
+          "v": 70.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u40__u41__ROMANTIC_MATCH",
+      "caseId": "rank-cand-pref",
+      "tags": [
+        "ranking_group",
+        "policy_diff",
+        "legal"
+      ],
+      "u": 63.75,
+      "v": 60.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 61.875,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 63.75,
+          "v": 60.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 61.84658438426491,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 63.75,
+          "v": 60.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 61.81818181818182,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 63.75,
+          "v": 60.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 60.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 63.75,
+          "v": 60.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 60.9375,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 63.75,
+          "v": 60.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u40__u42__ROMANTIC_MATCH",
+      "caseId": "rank-cand-comp",
+      "tags": [
+        "ranking_group",
+        "policy_diff",
+        "legal"
+      ],
+      "u": 52.0,
+      "v": 60.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 56.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 52.0,
+          "v": 60.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 55.85696017507576,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 52.0,
+          "v": 60.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 55.714285714285715,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 52.0,
+          "v": 60.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 52.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 52.0,
+          "v": 60.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 54.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 52.0,
+          "v": 60.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u40__u43__ROMANTIC_MATCH",
+      "caseId": "rank-cand-sim",
+      "tags": [
+        "ranking_group",
+        "policy_diff",
+        "legal"
+      ],
+      "u": 56.9,
+      "v": 60.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 58.45,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 56.9,
+          "v": 60.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 58.42944463196617,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 56.9,
+          "v": 60.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 58.40889649272882,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 56.9,
+          "v": 60.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 56.9,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 56.9,
+          "v": 60.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 57.675000000000004,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 56.9,
+          "v": 60.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u50__u51__ROMANTIC_MATCH",
+      "caseId": "stable-tie",
+      "tags": [
+        "stable_tie",
+        "legal"
+      ],
+      "u": 70.0,
+      "v": 70.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 70.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 70.0,
+          "v": 70.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 70.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 70.0,
+          "v": 70.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 70.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 70.0,
+          "v": 70.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 70.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 70.0,
+          "v": 70.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 70.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 70.0,
+          "v": 70.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u60__u61__ROMANTIC_MATCH",
+      "caseId": "e2e-assessment",
+      "tags": [
+        "end_to_end",
+        "assessment_mapping",
+        "legal"
+      ],
+      "u": 81.5,
+      "v": 71.25,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 76.375,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 81.5,
+          "v": 71.25,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 76.20285427725132,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 81.5,
+          "v": 71.25,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 76.03109656301146,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 81.5,
+          "v": 71.25,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 71.25,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 81.5,
+          "v": 71.25,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 73.8125,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 81.5,
+          "v": 71.25,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u70__u71__ROMANTIC_MATCH",
+      "caseId": "threshold-border",
+      "tags": [
+        "threshold_border",
+        "legal"
+      ],
+      "u": 45.0,
+      "v": 45.0,
+      "lambda": 0.25,
+      "arms": {
+        "ARITHMETIC": {
+          "arm": "ARITHMETIC",
+          "pairUtility": 45.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 45.0,
+          "v": 45.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "GEOMETRIC": {
+          "arm": "GEOMETRIC",
+          "pairUtility": 45.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 45.0,
+          "v": 45.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "HARMONIC": {
+          "arm": "HARMONIC",
+          "pairUtility": 45.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 45.0,
+          "v": 45.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "MIN": {
+          "arm": "MIN",
+          "pairUtility": 45.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 45.0,
+          "v": 45.0,
+          "lambda": null,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        },
+        "IMBALANCE_PENALTY": {
+          "arm": "IMBALANCE_PENALTY",
+          "pairUtility": 45.0,
+          "status": "KNOWN",
+          "reasonCodes": [],
+          "u": 45.0,
+          "v": 45.0,
+          "lambda": 0.25,
+          "formulaStatus": "UNVERIFIED",
+          "publishesMatch": false,
+          "finalRecommendation": false
+        }
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

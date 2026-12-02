@@ -1,0 +1,401 @@
+{
+  "audits": [
+    {
+      "pairId": "u01__u02__ROMANTIC_MATCH",
+      "status": "ELIGIBILITY_PASS",
+      "selectable": true,
+      "reasonCodes": [],
+      "receiptId": "rcpt__u01__u02__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "bi-high",
+      "tags": [
+        "bidirectional_high",
+        "legal"
+      ]
+    },
+    {
+      "pairId": "u01__u03__ROMANTIC_MATCH",
+      "status": "ELIGIBILITY_PASS",
+      "selectable": true,
+      "reasonCodes": [],
+      "receiptId": "rcpt__u01__u03__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "bi-low",
+      "tags": [
+        "bidirectional_low",
+        "legal"
+      ]
+    },
+    {
+      "pairId": "u01__u04__ROMANTIC_MATCH",
+      "status": "ELIGIBILITY_PASS",
+      "selectable": true,
+      "reasonCodes": [],
+      "receiptId": "rcpt__u01__u04__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "bi-mid",
+      "tags": [
+        "bidirectional_mid",
+        "legal"
+      ]
+    },
+    {
+      "pairId": "u05__u06__ROMANTIC_MATCH",
+      "status": "ELIGIBILITY_PASS",
+      "selectable": true,
+      "reasonCodes": [],
+      "receiptId": "rcpt__u05__u06__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "one-sided-high",
+      "tags": [
+        "one_sided_high",
+        "imbalance",
+        "legal"
+      ]
+    },
+    {
+      "pairId": "u07__u08__ROMANTIC_MATCH",
+      "status": "ELIGIBILITY_PASS",
+      "selectable": true,
+      "reasonCodes": [],
+      "receiptId": "rcpt__u07__u08__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "known-zero",
+      "tags": [
+        "known_zero",
+        "legal"
+      ]
+    },
+    {
+      "pairId": "u09__u10__ROMANTIC_MATCH",
+      "status": "NEEDS_CLARIFICATION",
+      "selectable": false,
+      "reasonCodes": [
+        "CRITICAL_UNKNOWN_PRESENT"
+      ],
+      "receiptId": "rcpt__u09__u10__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "one-side-unknown",
+      "tags": [
+        "one_side_unknown"
+      ]
+    },
+    {
+      "pairId": "u11__u12__ROMANTIC_MATCH",
+      "status": "ELIGIBILITY_PASS",
+      "selectable": true,
+      "reasonCodes": [],
+      "receiptId": "rcpt__u11__u12__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "both-unknown",
+      "tags": [
+        "both_unknown"
+      ]
+    },
+    {
+      "pairId": "u13__u14__ROMANTIC_MATCH",
+      "status": "NEEDS_CLARIFICATION",
+      "selectable": false,
+      "reasonCodes": [
+        "CRITICAL_UNKNOWN_PRESENT"
+      ],
+      "receiptId": "rcpt__u13__u14__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "partial-unknown",
+      "tags": [
+        "partial_unknown"
+      ]
+    },
+    {
+      "pairId": "u15__u16__ROMANTIC_MATCH",
+      "status": "NEEDS_CLARIFICATION",
+      "selectable": false,
+      "reasonCodes": [
+        "CRITICAL_UNKNOWN_PRESENT"
+      ],
+      "receiptId": "rcpt__u15__u16__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "all-features-unknown-a",
+      "tags": [
+        "all_features_unknown"
+      ]
+    },
+    {
+      "pairId": "u17__u18__FRIENDSHIP_MATCH",
+      "status": "ELIGIBILITY_PASS",
+      "selectable": true,
+      "reasonCodes": [],
+      "receiptId": "rcpt__u17__u18__FRIENDSHIP_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "partial-na",
+      "tags": [
+        "partial_not_applicable",
+        "legal"
+      ]
+    },
+    {
+      "pairId": "u19__u20__ROMANTIC_MATCH",
+      "status": "ELIGIBILITY_PASS",
+      "selectable": true,
+      "reasonCodes": [],
+      "receiptId": "rcpt__u19__u20__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "all-na",
+      "tags": [
+        "all_not_applicable"
+      ]
+    },
+    {
+      "pairId": "u21__u22__ROMANTIC_MATCH",
+      "status": "ELIGIBILITY_PASS",
+      "selectable": true,
+      "reasonCodes": [],
+      "receiptId": "rcpt__u21__u22__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "local-conflict",
+      "tags": [
+        "local_conflict"
+      ]
+    },
+    {
+      "pairId": "u23__u24__ROMANTIC_MATCH",
+      "status": "INELIGIBLE",
+      "selectable": false,
+      "reasonCodes": [
+        "HARD_BOUNDARY"
+      ],
+      "receiptId": "rcpt__u23__u24__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": true,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "hard-boundary",
+      "tags": [
+        "hard_boundary"
+      ]
+    },
+    {
+      "pairId": "u25__u26__ROMANTIC_MATCH",
+      "status": "INELIGIBLE",
+      "selectable": false,
+      "reasonCodes": [
+        "PURPOSE_INCOMPATIBLE"
+      ],
+      "receiptId": "rcpt__u25__u26__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "purpose-incompatible",
+      "tags": [
+        "purpose_incompatible"
+      ]
+    },
+    {
+      "pairId": "u27__u28__ROMANTIC_MATCH",
+      "status": "INELIGIBLE",
+      "selectable": false,
+      "reasonCodes": [
+        "AUTHORIZATION_REVOKED"
+      ],
+      "receiptId": "rcpt__u27__u28__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "consent-revoked",
+      "tags": [
+        "authorization_revoked"
+      ]
+    },
+    {
+      "pairId": "u29__u30__ROMANTIC_MATCH",
+      "status": "INELIGIBLE",
+      "selectable": false,
+      "reasonCodes": [
+        "SNAPSHOT_OR_RECEIPT_EXPIRED"
+      ],
+      "receiptId": "rcpt__u29__u30__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "snapshot-expired",
+      "tags": [
+        "snapshot_expired"
+      ]
+    },
+    {
+      "pairId": "u31__u32__ROMANTIC_MATCH",
+      "status": "INVALID_INPUT",
+      "selectable": false,
+      "reasonCodes": [
+        "WRONG_DIRECTION"
+      ],
+      "receiptId": "rcpt__u31__u32__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "wrong-direction",
+      "tags": [
+        "wrong_direction"
+      ]
+    },
+    {
+      "pairId": "u33__u34__FRIENDSHIP_MATCH",
+      "status": "INELIGIBLE",
+      "selectable": false,
+      "reasonCodes": [
+        "CROSS_PURPOSE_FEATURE"
+      ],
+      "receiptId": "rcpt__u33__u34__FRIENDSHIP_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "cross-purpose",
+      "tags": [
+        "cross_purpose_feature"
+      ]
+    },
+    {
+      "pairId": "u40__u41__ROMANTIC_MATCH",
+      "status": "ELIGIBILITY_PASS",
+      "selectable": true,
+      "reasonCodes": [],
+      "receiptId": "rcpt__u40__u41__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "rank-cand-pref",
+      "tags": [
+        "ranking_group",
+        "policy_diff",
+        "legal"
+      ]
+    },
+    {
+      "pairId": "u40__u42__ROMANTIC_MATCH",
+      "status": "ELIGIBILITY_PASS",
+      "selectable": true,
+      "reasonCodes": [],
+      "receiptId": "rcpt__u40__u42__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "rank-cand-comp",
+      "tags": [
+        "ranking_group",
+        "policy_diff",
+        "legal"
+      ]
+    },
+    {
+      "pairId": "u40__u43__ROMANTIC_MATCH",
+      "status": "ELIGIBILITY_PASS",
+      "selectable": true,
+      "reasonCodes": [],
+      "receiptId": "rcpt__u40__u43__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "rank-cand-sim",
+      "tags": [
+        "ranking_group",
+        "policy_diff",
+        "legal"
+      ]
+    },
+    {
+      "pairId": "u50__u51__ROMANTIC_MATCH",
+      "status": "ELIGIBILITY_PASS",
+      "selectable": true,
+      "reasonCodes": [],
+      "receiptId": "rcpt__u50__u51__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "stable-tie",
+      "tags": [
+        "stable_tie",
+        "legal"
+      ]
+    },
+    {
+      "pairId": "u60__u61__ROMANTIC_MATCH",
+      "status": "ELIGIBILITY_PASS",
+      "selectable": true,
+      "reasonCodes": [],
+      "receiptId": "rcpt__u60__u61__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "e2e-assessment",
+      "tags": [
+        "end_to_end",
+        "assessment_mapping",
+        "legal"
+      ]
+    },
+    {
+      "pairId": "u70__u71__ROMANTIC_MATCH",
+      "status": "ELIGIBILITY_PASS",
+      "selectable": true,
+      "reasonCodes": [],
+      "receiptId": "rcpt__u70__u71__ROMANTIC_MATCH",
+      "formulaOnly": false,
+      "hardBoundaryConflict": false,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "caseId": "threshold-border",
+      "tags": [
+        "threshold_border",
+        "legal"
+      ]
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

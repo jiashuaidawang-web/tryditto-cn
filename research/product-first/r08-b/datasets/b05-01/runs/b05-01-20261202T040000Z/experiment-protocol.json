@@ -1,0 +1,26 @@
+{
+  "document": "B05-01-EXPERIMENT-PROTOCOL",
+  "runId": "b05-01-20261202T040000Z",
+  "approvedForExecution": true,
+  "arm": "B05-01",
+  "externalModelCalls": 0,
+  "formulaStatus": "UNVERIFIED",
+  "imbalanceLambda": 0.25,
+  "directionUtilityMin": 40.0,
+  "pairUtilityMin": 60.0,
+  "defaultAggregationArmCandidate": "HARMONIC",
+  "defaultArmRationale": "Design preference for punishing unilateral low utility; NOT validated product effectiveness.",
+  "pairCount": 24,
+  "directionCount": 48,
+  "hypotheses": [
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "H6"
+  ],
+  "startedAt": "2026-12-02T04:00:00Z",
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

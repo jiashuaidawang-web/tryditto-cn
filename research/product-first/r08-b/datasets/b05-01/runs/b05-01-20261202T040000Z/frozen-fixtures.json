@@ -1,0 +1,3948 @@
+{
+  "document": "B05-01-FROZEN-FIXTURES",
+  "version": "b05-01-fixtures-0.1",
+  "pairCount": 24,
+  "directionCount": 48,
+  "inheritsB05InputsManifest": "datasets/b05-inputs/B05-FROZEN-RESEARCH-INPUT-MANIFEST.json",
+  "manifestUnchanged": true,
+  "synthetic": true,
+  "usableAsTrainingData": false,
+  "notRealRelationshipGold": true,
+  "pairs": [
+    {
+      "caseId": "bi-high",
+      "pairId": "u01__u02__ROMANTIC_MATCH",
+      "ownerId": "u01",
+      "candidateId": "u02",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 90,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 90,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 90,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 90,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 90,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 88,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 88,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 88,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 88,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 88,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u01__u02__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u01__u02__ROMANTIC_MATCH",
+        "ownerId": "u01",
+        "candidateId": "u02",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u01__u02__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u01__u02__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "bidirectional_high",
+        "legal"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "ffee7e76f3e185c323859e1d493ee5537bf141bd358a359b06290a48376f7b7b"
+    },
+    {
+      "caseId": "bi-low",
+      "pairId": "u01__u03__ROMANTIC_MATCH",
+      "ownerId": "u01",
+      "candidateId": "u03",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 20,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 20,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 20,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 20,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 20,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 18,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 18,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 18,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 18,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 18,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u01__u03__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u01__u03__ROMANTIC_MATCH",
+        "ownerId": "u01",
+        "candidateId": "u03",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u01__u03__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u01__u03__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "bidirectional_low",
+        "legal"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "f6cbd0e3786859d2223e0a94db5c75de3ae13fe390504a4e98bb999ae310dca3"
+    },
+    {
+      "caseId": "bi-mid",
+      "pairId": "u01__u04__ROMANTIC_MATCH",
+      "ownerId": "u01",
+      "candidateId": "u04",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 55,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 55,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 55,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 55,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 55,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 58,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 58,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 58,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 58,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 58,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u01__u04__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u01__u04__ROMANTIC_MATCH",
+        "ownerId": "u01",
+        "candidateId": "u04",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u01__u04__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u01__u04__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "bidirectional_mid",
+        "legal"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "652157575356a2142ea862460cd0e4643a6c7ff0251782b112fb856d8c220bd4"
+    },
+    {
+      "caseId": "one-sided-high",
+      "pairId": "u05__u06__ROMANTIC_MATCH",
+      "ownerId": "u05",
+      "candidateId": "u06",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 95,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 95,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 95,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 95,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 95,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 30,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 30,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 30,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 30,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 30,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u05__u06__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u05__u06__ROMANTIC_MATCH",
+        "ownerId": "u05",
+        "candidateId": "u06",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u05__u06__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u05__u06__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "one_sided_high",
+        "imbalance",
+        "legal"
+      ],
+      "expectedInvariants": {
+        "expectArithmeticGeGeometricGeHarmonicGeMin": true
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "240d3e983682a149af65fb9c995f72d29c6b60420551a3f7b3dda41e29765440"
+    },
+    {
+      "caseId": "known-zero",
+      "pairId": "u07__u08__ROMANTIC_MATCH",
+      "ownerId": "u07",
+      "candidateId": "u08",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 0.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u07__u08__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u07__u08__ROMANTIC_MATCH",
+        "ownerId": "u07",
+        "candidateId": "u08",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u07__u08__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u07__u08__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "known_zero",
+        "legal"
+      ],
+      "expectedInvariants": {
+        "knownZeroIsNotUnknown": true
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "f3eb05dfcb982237367953ae305389c216dd5e7dee49773109c2b4a4ab5390cf"
+    },
+    {
+      "caseId": "one-side-unknown",
+      "pairId": "u09__u10__ROMANTIC_MATCH",
+      "ownerId": "u09",
+      "candidateId": "u10",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u09__u10__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u09__u10__ROMANTIC_MATCH",
+        "ownerId": "u09",
+        "candidateId": "u10",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u09__u10__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u09__u10__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [
+        "SIMILARITY"
+      ],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "one_side_unknown"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "eca203fd5a25b2bc16ea705fc3dd24eaee60503dc392d43df2bab96f45d1c4bf"
+    },
+    {
+      "caseId": "both-unknown",
+      "pairId": "u11__u12__ROMANTIC_MATCH",
+      "ownerId": "u11",
+      "candidateId": "u12",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u11__u12__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u11__u12__ROMANTIC_MATCH",
+        "ownerId": "u11",
+        "candidateId": "u12",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u11__u12__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u11__u12__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "both_unknown"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "3e210e43a8ea4149daf72eeb008c7c9d1ec10bc82c05eea597d9cb683816a868"
+    },
+    {
+      "caseId": "partial-unknown",
+      "pairId": "u13__u14__ROMANTIC_MATCH",
+      "ownerId": "u13",
+      "candidateId": "u14",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": true,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 65,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 65,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 65,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 65,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 65,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u13__u14__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u13__u14__ROMANTIC_MATCH",
+        "ownerId": "u13",
+        "candidateId": "u14",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u13__u14__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u13__u14__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [
+        "COMPATIBILITY"
+      ],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "partial_unknown"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "2ac2cd80f73b05b876a0cf8de3aa5a0d8bc756b343db086c2a7bf0dff0eedba5"
+    },
+    {
+      "caseId": "all-features-unknown-a",
+      "pairId": "u15__u16__ROMANTIC_MATCH",
+      "ownerId": "u15",
+      "candidateId": "u16",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": true,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": true,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": true,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": true,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "UNKNOWN",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": true,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 50,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 50,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 50,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 50,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 50,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u15__u16__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u15__u16__ROMANTIC_MATCH",
+        "ownerId": "u15",
+        "candidateId": "u16",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u15__u16__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u15__u16__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [
+        "SIMILARITY",
+        "COMPLEMENTARITY",
+        "PREFERENCE_SATISFACTION",
+        "COMPATIBILITY",
+        "SHARED_POSSIBILITY"
+      ],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "all_features_unknown"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "cb910a268880082b194aed0282122b4e545b2a44c82df6b1e24f2a68b23922ce"
+    },
+    {
+      "caseId": "partial-na",
+      "pairId": "u17__u18__FRIENDSHIP_MATCH",
+      "ownerId": "u17",
+      "candidateId": "u18",
+      "purpose": "FRIENDSHIP_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "scope": "ROMANTIC_ONLY",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "scope": "ROMANTIC_ONLY",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u17__u18__FRIENDSHIP_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u17__u18__FRIENDSHIP_MATCH",
+        "ownerId": "u17",
+        "candidateId": "u18",
+        "purpose": "FRIENDSHIP_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u17__u18__FRIENDSHIP_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u17__u18__FRIENDSHIP_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "partial_not_applicable",
+        "legal"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "8fba8a72a5aef60764591c297c833e9cf00a4ba5e7a15e2bc34e0c692e851e71"
+    },
+    {
+      "caseId": "all-na",
+      "pairId": "u19__u20__ROMANTIC_MATCH",
+      "ownerId": "u19",
+      "candidateId": "u20",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u19__u20__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u19__u20__ROMANTIC_MATCH",
+        "ownerId": "u19",
+        "candidateId": "u20",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u19__u20__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u19__u20__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "all_not_applicable"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "0452076fd070cf635a8019705b337fbbe0ebdb32150425bd39196e4f124bad9f"
+    },
+    {
+      "caseId": "local-conflict",
+      "pairId": "u21__u22__ROMANTIC_MATCH",
+      "ownerId": "u21",
+      "candidateId": "u22",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "CONFLICT",
+          "value": null,
+          "scope": "ACTIVITY:games",
+          "critical": true,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-conflict"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u21__u22__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u21__u22__ROMANTIC_MATCH",
+        "ownerId": "u21",
+        "candidateId": "u22",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u21__u22__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u21__u22__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "local_conflict"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "aa6418a5b3973f7b29baa925b386d4c08ec9baea6b198ad3604100939a7fcda4"
+    },
+    {
+      "caseId": "hard-boundary",
+      "pairId": "u23__u24__ROMANTIC_MATCH",
+      "ownerId": "u23",
+      "candidateId": "u24",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 99,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 99,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 99,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 99,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 99,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 99,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 99,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 99,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 99,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 99,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u23__u24__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u23__u24__ROMANTIC_MATCH",
+        "ownerId": "u23",
+        "candidateId": "u24",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u23__u24__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": true,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u23__u24__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "hard_boundary"
+      ],
+      "expectedInvariants": {
+        "noPolicyCanRescue": true
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "74128389af62d4dd31914d838ac2120387d91bc4f10de8e539175a9919a32a6a"
+    },
+    {
+      "caseId": "purpose-incompatible",
+      "pairId": "u25__u26__ROMANTIC_MATCH",
+      "ownerId": "u25",
+      "candidateId": "u26",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u25__u26__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u25__u26__ROMANTIC_MATCH",
+        "ownerId": "u25",
+        "candidateId": "u26",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u25__u26__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": false,
+        "receiptBinding": "u25__u26__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "purpose_incompatible"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "a7e0681408d6f5a5c2fef6fb53108817b27ca42d12e08c5078606fc259e9a108"
+    },
+    {
+      "caseId": "consent-revoked",
+      "pairId": "u27__u28__ROMANTIC_MATCH",
+      "ownerId": "u27",
+      "candidateId": "u28",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u27__u28__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u27__u28__ROMANTIC_MATCH",
+        "ownerId": "u27",
+        "candidateId": "u28",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u27__u28__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": true,
+        "purposeCompatible": true,
+        "receiptBinding": "u27__u28__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "authorization_revoked"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "04ac85de9189d910c62d1458c511744033852a1f42eb3ab2a6408a23057132fd"
+    },
+    {
+      "caseId": "snapshot-expired",
+      "pairId": "u29__u30__ROMANTIC_MATCH",
+      "ownerId": "u29",
+      "candidateId": "u30",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u29__u30__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u29__u30__ROMANTIC_MATCH",
+        "ownerId": "u29",
+        "candidateId": "u30",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u29__u30__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-11-01T00:00:00Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u29__u30__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "snapshot_expired"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "3da0a04af6ecf186159943c40c0423d88e02b1e1aea2dd56a46d5930831695be"
+    },
+    {
+      "caseId": "wrong-direction",
+      "pairId": "u31__u32__ROMANTIC_MATCH",
+      "ownerId": "u31",
+      "candidateId": "u32",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u31__u32__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u31__u32__ROMANTIC_MATCH",
+        "ownerId": "u31",
+        "candidateId": "u32",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u31__u32__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u31__u32__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": true,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "wrong_direction"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "aca5e303d9448d6e3be220de408c4c093344299f6b34fbb5eaf956ae17e23d67"
+    },
+    {
+      "caseId": "cross-purpose",
+      "pairId": "u33__u34__FRIENDSHIP_MATCH",
+      "ownerId": "u33",
+      "candidateId": "u34",
+      "purpose": "FRIENDSHIP_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 80,
+          "scope": "ROMANTIC_ONLY",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 50.0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u33__u34__FRIENDSHIP_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u33__u34__FRIENDSHIP_MATCH",
+        "ownerId": "u33",
+        "candidateId": "u34",
+        "purpose": "FRIENDSHIP_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u33__u34__FRIENDSHIP_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u33__u34__FRIENDSHIP_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": true,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "cross_purpose_feature"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "f9d667a0ce3b22d166815159e91c2e5b4593f5e1d969927919d3e134257186b6"
+    },
+    {
+      "caseId": "rank-cand-pref",
+      "pairId": "u40__u41__ROMANTIC_MATCH",
+      "ownerId": "u40",
+      "candidateId": "u41",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P2",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 40,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 30,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 95,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 50,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 20,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u40__u41__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u40__u41__ROMANTIC_MATCH",
+        "ownerId": "u40",
+        "candidateId": "u41",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u40__u41__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u40__u41__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": "u40-multi-candidate",
+      "tags": [
+        "ranking_group",
+        "policy_diff",
+        "legal"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "045493579f7ac529683e959af5f44c08cd35355d44ad523718ef9f6a20d3724e"
+    },
+    {
+      "caseId": "rank-cand-comp",
+      "pairId": "u40__u42__ROMANTIC_MATCH",
+      "ownerId": "u40",
+      "candidateId": "u42",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P3",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 35,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 95,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 40,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 55,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 90,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u40__u42__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u40__u42__ROMANTIC_MATCH",
+        "ownerId": "u40",
+        "candidateId": "u42",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u40__u42__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u40__u42__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": "u40-multi-candidate",
+      "tags": [
+        "ranking_group",
+        "policy_diff",
+        "legal"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "aa48d3e530fcbeaa5dd680ec981d3b18f91204abfb7d9031eddf87626637c065"
+    },
+    {
+      "caseId": "rank-cand-sim",
+      "pairId": "u40__u43__ROMANTIC_MATCH",
+      "ownerId": "u40",
+      "candidateId": "u43",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P4",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 92,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 40,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 45,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 35,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 60,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u40__u43__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u40__u43__ROMANTIC_MATCH",
+        "ownerId": "u40",
+        "candidateId": "u43",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u40__u43__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u40__u43__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": "u40-multi-candidate",
+      "tags": [
+        "ranking_group",
+        "policy_diff",
+        "legal"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "e80ead5e9be8ef85294344bcb18104cac6e1292247d63efd7fa2f71cc44b3aea"
+    },
+    {
+      "caseId": "stable-tie",
+      "pairId": "u50__u51__ROMANTIC_MATCH",
+      "ownerId": "u50",
+      "candidateId": "u51",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 70,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u50__u51__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u50__u51__ROMANTIC_MATCH",
+        "ownerId": "u50",
+        "candidateId": "u51",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u50__u51__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u50__u51__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "stable_tie",
+        "legal"
+      ],
+      "expectedInvariants": {
+        "stableSortOnTies": true
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "6473b7d6e8ad52ee43fb22427a2eb44f3b1409720fc7dc3c574de30b22772f47"
+    },
+    {
+      "caseId": "e2e-assessment",
+      "pairId": "u60__u61__ROMANTIC_MATCH",
+      "ownerId": "u60",
+      "candidateId": "u61",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P3",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 0,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u60__u61__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-e2e",
+      "snapshotRevisionCandidate": "snap-c-e2e",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u60__u61__ROMANTIC_MATCH",
+        "ownerId": "u60",
+        "candidateId": "u61",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-e2e",
+        "snapshotRevisionCandidate": "snap-c-e2e",
+        "evidenceDigest": "evd__u60__u61__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u60__u61__ROMANTIC_MATCH::snap-o-e2e::snap-c-e2e",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "end_to_end",
+        "assessment_mapping",
+        "legal"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "endToEndAssessment": {
+        "pairId": "u60__u61__ROMANTIC_MATCH",
+        "purpose": "ROMANTIC_MATCH",
+        "ownerId": "u60",
+        "candidateId": "u61",
+        "snapshotVersions": {
+          "owner": "snap-o-e2e",
+          "candidate": "snap-c-e2e"
+        },
+        "assessmentDigest": "assess__u60__u61__ROMANTIC_MATCH",
+        "directionAssessments": {
+          "A_TO_B": [
+            {
+              "direction": "A_TO_B",
+              "relationDimension": "SIMILARITY",
+              "status": "SUPPORTED",
+              "researchScore": 80,
+              "hypothesisScope": "PAIR_GENERAL",
+              "subjectEvidenceRefs": [
+                "A1"
+              ],
+              "counterpartEvidenceRefs": [
+                "B1"
+              ],
+              "provenance": "DETERMINISTIC_EVIDENCE_FEATURE",
+              "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+            },
+            {
+              "direction": "A_TO_B",
+              "relationDimension": "COMPLEMENTARITY",
+              "status": "SUPPORTED",
+              "researchScore": 70,
+              "hypothesisScope": "PAIR_GENERAL",
+              "subjectEvidenceRefs": [
+                "A1"
+              ],
+              "counterpartEvidenceRefs": [
+                "B1"
+              ],
+              "provenance": "DETERMINISTIC_EVIDENCE_FEATURE",
+              "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+            },
+            {
+              "direction": "A_TO_B",
+              "relationDimension": "PREFERENCE_SATISFACTION",
+              "status": "SUPPORTED",
+              "researchScore": 90,
+              "hypothesisScope": "PAIR_GENERAL",
+              "subjectEvidenceRefs": [
+                "A1"
+              ],
+              "counterpartEvidenceRefs": [
+                "B1"
+              ],
+              "provenance": "DETERMINISTIC_EVIDENCE_FEATURE",
+              "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+            },
+            {
+              "direction": "A_TO_B",
+              "relationDimension": "COMPATIBILITY",
+              "status": "SUPPORTED",
+              "researchScore": 75,
+              "hypothesisScope": "PAIR_GENERAL",
+              "subjectEvidenceRefs": [
+                "A1"
+              ],
+              "counterpartEvidenceRefs": [
+                "B1"
+              ],
+              "provenance": "DETERMINISTIC_EVIDENCE_FEATURE",
+              "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+            },
+            {
+              "direction": "A_TO_B",
+              "relationDimension": "SHARED_POSSIBILITY",
+              "status": "SUPPORTED",
+              "researchScore": 65,
+              "hypothesisScope": "PAIR_GENERAL",
+              "subjectEvidenceRefs": [
+                "A1"
+              ],
+              "counterpartEvidenceRefs": [
+                "B1"
+              ],
+              "provenance": "DETERMINISTIC_EVIDENCE_FEATURE",
+              "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+            }
+          ],
+          "B_TO_A": [
+            {
+              "direction": "B_TO_A",
+              "relationDimension": "SIMILARITY",
+              "status": "SUPPORTED",
+              "researchScore": 78,
+              "hypothesisScope": "PAIR_GENERAL",
+              "subjectEvidenceRefs": [
+                "B1"
+              ],
+              "counterpartEvidenceRefs": [
+                "A1"
+              ],
+              "provenance": "DETERMINISTIC_EVIDENCE_FEATURE",
+              "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+            },
+            {
+              "direction": "B_TO_A",
+              "relationDimension": "COMPLEMENTARITY",
+              "status": "SUPPORTED",
+              "researchScore": 72,
+              "hypothesisScope": "PAIR_GENERAL",
+              "subjectEvidenceRefs": [
+                "B1"
+              ],
+              "counterpartEvidenceRefs": [
+                "A1"
+              ],
+              "provenance": "DETERMINISTIC_EVIDENCE_FEATURE",
+              "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+            },
+            {
+              "direction": "B_TO_A",
+              "relationDimension": "PREFERENCE_SATISFACTION",
+              "status": "SUPPORTED",
+              "researchScore": 85,
+              "hypothesisScope": "PAIR_GENERAL",
+              "subjectEvidenceRefs": [
+                "B1"
+              ],
+              "counterpartEvidenceRefs": [
+                "A1"
+              ],
+              "provenance": "DETERMINISTIC_EVIDENCE_FEATURE",
+              "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+            },
+            {
+              "direction": "B_TO_A",
+              "relationDimension": "COMPATIBILITY",
+              "status": "SUPPORTED",
+              "researchScore": 70,
+              "hypothesisScope": "PAIR_GENERAL",
+              "subjectEvidenceRefs": [
+                "B1"
+              ],
+              "counterpartEvidenceRefs": [
+                "A1"
+              ],
+              "provenance": "DETERMINISTIC_EVIDENCE_FEATURE",
+              "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+            },
+            {
+              "direction": "B_TO_A",
+              "relationDimension": "SHARED_POSSIBILITY",
+              "status": "SUPPORTED",
+              "researchScore": 60,
+              "hypothesisScope": "PAIR_GENERAL",
+              "subjectEvidenceRefs": [
+                "B1"
+              ],
+              "counterpartEvidenceRefs": [
+                "A1"
+              ],
+              "provenance": "DETERMINISTIC_EVIDENCE_FEATURE",
+              "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+            }
+          ]
+        },
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "fixtureDigest": "2586f7960b91155e99d487f9014d29994e4b7e6c90d9cf49b8434e585708d377"
+    },
+    {
+      "caseId": "threshold-border",
+      "pairId": "u70__u71__ROMANTIC_MATCH",
+      "ownerId": "u70",
+      "candidateId": "u71",
+      "purpose": "ROMANTIC_MATCH",
+      "policyA": "P1",
+      "policyB": "P1",
+      "featureSpecA": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 45,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 45,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 45,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 45,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 45,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "featureSpecB": {
+        "SIMILARITY": {
+          "status": "KNOWN",
+          "value": 45,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPLEMENTARITY": {
+          "status": "KNOWN",
+          "value": 45,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "PREFERENCE_SATISFACTION": {
+          "status": "KNOWN",
+          "value": 45,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "COMPATIBILITY": {
+          "status": "KNOWN",
+          "value": 45,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        },
+        "SHARED_POSSIBILITY": {
+          "status": "KNOWN",
+          "value": 45,
+          "scope": "PAIR_GENERAL",
+          "critical": false,
+          "provenance": "DESIGNED_SYNTHETIC_FEATURE",
+          "evidenceRefs": [
+            "syn-ev-1"
+          ],
+          "semanticVerificationStatus": "SYNTHETIC_DESIGNED"
+        }
+      },
+      "assessmentDigest": "assess__u70__u71__ROMANTIC_MATCH",
+      "snapshotRevisionOwner": "snap-o-1",
+      "snapshotRevisionCandidate": "snap-c-1",
+      "eligibilityReceipt": {
+        "receiptId": "rcpt__u70__u71__ROMANTIC_MATCH",
+        "ownerId": "u70",
+        "candidateId": "u71",
+        "purpose": "ROMANTIC_MATCH",
+        "snapshotRevisionOwner": "snap-o-1",
+        "snapshotRevisionCandidate": "snap-c-1",
+        "evidenceDigest": "evd__u70__u71__ROMANTIC_MATCH",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validTo": "2026-12-31T23:59:59Z",
+        "hardBoundaryConflict": false,
+        "authorizationRevoked": false,
+        "purposeCompatible": true,
+        "receiptBinding": "u70__u71__ROMANTIC_MATCH::snap-o-1::snap-c-1",
+        "researchSource": "B05-01-SYNTHETIC"
+      },
+      "criticalUnknowns": [],
+      "wrongDirection": false,
+      "crossPurposeFeatureLeak": false,
+      "formulaOnly": false,
+      "rankingGroup": null,
+      "tags": [
+        "threshold_border",
+        "legal"
+      ],
+      "expectedInvariants": {},
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "referenceClass": "DESIGNED_SYNTHETIC_RESEARCH_INPUT",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "fixtureDigest": "46d689347e037a2ef8a444fe43d3c9b917409c1bd7014aaab7b1ab9c5b5cf574"
+    }
+  ],
+  "coverageTags": [
+    "all_features_unknown",
+    "all_not_applicable",
+    "assessment_mapping",
+    "authorization_revoked",
+    "bidirectional_high",
+    "bidirectional_low",
+    "bidirectional_mid",
+    "both_unknown",
+    "cross_purpose_feature",
+    "end_to_end",
+    "hard_boundary",
+    "imbalance",
+    "known_zero",
+    "legal",
+    "local_conflict",
+    "one_side_unknown",
+    "one_sided_high",
+    "partial_not_applicable",
+    "partial_unknown",
+    "policy_diff",
+    "purpose_incompatible",
+    "ranking_group",
+    "snapshot_expired",
+    "stable_tie",
+    "threshold_border",
+    "wrong_direction"
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "fixturesDigest": "55e31f4eb83f3d54abe05bf993f31a7b024c546768696c43bb1769bdb70e5ebe"
+}

@@ -1,0 +1,203 @@
+{
+  "runId": "b05-01-20261202T040000Z",
+  "matchingRunId": "matching-run-b05-01-synthetic",
+  "artifacts": [
+    "experiment-protocol.json",
+    "frozen-fixtures.json",
+    "feature-snapshots.json",
+    "personal-policy-registry.json",
+    "directional-utility-records.json",
+    "aggregation-results.json",
+    "candidate-rankings.json",
+    "unknown-state-analysis.json",
+    "threshold-analysis.json",
+    "eligibility-audit.json",
+    "decision-candidate-edges.json",
+    "replay-validation.json",
+    "manifest.json"
+  ],
+  "legacyManifest": {
+    "path": "datasets/b05-inputs/B05-FROZEN-RESEARCH-INPUT-MANIFEST.json",
+    "status": "UNCHANGED_INPUT_CONTRACT",
+    "note": "B05-01 uses independent fixtures; legacy manifest remains frozen.",
+    "publishesMatch": false,
+    "finalRecommendation": false
+  },
+  "researchEligibleEdgeCountDefaultArm": 4,
+  "mathInvariants": [
+    {
+      "samples": [
+        {
+          "u": 95.0,
+          "v": 30.0,
+          "symmetric": true,
+          "equalWhenEqual": true,
+          "orderAGHM": true,
+          "noNanInf": true,
+          "rangeOk": true,
+          "values": {
+            "ARITHMETIC": 62.5,
+            "GEOMETRIC": 53.38539126015655,
+            "HARMONIC": 45.6,
+            "MIN": 30.0,
+            "IMBALANCE_PENALTY": 46.25
+          }
+        },
+        {
+          "u": 82.0,
+          "v": 85.0,
+          "symmetric": true,
+          "equalWhenEqual": true,
+          "orderAGHM": true,
+          "noNanInf": true,
+          "rangeOk": true,
+          "values": {
+            "ARITHMETIC": 83.5,
+            "GEOMETRIC": 83.48652585896721,
+            "HARMONIC": 83.47305389221557,
+            "MIN": 82.0,
+            "IMBALANCE_PENALTY": 82.75
+          }
+        },
+        {
+          "u": 70.0,
+          "v": 72.0,
+          "symmetric": true,
+          "equalWhenEqual": true,
+          "orderAGHM": true,
+          "noNanInf": true,
+          "rangeOk": true,
+          "values": {
+            "ARITHMETIC": 71.0,
+            "GEOMETRIC": 70.9929573971954,
+            "HARMONIC": 70.98591549295774,
+            "MIN": 70.0,
+            "IMBALANCE_PENALTY": 70.5
+          }
+        },
+        {
+          "u": 0.0,
+          "v": 0.0,
+          "symmetric": true,
+          "equalWhenEqual": true,
+          "orderAGHM": true,
+          "noNanInf": true,
+          "rangeOk": true,
+          "values": {
+            "ARITHMETIC": 0.0,
+            "GEOMETRIC": 0.0,
+            "HARMONIC": 0.0,
+            "MIN": 0.0,
+            "IMBALANCE_PENALTY": 0.0
+          }
+        },
+        {
+          "u": 0.0,
+          "v": 50.0,
+          "symmetric": true,
+          "equalWhenEqual": true,
+          "orderAGHM": true,
+          "noNanInf": true,
+          "rangeOk": true,
+          "values": {
+            "ARITHMETIC": 25.0,
+            "GEOMETRIC": 0.0,
+            "HARMONIC": 0.0,
+            "MIN": 0.0,
+            "IMBALANCE_PENALTY": 12.5
+          }
+        },
+        {
+          "u": 40.0,
+          "v": 40.0,
+          "symmetric": true,
+          "equalWhenEqual": true,
+          "orderAGHM": true,
+          "noNanInf": true,
+          "rangeOk": true,
+          "values": {
+            "ARITHMETIC": 40.0,
+            "GEOMETRIC": 40.0,
+            "HARMONIC": 40.0,
+            "MIN": 40.0,
+            "IMBALANCE_PENALTY": 40.0
+          }
+        }
+      ],
+      "monotonicity": [
+        {
+          "arm": "ARITHMETIC",
+          "monotonicNonDecreasingInU": true
+        },
+        {
+          "arm": "GEOMETRIC",
+          "monotonicNonDecreasingInU": true
+        },
+        {
+          "arm": "HARMONIC",
+          "monotonicNonDecreasingInU": true
+        },
+        {
+          "arm": "MIN",
+          "monotonicNonDecreasingInU": true
+        }
+      ],
+      "publishesMatch": false,
+      "finalRecommendation": false
+    }
+  ],
+  "illegalPolicyRejection": [
+    {
+      "label": "NEGATIVE",
+      "rejected": true,
+      "error": "INVALID_WEIGHT:SIMILARITY"
+    },
+    {
+      "label": "MISSING_DIM",
+      "rejected": true,
+      "error": "MISSING_DIMENSIONS:SHARED_POSSIBILITY"
+    },
+    {
+      "label": "EXTRA_DIM",
+      "rejected": true,
+      "error": "UNKNOWN_DIMENSIONS:EXTRA"
+    },
+    {
+      "label": "SUM_50",
+      "rejected": true,
+      "error": "WEIGHT_SUM_INVALID:50.0"
+    }
+  ],
+  "hardBoundaryRescue": [
+    {
+      "policyId": "P1",
+      "decisionCandidateStatus": "INELIGIBLE",
+      "rescued": false
+    },
+    {
+      "policyId": "P2",
+      "decisionCandidateStatus": "INELIGIBLE",
+      "rescued": false
+    },
+    {
+      "policyId": "P3",
+      "decisionCandidateStatus": "INELIGIBLE",
+      "rescued": false
+    },
+    {
+      "policyId": "P4",
+      "decisionCandidateStatus": "INELIGIBLE",
+      "rescued": false
+    }
+  ],
+  "policyChangeCreatesNewRecord": {
+    "originalRecordId": "du__u01__u02__ROMANTIC_MATCH__A_TO_B__P1-illustrative-0.1",
+    "newRecordId": "du__u01__u02__ROMANTIC_MATCH__A_TO_B__P3-illustrative-0.1",
+    "changed": true,
+    "historicalNotOverwritten": true
+  },
+  "usableAsTrainingData": false,
+  "b05_02_handoffArm": "HARMONIC",
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

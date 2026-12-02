@@ -1,0 +1,1088 @@
+{
+  "rows": [
+    {
+      "pairId": "u01__u02__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 90.0,
+      "utilityB": 88.0,
+      "pairUtility": 89.0
+    },
+    {
+      "pairId": "u01__u02__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 90.0,
+      "utilityB": 88.0,
+      "pairUtility": 88.99438184514796
+    },
+    {
+      "pairId": "u01__u02__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 90.0,
+      "utilityB": 88.0,
+      "pairUtility": 88.98876404494382
+    },
+    {
+      "pairId": "u01__u02__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 90.0,
+      "utilityB": 88.0,
+      "pairUtility": 88.0
+    },
+    {
+      "pairId": "u01__u02__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 90.0,
+      "utilityB": 88.0,
+      "pairUtility": 88.5
+    },
+    {
+      "pairId": "u01__u03__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 20.0,
+      "utilityB": 18.0,
+      "pairUtility": 19.0
+    },
+    {
+      "pairId": "u01__u03__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 20.0,
+      "utilityB": 18.0,
+      "pairUtility": 18.973665961010276
+    },
+    {
+      "pairId": "u01__u03__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 20.0,
+      "utilityB": 18.0,
+      "pairUtility": 18.94736842105263
+    },
+    {
+      "pairId": "u01__u03__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 20.0,
+      "utilityB": 18.0,
+      "pairUtility": 18.0
+    },
+    {
+      "pairId": "u01__u03__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 20.0,
+      "utilityB": 18.0,
+      "pairUtility": 18.5
+    },
+    {
+      "pairId": "u01__u04__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 55.0,
+      "utilityB": 58.0,
+      "pairUtility": 56.5
+    },
+    {
+      "pairId": "u01__u04__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 55.0,
+      "utilityB": 58.0,
+      "pairUtility": 56.480084985771754
+    },
+    {
+      "pairId": "u01__u04__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 55.0,
+      "utilityB": 58.0,
+      "pairUtility": 56.46017699115044
+    },
+    {
+      "pairId": "u01__u04__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 55.0,
+      "utilityB": 58.0,
+      "pairUtility": 55.0
+    },
+    {
+      "pairId": "u01__u04__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 55.0,
+      "utilityB": 58.0,
+      "pairUtility": 55.75
+    },
+    {
+      "pairId": "u05__u06__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 95.0,
+      "utilityB": 30.0,
+      "pairUtility": 62.5
+    },
+    {
+      "pairId": "u05__u06__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 95.0,
+      "utilityB": 30.0,
+      "pairUtility": 53.38539126015655
+    },
+    {
+      "pairId": "u05__u06__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 95.0,
+      "utilityB": 30.0,
+      "pairUtility": 45.6
+    },
+    {
+      "pairId": "u05__u06__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 95.0,
+      "utilityB": 30.0,
+      "pairUtility": 30.0
+    },
+    {
+      "pairId": "u05__u06__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 95.0,
+      "utilityB": 30.0,
+      "pairUtility": 46.25
+    },
+    {
+      "pairId": "u07__u08__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 27.5,
+      "utilityB": 60.0,
+      "pairUtility": 43.75
+    },
+    {
+      "pairId": "u07__u08__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 27.5,
+      "utilityB": 60.0,
+      "pairUtility": 40.620192023179804
+    },
+    {
+      "pairId": "u07__u08__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 27.5,
+      "utilityB": 60.0,
+      "pairUtility": 37.714285714285715
+    },
+    {
+      "pairId": "u07__u08__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 27.5,
+      "utilityB": 60.0,
+      "pairUtility": 27.5
+    },
+    {
+      "pairId": "u07__u08__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 27.5,
+      "utilityB": 60.0,
+      "pairUtility": 35.625
+    },
+    {
+      "pairId": "u09__u10__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": 70.0,
+      "utilityB": null,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u09__u10__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": 70.0,
+      "utilityB": null,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u09__u10__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": 70.0,
+      "utilityB": null,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u09__u10__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": 70.0,
+      "utilityB": null,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u09__u10__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": 70.0,
+      "utilityB": null,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u11__u12__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "INSUFFICIENT_EVIDENCE",
+      "eligibilityOnlyStatus": "INSUFFICIENT_EVIDENCE",
+      "utilityA": null,
+      "utilityB": null,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u11__u12__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "INSUFFICIENT_EVIDENCE",
+      "eligibilityOnlyStatus": "INSUFFICIENT_EVIDENCE",
+      "utilityA": null,
+      "utilityB": null,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u11__u12__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "INSUFFICIENT_EVIDENCE",
+      "eligibilityOnlyStatus": "INSUFFICIENT_EVIDENCE",
+      "utilityA": null,
+      "utilityB": null,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u11__u12__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "INSUFFICIENT_EVIDENCE",
+      "eligibilityOnlyStatus": "INSUFFICIENT_EVIDENCE",
+      "utilityA": null,
+      "utilityB": null,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u11__u12__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "INSUFFICIENT_EVIDENCE",
+      "eligibilityOnlyStatus": "INSUFFICIENT_EVIDENCE",
+      "utilityA": null,
+      "utilityB": null,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u13__u14__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": null,
+      "utilityB": 65.0,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u13__u14__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": null,
+      "utilityB": 65.0,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u13__u14__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": null,
+      "utilityB": 65.0,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u13__u14__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": null,
+      "utilityB": 65.0,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u13__u14__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": null,
+      "utilityB": 65.0,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u15__u16__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": null,
+      "utilityB": 50.0,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u15__u16__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": null,
+      "utilityB": 50.0,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u15__u16__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": null,
+      "utilityB": 50.0,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u15__u16__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": null,
+      "utilityB": 50.0,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u15__u16__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": null,
+      "utilityB": 50.0,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u17__u18__FRIENDSHIP_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 50.0,
+      "utilityB": 50.0,
+      "pairUtility": 50.0
+    },
+    {
+      "pairId": "u17__u18__FRIENDSHIP_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 50.0,
+      "utilityB": 50.0,
+      "pairUtility": 50.0
+    },
+    {
+      "pairId": "u17__u18__FRIENDSHIP_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 50.0,
+      "utilityB": 50.0,
+      "pairUtility": 50.0
+    },
+    {
+      "pairId": "u17__u18__FRIENDSHIP_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 50.0,
+      "utilityB": 50.0,
+      "pairUtility": 50.0
+    },
+    {
+      "pairId": "u17__u18__FRIENDSHIP_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 50.0,
+      "utilityB": 50.0,
+      "pairUtility": 50.0
+    },
+    {
+      "pairId": "u19__u20__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "INSUFFICIENT_EVIDENCE",
+      "eligibilityOnlyStatus": "INSUFFICIENT_EVIDENCE",
+      "utilityA": null,
+      "utilityB": null,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u19__u20__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "INSUFFICIENT_EVIDENCE",
+      "eligibilityOnlyStatus": "INSUFFICIENT_EVIDENCE",
+      "utilityA": null,
+      "utilityB": null,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u19__u20__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "INSUFFICIENT_EVIDENCE",
+      "eligibilityOnlyStatus": "INSUFFICIENT_EVIDENCE",
+      "utilityA": null,
+      "utilityB": null,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u19__u20__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "INSUFFICIENT_EVIDENCE",
+      "eligibilityOnlyStatus": "INSUFFICIENT_EVIDENCE",
+      "utilityA": null,
+      "utilityB": null,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u19__u20__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "INSUFFICIENT_EVIDENCE",
+      "eligibilityOnlyStatus": "INSUFFICIENT_EVIDENCE",
+      "utilityA": null,
+      "utilityB": null,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u21__u22__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": null,
+      "utilityB": 70.0,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u21__u22__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": null,
+      "utilityB": 70.0,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u21__u22__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": null,
+      "utilityB": 70.0,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u21__u22__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": null,
+      "utilityB": 70.0,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u21__u22__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "NEEDS_CLARIFICATION",
+      "eligibilityOnlyStatus": "NEEDS_CLARIFICATION",
+      "utilityA": null,
+      "utilityB": 70.0,
+      "pairUtility": null
+    },
+    {
+      "pairId": "u23__u24__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 99.0,
+      "utilityB": 99.0,
+      "pairUtility": 99.0
+    },
+    {
+      "pairId": "u23__u24__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 99.0,
+      "utilityB": 99.0,
+      "pairUtility": 99.0
+    },
+    {
+      "pairId": "u23__u24__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 99.0,
+      "utilityB": 99.0,
+      "pairUtility": 99.0
+    },
+    {
+      "pairId": "u23__u24__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 99.0,
+      "utilityB": 99.0,
+      "pairUtility": 99.0
+    },
+    {
+      "pairId": "u23__u24__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 99.0,
+      "utilityB": 99.0,
+      "pairUtility": 99.0
+    },
+    {
+      "pairId": "u25__u26__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 80.0,
+      "utilityB": 80.0,
+      "pairUtility": 80.0
+    },
+    {
+      "pairId": "u25__u26__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 80.0,
+      "utilityB": 80.0,
+      "pairUtility": 80.0
+    },
+    {
+      "pairId": "u25__u26__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 80.0,
+      "utilityB": 80.0,
+      "pairUtility": 80.0
+    },
+    {
+      "pairId": "u25__u26__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 80.0,
+      "utilityB": 80.0,
+      "pairUtility": 80.0
+    },
+    {
+      "pairId": "u25__u26__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 80.0,
+      "utilityB": 80.0,
+      "pairUtility": 80.0
+    },
+    {
+      "pairId": "u27__u28__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 80.0,
+      "utilityB": 80.0,
+      "pairUtility": 80.0
+    },
+    {
+      "pairId": "u27__u28__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 80.0,
+      "utilityB": 80.0,
+      "pairUtility": 80.0
+    },
+    {
+      "pairId": "u27__u28__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 80.0,
+      "utilityB": 80.0,
+      "pairUtility": 80.0
+    },
+    {
+      "pairId": "u27__u28__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 80.0,
+      "utilityB": 80.0,
+      "pairUtility": 80.0
+    },
+    {
+      "pairId": "u27__u28__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 80.0,
+      "utilityB": 80.0,
+      "pairUtility": 80.0
+    },
+    {
+      "pairId": "u29__u30__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 80.0,
+      "utilityB": 80.0,
+      "pairUtility": 80.0
+    },
+    {
+      "pairId": "u29__u30__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 80.0,
+      "utilityB": 80.0,
+      "pairUtility": 80.0
+    },
+    {
+      "pairId": "u29__u30__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 80.0,
+      "utilityB": 80.0,
+      "pairUtility": 80.0
+    },
+    {
+      "pairId": "u29__u30__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 80.0,
+      "utilityB": 80.0,
+      "pairUtility": 80.0
+    },
+    {
+      "pairId": "u29__u30__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 80.0,
+      "utilityB": 80.0,
+      "pairUtility": 80.0
+    },
+    {
+      "pairId": "u31__u32__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "INVALID_INPUT",
+      "eligibilityOnlyStatus": "INVALID_INPUT",
+      "utilityA": 70.0,
+      "utilityB": 70.0,
+      "pairUtility": 70.0
+    },
+    {
+      "pairId": "u31__u32__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "INVALID_INPUT",
+      "eligibilityOnlyStatus": "INVALID_INPUT",
+      "utilityA": 70.0,
+      "utilityB": 70.0,
+      "pairUtility": 70.0
+    },
+    {
+      "pairId": "u31__u32__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "INVALID_INPUT",
+      "eligibilityOnlyStatus": "INVALID_INPUT",
+      "utilityA": 70.0,
+      "utilityB": 70.0,
+      "pairUtility": 70.0
+    },
+    {
+      "pairId": "u31__u32__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "INVALID_INPUT",
+      "eligibilityOnlyStatus": "INVALID_INPUT",
+      "utilityA": 70.0,
+      "utilityB": 70.0,
+      "pairUtility": 70.0
+    },
+    {
+      "pairId": "u31__u32__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "INVALID_INPUT",
+      "eligibilityOnlyStatus": "INVALID_INPUT",
+      "utilityA": 70.0,
+      "utilityB": 70.0,
+      "pairUtility": 70.0
+    },
+    {
+      "pairId": "u33__u34__FRIENDSHIP_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 63.5,
+      "utilityB": 70.0,
+      "pairUtility": 66.75
+    },
+    {
+      "pairId": "u33__u34__FRIENDSHIP_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 63.5,
+      "utilityB": 70.0,
+      "pairUtility": 66.67083320313314
+    },
+    {
+      "pairId": "u33__u34__FRIENDSHIP_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 63.5,
+      "utilityB": 70.0,
+      "pairUtility": 66.59176029962546
+    },
+    {
+      "pairId": "u33__u34__FRIENDSHIP_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 63.5,
+      "utilityB": 70.0,
+      "pairUtility": 63.5
+    },
+    {
+      "pairId": "u33__u34__FRIENDSHIP_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "INELIGIBLE",
+      "eligibilityOnlyStatus": "INELIGIBLE",
+      "utilityA": 63.5,
+      "utilityB": 70.0,
+      "pairUtility": 65.125
+    },
+    {
+      "pairId": "u40__u41__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 63.75,
+      "utilityB": 60.0,
+      "pairUtility": 61.875
+    },
+    {
+      "pairId": "u40__u41__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 63.75,
+      "utilityB": 60.0,
+      "pairUtility": 61.84658438426491
+    },
+    {
+      "pairId": "u40__u41__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 63.75,
+      "utilityB": 60.0,
+      "pairUtility": 61.81818181818182
+    },
+    {
+      "pairId": "u40__u41__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 63.75,
+      "utilityB": 60.0,
+      "pairUtility": 60.0
+    },
+    {
+      "pairId": "u40__u41__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 63.75,
+      "utilityB": 60.0,
+      "pairUtility": 60.9375
+    },
+    {
+      "pairId": "u40__u42__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 52.0,
+      "utilityB": 60.0,
+      "pairUtility": 56.0
+    },
+    {
+      "pairId": "u40__u42__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 52.0,
+      "utilityB": 60.0,
+      "pairUtility": 55.85696017507576
+    },
+    {
+      "pairId": "u40__u42__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 52.0,
+      "utilityB": 60.0,
+      "pairUtility": 55.714285714285715
+    },
+    {
+      "pairId": "u40__u42__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 52.0,
+      "utilityB": 60.0,
+      "pairUtility": 52.0
+    },
+    {
+      "pairId": "u40__u42__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 52.0,
+      "utilityB": 60.0,
+      "pairUtility": 54.0
+    },
+    {
+      "pairId": "u40__u43__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 56.9,
+      "utilityB": 60.0,
+      "pairUtility": 58.45
+    },
+    {
+      "pairId": "u40__u43__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 56.9,
+      "utilityB": 60.0,
+      "pairUtility": 58.42944463196617
+    },
+    {
+      "pairId": "u40__u43__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 56.9,
+      "utilityB": 60.0,
+      "pairUtility": 58.40889649272882
+    },
+    {
+      "pairId": "u40__u43__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 56.9,
+      "utilityB": 60.0,
+      "pairUtility": 56.9
+    },
+    {
+      "pairId": "u40__u43__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 56.9,
+      "utilityB": 60.0,
+      "pairUtility": 57.675000000000004
+    },
+    {
+      "pairId": "u50__u51__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 70.0,
+      "utilityB": 70.0,
+      "pairUtility": 70.0
+    },
+    {
+      "pairId": "u50__u51__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 70.0,
+      "utilityB": 70.0,
+      "pairUtility": 70.0
+    },
+    {
+      "pairId": "u50__u51__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 70.0,
+      "utilityB": 70.0,
+      "pairUtility": 70.0
+    },
+    {
+      "pairId": "u50__u51__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 70.0,
+      "utilityB": 70.0,
+      "pairUtility": 70.0
+    },
+    {
+      "pairId": "u50__u51__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 70.0,
+      "utilityB": 70.0,
+      "pairUtility": 70.0
+    },
+    {
+      "pairId": "u60__u61__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 81.5,
+      "utilityB": 71.25,
+      "pairUtility": 76.375
+    },
+    {
+      "pairId": "u60__u61__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 81.5,
+      "utilityB": 71.25,
+      "pairUtility": 76.20285427725132
+    },
+    {
+      "pairId": "u60__u61__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 81.5,
+      "utilityB": 71.25,
+      "pairUtility": 76.03109656301146
+    },
+    {
+      "pairId": "u60__u61__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 81.5,
+      "utilityB": 71.25,
+      "pairUtility": 71.25
+    },
+    {
+      "pairId": "u60__u61__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "RESEARCH_ELIGIBLE",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 81.5,
+      "utilityB": 71.25,
+      "pairUtility": 73.8125
+    },
+    {
+      "pairId": "u70__u71__ROMANTIC_MATCH",
+      "arm": "ARITHMETIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 45.0,
+      "utilityB": 45.0,
+      "pairUtility": 45.0
+    },
+    {
+      "pairId": "u70__u71__ROMANTIC_MATCH",
+      "arm": "GEOMETRIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 45.0,
+      "utilityB": 45.0,
+      "pairUtility": 45.0
+    },
+    {
+      "pairId": "u70__u71__ROMANTIC_MATCH",
+      "arm": "HARMONIC",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 45.0,
+      "utilityB": 45.0,
+      "pairUtility": 45.0
+    },
+    {
+      "pairId": "u70__u71__ROMANTIC_MATCH",
+      "arm": "MIN",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 45.0,
+      "utilityB": 45.0,
+      "pairUtility": 45.0
+    },
+    {
+      "pairId": "u70__u71__ROMANTIC_MATCH",
+      "arm": "IMBALANCE_PENALTY",
+      "withThresholdStatus": "BELOW_UTILITY_THRESHOLD",
+      "eligibilityOnlyStatus": "RESEARCH_ELIGIBLE",
+      "utilityA": 45.0,
+      "utilityB": 45.0,
+      "pairUtility": 45.0
+    }
+  ],
+  "directionMin": 40.0,
+  "pairMin": 60.0,
+  "publishesMatch": false,
+  "finalRecommendation": false
+}
