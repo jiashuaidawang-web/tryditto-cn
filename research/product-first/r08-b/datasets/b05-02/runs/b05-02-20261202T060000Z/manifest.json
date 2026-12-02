@@ -1,0 +1,60 @@
+{
+  "runId": "b05-02-20261202T060000Z",
+  "externalModelCalls": 0,
+  "artifacts": [
+    "candidate-decision-records.json",
+    "constraint-audit.json",
+    "cost-scenarios.json",
+    "experiment-protocol.json",
+    "fairness-analysis.json",
+    "funnel-config-registry.json",
+    "funnel-stage-metrics.json",
+    "graph-manifest.json",
+    "input-gate-supplement.json",
+    "manifest.json",
+    "match-delivery-input-contract.json",
+    "matching-decision-records.json",
+    "matching-decision-records.jsonl.gz",
+    "matching-run-records.json",
+    "optimizer-results-N100-Funnel-Compact-union.json",
+    "optimizer-results-N100-Funnel-Wide-union.json",
+    "optimizer-results-N100-base-mutual.json",
+    "optimizer-results-N100-base-union.json",
+    "optimizer-results-N1000-base-union.json",
+    "optimizer-results-N10000-base-union.json",
+    "optimizer-results.json",
+    "population-manifest.json",
+    "replay-validation.json",
+    "scale-performance.json",
+    "small-graph-oracle-results.json",
+    "source-edge-reconciliation.json"
+  ],
+  "elapsedSec": 225.29958897701,
+  "consumableHistoricalEdges": 0,
+  "consumableCompleteReceiptEdges": 4,
+  "archiveG1": 135.0,
+  "archiveG2": 184.0,
+  "scaleMain": [
+    {
+      "n": 100,
+      "legal": 187,
+      "selected": 44,
+      "objective": 3046.7920799684207
+    },
+    {
+      "n": 1000,
+      "legal": 3548,
+      "selected": 447,
+      "objective": 35338.823551497066
+    },
+    {
+      "n": 10000,
+      "legal": 40016,
+      "selected": 680,
+      "objective": 57693.16495451323
+    }
+  ],
+  "usableAsTrainingData": false,
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

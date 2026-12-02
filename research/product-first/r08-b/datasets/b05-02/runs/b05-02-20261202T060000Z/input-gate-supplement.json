@@ -1,0 +1,8 @@
+{
+  "evidenceBindingRequired": true,
+  "versionedIds": "b05-02-feature-snapshot-id-0.1 / b05-02-directional-utility-id-0.1",
+  "multiScopePolicy": "DIAGNOSTIC_ISOLATION",
+  "historicalB0501Unchanged": true,
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

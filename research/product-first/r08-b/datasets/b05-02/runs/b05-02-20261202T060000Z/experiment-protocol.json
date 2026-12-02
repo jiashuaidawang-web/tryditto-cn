@@ -1,0 +1,44 @@
+{
+  "document": "B05-02-EXPERIMENT-PROTOCOL",
+  "runId": "b05-02-20261202T060000Z",
+  "externalModelCalls": 0,
+  "aggregationArm": "HARMONIC",
+  "directionMin": 40.0,
+  "pairMin": 60.0,
+  "capacity": 1,
+  "emptyMatchAllowed": true,
+  "funnelConfigs": {
+    "Funnel-Base": {
+      "L2": 100,
+      "L3": 30,
+      "L4": 10
+    },
+    "Funnel-Compact": {
+      "L2": 60,
+      "L3": 20,
+      "L4": 5
+    },
+    "Funnel-Wide": {
+      "L2": 150,
+      "L3": 50,
+      "L4": 20
+    }
+  },
+  "scaleSeeds": {
+    "100": 20261202,
+    "1000": 20261202,
+    "10000": 20261202
+  },
+  "networkx": "3.4.2",
+  "blossomCaps": {
+    "N100": "full_sparse_legal_graph",
+    "N1000": "full_sparse_legal_graph",
+    "N10000": "TOP_800_WEIGHT_TRUNCATED_FOR_G2_G3",
+    "N10000BlossomTimeLimitSec": 45,
+    "N10000ArmTimeLimitSec": 300,
+    "note": "Truncation is a research compute bound; G2 is not complete-pool optimum at N=10000."
+  },
+  "productionSolversModified": false,
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

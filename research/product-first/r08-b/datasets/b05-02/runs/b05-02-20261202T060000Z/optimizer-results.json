@@ -1,0 +1,1003 @@
+{
+  "scales": [
+    {
+      "n": 100,
+      "seed": 20261202,
+      "configId": "Funnel-Base",
+      "mode": "UNION",
+      "status": "OK",
+      "populationDigest": "fff58bc1dc622a8e79d63fac17e3f82463bbb7df3fe607bf254e1b706797ed1a",
+      "stageMetrics": {
+        "L0_users": 100,
+        "L1_eligibleUsers": 95,
+        "L2_directionalCandidates": 2704,
+        "L3_directionalCandidates": 2480,
+        "L4_pairPurposeTasks": 484,
+        "rejectedEligibility": 5,
+        "noCandidateUsers": 1,
+        "L2_scorePoolCap": 400,
+        "uniquePairPurpose": 1311,
+        "selectedPairPurpose": 484,
+        "unknownOrConflictEdges": 135,
+        "belowThresholdEdges": 162,
+        "legalEdges": 187,
+        "duplicateDirectionalRelations": 1169
+      },
+      "legalEdgeCount": 187,
+      "G0": {
+        "objective": 2793.9800300081038,
+        "selectedCount": 40,
+        "verify": true
+      },
+      "G1": {
+        "objective": 2509.9881746703827,
+        "selectedCount": 35,
+        "verify": true
+      },
+      "G2": {
+        "objective": 3046.7920799684207,
+        "selectedCount": 44,
+        "verify": true,
+        "rawPairUtilitySum": 3046.7920799684207,
+        "candidateTruncation": null,
+        "notCompletePoolOptimum": false,
+        "sameGraphG0Objective": null,
+        "sameGraphG1Objective": null,
+        "g2GeSameGraphGreedy": true,
+        "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+        "status": null
+      },
+      "G3": {
+        "objective": 3214.7920799684207,
+        "selectedCount": 44,
+        "verify": true,
+        "rawPairUtilitySum": 3046.7920799684207,
+        "fairnessObjectiveNote": "Uses optimizeWeight = raw pairUtility + bounded wait bonus; not comparable as pure quality gain vs G2.",
+        "rawUtilityDeltaVsG2": 0.0,
+        "algorithm": "G3_FAIRNESS_AWARE",
+        "status": null
+      },
+      "emptyReasonHistogram": {
+        "NO_ELIGIBLE_CANDIDATE": 11,
+        "WITHDRAWN": 1
+      },
+      "emptyMatchCount": 12,
+      "reference": {
+        "type": "FUNNEL_WIDE_PROXY_NOT_COMPLETE_POOL_OPTIMUM",
+        "legalEdges": 233,
+        "objective": 3064.1793997026207,
+        "selectedCount": 44,
+        "baseObjective": 3046.7920799684207,
+        "objectiveGapVsProxy": 17.38731973419999
+      },
+      "timing": {
+        "funnelSec": 1.0596393430023454,
+        "optimizeSec": 0.2722809999831952,
+        "totalSec": 2.6411678869626485,
+        "peakTracedMemoryMB": 5.531655311584473,
+        "tracemallocDuringFunnel": true,
+        "resource": {
+          "platform": "macOS-12.7.6-x86_64-i386-64bit-Mach-O",
+          "python": "3.14.5",
+          "networkx": "3.4.2",
+          "elapsedSec": 2.6696830909932032,
+          "maxRssKB": 50528256,
+          "cpuUserSec": 2.848368,
+          "cpuSystemSec": 0.12135399999999999
+        }
+      },
+      "costScenarios": [
+        {
+          "grossDirectionalCandidates": 2480,
+          "uniquePairPurposeTasks": 484,
+          "deduplicatedTasks": 484,
+          "assumedCacheHits": 0,
+          "estimatedLLMRequests": 484,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.0
+        },
+        {
+          "grossDirectionalCandidates": 2480,
+          "uniquePairPurposeTasks": 484,
+          "deduplicatedTasks": 484,
+          "assumedCacheHits": 121,
+          "estimatedLLMRequests": 363,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.25
+        },
+        {
+          "grossDirectionalCandidates": 2480,
+          "uniquePairPurposeTasks": 484,
+          "deduplicatedTasks": 484,
+          "assumedCacheHits": 242,
+          "estimatedLLMRequests": 242,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.5
+        },
+        {
+          "grossDirectionalCandidates": 2480,
+          "uniquePairPurposeTasks": 484,
+          "deduplicatedTasks": 484,
+          "assumedCacheHits": 363,
+          "estimatedLLMRequests": 121,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.75
+        }
+      ],
+      "matchingRunId": "b05-02-20261202T060000Z__N100__Funnel-Base__UNION",
+      "decisionCount": 187,
+      "g2GeSameGraphGreedy": true,
+      "candidateTruncation": null,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false
+    },
+    {
+      "n": 100,
+      "seed": 20261202,
+      "configId": "Funnel-Compact",
+      "mode": "UNION",
+      "status": "OK",
+      "populationDigest": "fff58bc1dc622a8e79d63fac17e3f82463bbb7df3fe607bf254e1b706797ed1a",
+      "stageMetrics": {
+        "L0_users": 100,
+        "L1_eligibleUsers": 95,
+        "L2_directionalCandidates": 2704,
+        "L3_directionalCandidates": 1724,
+        "L4_pairPurposeTasks": 260,
+        "rejectedEligibility": 5,
+        "noCandidateUsers": 1,
+        "L2_scorePoolCap": 240,
+        "uniquePairPurpose": 941,
+        "selectedPairPurpose": 260,
+        "unknownOrConflictEdges": 72,
+        "belowThresholdEdges": 48,
+        "legalEdges": 140,
+        "duplicateDirectionalRelations": 783
+      },
+      "legalEdgeCount": 140,
+      "G0": {
+        "objective": 2795.2676930365433,
+        "selectedCount": 40,
+        "verify": true
+      },
+      "G1": {
+        "objective": 2436.665918707381,
+        "selectedCount": 34,
+        "verify": true
+      },
+      "G2": {
+        "objective": 2980.543788945119,
+        "selectedCount": 43,
+        "verify": true,
+        "rawPairUtilitySum": 2980.543788945119,
+        "candidateTruncation": null,
+        "notCompletePoolOptimum": false,
+        "sameGraphG0Objective": null,
+        "sameGraphG1Objective": null,
+        "g2GeSameGraphGreedy": true,
+        "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+        "status": null
+      },
+      "G3": {
+        "objective": 3147.113753831985,
+        "selectedCount": 43,
+        "verify": true,
+        "rawPairUtilitySum": 2980.113753831985,
+        "fairnessObjectiveNote": "Uses optimizeWeight = raw pairUtility + bounded wait bonus; not comparable as pure quality gain vs G2.",
+        "rawUtilityDeltaVsG2": -0.4300351131341813,
+        "algorithm": "G3_FAIRNESS_AWARE",
+        "status": null
+      },
+      "emptyReasonHistogram": {
+        "NO_ELIGIBLE_CANDIDATE": 12,
+        "WITHDRAWN": 1,
+        "GLOBAL_ALLOCATION": 1
+      },
+      "emptyMatchCount": 14,
+      "reference": {
+        "type": "FUNNEL_WIDE_PROXY_NOT_COMPLETE_POOL_OPTIMUM",
+        "legalEdges": 233,
+        "objective": 3064.1793997026207,
+        "selectedCount": 44,
+        "baseObjective": 2980.543788945119,
+        "objectiveGapVsProxy": 83.63561075750158
+      },
+      "timing": {
+        "funnelSec": 0.8672832399606705,
+        "optimizeSec": 0.202441206027288,
+        "totalSec": 2.4419624590082094,
+        "peakTracedMemoryMB": 4.7332258224487305,
+        "tracemallocDuringFunnel": true,
+        "resource": {
+          "platform": "macOS-12.7.6-x86_64-i386-64bit-Mach-O",
+          "python": "3.14.5",
+          "networkx": "3.4.2",
+          "elapsedSec": 2.4452026799554005,
+          "maxRssKB": 52961280,
+          "cpuUserSec": 5.091319,
+          "cpuSystemSec": 0.170126
+        }
+      },
+      "costScenarios": [
+        {
+          "grossDirectionalCandidates": 1724,
+          "uniquePairPurposeTasks": 260,
+          "deduplicatedTasks": 260,
+          "assumedCacheHits": 0,
+          "estimatedLLMRequests": 260,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.0
+        },
+        {
+          "grossDirectionalCandidates": 1724,
+          "uniquePairPurposeTasks": 260,
+          "deduplicatedTasks": 260,
+          "assumedCacheHits": 65,
+          "estimatedLLMRequests": 195,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.25
+        },
+        {
+          "grossDirectionalCandidates": 1724,
+          "uniquePairPurposeTasks": 260,
+          "deduplicatedTasks": 260,
+          "assumedCacheHits": 130,
+          "estimatedLLMRequests": 130,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.5
+        },
+        {
+          "grossDirectionalCandidates": 1724,
+          "uniquePairPurposeTasks": 260,
+          "deduplicatedTasks": 260,
+          "assumedCacheHits": 195,
+          "estimatedLLMRequests": 65,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.75
+        }
+      ],
+      "matchingRunId": "b05-02-20261202T060000Z__N100__Funnel-Compact__UNION",
+      "decisionCount": 140,
+      "g2GeSameGraphGreedy": true,
+      "candidateTruncation": null,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false
+    },
+    {
+      "n": 100,
+      "seed": 20261202,
+      "configId": "Funnel-Wide",
+      "mode": "UNION",
+      "status": "OK",
+      "populationDigest": "fff58bc1dc622a8e79d63fac17e3f82463bbb7df3fe607bf254e1b706797ed1a",
+      "stageMetrics": {
+        "L0_users": 100,
+        "L1_eligibleUsers": 95,
+        "L2_directionalCandidates": 2704,
+        "L3_directionalCandidates": 2704,
+        "L4_pairPurposeTasks": 926,
+        "rejectedEligibility": 5,
+        "noCandidateUsers": 1,
+        "L2_scorePoolCap": 600,
+        "uniquePairPurpose": 1352,
+        "selectedPairPurpose": 926,
+        "unknownOrConflictEdges": 236,
+        "belowThresholdEdges": 457,
+        "legalEdges": 233,
+        "duplicateDirectionalRelations": 1352
+      },
+      "legalEdgeCount": 233,
+      "G0": {
+        "objective": 2855.867468822738,
+        "selectedCount": 41,
+        "verify": true
+      },
+      "G1": {
+        "objective": 2638.27673838813,
+        "selectedCount": 37,
+        "verify": true
+      },
+      "G2": {
+        "objective": 3064.1793997026207,
+        "selectedCount": 44,
+        "verify": true,
+        "rawPairUtilitySum": 3064.1793997026207,
+        "candidateTruncation": null,
+        "notCompletePoolOptimum": false,
+        "sameGraphG0Objective": null,
+        "sameGraphG1Objective": null,
+        "g2GeSameGraphGreedy": true,
+        "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+        "status": null
+      },
+      "G3": {
+        "objective": 3232.1793997026207,
+        "selectedCount": 44,
+        "verify": true,
+        "rawPairUtilitySum": 3064.1793997026207,
+        "fairnessObjectiveNote": "Uses optimizeWeight = raw pairUtility + bounded wait bonus; not comparable as pure quality gain vs G2.",
+        "rawUtilityDeltaVsG2": 0.0,
+        "algorithm": "G3_FAIRNESS_AWARE",
+        "status": null
+      },
+      "emptyReasonHistogram": {
+        "NO_ELIGIBLE_CANDIDATE": 10,
+        "WITHDRAWN": 1,
+        "GLOBAL_ALLOCATION": 1
+      },
+      "emptyMatchCount": 12,
+      "reference": {
+        "type": "FUNNEL_WIDE_PROXY_NOT_COMPLETE_POOL_OPTIMUM",
+        "legalEdges": 233,
+        "objective": 3064.1793997026207,
+        "selectedCount": 44,
+        "baseObjective": 3064.1793997026207,
+        "objectiveGapVsProxy": 0.0
+      },
+      "timing": {
+        "funnelSec": 1.0487895680125803,
+        "optimizeSec": 0.34999667102238163,
+        "totalSec": 2.8166172850178555,
+        "peakTracedMemoryMB": 6.487303733825684,
+        "tracemallocDuringFunnel": true,
+        "resource": {
+          "platform": "macOS-12.7.6-x86_64-i386-64bit-Mach-O",
+          "python": "3.14.5",
+          "networkx": "3.4.2",
+          "elapsedSec": 2.821522213984281,
+          "maxRssKB": 56377344,
+          "cpuUserSec": 7.760587,
+          "cpuSystemSec": 0.185948
+        }
+      },
+      "costScenarios": [
+        {
+          "grossDirectionalCandidates": 2704,
+          "uniquePairPurposeTasks": 926,
+          "deduplicatedTasks": 926,
+          "assumedCacheHits": 0,
+          "estimatedLLMRequests": 926,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.0
+        },
+        {
+          "grossDirectionalCandidates": 2704,
+          "uniquePairPurposeTasks": 926,
+          "deduplicatedTasks": 926,
+          "assumedCacheHits": 232,
+          "estimatedLLMRequests": 694,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.25
+        },
+        {
+          "grossDirectionalCandidates": 2704,
+          "uniquePairPurposeTasks": 926,
+          "deduplicatedTasks": 926,
+          "assumedCacheHits": 463,
+          "estimatedLLMRequests": 463,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.5
+        },
+        {
+          "grossDirectionalCandidates": 2704,
+          "uniquePairPurposeTasks": 926,
+          "deduplicatedTasks": 926,
+          "assumedCacheHits": 694,
+          "estimatedLLMRequests": 232,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.75
+        }
+      ],
+      "matchingRunId": "b05-02-20261202T060000Z__N100__Funnel-Wide__UNION",
+      "decisionCount": 233,
+      "g2GeSameGraphGreedy": true,
+      "candidateTruncation": null,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false
+    },
+    {
+      "n": 100,
+      "seed": 20261202,
+      "configId": "Funnel-Base",
+      "mode": "MUTUAL",
+      "status": "OK",
+      "populationDigest": "fff58bc1dc622a8e79d63fac17e3f82463bbb7df3fe607bf254e1b706797ed1a",
+      "stageMetrics": {
+        "L0_users": 100,
+        "L1_eligibleUsers": 95,
+        "L2_directionalCandidates": 2704,
+        "L3_directionalCandidates": 2480,
+        "L4_pairPurposeTasks": 484,
+        "rejectedEligibility": 5,
+        "noCandidateUsers": 1,
+        "L2_scorePoolCap": 400,
+        "uniquePairPurpose": 1169,
+        "selectedPairPurpose": 484,
+        "unknownOrConflictEdges": 135,
+        "belowThresholdEdges": 162,
+        "legalEdges": 187,
+        "duplicateDirectionalRelations": 1169
+      },
+      "legalEdgeCount": 187,
+      "G0": {
+        "objective": 2793.9800300081038,
+        "selectedCount": 40,
+        "verify": true
+      },
+      "G1": {
+        "objective": 2509.9881746703827,
+        "selectedCount": 35,
+        "verify": true
+      },
+      "G2": {
+        "objective": 3046.7920799684207,
+        "selectedCount": 44,
+        "verify": true,
+        "rawPairUtilitySum": 3046.7920799684207,
+        "candidateTruncation": null,
+        "notCompletePoolOptimum": false,
+        "sameGraphG0Objective": null,
+        "sameGraphG1Objective": null,
+        "g2GeSameGraphGreedy": true,
+        "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+        "status": null
+      },
+      "G3": {
+        "objective": 3214.7920799684207,
+        "selectedCount": 44,
+        "verify": true,
+        "rawPairUtilitySum": 3046.7920799684207,
+        "fairnessObjectiveNote": "Uses optimizeWeight = raw pairUtility + bounded wait bonus; not comparable as pure quality gain vs G2.",
+        "rawUtilityDeltaVsG2": 0.0,
+        "algorithm": "G3_FAIRNESS_AWARE",
+        "status": null
+      },
+      "emptyReasonHistogram": {
+        "NO_ELIGIBLE_CANDIDATE": 11,
+        "WITHDRAWN": 1
+      },
+      "emptyMatchCount": 12,
+      "reference": {
+        "type": "FUNNEL_WIDE_PROXY_NOT_COMPLETE_POOL_OPTIMUM",
+        "legalEdges": 233,
+        "objective": 3064.1793997026207,
+        "selectedCount": 44,
+        "baseObjective": 3046.7920799684207,
+        "objectiveGapVsProxy": 17.38731973419999
+      },
+      "timing": {
+        "funnelSec": 0.8249467209680006,
+        "optimizeSec": 0.25025078700855374,
+        "totalSec": 2.358301609987393,
+        "peakTracedMemoryMB": 5.41323184967041,
+        "tracemallocDuringFunnel": true,
+        "resource": {
+          "platform": "macOS-12.7.6-x86_64-i386-64bit-Mach-O",
+          "python": "3.14.5",
+          "networkx": "3.4.2",
+          "elapsedSec": 2.3626477379584685,
+          "maxRssKB": 58650624,
+          "cpuUserSec": 10.104902,
+          "cpuSystemSec": 0.197042
+        }
+      },
+      "costScenarios": [
+        {
+          "grossDirectionalCandidates": 2480,
+          "uniquePairPurposeTasks": 484,
+          "deduplicatedTasks": 484,
+          "assumedCacheHits": 0,
+          "estimatedLLMRequests": 484,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.0
+        },
+        {
+          "grossDirectionalCandidates": 2480,
+          "uniquePairPurposeTasks": 484,
+          "deduplicatedTasks": 484,
+          "assumedCacheHits": 121,
+          "estimatedLLMRequests": 363,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.25
+        },
+        {
+          "grossDirectionalCandidates": 2480,
+          "uniquePairPurposeTasks": 484,
+          "deduplicatedTasks": 484,
+          "assumedCacheHits": 242,
+          "estimatedLLMRequests": 242,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.5
+        },
+        {
+          "grossDirectionalCandidates": 2480,
+          "uniquePairPurposeTasks": 484,
+          "deduplicatedTasks": 484,
+          "assumedCacheHits": 363,
+          "estimatedLLMRequests": 121,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.75
+        }
+      ],
+      "matchingRunId": "b05-02-20261202T060000Z__N100__Funnel-Base__MUTUAL",
+      "decisionCount": 187,
+      "g2GeSameGraphGreedy": true,
+      "candidateTruncation": null,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false
+    },
+    {
+      "n": 1000,
+      "seed": 20261202,
+      "configId": "Funnel-Base",
+      "mode": "UNION",
+      "status": "OK",
+      "populationDigest": "edbe9638c4aca4e18378844e35a3d152e14578b6640690e4264e15323fd290c9",
+      "stageMetrics": {
+        "L0_users": 1000,
+        "L1_eligibleUsers": 917,
+        "L2_directionalCandidates": 85176,
+        "L3_directionalCandidates": 27510,
+        "L4_pairPurposeTasks": 5127,
+        "rejectedEligibility": 83,
+        "noCandidateUsers": 0,
+        "L2_scorePoolCap": 400,
+        "uniquePairPurpose": 15347,
+        "selectedPairPurpose": 5127,
+        "unknownOrConflictEdges": 1379,
+        "belowThresholdEdges": 200,
+        "legalEdges": 3548,
+        "duplicateDirectionalRelations": 12163
+      },
+      "legalEdgeCount": 3548,
+      "G0": {
+        "objective": 33249.41643998188,
+        "selectedCount": 424,
+        "verify": true
+      },
+      "G1": {
+        "objective": 33248.48155233875,
+        "selectedCount": 419,
+        "verify": true
+      },
+      "G2": {
+        "objective": 35338.823551497066,
+        "selectedCount": 447,
+        "verify": true,
+        "rawPairUtilitySum": 35338.823551497066,
+        "candidateTruncation": null,
+        "notCompletePoolOptimum": false,
+        "sameGraphG0Objective": null,
+        "sameGraphG1Objective": null,
+        "g2GeSameGraphGreedy": true,
+        "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+        "status": null
+      },
+      "G3": {
+        "objective": 36992.04479581045,
+        "selectedCount": 447,
+        "verify": true,
+        "rawPairUtilitySum": 35331.54479581045,
+        "fairnessObjectiveNote": "Uses optimizeWeight = raw pairUtility + bounded wait bonus; not comparable as pure quality gain vs G2.",
+        "rawUtilityDeltaVsG2": -7.2787556866169325,
+        "algorithm": "G3_FAIRNESS_AWARE",
+        "status": null
+      },
+      "emptyReasonHistogram": {
+        "NO_ELIGIBLE_CANDIDATE": 65,
+        "GLOBAL_ALLOCATION": 22,
+        "WITHDRAWN": 19
+      },
+      "emptyMatchCount": 106,
+      "reference": null,
+      "timing": {
+        "funnelSec": 28.791654525964987,
+        "optimizeSec": 41.781741433020215,
+        "totalSec": 72.18007503199624,
+        "peakTracedMemoryMB": 29.94932270050049,
+        "tracemallocDuringFunnel": true,
+        "resource": {
+          "platform": "macOS-12.7.6-x86_64-i386-64bit-Mach-O",
+          "python": "3.14.5",
+          "networkx": "3.4.2",
+          "elapsedSec": 72.2535908750142,
+          "maxRssKB": 110649344,
+          "cpuUserSec": 80.831644,
+          "cpuSystemSec": 0.517914
+        }
+      },
+      "costScenarios": [
+        {
+          "grossDirectionalCandidates": 27510,
+          "uniquePairPurposeTasks": 5127,
+          "deduplicatedTasks": 5127,
+          "assumedCacheHits": 0,
+          "estimatedLLMRequests": 5127,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.0
+        },
+        {
+          "grossDirectionalCandidates": 27510,
+          "uniquePairPurposeTasks": 5127,
+          "deduplicatedTasks": 5127,
+          "assumedCacheHits": 1282,
+          "estimatedLLMRequests": 3845,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.25
+        },
+        {
+          "grossDirectionalCandidates": 27510,
+          "uniquePairPurposeTasks": 5127,
+          "deduplicatedTasks": 5127,
+          "assumedCacheHits": 2564,
+          "estimatedLLMRequests": 2564,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.5
+        },
+        {
+          "grossDirectionalCandidates": 27510,
+          "uniquePairPurposeTasks": 5127,
+          "deduplicatedTasks": 5127,
+          "assumedCacheHits": 3845,
+          "estimatedLLMRequests": 1282,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.75
+        }
+      ],
+      "matchingRunId": "b05-02-20261202T060000Z__N1000__Funnel-Base__UNION",
+      "decisionCount": 3548,
+      "g2GeSameGraphGreedy": true,
+      "candidateTruncation": null,
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false
+    },
+    {
+      "n": 10000,
+      "seed": 20261202,
+      "configId": "Funnel-Base",
+      "mode": "UNION",
+      "status": "OK",
+      "populationDigest": "29a201d3b987ae18f301f2187c60a2f10ebc42659cdcb9973658c4f316f1c982",
+      "stageMetrics": {
+        "L0_users": 10000,
+        "L1_eligibleUsers": 9169,
+        "L2_directionalCandidates": 916900,
+        "L3_directionalCandidates": 275070,
+        "L4_pairPurposeTasks": 54943,
+        "rejectedEligibility": 831,
+        "noCandidateUsers": 0,
+        "L2_scorePoolCap": 400,
+        "uniquePairPurpose": 241434,
+        "selectedPairPurpose": 54943,
+        "unknownOrConflictEdges": 14927,
+        "belowThresholdEdges": 0,
+        "legalEdges": 40016,
+        "duplicateDirectionalRelations": 33636
+      },
+      "legalEdgeCount": 40016,
+      "G0": {
+        "objective": 333399.9603563177,
+        "selectedCount": 4180,
+        "verify": true
+      },
+      "G1": {
+        "objective": 335291.04887041927,
+        "selectedCount": 4161,
+        "verify": true
+      },
+      "G2": {
+        "objective": 57693.16495451323,
+        "selectedCount": 680,
+        "verify": true,
+        "rawPairUtilitySum": 57693.16495451323,
+        "candidateTruncation": "G2_ON_TOP800_WEIGHT_TRUNCATED_CANDIDATE_GRAPH",
+        "notCompletePoolOptimum": true,
+        "sameGraphG0Objective": 57397.06267247045,
+        "sameGraphG1Objective": 57442.76506126358,
+        "g2GeSameGraphGreedy": true,
+        "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+        "status": null
+      },
+      "G3": {
+        "objective": 59028.49498028544,
+        "selectedCount": 663,
+        "verify": true,
+        "rawPairUtilitySum": 56053.99498028544,
+        "fairnessObjectiveNote": "Uses optimizeWeight = raw pairUtility + bounded wait bonus; not comparable as pure quality gain vs G2.",
+        "rawUtilityDeltaVsG2": -1639.1699742277924,
+        "algorithm": "G3_FAIRNESS_AWARE",
+        "status": null
+      },
+      "emptyReasonHistogram": {
+        "GLOBAL_ALLOCATION": 7809,
+        "NO_ELIGIBLE_CANDIDATE": 831
+      },
+      "emptyMatchCount": 8640,
+      "reference": null,
+      "timing": {
+        "funnelSec": 46.62677353899926,
+        "optimizeSec": 6.76988054101821,
+        "totalSec": 139.43673846602906,
+        "peakTracedMemoryMB": 459.16015625,
+        "tracemallocDuringFunnel": false,
+        "resource": {
+          "platform": "macOS-12.7.6-x86_64-i386-64bit-Mach-O",
+          "python": "3.14.5",
+          "networkx": "3.4.2",
+          "elapsedSec": 139.52865095704328,
+          "maxRssKB": 481464320,
+          "cpuUserSec": 217.240163,
+          "cpuSystemSec": 1.805389
+        }
+      },
+      "costScenarios": [
+        {
+          "grossDirectionalCandidates": 275070,
+          "uniquePairPurposeTasks": 54943,
+          "deduplicatedTasks": 54943,
+          "assumedCacheHits": 0,
+          "estimatedLLMRequests": 54943,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.0
+        },
+        {
+          "grossDirectionalCandidates": 275070,
+          "uniquePairPurposeTasks": 54943,
+          "deduplicatedTasks": 54943,
+          "assumedCacheHits": 13736,
+          "estimatedLLMRequests": 41207,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.25
+        },
+        {
+          "grossDirectionalCandidates": 275070,
+          "uniquePairPurposeTasks": 54943,
+          "deduplicatedTasks": 54943,
+          "assumedCacheHits": 27472,
+          "estimatedLLMRequests": 27472,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.5
+        },
+        {
+          "grossDirectionalCandidates": 275070,
+          "uniquePairPurposeTasks": 54943,
+          "deduplicatedTasks": 54943,
+          "assumedCacheHits": 41207,
+          "estimatedLLMRequests": 13736,
+          "tokenAssumptions": {
+            "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+            "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+            "approxInputTokensPerCall": 2200,
+            "approxOutputTokensPerCall": 1800
+          },
+          "estimatedCost": "UNAVAILABLE",
+          "actualExternalModelCallsThisRound": 0,
+          "publishesMatch": false,
+          "finalRecommendation": false,
+          "cacheHitRate": 0.75
+        }
+      ],
+      "matchingRunId": "b05-02-20261202T060000Z__N10000__Funnel-Base__UNION",
+      "decisionCount": 880,
+      "g2GeSameGraphGreedy": true,
+      "candidateTruncation": "G2_ON_TOP800_WEIGHT_TRUNCATED_CANDIDATE_GRAPH",
+      "publishesMatch": false,
+      "finalRecommendation": false,
+      "usableAsTrainingData": false
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

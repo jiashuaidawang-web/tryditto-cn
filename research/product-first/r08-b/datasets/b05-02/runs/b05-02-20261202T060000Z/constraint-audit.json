@@ -1,0 +1,24 @@
+{
+  "smallGraphG2OracleAgreements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "scaleVerify": {
+    "N100_Funnel-Base_UNION": true,
+    "N100_Funnel-Compact_UNION": true,
+    "N100_Funnel-Wide_UNION": true,
+    "N100_Funnel-Base_MUTUAL": true,
+    "N1000_Funnel-Base_UNION": true,
+    "N10000_Funnel-Base_UNION": true
+  },
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

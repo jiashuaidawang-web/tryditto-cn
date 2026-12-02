@@ -1,0 +1,377 @@
+{
+  "actualExternalModelCalls": 0,
+  "rows": {
+    "N100_Funnel-Base": [
+      {
+        "grossDirectionalCandidates": 2480,
+        "uniquePairPurposeTasks": 484,
+        "deduplicatedTasks": 484,
+        "assumedCacheHits": 0,
+        "estimatedLLMRequests": 484,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.0
+      },
+      {
+        "grossDirectionalCandidates": 2480,
+        "uniquePairPurposeTasks": 484,
+        "deduplicatedTasks": 484,
+        "assumedCacheHits": 121,
+        "estimatedLLMRequests": 363,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.25
+      },
+      {
+        "grossDirectionalCandidates": 2480,
+        "uniquePairPurposeTasks": 484,
+        "deduplicatedTasks": 484,
+        "assumedCacheHits": 242,
+        "estimatedLLMRequests": 242,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.5
+      },
+      {
+        "grossDirectionalCandidates": 2480,
+        "uniquePairPurposeTasks": 484,
+        "deduplicatedTasks": 484,
+        "assumedCacheHits": 363,
+        "estimatedLLMRequests": 121,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.75
+      }
+    ],
+    "N100_Funnel-Compact": [
+      {
+        "grossDirectionalCandidates": 1724,
+        "uniquePairPurposeTasks": 260,
+        "deduplicatedTasks": 260,
+        "assumedCacheHits": 0,
+        "estimatedLLMRequests": 260,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.0
+      },
+      {
+        "grossDirectionalCandidates": 1724,
+        "uniquePairPurposeTasks": 260,
+        "deduplicatedTasks": 260,
+        "assumedCacheHits": 65,
+        "estimatedLLMRequests": 195,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.25
+      },
+      {
+        "grossDirectionalCandidates": 1724,
+        "uniquePairPurposeTasks": 260,
+        "deduplicatedTasks": 260,
+        "assumedCacheHits": 130,
+        "estimatedLLMRequests": 130,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.5
+      },
+      {
+        "grossDirectionalCandidates": 1724,
+        "uniquePairPurposeTasks": 260,
+        "deduplicatedTasks": 260,
+        "assumedCacheHits": 195,
+        "estimatedLLMRequests": 65,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.75
+      }
+    ],
+    "N100_Funnel-Wide": [
+      {
+        "grossDirectionalCandidates": 2704,
+        "uniquePairPurposeTasks": 926,
+        "deduplicatedTasks": 926,
+        "assumedCacheHits": 0,
+        "estimatedLLMRequests": 926,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.0
+      },
+      {
+        "grossDirectionalCandidates": 2704,
+        "uniquePairPurposeTasks": 926,
+        "deduplicatedTasks": 926,
+        "assumedCacheHits": 232,
+        "estimatedLLMRequests": 694,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.25
+      },
+      {
+        "grossDirectionalCandidates": 2704,
+        "uniquePairPurposeTasks": 926,
+        "deduplicatedTasks": 926,
+        "assumedCacheHits": 463,
+        "estimatedLLMRequests": 463,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.5
+      },
+      {
+        "grossDirectionalCandidates": 2704,
+        "uniquePairPurposeTasks": 926,
+        "deduplicatedTasks": 926,
+        "assumedCacheHits": 694,
+        "estimatedLLMRequests": 232,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.75
+      }
+    ],
+    "N1000_Funnel-Base": [
+      {
+        "grossDirectionalCandidates": 27510,
+        "uniquePairPurposeTasks": 5127,
+        "deduplicatedTasks": 5127,
+        "assumedCacheHits": 0,
+        "estimatedLLMRequests": 5127,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.0
+      },
+      {
+        "grossDirectionalCandidates": 27510,
+        "uniquePairPurposeTasks": 5127,
+        "deduplicatedTasks": 5127,
+        "assumedCacheHits": 1282,
+        "estimatedLLMRequests": 3845,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.25
+      },
+      {
+        "grossDirectionalCandidates": 27510,
+        "uniquePairPurposeTasks": 5127,
+        "deduplicatedTasks": 5127,
+        "assumedCacheHits": 2564,
+        "estimatedLLMRequests": 2564,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.5
+      },
+      {
+        "grossDirectionalCandidates": 27510,
+        "uniquePairPurposeTasks": 5127,
+        "deduplicatedTasks": 5127,
+        "assumedCacheHits": 3845,
+        "estimatedLLMRequests": 1282,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.75
+      }
+    ],
+    "N10000_Funnel-Base": [
+      {
+        "grossDirectionalCandidates": 275070,
+        "uniquePairPurposeTasks": 54943,
+        "deduplicatedTasks": 54943,
+        "assumedCacheHits": 0,
+        "estimatedLLMRequests": 54943,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.0
+      },
+      {
+        "grossDirectionalCandidates": 275070,
+        "uniquePairPurposeTasks": 54943,
+        "deduplicatedTasks": 54943,
+        "assumedCacheHits": 13736,
+        "estimatedLLMRequests": 41207,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.25
+      },
+      {
+        "grossDirectionalCandidates": 275070,
+        "uniquePairPurposeTasks": 54943,
+        "deduplicatedTasks": 54943,
+        "assumedCacheHits": 27472,
+        "estimatedLLMRequests": 27472,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.5
+      },
+      {
+        "grossDirectionalCandidates": 275070,
+        "uniquePairPurposeTasks": 54943,
+        "deduplicatedTasks": 54943,
+        "assumedCacheHits": 41207,
+        "estimatedLLMRequests": 13736,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.75
+      }
+    ]
+  },
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

@@ -1,0 +1,27 @@
+{
+  "generatorVersion": "b05-02-population-0.1",
+  "scales": {
+    "100": {
+      "seed": 20261202,
+      "digest": "fff58bc1dc622a8e79d63fac17e3f82463bbb7df3fe607bf254e1b706797ed1a",
+      "configId": "Funnel-Base",
+      "mode": "UNION"
+    },
+    "1000": {
+      "seed": 20261202,
+      "digest": "edbe9638c4aca4e18378844e35a3d152e14578b6640690e4264e15323fd290c9",
+      "configId": "Funnel-Base",
+      "mode": "UNION"
+    },
+    "10000": {
+      "seed": 20261202,
+      "digest": "29a201d3b987ae18f301f2187c60a2f10ebc42659cdcb9973658c4f316f1c982",
+      "configId": "Funnel-Base",
+      "mode": "UNION"
+    }
+  },
+  "synthetic": true,
+  "usableAsTrainingData": false,
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

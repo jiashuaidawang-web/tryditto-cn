@@ -1,0 +1,25 @@
+{
+  "smallGraphs": [
+    "archive-no-threshold",
+    "archive-with-threshold",
+    "odd-cycle",
+    "isolated-user",
+    "multi-compete",
+    "hard-boundary",
+    "unknown-utility",
+    "withdrawn",
+    "capacity-gt1-probe",
+    "equal-weights",
+    "all-below"
+  ],
+  "scaleGraphs": [
+    "N100:Funnel-Base:UNION:legal=187",
+    "N100:Funnel-Compact:UNION:legal=140",
+    "N100:Funnel-Wide:UNION:legal=233",
+    "N100:Funnel-Base:MUTUAL:legal=187",
+    "N1000:Funnel-Base:UNION:legal=3548",
+    "N10000:Funnel-Base:UNION:legal=40016"
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

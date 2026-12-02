@@ -1,0 +1,10 @@
+{
+  "archiveNoThresholdReplay": true,
+  "n100Regenerate": {
+    "samePopulationDigest": true,
+    "sameObjective": true,
+    "sameSelectedCount": true
+  },
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

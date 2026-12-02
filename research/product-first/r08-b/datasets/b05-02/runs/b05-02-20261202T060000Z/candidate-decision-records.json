@@ -1,0 +1,6 @@
+{
+  "note": "Per-edge keep/drop across funnel stages summarized in funnel-stage-metrics; full directional L3 retained only via regeneration from seed.",
+  "regeneration": "decision_b05.funnel.run_funnel + population seed",
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

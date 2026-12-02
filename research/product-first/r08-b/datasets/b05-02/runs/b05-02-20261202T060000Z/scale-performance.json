@@ -1,0 +1,138 @@
+{
+  "rows": [
+    {
+      "n": 100,
+      "configId": "Funnel-Base",
+      "mode": "UNION",
+      "status": "OK",
+      "timing": {
+        "funnelSec": 1.0596393430023454,
+        "optimizeSec": 0.2722809999831952,
+        "totalSec": 2.6411678869626485,
+        "peakTracedMemoryMB": 5.531655311584473,
+        "tracemallocDuringFunnel": true,
+        "resource": {
+          "platform": "macOS-12.7.6-x86_64-i386-64bit-Mach-O",
+          "python": "3.14.5",
+          "networkx": "3.4.2",
+          "elapsedSec": 2.6696830909932032,
+          "maxRssKB": 50528256,
+          "cpuUserSec": 2.848368,
+          "cpuSystemSec": 0.12135399999999999
+        }
+      }
+    },
+    {
+      "n": 100,
+      "configId": "Funnel-Compact",
+      "mode": "UNION",
+      "status": "OK",
+      "timing": {
+        "funnelSec": 0.8672832399606705,
+        "optimizeSec": 0.202441206027288,
+        "totalSec": 2.4419624590082094,
+        "peakTracedMemoryMB": 4.7332258224487305,
+        "tracemallocDuringFunnel": true,
+        "resource": {
+          "platform": "macOS-12.7.6-x86_64-i386-64bit-Mach-O",
+          "python": "3.14.5",
+          "networkx": "3.4.2",
+          "elapsedSec": 2.4452026799554005,
+          "maxRssKB": 52961280,
+          "cpuUserSec": 5.091319,
+          "cpuSystemSec": 0.170126
+        }
+      }
+    },
+    {
+      "n": 100,
+      "configId": "Funnel-Wide",
+      "mode": "UNION",
+      "status": "OK",
+      "timing": {
+        "funnelSec": 1.0487895680125803,
+        "optimizeSec": 0.34999667102238163,
+        "totalSec": 2.8166172850178555,
+        "peakTracedMemoryMB": 6.487303733825684,
+        "tracemallocDuringFunnel": true,
+        "resource": {
+          "platform": "macOS-12.7.6-x86_64-i386-64bit-Mach-O",
+          "python": "3.14.5",
+          "networkx": "3.4.2",
+          "elapsedSec": 2.821522213984281,
+          "maxRssKB": 56377344,
+          "cpuUserSec": 7.760587,
+          "cpuSystemSec": 0.185948
+        }
+      }
+    },
+    {
+      "n": 100,
+      "configId": "Funnel-Base",
+      "mode": "MUTUAL",
+      "status": "OK",
+      "timing": {
+        "funnelSec": 0.8249467209680006,
+        "optimizeSec": 0.25025078700855374,
+        "totalSec": 2.358301609987393,
+        "peakTracedMemoryMB": 5.41323184967041,
+        "tracemallocDuringFunnel": true,
+        "resource": {
+          "platform": "macOS-12.7.6-x86_64-i386-64bit-Mach-O",
+          "python": "3.14.5",
+          "networkx": "3.4.2",
+          "elapsedSec": 2.3626477379584685,
+          "maxRssKB": 58650624,
+          "cpuUserSec": 10.104902,
+          "cpuSystemSec": 0.197042
+        }
+      }
+    },
+    {
+      "n": 1000,
+      "configId": "Funnel-Base",
+      "mode": "UNION",
+      "status": "OK",
+      "timing": {
+        "funnelSec": 28.791654525964987,
+        "optimizeSec": 41.781741433020215,
+        "totalSec": 72.18007503199624,
+        "peakTracedMemoryMB": 29.94932270050049,
+        "tracemallocDuringFunnel": true,
+        "resource": {
+          "platform": "macOS-12.7.6-x86_64-i386-64bit-Mach-O",
+          "python": "3.14.5",
+          "networkx": "3.4.2",
+          "elapsedSec": 72.2535908750142,
+          "maxRssKB": 110649344,
+          "cpuUserSec": 80.831644,
+          "cpuSystemSec": 0.517914
+        }
+      }
+    },
+    {
+      "n": 10000,
+      "configId": "Funnel-Base",
+      "mode": "UNION",
+      "status": "OK",
+      "timing": {
+        "funnelSec": 46.62677353899926,
+        "optimizeSec": 6.76988054101821,
+        "totalSec": 139.43673846602906,
+        "peakTracedMemoryMB": 459.16015625,
+        "tracemallocDuringFunnel": false,
+        "resource": {
+          "platform": "macOS-12.7.6-x86_64-i386-64bit-Mach-O",
+          "python": "3.14.5",
+          "networkx": "3.4.2",
+          "elapsedSec": 139.52865095704328,
+          "maxRssKB": 481464320,
+          "cpuUserSec": 217.240163,
+          "cpuSystemSec": 1.805389
+        }
+      }
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

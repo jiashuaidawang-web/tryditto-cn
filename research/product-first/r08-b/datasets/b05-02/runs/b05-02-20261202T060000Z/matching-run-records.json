@@ -1,0 +1,78 @@
+{
+  "runs": [
+    {
+      "matchingRunId": "b05-02-20261202T060000Z__N100__Funnel-Base__UNION",
+      "n": 100,
+      "configId": "Funnel-Base",
+      "mode": "UNION",
+      "populationDigest": "fff58bc1dc622a8e79d63fac17e3f82463bbb7df3fe607bf254e1b706797ed1a",
+      "legalEdgeCount": 187,
+      "selectedCount": 44,
+      "objective": 3046.7920799684207,
+      "synthetic": true,
+      "usableAsTrainingData": false
+    },
+    {
+      "matchingRunId": "b05-02-20261202T060000Z__N100__Funnel-Compact__UNION",
+      "n": 100,
+      "configId": "Funnel-Compact",
+      "mode": "UNION",
+      "populationDigest": "fff58bc1dc622a8e79d63fac17e3f82463bbb7df3fe607bf254e1b706797ed1a",
+      "legalEdgeCount": 140,
+      "selectedCount": 43,
+      "objective": 2980.543788945119,
+      "synthetic": true,
+      "usableAsTrainingData": false
+    },
+    {
+      "matchingRunId": "b05-02-20261202T060000Z__N100__Funnel-Wide__UNION",
+      "n": 100,
+      "configId": "Funnel-Wide",
+      "mode": "UNION",
+      "populationDigest": "fff58bc1dc622a8e79d63fac17e3f82463bbb7df3fe607bf254e1b706797ed1a",
+      "legalEdgeCount": 233,
+      "selectedCount": 44,
+      "objective": 3064.1793997026207,
+      "synthetic": true,
+      "usableAsTrainingData": false
+    },
+    {
+      "matchingRunId": "b05-02-20261202T060000Z__N100__Funnel-Base__MUTUAL",
+      "n": 100,
+      "configId": "Funnel-Base",
+      "mode": "MUTUAL",
+      "populationDigest": "fff58bc1dc622a8e79d63fac17e3f82463bbb7df3fe607bf254e1b706797ed1a",
+      "legalEdgeCount": 187,
+      "selectedCount": 44,
+      "objective": 3046.7920799684207,
+      "synthetic": true,
+      "usableAsTrainingData": false
+    },
+    {
+      "matchingRunId": "b05-02-20261202T060000Z__N1000__Funnel-Base__UNION",
+      "n": 1000,
+      "configId": "Funnel-Base",
+      "mode": "UNION",
+      "populationDigest": "edbe9638c4aca4e18378844e35a3d152e14578b6640690e4264e15323fd290c9",
+      "legalEdgeCount": 3548,
+      "selectedCount": 447,
+      "objective": 35338.823551497066,
+      "synthetic": true,
+      "usableAsTrainingData": false
+    },
+    {
+      "matchingRunId": "b05-02-20261202T060000Z__N10000__Funnel-Base__UNION",
+      "n": 10000,
+      "configId": "Funnel-Base",
+      "mode": "UNION",
+      "populationDigest": "29a201d3b987ae18f301f2187c60a2f10ebc42659cdcb9973658c4f316f1c982",
+      "legalEdgeCount": 40016,
+      "selectedCount": 680,
+      "objective": 57693.16495451323,
+      "synthetic": true,
+      "usableAsTrainingData": false
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

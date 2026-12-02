@@ -1,0 +1,1428 @@
+{
+  "graphs": [
+    {
+      "graphId": "archive-no-threshold",
+      "users": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "edges": [
+        {
+          "edgeId": "sg__A__B",
+          "pairId": "A__B__ROMANTIC_MATCH",
+          "ownerId": "A",
+          "candidateId": "B",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 95,
+          "utilityA": 95,
+          "utilityB": 95,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        },
+        {
+          "edgeId": "sg__A__C",
+          "pairId": "A__C__ROMANTIC_MATCH",
+          "ownerId": "A",
+          "candidateId": "C",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 94,
+          "utilityA": 94,
+          "utilityB": 94,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        },
+        {
+          "edgeId": "sg__B__D",
+          "pairId": "B__D__ROMANTIC_MATCH",
+          "ownerId": "B",
+          "candidateId": "D",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 90,
+          "utilityA": 90,
+          "utilityB": 90,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        },
+        {
+          "edgeId": "sg__C__D",
+          "pairId": "C__D__ROMANTIC_MATCH",
+          "ownerId": "C",
+          "candidateId": "D",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 40,
+          "utilityA": 40,
+          "utilityB": 40,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        }
+      ],
+      "G0": {
+        "algorithm": "G0_SEQUENTIAL_GREEDY",
+        "selected": [
+          {
+            "pairId": "A__B__ROMANTIC_MATCH",
+            "ownerId": "A",
+            "candidateId": "B",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 95,
+            "optimizeWeight": 95,
+            "edgeId": "sg__A__B"
+          },
+          {
+            "pairId": "C__D__ROMANTIC_MATCH",
+            "ownerId": "C",
+            "candidateId": "D",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 40,
+            "optimizeWeight": 40,
+            "edgeId": "sg__C__D"
+          }
+        ],
+        "selectedCount": 2,
+        "objective": 135.0,
+        "rawPairUtilitySum": 135.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 4,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G1": {
+        "algorithm": "G1_GLOBAL_EDGE_GREEDY",
+        "selected": [
+          {
+            "pairId": "A__B__ROMANTIC_MATCH",
+            "ownerId": "A",
+            "candidateId": "B",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 95,
+            "optimizeWeight": 95,
+            "edgeId": "sg__A__B"
+          },
+          {
+            "pairId": "C__D__ROMANTIC_MATCH",
+            "ownerId": "C",
+            "candidateId": "D",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 40,
+            "optimizeWeight": 40,
+            "edgeId": "sg__C__D"
+          }
+        ],
+        "selectedCount": 2,
+        "objective": 135.0,
+        "rawPairUtilitySum": 135.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 4,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G2": {
+        "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+        "selected": [
+          {
+            "pairId": "A__C__ROMANTIC_MATCH",
+            "ownerId": "A",
+            "candidateId": "C",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 94,
+            "optimizeWeight": 94,
+            "edgeId": "sg__A__C"
+          },
+          {
+            "pairId": "B__D__ROMANTIC_MATCH",
+            "ownerId": "B",
+            "candidateId": "D",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 90,
+            "optimizeWeight": 90,
+            "edgeId": "sg__B__D"
+          }
+        ],
+        "selectedCount": 2,
+        "objective": 184.0,
+        "rawPairUtilitySum": 184.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 4,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "networkx": "3.4.2",
+        "maxcardinality": false,
+        "solverElapsedSec": 0.0007434249855577946,
+        "graphNodes": 4,
+        "graphEdges": 4
+      },
+      "ORACLE": {
+        "algorithm": "ORACLE_EXHAUSTIVE",
+        "selected": [
+          {
+            "pairId": "A__C__ROMANTIC_MATCH",
+            "ownerId": "A",
+            "candidateId": "C",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 94,
+            "optimizeWeight": 94,
+            "edgeId": "sg__A__C"
+          },
+          {
+            "pairId": "B__D__ROMANTIC_MATCH",
+            "ownerId": "B",
+            "candidateId": "D",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 90,
+            "optimizeWeight": 90,
+            "edgeId": "sg__B__D"
+          }
+        ],
+        "selectedCount": 2,
+        "objective": 184.0,
+        "rawPairUtilitySum": 184.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 4,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "verifyG2": {
+        "ok": true,
+        "reasonCodes": [],
+        "recomputedObjective": 184.0,
+        "unmatched": [],
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "g2MatchesOracle": true,
+      "expected": {
+        "g1": 135,
+        "g2": 184
+      }
+    },
+    {
+      "graphId": "archive-with-threshold",
+      "users": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "edges": [
+        {
+          "edgeId": "sg__A__B",
+          "pairId": "A__B__ROMANTIC_MATCH",
+          "ownerId": "A",
+          "candidateId": "B",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 95,
+          "utilityA": 95,
+          "utilityB": 95,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        },
+        {
+          "edgeId": "sg__A__C",
+          "pairId": "A__C__ROMANTIC_MATCH",
+          "ownerId": "A",
+          "candidateId": "C",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 94,
+          "utilityA": 94,
+          "utilityB": 94,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        },
+        {
+          "edgeId": "sg__B__D",
+          "pairId": "B__D__ROMANTIC_MATCH",
+          "ownerId": "B",
+          "candidateId": "D",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 90,
+          "utilityA": 90,
+          "utilityB": 90,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        }
+      ],
+      "G0": {
+        "algorithm": "G0_SEQUENTIAL_GREEDY",
+        "selected": [
+          {
+            "pairId": "A__B__ROMANTIC_MATCH",
+            "ownerId": "A",
+            "candidateId": "B",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 95,
+            "optimizeWeight": 95,
+            "edgeId": "sg__A__B"
+          }
+        ],
+        "selectedCount": 1,
+        "objective": 95.0,
+        "rawPairUtilitySum": 95.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 3,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G1": {
+        "algorithm": "G1_GLOBAL_EDGE_GREEDY",
+        "selected": [
+          {
+            "pairId": "A__B__ROMANTIC_MATCH",
+            "ownerId": "A",
+            "candidateId": "B",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 95,
+            "optimizeWeight": 95,
+            "edgeId": "sg__A__B"
+          }
+        ],
+        "selectedCount": 1,
+        "objective": 95.0,
+        "rawPairUtilitySum": 95.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 3,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G2": {
+        "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+        "selected": [
+          {
+            "pairId": "A__C__ROMANTIC_MATCH",
+            "ownerId": "A",
+            "candidateId": "C",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 94,
+            "optimizeWeight": 94,
+            "edgeId": "sg__A__C"
+          },
+          {
+            "pairId": "B__D__ROMANTIC_MATCH",
+            "ownerId": "B",
+            "candidateId": "D",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 90,
+            "optimizeWeight": 90,
+            "edgeId": "sg__B__D"
+          }
+        ],
+        "selectedCount": 2,
+        "objective": 184.0,
+        "rawPairUtilitySum": 184.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 3,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "networkx": "3.4.2",
+        "maxcardinality": false,
+        "solverElapsedSec": 0.00022628699662163854,
+        "graphNodes": 4,
+        "graphEdges": 3
+      },
+      "ORACLE": {
+        "algorithm": "ORACLE_EXHAUSTIVE",
+        "selected": [
+          {
+            "pairId": "A__C__ROMANTIC_MATCH",
+            "ownerId": "A",
+            "candidateId": "C",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 94,
+            "optimizeWeight": 94,
+            "edgeId": "sg__A__C"
+          },
+          {
+            "pairId": "B__D__ROMANTIC_MATCH",
+            "ownerId": "B",
+            "candidateId": "D",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 90,
+            "optimizeWeight": 90,
+            "edgeId": "sg__B__D"
+          }
+        ],
+        "selectedCount": 2,
+        "objective": 184.0,
+        "rawPairUtilitySum": 184.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 3,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "verifyG2": {
+        "ok": true,
+        "reasonCodes": [],
+        "recomputedObjective": 184.0,
+        "unmatched": [],
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "g2MatchesOracle": true,
+      "expected": {
+        "excluded": 40,
+        "g2": 184
+      }
+    },
+    {
+      "graphId": "odd-cycle",
+      "users": [
+        "O1",
+        "O2",
+        "O3"
+      ],
+      "edges": [
+        {
+          "edgeId": "sg__O1__O2",
+          "pairId": "O1__O2__ROMANTIC_MATCH",
+          "ownerId": "O1",
+          "candidateId": "O2",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 70,
+          "utilityA": 70,
+          "utilityB": 70,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        },
+        {
+          "edgeId": "sg__O2__O3",
+          "pairId": "O2__O3__ROMANTIC_MATCH",
+          "ownerId": "O2",
+          "candidateId": "O3",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 65,
+          "utilityA": 65,
+          "utilityB": 65,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        },
+        {
+          "edgeId": "sg__O3__O1",
+          "pairId": "O3__O1__ROMANTIC_MATCH",
+          "ownerId": "O3",
+          "candidateId": "O1",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 60,
+          "utilityA": 60,
+          "utilityB": 60,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        }
+      ],
+      "G0": {
+        "algorithm": "G0_SEQUENTIAL_GREEDY",
+        "selected": [
+          {
+            "pairId": "O1__O2__ROMANTIC_MATCH",
+            "ownerId": "O1",
+            "candidateId": "O2",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 70,
+            "optimizeWeight": 70,
+            "edgeId": "sg__O1__O2"
+          }
+        ],
+        "selectedCount": 1,
+        "objective": 70.0,
+        "rawPairUtilitySum": 70.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 3,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G1": {
+        "algorithm": "G1_GLOBAL_EDGE_GREEDY",
+        "selected": [
+          {
+            "pairId": "O1__O2__ROMANTIC_MATCH",
+            "ownerId": "O1",
+            "candidateId": "O2",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 70,
+            "optimizeWeight": 70,
+            "edgeId": "sg__O1__O2"
+          }
+        ],
+        "selectedCount": 1,
+        "objective": 70.0,
+        "rawPairUtilitySum": 70.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 3,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G2": {
+        "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+        "selected": [
+          {
+            "pairId": "O1__O2__ROMANTIC_MATCH",
+            "ownerId": "O1",
+            "candidateId": "O2",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 70,
+            "optimizeWeight": 70,
+            "edgeId": "sg__O1__O2"
+          }
+        ],
+        "selectedCount": 1,
+        "objective": 70.0,
+        "rawPairUtilitySum": 70.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 3,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "networkx": "3.4.2",
+        "maxcardinality": false,
+        "solverElapsedSec": 0.0005930450279265642,
+        "graphNodes": 3,
+        "graphEdges": 3
+      },
+      "ORACLE": {
+        "algorithm": "ORACLE_EXHAUSTIVE",
+        "selected": [
+          {
+            "pairId": "O1__O2__ROMANTIC_MATCH",
+            "ownerId": "O1",
+            "candidateId": "O2",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 70,
+            "optimizeWeight": 70,
+            "edgeId": "sg__O1__O2"
+          }
+        ],
+        "selectedCount": 1,
+        "objective": 70.0,
+        "rawPairUtilitySum": 70.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 3,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "verifyG2": {
+        "ok": true,
+        "reasonCodes": [],
+        "recomputedObjective": 70.0,
+        "unmatched": [
+          {
+            "userId": "O3",
+            "emptyReason": "GLOBAL_ALLOCATION"
+          }
+        ],
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "g2MatchesOracle": true,
+      "g2GeGreedy": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "graphId": "isolated-user",
+      "users": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "edges": [
+        {
+          "edgeId": "sg__I1__I2",
+          "pairId": "I1__I2__ROMANTIC_MATCH",
+          "ownerId": "I1",
+          "candidateId": "I2",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 80,
+          "utilityA": 80,
+          "utilityB": 80,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        }
+      ],
+      "G0": {
+        "algorithm": "G0_SEQUENTIAL_GREEDY",
+        "selected": [
+          {
+            "pairId": "I1__I2__ROMANTIC_MATCH",
+            "ownerId": "I1",
+            "candidateId": "I2",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 80,
+            "optimizeWeight": 80,
+            "edgeId": "sg__I1__I2"
+          }
+        ],
+        "selectedCount": 1,
+        "objective": 80.0,
+        "rawPairUtilitySum": 80.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 1,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G1": {
+        "algorithm": "G1_GLOBAL_EDGE_GREEDY",
+        "selected": [
+          {
+            "pairId": "I1__I2__ROMANTIC_MATCH",
+            "ownerId": "I1",
+            "candidateId": "I2",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 80,
+            "optimizeWeight": 80,
+            "edgeId": "sg__I1__I2"
+          }
+        ],
+        "selectedCount": 1,
+        "objective": 80.0,
+        "rawPairUtilitySum": 80.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 1,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G2": {
+        "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+        "selected": [
+          {
+            "pairId": "I1__I2__ROMANTIC_MATCH",
+            "ownerId": "I1",
+            "candidateId": "I2",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 80,
+            "optimizeWeight": 80,
+            "edgeId": "sg__I1__I2"
+          }
+        ],
+        "selectedCount": 1,
+        "objective": 80.0,
+        "rawPairUtilitySum": 80.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 1,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "networkx": "3.4.2",
+        "maxcardinality": false,
+        "solverElapsedSec": 0.00013358198339119554,
+        "graphNodes": 2,
+        "graphEdges": 1
+      },
+      "ORACLE": {
+        "algorithm": "ORACLE_EXHAUSTIVE",
+        "selected": [
+          {
+            "pairId": "I1__I2__ROMANTIC_MATCH",
+            "ownerId": "I1",
+            "candidateId": "I2",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 80,
+            "optimizeWeight": 80,
+            "edgeId": "sg__I1__I2"
+          }
+        ],
+        "selectedCount": 1,
+        "objective": 80.0,
+        "rawPairUtilitySum": 80.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 1,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "verifyG2": {
+        "ok": true,
+        "reasonCodes": [],
+        "recomputedObjective": 80.0,
+        "unmatched": [],
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "g2MatchesOracle": true,
+      "g2GeGreedy": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "graphId": "multi-compete",
+      "users": [
+        "X1",
+        "X2",
+        "X3",
+        "Y"
+      ],
+      "edges": [
+        {
+          "edgeId": "sg__X1__Y",
+          "pairId": "X1__Y__ROMANTIC_MATCH",
+          "ownerId": "X1",
+          "candidateId": "Y",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 88,
+          "utilityA": 88,
+          "utilityB": 88,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        },
+        {
+          "edgeId": "sg__X2__Y",
+          "pairId": "X2__Y__ROMANTIC_MATCH",
+          "ownerId": "X2",
+          "candidateId": "Y",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 85,
+          "utilityA": 85,
+          "utilityB": 85,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        },
+        {
+          "edgeId": "sg__X3__Y",
+          "pairId": "X3__Y__ROMANTIC_MATCH",
+          "ownerId": "X3",
+          "candidateId": "Y",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 82,
+          "utilityA": 82,
+          "utilityB": 82,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        }
+      ],
+      "G0": {
+        "algorithm": "G0_SEQUENTIAL_GREEDY",
+        "selected": [
+          {
+            "pairId": "X1__Y__ROMANTIC_MATCH",
+            "ownerId": "X1",
+            "candidateId": "Y",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 88,
+            "optimizeWeight": 88,
+            "edgeId": "sg__X1__Y"
+          }
+        ],
+        "selectedCount": 1,
+        "objective": 88.0,
+        "rawPairUtilitySum": 88.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 3,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G1": {
+        "algorithm": "G1_GLOBAL_EDGE_GREEDY",
+        "selected": [
+          {
+            "pairId": "X1__Y__ROMANTIC_MATCH",
+            "ownerId": "X1",
+            "candidateId": "Y",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 88,
+            "optimizeWeight": 88,
+            "edgeId": "sg__X1__Y"
+          }
+        ],
+        "selectedCount": 1,
+        "objective": 88.0,
+        "rawPairUtilitySum": 88.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 3,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G2": {
+        "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+        "selected": [
+          {
+            "pairId": "X1__Y__ROMANTIC_MATCH",
+            "ownerId": "X1",
+            "candidateId": "Y",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 88,
+            "optimizeWeight": 88,
+            "edgeId": "sg__X1__Y"
+          }
+        ],
+        "selectedCount": 1,
+        "objective": 88.0,
+        "rawPairUtilitySum": 88.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 3,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "networkx": "3.4.2",
+        "maxcardinality": false,
+        "solverElapsedSec": 0.00017588201444596052,
+        "graphNodes": 4,
+        "graphEdges": 3
+      },
+      "ORACLE": {
+        "algorithm": "ORACLE_EXHAUSTIVE",
+        "selected": [
+          {
+            "pairId": "X1__Y__ROMANTIC_MATCH",
+            "ownerId": "X1",
+            "candidateId": "Y",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 88,
+            "optimizeWeight": 88,
+            "edgeId": "sg__X1__Y"
+          }
+        ],
+        "selectedCount": 1,
+        "objective": 88.0,
+        "rawPairUtilitySum": 88.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 3,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "verifyG2": {
+        "ok": true,
+        "reasonCodes": [],
+        "recomputedObjective": 88.0,
+        "unmatched": [
+          {
+            "userId": "X2",
+            "emptyReason": "GLOBAL_ALLOCATION"
+          },
+          {
+            "userId": "X3",
+            "emptyReason": "GLOBAL_ALLOCATION"
+          }
+        ],
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "g2MatchesOracle": true,
+      "g2GeGreedy": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "graphId": "hard-boundary",
+      "users": [
+        "H1",
+        "H2"
+      ],
+      "edges": [
+        {
+          "edgeId": "sg__H1__H2",
+          "pairId": "H1__H2__ROMANTIC_MATCH",
+          "ownerId": "H1",
+          "candidateId": "H2",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 99,
+          "utilityA": 99,
+          "utilityB": 99,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": true,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        }
+      ],
+      "G0": {
+        "algorithm": "G0_SEQUENTIAL_GREEDY",
+        "selected": [],
+        "selectedCount": 0,
+        "objective": 0,
+        "rawPairUtilitySum": 0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G1": {
+        "algorithm": "G1_GLOBAL_EDGE_GREEDY",
+        "selected": [],
+        "selectedCount": 0,
+        "objective": 0,
+        "rawPairUtilitySum": 0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G2": {
+        "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+        "selected": [],
+        "selectedCount": 0,
+        "objective": 0,
+        "rawPairUtilitySum": 0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "networkx": "3.4.2",
+        "maxcardinality": false,
+        "solverElapsedSec": 6.0462974943220615e-05,
+        "graphNodes": 0,
+        "graphEdges": 0
+      },
+      "ORACLE": {
+        "algorithm": "ORACLE_EXHAUSTIVE",
+        "selected": [],
+        "selectedCount": 0,
+        "objective": 0,
+        "rawPairUtilitySum": 0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "verifyG2": {
+        "ok": true,
+        "reasonCodes": [],
+        "recomputedObjective": 0.0,
+        "unmatched": [
+          {
+            "userId": "H1",
+            "emptyReason": "GLOBAL_ALLOCATION"
+          },
+          {
+            "userId": "H2",
+            "emptyReason": "GLOBAL_ALLOCATION"
+          }
+        ],
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "g2MatchesOracle": true,
+      "g2GeGreedy": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "graphId": "unknown-utility",
+      "users": [
+        "U1",
+        "U2"
+      ],
+      "edges": [
+        {
+          "edgeId": "sg__U1__U2",
+          "pairId": "U1__U2__ROMANTIC_MATCH",
+          "ownerId": "U1",
+          "candidateId": "U2",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": null,
+          "utilityA": null,
+          "utilityB": null,
+          "belowThreshold": false,
+          "utilityUnknown": true,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        }
+      ],
+      "G0": {
+        "algorithm": "G0_SEQUENTIAL_GREEDY",
+        "selected": [],
+        "selectedCount": 0,
+        "objective": 0,
+        "rawPairUtilitySum": 0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G1": {
+        "algorithm": "G1_GLOBAL_EDGE_GREEDY",
+        "selected": [],
+        "selectedCount": 0,
+        "objective": 0,
+        "rawPairUtilitySum": 0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G2": {
+        "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+        "selected": [],
+        "selectedCount": 0,
+        "objective": 0,
+        "rawPairUtilitySum": 0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "networkx": "3.4.2",
+        "maxcardinality": false,
+        "solverElapsedSec": 5.753204459324479e-05,
+        "graphNodes": 0,
+        "graphEdges": 0
+      },
+      "ORACLE": {
+        "algorithm": "ORACLE_EXHAUSTIVE",
+        "selected": [],
+        "selectedCount": 0,
+        "objective": 0,
+        "rawPairUtilitySum": 0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "verifyG2": {
+        "ok": true,
+        "reasonCodes": [],
+        "recomputedObjective": 0.0,
+        "unmatched": [
+          {
+            "userId": "U1",
+            "emptyReason": "INSUFFICIENT_EVIDENCE"
+          },
+          {
+            "userId": "U2",
+            "emptyReason": "INSUFFICIENT_EVIDENCE"
+          }
+        ],
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "g2MatchesOracle": true,
+      "g2GeGreedy": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "graphId": "withdrawn",
+      "users": [
+        "W1",
+        "W2"
+      ],
+      "edges": [
+        {
+          "edgeId": "sg__W1__W2",
+          "pairId": "W1__W2__ROMANTIC_MATCH",
+          "ownerId": "W1",
+          "candidateId": "W2",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 80,
+          "utilityA": 80,
+          "utilityB": 80,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": true,
+          "authorizationRevoked": true,
+          "expired": false,
+          "synthetic": true
+        }
+      ],
+      "G0": {
+        "algorithm": "G0_SEQUENTIAL_GREEDY",
+        "selected": [],
+        "selectedCount": 0,
+        "objective": 0,
+        "rawPairUtilitySum": 0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G1": {
+        "algorithm": "G1_GLOBAL_EDGE_GREEDY",
+        "selected": [],
+        "selectedCount": 0,
+        "objective": 0,
+        "rawPairUtilitySum": 0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G2": {
+        "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+        "selected": [],
+        "selectedCount": 0,
+        "objective": 0,
+        "rawPairUtilitySum": 0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "networkx": "3.4.2",
+        "maxcardinality": false,
+        "solverElapsedSec": 5.016400245949626e-05,
+        "graphNodes": 0,
+        "graphEdges": 0
+      },
+      "ORACLE": {
+        "algorithm": "ORACLE_EXHAUSTIVE",
+        "selected": [],
+        "selectedCount": 0,
+        "objective": 0,
+        "rawPairUtilitySum": 0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "verifyG2": {
+        "ok": true,
+        "reasonCodes": [],
+        "recomputedObjective": 0.0,
+        "unmatched": [
+          {
+            "userId": "W1",
+            "emptyReason": "GLOBAL_ALLOCATION"
+          },
+          {
+            "userId": "W2",
+            "emptyReason": "GLOBAL_ALLOCATION"
+          }
+        ],
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "g2MatchesOracle": true,
+      "g2GeGreedy": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "graphId": "capacity-gt1-probe",
+      "status": "UNSUPPORTED_CONSTRAINT",
+      "note": "Standard blossom capacity-1 solver does not auto-satisfy general b-matching.",
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "graphId": "equal-weights",
+      "users": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "edges": [
+        {
+          "edgeId": "sg__T1__T2",
+          "pairId": "T1__T2__ROMANTIC_MATCH",
+          "ownerId": "T1",
+          "candidateId": "T2",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 70,
+          "utilityA": 70,
+          "utilityB": 70,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        },
+        {
+          "edgeId": "sg__T3__T4",
+          "pairId": "T3__T4__ROMANTIC_MATCH",
+          "ownerId": "T3",
+          "candidateId": "T4",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 70,
+          "utilityA": 70,
+          "utilityB": 70,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        },
+        {
+          "edgeId": "sg__T1__T3",
+          "pairId": "T1__T3__ROMANTIC_MATCH",
+          "ownerId": "T1",
+          "candidateId": "T3",
+          "purpose": "ROMANTIC_MATCH",
+          "pairUtility": 70,
+          "utilityA": 70,
+          "utilityB": 70,
+          "belowThreshold": false,
+          "utilityUnknown": false,
+          "hardBoundary": false,
+          "withdrawn": false,
+          "authorizationRevoked": false,
+          "expired": false,
+          "synthetic": true
+        }
+      ],
+      "G0": {
+        "algorithm": "G0_SEQUENTIAL_GREEDY",
+        "selected": [
+          {
+            "pairId": "T1__T3__ROMANTIC_MATCH",
+            "ownerId": "T1",
+            "candidateId": "T3",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 70,
+            "optimizeWeight": 70,
+            "edgeId": "sg__T1__T3"
+          }
+        ],
+        "selectedCount": 1,
+        "objective": 70.0,
+        "rawPairUtilitySum": 70.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 3,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G1": {
+        "algorithm": "G1_GLOBAL_EDGE_GREEDY",
+        "selected": [
+          {
+            "pairId": "T1__T2__ROMANTIC_MATCH",
+            "ownerId": "T1",
+            "candidateId": "T2",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 70,
+            "optimizeWeight": 70,
+            "edgeId": "sg__T1__T2"
+          },
+          {
+            "pairId": "T3__T4__ROMANTIC_MATCH",
+            "ownerId": "T3",
+            "candidateId": "T4",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 70,
+            "optimizeWeight": 70,
+            "edgeId": "sg__T3__T4"
+          }
+        ],
+        "selectedCount": 2,
+        "objective": 140.0,
+        "rawPairUtilitySum": 140.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 3,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G2": {
+        "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+        "selected": [
+          {
+            "pairId": "T1__T2__ROMANTIC_MATCH",
+            "ownerId": "T1",
+            "candidateId": "T2",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 70,
+            "optimizeWeight": 70,
+            "edgeId": "sg__T1__T2"
+          },
+          {
+            "pairId": "T3__T4__ROMANTIC_MATCH",
+            "ownerId": "T3",
+            "candidateId": "T4",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 70,
+            "optimizeWeight": 70,
+            "edgeId": "sg__T3__T4"
+          }
+        ],
+        "selectedCount": 2,
+        "objective": 140.0,
+        "rawPairUtilitySum": 140.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 3,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "networkx": "3.4.2",
+        "maxcardinality": false,
+        "solverElapsedSec": 0.00015716400230303407,
+        "graphNodes": 4,
+        "graphEdges": 3
+      },
+      "ORACLE": {
+        "algorithm": "ORACLE_EXHAUSTIVE",
+        "selected": [
+          {
+            "pairId": "T1__T2__ROMANTIC_MATCH",
+            "ownerId": "T1",
+            "candidateId": "T2",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 70,
+            "optimizeWeight": 70,
+            "edgeId": "sg__T1__T2"
+          },
+          {
+            "pairId": "T3__T4__ROMANTIC_MATCH",
+            "ownerId": "T3",
+            "candidateId": "T4",
+            "purpose": "ROMANTIC_MATCH",
+            "pairUtility": 70,
+            "optimizeWeight": 70,
+            "edgeId": "sg__T3__T4"
+          }
+        ],
+        "selectedCount": 2,
+        "objective": 140.0,
+        "rawPairUtilitySum": 140.0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 3,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "verifyG2": {
+        "ok": true,
+        "reasonCodes": [],
+        "recomputedObjective": 140.0,
+        "unmatched": [],
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "g2MatchesOracle": true,
+      "g2GeGreedy": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "graphId": "all-below",
+      "users": [
+        "L1",
+        "L2",
+        "L3",
+        "L4"
+      ],
+      "edges": [],
+      "G0": {
+        "algorithm": "G0_SEQUENTIAL_GREEDY",
+        "selected": [],
+        "selectedCount": 0,
+        "objective": 0,
+        "rawPairUtilitySum": 0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G1": {
+        "algorithm": "G1_GLOBAL_EDGE_GREEDY",
+        "selected": [],
+        "selectedCount": 0,
+        "objective": 0,
+        "rawPairUtilitySum": 0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "G2": {
+        "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+        "selected": [],
+        "selectedCount": 0,
+        "objective": 0,
+        "rawPairUtilitySum": 0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "networkx": "3.4.2",
+        "maxcardinality": false,
+        "solverElapsedSec": 5.671998951584101e-05,
+        "graphNodes": 0,
+        "graphEdges": 0
+      },
+      "ORACLE": {
+        "algorithm": "ORACLE_EXHAUSTIVE",
+        "selected": [],
+        "selectedCount": 0,
+        "objective": 0,
+        "rawPairUtilitySum": 0,
+        "weightKey": "pairUtility",
+        "edgeUniverseSize": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "verifyG2": {
+        "ok": true,
+        "reasonCodes": [],
+        "recomputedObjective": 0.0,
+        "unmatched": [],
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "g2MatchesOracle": true,
+      "g2GeGreedy": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

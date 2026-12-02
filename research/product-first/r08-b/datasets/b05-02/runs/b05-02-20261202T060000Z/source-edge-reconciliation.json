@@ -1,0 +1,201 @@
+{
+  "sourceRun": "datasets/b05-01/runs/b05-01-20261202T040000Z",
+  "filteredCount": 4,
+  "expectedPairs": [
+    "u01__u02__ROMANTIC_MATCH",
+    "u40__u41__ROMANTIC_MATCH",
+    "u50__u51__ROMANTIC_MATCH",
+    "u60__u61__ROMANTIC_MATCH"
+  ],
+  "rows": [
+    {
+      "pairId": "u01__u02__ROMANTIC_MATCH",
+      "historicalEdgeId": "edge__u01__u02__ROMANTIC_MATCH__HARMONIC__thr",
+      "historicalCallerStatus": "RESEARCH_ELIGIBLE",
+      "recomputedUtilityA": 90.0,
+      "recomputedUtilityB": 88.0,
+      "recomputedPairUtility": 88.98876404494382,
+      "historicalGate": {
+        "edgeId": "edge__u01__u02__ROMANTIC_MATCH__HARMONIC__thr",
+        "pairId": "u01__u02__ROMANTIC_MATCH",
+        "callerStatus": "RESEARCH_ELIGIBLE",
+        "gateStatus": "INELIGIBLE",
+        "consumable": false,
+        "reasonCodes": [
+          "EVIDENCE_DIGEST_NOT_BOUND_TO_CONTENT"
+        ],
+        "hardBoundaryPriorityApplied": false,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "completeReceiptGate": {
+        "edgeId": "edge__u01__u02__ROMANTIC_MATCH__HARMONIC__thr",
+        "pairId": "u01__u02__ROMANTIC_MATCH",
+        "callerStatus": "RESEARCH_ELIGIBLE",
+        "gateStatus": "CONSUMABLE",
+        "consumable": true,
+        "reasonCodes": [],
+        "hardBoundaryPriorityApplied": false,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "consumableViaHistoricalReceipt": false,
+      "consumableViaCompleteSyntheticReceipt": true,
+      "multiScopeConflict": false,
+      "idMapping": {
+        "legacyFeatureSnapshotIdA": "fs__u01__u02__ROMANTIC_MATCH__A_TO_B",
+        "versionedFeatureSnapshotIdA": "fs2__43b86484613045a28f8d88d3",
+        "legacyFeatureSnapshotIdB": "fs__u01__u02__ROMANTIC_MATCH__B_TO_A",
+        "versionedFeatureSnapshotIdB": "fs2__39a52bf28b5b294dc513604d",
+        "versionedDirectionalUtilityIdA": "du2__57da92b60a8d7e2551c956d1",
+        "snapshotAsOfIsTimestamp": true,
+        "snapshotRevisionIsNotTime": true
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u40__u41__ROMANTIC_MATCH",
+      "historicalEdgeId": "edge__u40__u41__ROMANTIC_MATCH__HARMONIC__thr",
+      "historicalCallerStatus": "RESEARCH_ELIGIBLE",
+      "recomputedUtilityA": 63.75,
+      "recomputedUtilityB": 60.0,
+      "recomputedPairUtility": 61.81818181818182,
+      "historicalGate": {
+        "edgeId": "edge__u40__u41__ROMANTIC_MATCH__HARMONIC__thr",
+        "pairId": "u40__u41__ROMANTIC_MATCH",
+        "callerStatus": "RESEARCH_ELIGIBLE",
+        "gateStatus": "INELIGIBLE",
+        "consumable": false,
+        "reasonCodes": [
+          "EVIDENCE_DIGEST_NOT_BOUND_TO_CONTENT"
+        ],
+        "hardBoundaryPriorityApplied": false,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "completeReceiptGate": {
+        "edgeId": "edge__u40__u41__ROMANTIC_MATCH__HARMONIC__thr",
+        "pairId": "u40__u41__ROMANTIC_MATCH",
+        "callerStatus": "RESEARCH_ELIGIBLE",
+        "gateStatus": "CONSUMABLE",
+        "consumable": true,
+        "reasonCodes": [],
+        "hardBoundaryPriorityApplied": false,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "consumableViaHistoricalReceipt": false,
+      "consumableViaCompleteSyntheticReceipt": true,
+      "multiScopeConflict": false,
+      "idMapping": {
+        "legacyFeatureSnapshotIdA": "fs__u40__u41__ROMANTIC_MATCH__A_TO_B",
+        "versionedFeatureSnapshotIdA": "fs2__91d66ca7c4c9b156bc909772",
+        "legacyFeatureSnapshotIdB": "fs__u40__u41__ROMANTIC_MATCH__B_TO_A",
+        "versionedFeatureSnapshotIdB": "fs2__5b5f6b56ed16d39beaa20558",
+        "versionedDirectionalUtilityIdA": "du2__1f418f98843b5e000df9bba5",
+        "snapshotAsOfIsTimestamp": true,
+        "snapshotRevisionIsNotTime": true
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u50__u51__ROMANTIC_MATCH",
+      "historicalEdgeId": "edge__u50__u51__ROMANTIC_MATCH__HARMONIC__thr",
+      "historicalCallerStatus": "RESEARCH_ELIGIBLE",
+      "recomputedUtilityA": 70.0,
+      "recomputedUtilityB": 70.0,
+      "recomputedPairUtility": 70.0,
+      "historicalGate": {
+        "edgeId": "edge__u50__u51__ROMANTIC_MATCH__HARMONIC__thr",
+        "pairId": "u50__u51__ROMANTIC_MATCH",
+        "callerStatus": "RESEARCH_ELIGIBLE",
+        "gateStatus": "INELIGIBLE",
+        "consumable": false,
+        "reasonCodes": [
+          "EVIDENCE_DIGEST_NOT_BOUND_TO_CONTENT"
+        ],
+        "hardBoundaryPriorityApplied": false,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "completeReceiptGate": {
+        "edgeId": "edge__u50__u51__ROMANTIC_MATCH__HARMONIC__thr",
+        "pairId": "u50__u51__ROMANTIC_MATCH",
+        "callerStatus": "RESEARCH_ELIGIBLE",
+        "gateStatus": "CONSUMABLE",
+        "consumable": true,
+        "reasonCodes": [],
+        "hardBoundaryPriorityApplied": false,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "consumableViaHistoricalReceipt": false,
+      "consumableViaCompleteSyntheticReceipt": true,
+      "multiScopeConflict": false,
+      "idMapping": {
+        "legacyFeatureSnapshotIdA": "fs__u50__u51__ROMANTIC_MATCH__A_TO_B",
+        "versionedFeatureSnapshotIdA": "fs2__795f903028beefe191e6b585",
+        "legacyFeatureSnapshotIdB": "fs__u50__u51__ROMANTIC_MATCH__B_TO_A",
+        "versionedFeatureSnapshotIdB": "fs2__706e334ae41a0e4fa20acd73",
+        "versionedDirectionalUtilityIdA": "du2__faec9aee0e660e975afdbc6b",
+        "snapshotAsOfIsTimestamp": true,
+        "snapshotRevisionIsNotTime": true
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "pairId": "u60__u61__ROMANTIC_MATCH",
+      "historicalEdgeId": "edge__u60__u61__ROMANTIC_MATCH__HARMONIC__thr",
+      "historicalCallerStatus": "RESEARCH_ELIGIBLE",
+      "recomputedUtilityA": 81.5,
+      "recomputedUtilityB": 71.25,
+      "recomputedPairUtility": 76.03109656301146,
+      "historicalGate": {
+        "edgeId": "edge__u60__u61__ROMANTIC_MATCH__HARMONIC__thr",
+        "pairId": "u60__u61__ROMANTIC_MATCH",
+        "callerStatus": "RESEARCH_ELIGIBLE",
+        "gateStatus": "INELIGIBLE",
+        "consumable": false,
+        "reasonCodes": [
+          "EVIDENCE_DIGEST_NOT_BOUND_TO_CONTENT"
+        ],
+        "hardBoundaryPriorityApplied": false,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "completeReceiptGate": {
+        "edgeId": "edge__u60__u61__ROMANTIC_MATCH__HARMONIC__thr",
+        "pairId": "u60__u61__ROMANTIC_MATCH",
+        "callerStatus": "RESEARCH_ELIGIBLE",
+        "gateStatus": "CONSUMABLE",
+        "consumable": true,
+        "reasonCodes": [],
+        "hardBoundaryPriorityApplied": false,
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "consumableViaHistoricalReceipt": false,
+      "consumableViaCompleteSyntheticReceipt": true,
+      "multiScopeConflict": false,
+      "idMapping": {
+        "legacyFeatureSnapshotIdA": "fs__u60__u61__ROMANTIC_MATCH__A_TO_B",
+        "versionedFeatureSnapshotIdA": "fs2__02cc1ea5089abc9bb53e1b9e",
+        "legacyFeatureSnapshotIdB": "fs__u60__u61__ROMANTIC_MATCH__B_TO_A",
+        "versionedFeatureSnapshotIdB": "fs2__fc08243bf6961ea79262c5ce",
+        "versionedDirectionalUtilityIdA": "du2__a80c8c31a851e80d7a3ff63e",
+        "snapshotAsOfIsTimestamp": true,
+        "snapshotRevisionIsNotTime": true
+      },
+      "publishesMatch": false,
+      "finalRecommendation": false
+    }
+  ],
+  "consumableHistoricalCount": 0,
+  "consumableCompleteReceiptCount": 4,
+  "note": "Historical B05-01 receipts lack evidence-content binding; complete synthetic receipts are research-only.",
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

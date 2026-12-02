@@ -1,0 +1,29 @@
+{
+  "rule": {
+    "perCycle": 1.0,
+    "perUserCap": 2.5,
+    "edgeCap": 5.0
+  },
+  "scaleRawUtilityDeltaG3vsG2": {
+    "N100": 0.0,
+    "N1000": -7.2787556866169325,
+    "N10000": -1639.1699742277924
+  },
+  "emptyReasonExamples": {
+    "N100": {
+      "NO_ELIGIBLE_CANDIDATE": 11,
+      "WITHDRAWN": 1
+    },
+    "N1000": {
+      "NO_ELIGIBLE_CANDIDATE": 65,
+      "GLOBAL_ALLOCATION": 22,
+      "WITHDRAWN": 19
+    },
+    "N10000": {
+      "GLOBAL_ALLOCATION": 7809,
+      "NO_ELIGIBLE_CANDIDATE": 831
+    }
+  },
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

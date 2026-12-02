@@ -1,0 +1,12 @@
+{
+  "storage": {
+    "path": "datasets/b05-02/runs/b05-02-20261202T060000Z/matching-decision-records.jsonl.gz",
+    "count": 5175,
+    "sha256": "1ff40e29b6390a3db81f148175ea2f0ffa954aed640ed01eb35c66436387d8e2"
+  },
+  "count": 5175,
+  "includesUnselectedLegalEdges": true,
+  "usableAsTrainingData": false,
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

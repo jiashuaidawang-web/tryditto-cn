@@ -1,0 +1,568 @@
+{
+  "summary": {
+    "n": 100,
+    "seed": 20261202,
+    "configId": "Funnel-Base",
+    "mode": "MUTUAL",
+    "status": "OK",
+    "populationDigest": "fff58bc1dc622a8e79d63fac17e3f82463bbb7df3fe607bf254e1b706797ed1a",
+    "stageMetrics": {
+      "L0_users": 100,
+      "L1_eligibleUsers": 95,
+      "L2_directionalCandidates": 2704,
+      "L3_directionalCandidates": 2480,
+      "L4_pairPurposeTasks": 484,
+      "rejectedEligibility": 5,
+      "noCandidateUsers": 1,
+      "L2_scorePoolCap": 400,
+      "uniquePairPurpose": 1169,
+      "selectedPairPurpose": 484,
+      "unknownOrConflictEdges": 135,
+      "belowThresholdEdges": 162,
+      "legalEdges": 187,
+      "duplicateDirectionalRelations": 1169
+    },
+    "legalEdgeCount": 187,
+    "G0": {
+      "objective": 2793.9800300081038,
+      "selectedCount": 40,
+      "verify": true
+    },
+    "G1": {
+      "objective": 2509.9881746703827,
+      "selectedCount": 35,
+      "verify": true
+    },
+    "G2": {
+      "objective": 3046.7920799684207,
+      "selectedCount": 44,
+      "verify": true,
+      "rawPairUtilitySum": 3046.7920799684207,
+      "candidateTruncation": null,
+      "notCompletePoolOptimum": false,
+      "sameGraphG0Objective": null,
+      "sameGraphG1Objective": null,
+      "g2GeSameGraphGreedy": true,
+      "algorithm": "G2_BLOSSOM_MAX_WEIGHT",
+      "status": null
+    },
+    "G3": {
+      "objective": 3214.7920799684207,
+      "selectedCount": 44,
+      "verify": true,
+      "rawPairUtilitySum": 3046.7920799684207,
+      "fairnessObjectiveNote": "Uses optimizeWeight = raw pairUtility + bounded wait bonus; not comparable as pure quality gain vs G2.",
+      "rawUtilityDeltaVsG2": 0.0,
+      "algorithm": "G3_FAIRNESS_AWARE",
+      "status": null
+    },
+    "emptyReasonHistogram": {
+      "NO_ELIGIBLE_CANDIDATE": 11,
+      "WITHDRAWN": 1
+    },
+    "emptyMatchCount": 12,
+    "reference": {
+      "type": "FUNNEL_WIDE_PROXY_NOT_COMPLETE_POOL_OPTIMUM",
+      "legalEdges": 233,
+      "objective": 3064.1793997026207,
+      "selectedCount": 44,
+      "baseObjective": 3046.7920799684207,
+      "objectiveGapVsProxy": 17.38731973419999
+    },
+    "timing": {
+      "funnelSec": 0.8249467209680006,
+      "optimizeSec": 0.25025078700855374,
+      "totalSec": 2.358301609987393,
+      "peakTracedMemoryMB": 5.41323184967041,
+      "tracemallocDuringFunnel": true,
+      "resource": {
+        "platform": "macOS-12.7.6-x86_64-i386-64bit-Mach-O",
+        "python": "3.14.5",
+        "networkx": "3.4.2",
+        "elapsedSec": 2.3626477379584685,
+        "maxRssKB": 58650624,
+        "cpuUserSec": 10.104902,
+        "cpuSystemSec": 0.197042
+      }
+    },
+    "costScenarios": [
+      {
+        "grossDirectionalCandidates": 2480,
+        "uniquePairPurposeTasks": 484,
+        "deduplicatedTasks": 484,
+        "assumedCacheHits": 0,
+        "estimatedLLMRequests": 484,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.0
+      },
+      {
+        "grossDirectionalCandidates": 2480,
+        "uniquePairPurposeTasks": 484,
+        "deduplicatedTasks": 484,
+        "assumedCacheHits": 121,
+        "estimatedLLMRequests": 363,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.25
+      },
+      {
+        "grossDirectionalCandidates": 2480,
+        "uniquePairPurposeTasks": 484,
+        "deduplicatedTasks": 484,
+        "assumedCacheHits": 242,
+        "estimatedLLMRequests": 242,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.5
+      },
+      {
+        "grossDirectionalCandidates": 2480,
+        "uniquePairPurposeTasks": 484,
+        "deduplicatedTasks": 484,
+        "assumedCacheHits": 363,
+        "estimatedLLMRequests": 121,
+        "tokenAssumptions": {
+          "source": "b04-e1-e2-domestic hy4-flash E1 cohort contrast",
+          "note": "Do not treat E3/E4 tokens as E1 cost. Config/scenario differ from production assumptions.",
+          "approxInputTokensPerCall": 2200,
+          "approxOutputTokensPerCall": 1800
+        },
+        "estimatedCost": "UNAVAILABLE",
+        "actualExternalModelCallsThisRound": 0,
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "cacheHitRate": 0.75
+      }
+    ],
+    "matchingRunId": "b05-02-20261202T060000Z__N100__Funnel-Base__MUTUAL",
+    "decisionCount": 187,
+    "g2GeSameGraphGreedy": true,
+    "candidateTruncation": null,
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "usableAsTrainingData": false
+  },
+  "selected": [
+    {
+      "pairId": "p00100_00000__p00100_00036__ROMANTIC_MATCH",
+      "ownerId": "p00100_00000",
+      "candidateId": "p00100_00036",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 64.96456329432019,
+      "optimizeWeight": 64.96456329432019,
+      "edgeId": "edge2__p00100_00000__p00100_00036__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00002__p00100_00052__ROMANTIC_MATCH",
+      "ownerId": "p00100_00002",
+      "candidateId": "p00100_00052",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 72.46862609063781,
+      "optimizeWeight": 72.46862609063781,
+      "edgeId": "edge2__p00100_00002__p00100_00052__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00003__p00100_00065__ROMANTIC_MATCH",
+      "ownerId": "p00100_00003",
+      "candidateId": "p00100_00065",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 66.89301672879992,
+      "optimizeWeight": 66.89301672879992,
+      "edgeId": "edge2__p00100_00003__p00100_00065__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00004__p00100_00071__ROMANTIC_MATCH",
+      "ownerId": "p00100_00004",
+      "candidateId": "p00100_00071",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 61.806200333428514,
+      "optimizeWeight": 61.806200333428514,
+      "edgeId": "edge2__p00100_00004__p00100_00071__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00005__p00100_00029__ROMANTIC_MATCH",
+      "ownerId": "p00100_00005",
+      "candidateId": "p00100_00029",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 65.09977197032362,
+      "optimizeWeight": 65.09977197032362,
+      "edgeId": "edge2__p00100_00005__p00100_00029__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00006__p00100_00057__ROMANTIC_MATCH",
+      "ownerId": "p00100_00006",
+      "candidateId": "p00100_00057",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 66.10132557828162,
+      "optimizeWeight": 66.10132557828162,
+      "edgeId": "edge2__p00100_00006__p00100_00057__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00007__p00100_00026__ROMANTIC_MATCH",
+      "ownerId": "p00100_00007",
+      "candidateId": "p00100_00026",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 61.63183866308843,
+      "optimizeWeight": 61.63183866308843,
+      "edgeId": "edge2__p00100_00007__p00100_00026__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00008__p00100_00043__ROMANTIC_MATCH",
+      "ownerId": "p00100_00008",
+      "candidateId": "p00100_00043",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 75.23268168297489,
+      "optimizeWeight": 75.23268168297489,
+      "edgeId": "edge2__p00100_00008__p00100_00043__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00009__p00100_00044__ROMANTIC_MATCH",
+      "ownerId": "p00100_00009",
+      "candidateId": "p00100_00044",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 71.12077936570536,
+      "optimizeWeight": 71.12077936570536,
+      "edgeId": "edge2__p00100_00009__p00100_00044__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00010__p00100_00034__ROMANTIC_MATCH",
+      "ownerId": "p00100_00010",
+      "candidateId": "p00100_00034",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 70.44040553980976,
+      "optimizeWeight": 70.44040553980976,
+      "edgeId": "edge2__p00100_00010__p00100_00034__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00011__p00100_00041__ROMANTIC_MATCH",
+      "ownerId": "p00100_00011",
+      "candidateId": "p00100_00041",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 63.04276947405578,
+      "optimizeWeight": 63.04276947405578,
+      "edgeId": "edge2__p00100_00011__p00100_00041__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00012__p00100_00053__ROMANTIC_MATCH",
+      "ownerId": "p00100_00012",
+      "candidateId": "p00100_00053",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 74.51481631079417,
+      "optimizeWeight": 74.51481631079417,
+      "edgeId": "edge2__p00100_00012__p00100_00053__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00014__p00100_00025__ROMANTIC_MATCH",
+      "ownerId": "p00100_00014",
+      "candidateId": "p00100_00025",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 72.77060844545701,
+      "optimizeWeight": 72.77060844545701,
+      "edgeId": "edge2__p00100_00014__p00100_00025__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00015__p00100_00083__ROMANTIC_MATCH",
+      "ownerId": "p00100_00015",
+      "candidateId": "p00100_00083",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 75.26764801823319,
+      "optimizeWeight": 75.26764801823319,
+      "edgeId": "edge2__p00100_00015__p00100_00083__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00016__p00100_00037__ROMANTIC_MATCH",
+      "ownerId": "p00100_00016",
+      "candidateId": "p00100_00037",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 69.34885043258113,
+      "optimizeWeight": 69.34885043258113,
+      "edgeId": "edge2__p00100_00016__p00100_00037__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00017__p00100_00093__ROMANTIC_MATCH",
+      "ownerId": "p00100_00017",
+      "candidateId": "p00100_00093",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 72.11165811091709,
+      "optimizeWeight": 72.11165811091709,
+      "edgeId": "edge2__p00100_00017__p00100_00093__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00018__p00100_00082__ROMANTIC_MATCH",
+      "ownerId": "p00100_00018",
+      "candidateId": "p00100_00082",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 79.24483634342097,
+      "optimizeWeight": 79.24483634342097,
+      "edgeId": "edge2__p00100_00018__p00100_00082__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00020__p00100_00024__ROMANTIC_MATCH",
+      "ownerId": "p00100_00020",
+      "candidateId": "p00100_00024",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 60.62993965503178,
+      "optimizeWeight": 60.62993965503178,
+      "edgeId": "edge2__p00100_00020__p00100_00024__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00021__p00100_00068__ROMANTIC_MATCH",
+      "ownerId": "p00100_00021",
+      "candidateId": "p00100_00068",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 63.94964876019197,
+      "optimizeWeight": 63.94964876019197,
+      "edgeId": "edge2__p00100_00021__p00100_00068__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00023__p00100_00027__ROMANTIC_MATCH",
+      "ownerId": "p00100_00023",
+      "candidateId": "p00100_00027",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 67.0474651875161,
+      "optimizeWeight": 67.0474651875161,
+      "edgeId": "edge2__p00100_00023__p00100_00027__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00028__p00100_00070__ROMANTIC_MATCH",
+      "ownerId": "p00100_00028",
+      "candidateId": "p00100_00070",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 77.09394633458543,
+      "optimizeWeight": 77.09394633458543,
+      "edgeId": "edge2__p00100_00028__p00100_00070__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00030__p00100_00059__ROMANTIC_MATCH",
+      "ownerId": "p00100_00030",
+      "candidateId": "p00100_00059",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 64.00699155465222,
+      "optimizeWeight": 64.00699155465222,
+      "edgeId": "edge2__p00100_00030__p00100_00059__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00031__p00100_00088__ROMANTIC_MATCH",
+      "ownerId": "p00100_00031",
+      "candidateId": "p00100_00088",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 78.17902389846414,
+      "optimizeWeight": 78.17902389846414,
+      "edgeId": "edge2__p00100_00031__p00100_00088__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00032__p00100_00061__ROMANTIC_MATCH",
+      "ownerId": "p00100_00032",
+      "candidateId": "p00100_00061",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 77.2760111370451,
+      "optimizeWeight": 77.2760111370451,
+      "edgeId": "edge2__p00100_00032__p00100_00061__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00033__p00100_00035__ROMANTIC_MATCH",
+      "ownerId": "p00100_00033",
+      "candidateId": "p00100_00035",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 75.59463775441316,
+      "optimizeWeight": 75.59463775441316,
+      "edgeId": "edge2__p00100_00033__p00100_00035__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00038__p00100_00046__ROMANTIC_MATCH",
+      "ownerId": "p00100_00038",
+      "candidateId": "p00100_00046",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 67.9017359097965,
+      "optimizeWeight": 67.9017359097965,
+      "edgeId": "edge2__p00100_00038__p00100_00046__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00039__p00100_00054__ROMANTIC_MATCH",
+      "ownerId": "p00100_00039",
+      "candidateId": "p00100_00054",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 74.73451166296157,
+      "optimizeWeight": 74.73451166296157,
+      "edgeId": "edge2__p00100_00039__p00100_00054__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00040__p00100_00074__ROMANTIC_MATCH",
+      "ownerId": "p00100_00040",
+      "candidateId": "p00100_00074",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 64.2479931146072,
+      "optimizeWeight": 64.2479931146072,
+      "edgeId": "edge2__p00100_00040__p00100_00074__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00042__p00100_00090__ROMANTIC_MATCH",
+      "ownerId": "p00100_00042",
+      "candidateId": "p00100_00090",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 74.2149667057442,
+      "optimizeWeight": 74.2149667057442,
+      "edgeId": "edge2__p00100_00042__p00100_00090__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00045__p00100_00050__ROMANTIC_MATCH",
+      "ownerId": "p00100_00045",
+      "candidateId": "p00100_00050",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 72.18514779893528,
+      "optimizeWeight": 72.18514779893528,
+      "edgeId": "edge2__p00100_00045__p00100_00050__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00048__p00100_00064__FRIENDSHIP_MATCH",
+      "ownerId": "p00100_00048",
+      "candidateId": "p00100_00064",
+      "purpose": "FRIENDSHIP_MATCH",
+      "pairUtility": 63.36899123383968,
+      "optimizeWeight": 63.36899123383968,
+      "edgeId": "edge2__p00100_00048__p00100_00064__FRIENDSHIP_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00049__p00100_00098__FRIENDSHIP_MATCH",
+      "ownerId": "p00100_00049",
+      "candidateId": "p00100_00098",
+      "purpose": "FRIENDSHIP_MATCH",
+      "pairUtility": 63.08006926268592,
+      "optimizeWeight": 63.08006926268592,
+      "edgeId": "edge2__p00100_00049__p00100_00098__FRIENDSHIP_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00051__p00100_00075__ROMANTIC_MATCH",
+      "ownerId": "p00100_00051",
+      "candidateId": "p00100_00075",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 61.5145322596069,
+      "optimizeWeight": 61.5145322596069,
+      "edgeId": "edge2__p00100_00051__p00100_00075__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00055__p00100_00091__ROMANTIC_MATCH",
+      "ownerId": "p00100_00055",
+      "candidateId": "p00100_00091",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 68.70904567662402,
+      "optimizeWeight": 68.70904567662402,
+      "edgeId": "edge2__p00100_00055__p00100_00091__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00058__p00100_00062__ROMANTIC_MATCH",
+      "ownerId": "p00100_00058",
+      "candidateId": "p00100_00062",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 70.9954139137835,
+      "optimizeWeight": 70.9954139137835,
+      "edgeId": "edge2__p00100_00058__p00100_00062__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00060__p00100_00097__ROMANTIC_MATCH",
+      "ownerId": "p00100_00060",
+      "candidateId": "p00100_00097",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 68.1406171650776,
+      "optimizeWeight": 68.1406171650776,
+      "edgeId": "edge2__p00100_00060__p00100_00097__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00063__p00100_00087__ROMANTIC_MATCH",
+      "ownerId": "p00100_00063",
+      "candidateId": "p00100_00087",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 65.13609366755199,
+      "optimizeWeight": 65.13609366755199,
+      "edgeId": "edge2__p00100_00063__p00100_00087__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00066__p00100_00085__ROMANTIC_MATCH",
+      "ownerId": "p00100_00066",
+      "candidateId": "p00100_00085",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 71.29369160199765,
+      "optimizeWeight": 71.29369160199765,
+      "edgeId": "edge2__p00100_00066__p00100_00085__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00067__p00100_00077__ROMANTIC_MATCH",
+      "ownerId": "p00100_00067",
+      "candidateId": "p00100_00077",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 61.55556132683159,
+      "optimizeWeight": 61.55556132683159,
+      "edgeId": "edge2__p00100_00067__p00100_00077__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00069__p00100_00078__ROMANTIC_MATCH",
+      "ownerId": "p00100_00069",
+      "candidateId": "p00100_00078",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 69.90259702045336,
+      "optimizeWeight": 69.90259702045336,
+      "edgeId": "edge2__p00100_00069__p00100_00078__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00076__p00100_00079__ROMANTIC_MATCH",
+      "ownerId": "p00100_00076",
+      "candidateId": "p00100_00079",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 68.30162075147925,
+      "optimizeWeight": 68.30162075147925,
+      "edgeId": "edge2__p00100_00076__p00100_00079__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00080__p00100_00096__ROMANTIC_MATCH",
+      "ownerId": "p00100_00080",
+      "candidateId": "p00100_00096",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 78.84920050000648,
+      "optimizeWeight": 78.84920050000648,
+      "edgeId": "edge2__p00100_00080__p00100_00096__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00084__p00100_00086__ROMANTIC_MATCH",
+      "ownerId": "p00100_00084",
+      "candidateId": "p00100_00086",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 69.36606502735748,
+      "optimizeWeight": 69.36606502735748,
+      "edgeId": "edge2__p00100_00084__p00100_00086__ROMANTIC_MATCH__HARMONIC"
+    },
+    {
+      "pairId": "p00100_00092__p00100_00094__ROMANTIC_MATCH",
+      "ownerId": "p00100_00092",
+      "candidateId": "p00100_00094",
+      "purpose": "ROMANTIC_MATCH",
+      "pairUtility": 67.45616470435131,
+      "optimizeWeight": 67.45616470435131,
+      "edgeId": "edge2__p00100_00092__p00100_00094__ROMANTIC_MATCH__HARMONIC"
+    }
+  ]
+}

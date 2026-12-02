@@ -1,0 +1,21 @@
+{
+  "configs": {
+    "Funnel-Base": {
+      "L2": 100,
+      "L3": 30,
+      "L4": 10
+    },
+    "Funnel-Compact": {
+      "L2": 60,
+      "L3": 20,
+      "L4": 5
+    },
+    "Funnel-Wide": {
+      "L2": 150,
+      "L3": 50,
+      "L4": 20
+    }
+  },
+  "publishesMatch": false,
+  "finalRecommendation": false
+}
