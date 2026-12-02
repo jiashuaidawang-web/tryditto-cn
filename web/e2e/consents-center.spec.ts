@@ -16,11 +16,11 @@ test.describe('consents center business flow', () => {
     await login(page, phone);
 
     await page.goto('/consents?lang=zh');
-    await expect(page.getByText('授权中心')).toBeVisible({ timeout: 20_000 });
-    await expect(page.getByText('匹配授权')).toBeVisible();
-    await expect(page.getByText('个人学习授权')).toBeVisible();
-    await expect(page.getByText('全局训练授权')).toBeVisible();
-    await expect(page.getByText('模型处理权限')).toBeVisible();
+    await expect(page.getByText('授权中心').first()).toBeVisible({ timeout: 20_000 });
+    await expect(page.getByText('匹配授权', { exact: true }).first()).toBeVisible();
+    await expect(page.getByText('个人学习授权', { exact: true }).first()).toBeVisible();
+    await expect(page.getByText('全局训练授权', { exact: true }).first()).toBeVisible();
+    await expect(page.getByText('模型处理权限', { exact: true }).first()).toBeVisible();
 
     // Wait until grant buttons appear (policies loaded).
     const grantButtons = page.getByRole('button', { name: '授权' });
