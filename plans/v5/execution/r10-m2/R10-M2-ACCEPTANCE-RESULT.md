@@ -23,6 +23,12 @@
 | R09-43 | backup decision + proof script | script (isolated) | prod retention open |
 | R09-14/15/21 | inherit M1 authorizeCurrentConsumption | IT MATCH gates | — |
 
+## CI evidence
+
+- runId `46903039722`
+- testedCommit `3073b29090c9a367096878b194daadaa599964cd`
+- https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/46903039722
+
 ## Production blockers remain
 
 No production DB migration, no match publish, no real users, semantic accuracy unresolved.
