@@ -1,8 +1,9 @@
 # R10 工程路线
 
-状态：`ARCHITECTURE_DESIGN`（待 ChatGPT 审查 + 负责人确认）  
-起点：`feature/v5-engineering` @ `5e2f0e23a01995908a1ee68d0f6decdfde72410b`（M00 控制面与 M01 脚手架已在该提交）。研究基线 `71f0c3dbd7594b7de6a06882655c6a66bb9d7030`。  
-门禁：Semantic Accuracy=`UNRESOLVED` · Product Effectiveness=`NOT_RUN` · Production Release=`NO-GO`
+状态：`ARCHITECTURE_REVIEWED_PENDING_OWNER_APPROVAL`  
+起点：`feature/v5-engineering` @ `5e2f0e23a01995908a1ee68d0f6decdfde72410b`（M00 控制面与 M01 脚手架已在该提交；开工重核远端）。研究基线 `71f0c3dbd7594b7de6a06882655c6a66bb9d7030`。深化包 `b4382b0`。  
+门禁：Semantic Accuracy=`UNRESOLVED` · Product Effectiveness=`NOT_RUN` · Production Release=`NO-GO`  
+强制约束：学习数据从 M2 起贯穿沉淀；M10 不做「开始收集」。详见 V1.0 总纲 §5。
 
 这是纵向产品里程碑，不是几十个任务编号。`plans/v5` 里「下一步 M02」写于 R08-B 收口之前。R10 用 R10-M0 先把计划与安全基线对齐，再进入知识确认。首包说明见 `R10-FIRST-EXECUTION-PACKAGE.md`。本文件不执行任何里程碑。
 
@@ -31,6 +32,22 @@
 
 `OPEN_DECISION-WINDOWS`、`OPEN_DECISION-BUDGET-NUMBERS`、`OPEN_DECISION-STAGING`、`OPEN_DECISION-JDK`、`OPEN_DECISION-COUNSEL` 不在某一里程碑里偷偷定死。阻塞该里程碑出口的，要在进入该里程碑时由负责人写下选择。
 
+### 学习数据贯穿（强制，R09-FINAL）
+
+| 里程碑 | 沉淀义务 |
+| --- | --- |
+| M2 | 知识、证据、确认、修订、快照 |
+| M3 | 消息来源、增量知识、提案、确认 |
+| M4 | 候选集合、召回来源、去留、双向关系证据 |
+| M5 | 决策时特征、个人策略、方向效用、版本 |
+| M6 | MatchingRun、必要候选图、目标、选中/未选原因 |
+| M7 | 曝光、邀请、双方独立接受/拒绝 |
+| M8 | 约会版本、确认、发生、真实反馈 |
+| M9 | 个人学习事件、假设、确认、知识与策略演进 |
+| M10 | 训练授权检查、时点治理、多任务标签、数据集版本、评价（非开始收集） |
+
+禁止事后伪造；不只存成功匹配；未曝光不作默认负样本；训练后置。
+
 ---
 
 ## R10-M0 架构同步与安全基线
@@ -38,14 +55,14 @@
 - 业务价值：计划与 2026-12-02 的研究收口一致，避免按过期的「M02 已就绪」开写匹配。
 - 复用：`plans/v5` 控制面、M01 的同意页、`ModelGateway`、`KnowledgeTrust`、V26 草案、`AGENTS.md`、`v4-ci.yml` 的既有门（只引用）。
 - 新模块：无运行时代码。计划文档中的 R09 索引与账本设计笔记。
-- 数据库：无。
+- 数据库：无执行迁移；必须成文 OD-08（工程知识 V26 vs 研究影子 V26）。
 - API：无新路径。合同停在 r09 文档。
-- 前端：无。
-- 测试：证明 diff 不改 `api/` 与 `web/` 的匹配行为；既有网关测试仍在工程分支上绿（执行时）。
-- 安全：写明 `LEGACY_ONLY`、付费默认关、`publishesMatch=false`、禁止类名单。不启用匹配。
-- 依赖：M00/M01 已在 `5e2f0e2`；R08-B 报告只读。
-- 证据：计划中的当前任务改为 R10-M0 而不是盲 M02；验收矩阵含三门与 R09-01…37。
-- 出口：负责人与 ChatGPT 审查记录之后，才允许进入 M1。未审查不得开工。本 R09 写作本身不是出口。
+- 前端：无产品改动；构建核验属出口 B。
+- 测试 / 核验：见 `R10-FIRST-EXECUTION-PACKAGE.md` **出口 A（文档）+ 出口 B（工程）**。未跑检查不得 PASS。
+- 安全：写明 `LEGACY_ONLY`、付费默认关、`publishesMatch=false`、禁止类名单。不启用匹配。禁连生产库。
+- 依赖：M00/M01 已在 `5e2f0e2`；R08-B 报告只读；V1.0 候选已评审待负责人批准。
+- 证据：计划中的当前任务改为 R10-M0 而不是盲 M02；验收矩阵含三门与 **R09-01…50** 完整索引。
+- 出口：A 与 B 均关闭后，再经审查，才允许进入 M1。本 R09-FINAL 写作本身不是出口。
 
 ## R10-M1 账号与分用途同意
 

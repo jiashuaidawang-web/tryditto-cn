@@ -1,13 +1,14 @@
 # R09 Unified Production Architecture
 
-状态：`ARCHITECTURE_DESIGN`（待 ChatGPT 审查 + 负责人确认）  
+状态：`ARCHITECTURE_REVIEWED_PENDING_OWNER_APPROVAL`  
 研究分支：`research/r08-b-model-validation`  
-工程分支：`feature/v5-engineering` @ `5e2f0e2`（远端存在）  
+工程分支：`feature/v5-engineering` @ `5e2f0e2`（远端存在；开工重核）  
 研究基线：`71f0c3dbd7594b7de6a06882655c6a66bb9d7030`  
+深化包冻结点：`b4382b00d3129aac865fbf898ff048e2fd58e9a8`  
 R08-B：`CLOSED_WITH_LIMITATIONS`  
-门禁：Semantic Accuracy=`UNRESOLVED` · Product Effectiveness=`NOT_RUN` · Production Release=`NO-GO` · `publishesMatch=false` · `finalRecommendation=false`
+门禁：Semantic Accuracy=`UNRESOLVED` · Product Effectiveness=`NOT_RUN` · Production Release=`NO-GO` · `publishesMatch=false` · `finalRecommendation=false` · `usableAsTrainingData=false`
 
-本目录只含架构设计与资产审计，不启用生产匹配，不训练模型，不重跑 B03–B06。
+本目录为架构设计与资产审计。**不**启用生产匹配，**不**训练，**不**重跑 B03–B06，**不**执行 R10-M0。负责人确认前不得宣布 `ARCHITECTURE_V1.0_LOCKED`。
 
 ## 证据等级
 
@@ -19,7 +20,15 @@ R08-B：`CLOSED_WITH_LIMITATIONS`
 | `RUN_EXPERIMENT` | 已跑研究/合成实验（有限制） |
 | `UNVERIFIED_SUGGESTION` | 未验证建议 |
 
-## 交付索引
+## V1.0 收口（R09-FINAL）
+
+| 文件 | 用途 |
+| --- | --- |
+| [R09-ARCHITECTURE-REVIEW-DECISION.md](R09-ARCHITECTURE-REVIEW-DECISION.md) | 核心架构评审决议 |
+| [R09-PRODUCTION-ARCHITECTURE-V1.0.md](R09-PRODUCTION-ARCHITECTURE-V1.0.md) | 生产架构总纲候选 |
+| [R09-V1.0-BASELINE-MANIFEST.md](R09-V1.0-BASELINE-MANIFEST.md) | 文档摘要与锁定清单 |
+
+## 交付索引（24 份深化稿，保留）
 
 | 文件 | 用途 |
 | --- | --- |

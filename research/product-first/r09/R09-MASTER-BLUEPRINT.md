@@ -3,10 +3,12 @@
 版本：`r09-master-blueprint-0.1`  
 日期：`2026-12-02`  
 作者角色：Cursor（技术负责人 / 架构）  
-状态：`DESIGN_FOR_REVIEW`（非生产定稿；待 ChatGPT 审查 + 负责人决策）  
+状态：`ARCHITECTURE_REVIEWED_PENDING_OWNER_APPROVAL`（非 `ARCHITECTURE_V1.0_LOCKED`）  
 研究基线 commit：`71f0c3dbd7594b7de6a06882655c6a66bb9d7030`  
+深化包冻结点：`b4382b00d3129aac865fbf898ff048e2fd58e9a8`  
 工程基线：`feature/v5-engineering` @ `5e2f0e23a01995908a1ee68d0f6decdfde72410b`  
-R08-B：`CLOSED_WITH_LIMITATIONS`
+R08-B：`CLOSED_WITH_LIMITATIONS`  
+定稿候选：[R09-PRODUCTION-ARCHITECTURE-V1.0.md](R09-PRODUCTION-ARCHITECTURE-V1.0.md) · 决议：[R09-ARCHITECTURE-REVIEW-DECISION.md](R09-ARCHITECTURE-REVIEW-DECISION.md) · 清单：[R09-V1.0-BASELINE-MANIFEST.md](R09-V1.0-BASELINE-MANIFEST.md)
 
 门禁（本轮不变）：
 
@@ -296,4 +298,4 @@ MVP 必须含完整闭环，且 **学习数据沉淀不可推迟**。上线前�
 
 ---
 
-*下一动作：ChatGPT 独立审计本套 R09 文档 → 负责人确认 → 批准 R10 首个执行包。*
+*下一动作：负责人确认本套决议与 V1.0 候选 → 宣布 `ARCHITECTURE_V1.0_LOCKED`（若批准）→ 单独许可后执行 R10-M0。本轮不执行 R10-M0。*
