@@ -1,12 +1,17 @@
 #!/usr/bin/env bash
 # Isolated synthetic PostgreSQL dump/restore proof for R10-M2 / R09-43.
 # Creates two ephemeral databases, seeds synthetic rows, dumps, restores, compares counts.
-# Exit 0 only after a real restore check. Missing connection or createdb failure is exit 2
+# Exit 0 only after a real restore check. Missing connection or create failure is exit 2
 # (CLEAR_BLOCKED), never a silent PASS. Does not touch production.
 set -euo pipefail
 
+announce_blocked() {
+  echo "CLEAR_BLOCKED: $*"
+  echo "::error title=m2-backup-restore::CLEAR_BLOCKED: $*"
+}
+
 if [[ -z "${DATABASE_URL:-}" && -z "${TEST_DB_URL:-}" ]]; then
-  echo "CLEAR_BLOCKED: DATABASE_URL or TEST_DB_URL is unset. Refusing a silent PASS."
+  announce_blocked "DATABASE_URL or TEST_DB_URL is unset. Refusing a silent PASS."
   exit 2
 fi
 
@@ -46,12 +51,16 @@ else:
 if not database or not user:
     print("CLEAR_BLOCKED: could not resolve database name and user from URL/env", file=sys.stderr)
     sys.exit(2)
+# Quote values for shell sourcing.
+def q(value: str) -> str:
+    return "'" + value.replace("'", "'\"'\"'") + "'"
+
 with open(os.environ["M2_PROOF_ENV_FILE"], "w", encoding="utf-8") as fh:
-    fh.write(f"PGHOST={host}\n")
-    fh.write(f"PGPORT={port}\n")
-    fh.write(f"PGUSER={user}\n")
-    fh.write(f"PGPASSWORD={password}\n")
-    fh.write(f"PGDATABASE={database}\n")
+    fh.write(f"PGHOST={q(host)}\n")
+    fh.write(f"PGPORT={q(port)}\n")
+    fh.write(f"PGUSER={q(user)}\n")
+    fh.write(f"PGPASSWORD={q(password)}\n")
+    fh.write(f"PGDATABASE={q(database)}\n")
 print(f"parsed host={host} port={port} maintenance_db={database} user={user}")
 PY
 
@@ -81,15 +90,24 @@ SOURCE_DB="${M2_PROOF_SOURCE_DB:-m2proof_src_${SUFFIX}}"
 RESTORE_DB="${M2_PROOF_RESTORE_DB:-m2proof_dst_${SUFFIX}}"
 
 if forbidden_name "$SOURCE_DB" || forbidden_name "$RESTORE_DB"; then
-  echo "CLEAR_BLOCKED: refusing database name that looks like production (source=$SOURCE_DB restore=$RESTORE_DB)"
+  announce_blocked "refusing database name that looks like production (source=$SOURCE_DB restore=$RESTORE_DB)"
   exit 2
 fi
 if [[ "$SOURCE_DB" == "$RESTORE_DB" ]]; then
-  echo "CLEAR_BLOCKED: source and restore databases must differ (both are $SOURCE_DB)"
+  announce_blocked "source and restore databases must differ (both are $SOURCE_DB)"
   exit 2
 fi
 if [[ "$SOURCE_DB" == "$PGDATABASE" || "$RESTORE_DB" == "$PGDATABASE" ]]; then
-  echo "CLEAR_BLOCKED: proof databases must not be the connected database ($PGDATABASE)"
+  announce_blocked "proof databases must not be the connected database ($PGDATABASE)"
+  exit 2
+fi
+
+if ! command -v psql >/dev/null 2>&1; then
+  announce_blocked "psql is not installed on this runner"
+  exit 2
+fi
+if ! command -v pg_dump >/dev/null 2>&1 || ! command -v pg_restore >/dev/null 2>&1; then
+  announce_blocked "pg_dump/pg_restore are not installed on this runner"
   exit 2
 fi
 
@@ -97,41 +115,51 @@ CREATED_SOURCE=0
 CREATED_RESTORE=0
 drop_ephemeral() {
   if [[ "$CREATED_SOURCE" == 1 ]]; then
-    dropdb --if-exists -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" "$SOURCE_DB" || true
+    psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$PGDATABASE" -v ON_ERROR_STOP=1 \
+      -c "DROP DATABASE IF EXISTS \"${SOURCE_DB}\" WITH (FORCE)" >/dev/null 2>&1 || true
   fi
   if [[ "$CREATED_RESTORE" == 1 ]]; then
-    dropdb --if-exists -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" "$RESTORE_DB" || true
+    psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$PGDATABASE" -v ON_ERROR_STOP=1 \
+      -c "DROP DATABASE IF EXISTS \"${RESTORE_DB}\" WITH (FORCE)" >/dev/null 2>&1 || true
   fi
 }
 TMP="$(mktemp -d)"
+LOG="${CI_META_DIR:-.}/m2-backup-restore-proof.log"
+mkdir -p "$(dirname "$LOG")"
 cleanup() {
   drop_ephemeral
   rm -rf "$TMP"
 }
 trap cleanup EXIT
 
-# createdb has no -d switch (that is psql). It connects via PGDATABASE / default DB.
-# Keep PGDATABASE as the migrated maintenance DB so CREATEDB runs against a real peer.
-if ! createdb -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" "$SOURCE_DB"; then
-  echo "CLEAR_BLOCKED: createdb failed for source database $SOURCE_DB. Not treating this as PASS."
-  exit 2
-fi
+exec > >(tee -a "$LOG") 2>&1
+
+echo "m2-backup-restore-proof start maintenance=$PGDATABASE source=$SOURCE_DB restore=$RESTORE_DB"
+
+create_db() {
+  local name="$1"
+  # Use psql CREATE DATABASE against the migrated maintenance DB (createdb -d is invalid).
+  if ! psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$PGDATABASE" -v ON_ERROR_STOP=1 \
+      -c "CREATE DATABASE \"${name}\""; then
+    announce_blocked "CREATE DATABASE failed for $name (maintenance=$PGDATABASE user=$PGUSER host=$PGHOST)"
+    exit 2
+  fi
+}
+
+create_db "$SOURCE_DB"
 CREATED_SOURCE=1
-if ! createdb -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" "$RESTORE_DB"; then
-  echo "CLEAR_BLOCKED: createdb failed for restore database $RESTORE_DB. Not treating this as PASS."
-  exit 2
-fi
+create_db "$RESTORE_DB"
 CREATED_RESTORE=1
 
 echo "Copying schema from $PGDATABASE into $SOURCE_DB"
-if ! pg_dump -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" --schema-only --no-owner --no-acl "$PGDATABASE" \
+if ! pg_dump -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" --schema-only --no-owner --no-acl -d "$PGDATABASE" \
   | psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$SOURCE_DB" -v ON_ERROR_STOP=1 >/dev/null; then
-  echo "CLEAR_BLOCKED: schema copy into $SOURCE_DB failed. Connected database may be unmigrated."
+  announce_blocked "schema copy into $SOURCE_DB failed. Connected database may be unmigrated."
   exit 2
 fi
-if ! pg_dump -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" --data-only --no-owner --table=flyway_schema_history "$PGDATABASE" \
+if ! pg_dump -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" --data-only --no-owner --table=flyway_schema_history -d "$PGDATABASE" \
   | psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$SOURCE_DB" -v ON_ERROR_STOP=1 >/dev/null; then
-  echo "CLEAR_BLOCKED: could not copy flyway_schema_history into $SOURCE_DB"
+  announce_blocked "could not copy flyway_schema_history into $SOURCE_DB"
   exit 2
 fi
 
@@ -157,7 +185,7 @@ HEAD_VER="$(psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$SOURCE_DB" -Atc \
   "SELECT version FROM flyway_schema_history WHERE success AND version IS NOT NULL ORDER BY installed_rank DESC LIMIT 1;" \
   | tr -d '[:space:]')"
 if [[ "$HEAD_VER" != "30" ]]; then
-  echo "CLEAR_BLOCKED: source schema head is '${HEAD_VER}', expected 30. Run Flyway through V30 before this proof."
+  announce_blocked "source schema head is '${HEAD_VER}', expected 30. Run Flyway through V30 before this proof."
   exit 2
 fi
 
@@ -167,6 +195,7 @@ echo "Dump ok: $DUMP ($(wc -c < "$DUMP") bytes)"
 
 if ! pg_restore --no-owner --no-acl -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$RESTORE_DB" "$DUMP"; then
   echo "pg_restore into $RESTORE_DB failed"
+  echo "::error title=m2-backup-restore::pg_restore into $RESTORE_DB failed"
   exit 1
 fi
 

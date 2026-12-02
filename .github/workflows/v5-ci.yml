@@ -284,11 +284,14 @@ jobs:
         run: |
           set -euo pipefail
           chmod +x scripts/m2-backup-restore-proof.sh
+          mkdir -p ci-meta
           DATABASE_URL="$TEST_DB_URL" \
+          TEST_DB_URL="$TEST_DB_URL" \
           TEST_DB_USER="$TEST_DB_USER" \
           TEST_DB_PASSWORD="$TEST_DB_PASSWORD" \
           PGPASSWORD="$TEST_DB_PASSWORD" \
-          scripts/m2-backup-restore-proof.sh
+          CI_META_DIR="${GITHUB_WORKSPACE}/ci-meta" \
+          scripts/m2-backup-restore-proof.sh | tee ci-meta/m2-backup-restore-proof.console.log
       - name: Upload integration and Flyway evidence
         if: always()
         uses: actions/upload-artifact@v4
