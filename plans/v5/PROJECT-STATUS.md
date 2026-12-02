@@ -1,47 +1,55 @@
 # V5 Project Status
 
-Volatile facts only. Long-lived constraints: root `AGENTS.md` and `.cursor/rules/`.
+Volatile facts only. Long-lived constraints: root `AGENTS.md`, `.cursor/rules/`, and locked architecture index [ARCHITECTURE-BASELINE.md](ARCHITECTURE-BASELINE.md).
 
 ## Snapshot
 
 | Field | Value |
 | --- | --- |
-| Current milestone | M01 Foundation (complete; ready for M02) |
-| Current task | V5-M02 next — deterministic knowledge confirm loop |
-| Last completed milestone | M01 Foundation |
-| Next milestone | M02 User Intelligence |
-| Engineering branch | `feature/v5-engineering` (from `origin/master_agent_v4` @ `c101a04`) |
-| Research branch | `research/r08-b-model-validation` (protected; domestic family paused) |
-| Production matching | NO-GO / `LEGACY_ONLY` |
-| Research family E1/E2 | PAUSED — Hy4 Flash archived; D02–D18 backlog |
+| Architecture | **Ditto V5 Production Architecture V1.0** (`ARCHITECTURE_V1.0_LOCKED`) |
+| Architecture SHA | `98dea7abe36c993a94f17c40b77567fad0da7b5e` / tag `ditto-v5-architecture-v1.0` |
+| Current milestone | **R10-M0** Architecture Sync & Safety Rebaseline |
+| Current task | R10-M0 exits A+B — Exit A PASS; Exit B PARTIAL (PG/Flyway BLOCKED); overall **R10-M0_PARTIAL** pending audit |
+| Last completed control-plane milestones | M00 control plane; M01 foundation **scaffold** (consumers empty) |
+| Next milestone candidate | **R10-M1** Identity / Eligibility / Purpose Consent — **blocked** until M0 audit + start permit |
+| Do not | Blind continue old **M02** as default next task (maps to R10-M2 later) |
+| Engineering parent | `feature/v5-engineering` @ `5e2f0e23a01995908a1ee68d0f6decdfde72410b` |
+| This branch | `feature/v5-r10-m0-rebaseline` |
+| Research contract | `research/r08-b-model-validation` @ locked SHA above |
+| Production matching | **NO-GO** / `LEGACY_ONLY` |
+| Semantic Accuracy | `UNRESOLVED` |
+| Product Effectiveness | `NOT_RUN` |
+| `publishesMatch` / `finalRecommendation` / `usableAsTrainingData` | `false` |
 | Fake completion % | not used |
+
+## Honesty about M00/M01
+
+- M00: plans/rules/branch policy delivered.
+- M01: ModelGateway facade, matching-consent H5, KnowledgeTrust stub, Flyway V26 knowledge draft with **empty consumers**.
+- M01 ≠ trusted knowledge loop, Message Ditto chat, V5 matching path, or global learning online.
 
 ## Blockers
 
-None for M01 scaffolding. Production release still blocked by acceptance gates (see ACCEPTANCE-MATRIX).
+Production release blocked by acceptance gates. R10-M1 blocked on M0 independent audit.
 
-## Pending owner decisions
+## Pending owner decisions (unchanged OPEN items)
 
-1. Client form remains H5-first (default).
-2. Keep LEGACY weekly matcher for demo users while V5 builds (default yes).
+1. Client remains H5-first (default).
+2. Keep LEGACY weekly matcher for demo while V5 builds (default yes).
 3. Compliance counsel timing for sensitive fields.
-4. Any further paid/domestic model research budget.
-
-## Recent deliveries
-
-| When | What | Commit / note |
-| --- | --- | --- |
-| 2026-12-01 | Hy4 Flash archive + domestic stop receipt | research branch `e52a8d4` |
-| 2026-12-01 | Cut `feature/v5-engineering` from `origin/master_agent_v4` | base `c101a04` |
-| 2026-12-01 | plans/v5 control plane + Cursor rules + M01 scaffold | this branch |
+4. Paid/domestic model research budget.
+5. Items in architecture OPEN_DECISION list (solver, C2, weights, Java 21, etc.).
 
 ## Next actions
 
-1. Land M01 commit on `feature/v5-engineering` after domain/gateway tests pass.
-2. Start M02: deterministic onboarding → claim confirm → knowledge snapshot.
-3. Do not resume domestic model family runs without new approval.
+1. Complete R10-M0 exits A+B evidence under `plans/v5/execution/r10-m0/`.
+2. Await ChatGPT independent audit of M0.
+3. Only after start permit: R10-M1.
+4. Do not resume domestic model family / paid calls without approval.
 
-## Research pause pointer
+## Pointers
 
-Stop receipt on research branch: `research/product-first/r08-b/reports/B04-E1-E2-DOMESTIC-STOP-RECEIPT.md`  
-Backlog: [RESEARCH-BACKLOG.md](RESEARCH-BACKLOG.md)
+- Architecture baseline: [ARCHITECTURE-BASELINE.md](ARCHITECTURE-BASELINE.md)
+- Acceptance: [ACCEPTANCE-MATRIX.md](ACCEPTANCE-MATRIX.md)
+- Risks: [RISK-REGISTER.md](RISK-REGISTER.md)
+- Research backlog: [RESEARCH-BACKLOG.md](RESEARCH-BACKLOG.md)

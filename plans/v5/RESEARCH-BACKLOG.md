@@ -1,17 +1,35 @@
 # V5 Research Backlog
 
-Domestic family E1/E2 continuation is **paused**. See research-branch stop receipt `B04-E1-E2-DOMESTIC-STOP-RECEIPT.md`.
+Research assets are read-only references for engineering. Do not merge research Python into production runtime paths. Do not re-open R09 architecture expansion after V1.0 lock.
 
-| ID | Research question | Business value | Preconditions | Min scale | Budget | Exit | Blocks prod feature? |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| RB-B03 | Formal free-text extraction acceptance + human gold | Auto-promote free text safely | Independent labels + preregistered bar | TBD with owner | TBD | Pass/fail bar met | Blocks *auto* free-text→trusted fact |
-| RB-HOLD | Independent holdout | Honest Model Intelligence claims | Frozen holdout never used for tuning | TBD | TBD | Holdout scored | Blocks accuracy claims |
-| RB-DOM | Domestic D02–D18 E1/E2 | Provider choice evidence | New budget approval | Remaining models | TBD | Family comparison or stop | No — gateway/config only |
-| RB-E2G | Cross-model E2 gain vs E1 | Decide default deep path | Frozen protocol | ≥1 additional model family | TBD | Gain or no-gain recorded | No — E1 default |
-| RB-E3E4 | Scenario / counterexample gain | Optional deeper reasoning | E1/E2 baseline + budget | Frozen 24-pair set | TBD | Gain threshold | No until proven |
-| RB-C2P | Production C2 / query instruction | Semantic coverage | Equal-budget policy | Dev then holdout | TBD | Policy decision | Blocks C2 default-on |
-| RB-B05 | Decision intelligence at scale | Capacity/fairness | Synthetic graphs | 100/1k/10k | Eng only | Conservative defaults set | Soft |
-| RB-B06 | Learning lift L0–L3 | Feedback value | Authorized data policy | Pilot size TBD | TBD | Lift or no-lift | Blocks L3 / auto policy |
-| RB-PROD | Real product effectiveness | Open registration claims | Controlled users + consent | Pilot | Ops | Effectiveness gate | Blocks open marketing claims |
+## Locked architecture contract
 
-Rules: no research run to burn free quota; no silent conclusion edits; research data ≠ production data.
+- Branch: `research/r08-b-model-validation`
+- SHA: `98dea7abe36c993a94f17c40b77567fad0da7b5e`
+- Tag: `ditto-v5-architecture-v1.0`
+- Index: [ARCHITECTURE-BASELINE.md](ARCHITECTURE-BASELINE.md)
+
+## Active engineering track
+
+| Item | Status |
+| --- | --- |
+| R10-M0 rebaseline | In progress on `feature/v5-r10-m0-rebaseline` |
+| R10-M1+ | Blocked pending M0 audit |
+
+## Non-blocking research (still open)
+
+| Item | Note |
+| --- | --- |
+| Domestic D02–D18 | Does not choose production models |
+| E3/E4 as default path | Not approved (R09-04) |
+| B03 formal holdout / independent gold | Keeps Semantic Accuracy `UNRESOLVED` (R09-01) |
+| Java 21 upgrade | OPEN_DECISION — do not upgrade to green M0 |
+
+## Frozen research baselines
+
+| Baseline | SHA |
+| --- | --- |
+| R08-B | `71f0c3dbd7594b7de6a06882655c6a66bb9d7030` |
+| R09 deep pack | `b4382b00d3129aac865fbf898ff048e2fd58e9a8` |
+| R09-FINAL | `f9fff8b4f88df9492df4fa8b373aa95ce2e613b2` |
+| V1.0 lock | `98dea7abe36c993a94f17c40b77567fad0da7b5e` |

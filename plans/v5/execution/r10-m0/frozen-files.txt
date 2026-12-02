@@ -1,0 +1,8 @@
+parent=5e2f0e23a01995908a1ee68d0f6decdfde72410b head=5e2f0e23a01995908a1ee68d0f6decdfde72410b
+709dda572e5dbcde57e7c1b1907ba9756ff3ba8c8e93ae581730157562c85755  api/aiditto-app/src/main/java/cn/aiditto/match/WeekRunner.java  diff_vs_parent=[none]
+4fe3d51d94774ec2620c46928d1ddf6f5eb4f4a4de8eb54c825977215748b547  api/aiditto-domain/src/main/java/cn/aiditto/domain/matching/Scorer.java  diff_vs_parent=[none]
+2a3bd7414f01b5412dd51c8162c759f53b424167e760a25d6b4393849a0f8762  api/aiditto-domain/src/main/java/cn/aiditto/domain/matching/MatchingSolver.java  diff_vs_parent=[none]
+b336e856c098c03e39a1a0f61f77c78fa86ccc6828302822a50c00cca3703b72  api/aiditto-domain/src/main/java/cn/aiditto/domain/matching/BlossomMatcher.java  diff_vs_parent=[none]
+d0309553da6007a75579736e8afa07b88fed487e541142a952cfaf972212eeb2  api/aiditto-app/src/main/resources/db/migration/V26__v5_knowledge_foundation.sql  diff_vs_parent=[none]
+--- worktree dirty production java? ---
+(no api/web porcelain)

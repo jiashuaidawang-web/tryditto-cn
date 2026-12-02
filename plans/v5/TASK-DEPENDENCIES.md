@@ -2,6 +2,13 @@
 
 Statuses: TODO | READY | DOING | REVIEW | DONE | BLOCKED | DEFERRED
 
+## Current focus
+
+| taskId | title | status | dependencies |
+| --- | --- | --- | --- |
+| V5-R10-M0 | Architecture sync & safety rebaseline | DOING | Architecture V1.0 lock |
+| V5-R10-M1 | Identity / eligibility / purpose consent | BLOCKED | M0 independent audit + start permit |
+
 ## M00
 
 | taskId | title | status | dependencies |
@@ -21,6 +28,8 @@ Statuses: TODO | READY | DOING | REVIEW | DONE | BLOCKED | DEFERRED
 | V5-M01-T003 | Consent UX + API client | DONE | T001 |
 | V5-M01-T004 | Flyway draft evidence/claim/snapshot | DONE | T001 |
 
-## Later (stage-level)
+## Later (R10 stage-level)
 
-M02 knowledge loop → M03 assess → M04 offer → M05 date → M06 learn → M07 integrate → M08 pilot → M09 enhance.
+R10-M2 knowledge loop (maps old M02) → M3 Message Ditto → M4 discovery → M5 assess → M6 solve → M7 invite → M8 date → M9 personal learn → M10 global dataset governance → M11+ eval/pilot/ops.
+
+**Do not** treat old M02 as the default next task after M01 (R09-50).

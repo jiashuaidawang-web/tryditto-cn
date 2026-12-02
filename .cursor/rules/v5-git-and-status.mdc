@@ -5,9 +5,10 @@ alwaysApply: true
 
 # Git & Status
 
-- Engineering line: `feature/v5-engineering` (from `master_agent_v4`). Milestone branches: `feature/v5-mXX-*`.
-- Research stays on `research/*`. Never force-push. Never delete historical branches.
-- Do not rewrite Flyway history. Add new versions only.
-- Maven from `api/` with `-am` for app-layer tests.
+- Engineering parent: `feature/v5-engineering`. Active rebaseline: `feature/v5-r10-m0-rebaseline`. Milestone branches: `feature/v5-r10-mXX-*` / legacy `feature/v5-mXX-*`.
+- Research stays on `research/*` (architecture lock on `research/r08-b-model-validation` @ fixed SHA/tag). Never force-push. Never delete historical branches.
+- Do not merge entire research branch into engineering. Research assets are read-only references.
+- Do not rewrite Flyway history. Add new versions only. Eng V26 = knowledge foundation; research shadow V26 must not auto-land.
+- Maven from `api/` with `-am` for app-layer tests. Prefer JDK 17 to match `maven.compiler.release`.
 - After Build deliveries, update `plans/v5/PROJECT-STATUS.md` and task statuses in `TASK-DEPENDENCIES.md`.
-- Do not invent completion percentages without a verifiable basis.
+- Do not invent completion percentages without a verifiable basis. Do not self-declare `R10-M0_ACCEPTED`.

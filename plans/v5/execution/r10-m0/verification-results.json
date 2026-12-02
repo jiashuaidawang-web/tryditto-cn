@@ -1,0 +1,29 @@
+{
+  "milestone": "R10-M0",
+  "overallStatus": "R10-M0_PARTIAL",
+  "exitA": "PASS",
+  "exitB": "PARTIAL",
+  "checks": [
+    {"id": "B01", "name": "engineering_branch_sha", "status": "PASS"},
+    {"id": "B02", "name": "frozen_files", "status": "PASS"},
+    {"id": "B03", "name": "java", "status": "PASS", "detail": "17.0.12; host mvn default 21 noted"},
+    {"id": "B04", "name": "maven", "status": "PASS", "detail": "3.9.16 with MAVEN_SKIP_RC=1"},
+    {"id": "B05", "name": "dependency_tree", "status": "PASS", "exitCode": 0},
+    {"id": "B06", "name": "backend_compile", "status": "PASS", "exitCode": 0},
+    {"id": "B07", "name": "backend_tests", "status": "PASS", "targeted": {"tests": 7, "failures": 0}, "domain": {"tests": 619, "failures": 0}, "appIt": "NOT_RUN"},
+    {"id": "B08", "name": "frontend_build", "status": "PASS", "exitCode": 0},
+    {"id": "B09", "name": "postgres_isolation", "status": "BLOCKED", "detail": "docker/psql absent; :5432 closed"},
+    {"id": "B10", "name": "flyway_validate", "status": "BLOCKED", "dependsOn": "B09"},
+    {"id": "B11", "name": "v26_reconciliation_design", "status": "PASS"},
+    {"id": "B12", "name": "ci_branch_coverage", "status": "OPEN", "detail": "v4-ci does not trigger feature/v5-*; no self-waiver"},
+    {"id": "B13", "name": "paid_kill_switch", "status": "PASS"},
+    {"id": "B14", "name": "v5_match_publish_forbidden", "status": "PASS"},
+    {"id": "B15", "name": "isolation", "status": "PASS"},
+    {"id": "B16", "name": "secrets_scan", "status": "PASS"}
+  ],
+  "externalModelCalls": 0,
+  "realEmbeddingCalls": 0,
+  "formalTrainingRuns": 0,
+  "productionMigrations": 0,
+  "productionMatchPublishes": 0
+}

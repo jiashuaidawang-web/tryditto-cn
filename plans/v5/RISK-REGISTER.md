@@ -1,14 +1,64 @@
 # V5 Risk Register
 
+Architecture V1.0 lock does **not** mark these CLOSED. Unique R09 mapping also lives in [ACCEPTANCE-MATRIX.md](ACCEPTANCE-MATRIX.md).
+
+## Legacy control-plane risks
+
 | ID | Risk | Severity | Mitigation | Status |
 | --- | --- | --- | --- | --- |
 | R01 | Uncommitted research loss | High | Hy4 archive committed on research branch | Mitigated |
 | R02 | B03 over-trust of free-text | High | Deterministic map + user confirm only in MVP | Open |
 | R03 | E1 over-generation / UNKNOWN loss | Medium | Server validation; E0 fallback; no publish from raw LLM | Open |
 | R04 | Dual V3/V5 state machines | Medium | Feature flags; gradual refactor | Open |
-| R05 | Erasure executor incomplete | High | Finish before controlled users (M08) | Open |
+| R05 | Erasure executor incomplete | High | Finish before controlled users | Open |
 | R06 | Stale MySQL deploy scripts | Medium | Prefer PG compose; deprecate MySQL path | Open |
 | R07 | Compliance / sensitive fields | High | Legal review before open registration | Open |
 | R08 | Research scope creep | High | Backlog + Product-First discipline | Mitigated |
 | R09 | Mixing prod code into research branch | Medium | Branch policy | Mitigated |
 | R10 | Treating REFERENCE_RULE_OVERLAP as accuracy | High | Acceptance matrix separation | Open |
+
+## R09 engineering risks (01–50) — status OPEN unless noted
+
+| ID | Title | Severity | Milestone | Status |
+| --- | --- | --- | --- | --- |
+| R09-01 | Independent semantic gold | Critical | M11 | OPEN / UNRESOLVED |
+| R09-02 | Evidence + consent snapshot | High | M2/M6 | OPEN |
+| R09-03 | Multi-scope features | High | M4 | OPEN |
+| R09-04 | E3/E4 default chain | High | M4 | OPEN |
+| R09-05 | Model budget ledger | High | M0 design / M3+ | OPEN (design synced) |
+| R09-06 | UNKNOWN utility | High | M5 | OPEN |
+| R09-07 | Large-graph completeness | High | M6 | OPEN |
+| R09-08 | Terminable solve | High | M6 | OPEN |
+| R09-09 | Multi-purpose capacity | Medium | M6 | OPEN |
+| R09-10 | Full candidate history | High | M6 | OPEN |
+| R09-11 | Delivery bind | High | M7 | OPEN |
+| R09-12 | Events after commit | High | M7 | OPEN |
+| R09-13 | Transaction boundaries | High | M7 | OPEN |
+| R09-14 | Idempotency | High | M1+ | OPEN |
+| R09-15 | Purpose-specific consent | Critical | M1 | OPEN |
+| R09-16 | Stale confirmation | High | M2 | OPEN |
+| R09-17 | Proposal binding | High | M2 | OPEN |
+| R09-18 | Per-candidate features | High | M4/M5 | OPEN |
+| R09-19 | Unknown labels | High | M5/M10 | OPEN |
+| R09-20 | True replay | High | M10 | OPEN |
+| R09-21 | Withdraw / delete | High | M1/M10 | OPEN |
+| R09-22 | Registry digest | Medium | M2/M10 | OPEN |
+| R09-23 | Learning event linkage | High | M9/M10 | OPEN |
+| R09-24 | Consume-time consent | High | M10 | OPEN |
+| R09-25 | Leak metrics computed | Medium | M10 | OPEN |
+| R09-26…37 | B06-02 A–L training governance | High | M10 | OPEN |
+| R09-38 | Reuse / freeze matchers | High | All | OPEN (M0 digests clean) |
+| R09-39 | DB authority | High | All | OPEN |
+| R09-40 | Real/paid models | Critical | M0+ | OPEN (kill switch verified) |
+| R09-41 | Performance | Medium | M6 | OPEN |
+| R09-42 | Privacy | High | M1+ | OPEN |
+| R09-43 | Ops | Medium | M7+ | OPEN |
+| R09-44 | Flyway V26 collision | Critical | M0 | OPEN — reconciliation designed; runtime migrate BLOCKED locally |
+| R09-45 | CI missing v5 branches | High | M0 | OPEN — gap documented; workflow change pending approval |
+| R09-46 | Message Ditto = alerts today | High | M3 | OPEN |
+| R09-47 | demo-mode / SMS | High | M1/prod | OPEN |
+| R09-48 | Flywheel S vs DMM S | Medium | docs+impl | OPEN |
+| R09-49 | Learning data through M2–M9 | High | M2–M10 | OPEN (requirement synced) |
+| R09-50 | Blind continue old M02 | High | M0 | Mitigated in plans (current=R10-M0) |
+
+Full design prose: research matrix @ `98dea7a`.

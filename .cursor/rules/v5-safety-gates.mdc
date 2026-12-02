@@ -14,4 +14,7 @@ alwaysApply: true
 - Research data and production data stay isolated.
 - Never edit frozen `WeekRunner`, `Scorer`, `MatchingSolver`, or `BlossomMatcher`.
 - Never lower the adult / S01 safety bar.
-- Paid or bulk model calls require explicit approval; prefer mock locally.
+- Paid or bulk model calls require explicit approval; prefer mock locally. `aiditto.model-gateway.paid-calls-enabled` defaults false.
+- Purpose consents are independent: MATCH ≠ PERSONAL_LEARNING ≠ GLOBAL_MODEL_TRAINING.
+- Learning data must accrue across M2–M9; M10 is governance, not first collection.
+- Architecture approval ≠ production release / semantic pass / product effectiveness.

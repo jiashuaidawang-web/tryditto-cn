@@ -1,0 +1,12 @@
+eng_V26_sha=33a050168d52e85dc208b73476b2ff52846b4004
+eng_V26_sha256=d0309553da6007a75579736e8afa07b88fed487e541142a952cfaf972212eeb2  -
+research_V26_path=api/aiditto-app/src/main/resources/db/migration/V26__shadow_match_run.sql
+research_V26_blob=6a4f5942fc2d59da8e5d790ac9f238705d0b1428
+research_V26_sha256=e20e755faf5aa80cea31bcf7b9c4405dd27c5ea01f38bca25077d4269463c781  -
+tables_eng: v5_evidence v5_claim v5_knowledge_snapshot
+tables_research: shadow_run shadow_pair (+ possibly more)
+3:CREATE TABLE shadow_run (
+36:CREATE TABLE shadow_pair (
+5:CREATE TABLE v5_evidence (
+21:CREATE TABLE v5_claim (
+48:CREATE TABLE v5_knowledge_snapshot (

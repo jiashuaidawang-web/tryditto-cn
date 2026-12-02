@@ -1,52 +1,75 @@
 # Ditto V5 Master Plan
 
 **Product:** AI Relationship Intelligence Engine / AI 关系智能引擎  
-**Status:** Approved for M00/M01 execution on `feature/v5-engineering`  
+**Architecture:** V1.0 locked — see [ARCHITECTURE-BASELINE.md](ARCHITECTURE-BASELINE.md)  
+**Status:** R10-M0 in progress on `feature/v5-r10-m0-rebaseline`  
 **Strategy:** Product First + Research Driven + Engineering Parallel  
 **Production:** NO-GO until Production Release Acceptance
 
-This file is the durable control-plane copy of the approved Master Plan. Detailed evidence lives in `research/` (research branches) and `docs/v4/`. Do not treat development eval scores as production accuracy.
+This file is the durable control-plane copy of the approved Master Plan. Detailed evidence lives in `research/` (research branches) and locked R09 docs. Do not treat development eval scores as production accuracy.
 
 ## Closed loop
 
 Register → Onboarding → Trusted knowledge → Message Ditto → Eligible discovery → Bidirectional assessment → Constrained match decision → Mutual confirmation → Date plan → Real feedback → Knowledge update → Next discovery
 
-## Locked recommendations
+## Locked recommendations (V1.0)
 
-1. Modular monolith: Java 17 + Spring Boot + React H5 + PostgreSQL 16; Qdrant derived only.
+1. Modular monolith: Java 17 + Spring Boot + React H5 + PostgreSQL; Qdrant derived only.
 2. No multi-Agent runtime by default. Logical User Agent = persistent knowledge + workflows.
-3. MVP path: fail-closed eligibility → C1/C3 (C2 off by default) → E0 + E1-style LLM → server validation → strategy gates → global match → human confirm → learning proposals.
-4. Reuse V3 shell; V4 is research-only patterns; new V5 knowledge tables via new Flyway versions.
+3. Four engines + six knowledge dims + five relationship dims + L0–L6 + constrained global match; empty match OK; hard boundaries.
+4. Reuse V3 shell; V4 research-only patterns; new V5 knowledge tables via new Flyway versions (do not rewrite history).
 5. Never edit frozen `WeekRunner`, `Scorer`, `MatchingSolver`, `BlossomMatcher`.
+6. Unified Model Gateway; paid calls kill-switched; research/synth data not training corpus.
 
 ## Work lines
 
 | Line | Role |
 | --- | --- |
-| Product implementation | Vertical slices M01–M07 on engineering branches |
+| Product implementation | R10-M0…M13 vertical slices on engineering branches |
 | Research backlog | Domestic D02–D18, E3/E4, holdout, B03 formal — non-blocking except listed gates |
 | Production release gates | Consent, erasure, fail-closed, compliance — block open users |
 
-## Milestone map
+## Milestone map (R10)
 
-| M | Goal |
+| M | Goal | Notes |
+| --- | --- | --- |
+| M00 | Research freeze + plans + rules + branch policy | Delivered (control plane) |
+| M01 | Foundation scaffold | Delivered scaffold ≠ product loops |
+| **R10-M0** | Architecture sync & safety rebaseline | **Current** |
+| R10-M1 | Identity, eligibility, purpose-specific consent | Next candidate after M0 audit |
+| R10-M2 | User Intelligence (maps old M02) | Not default next; learning data starts |
+| R10-M3 | Message Ditto + proposals | |
+| R10-M4 | Discovery / relationship evidence | |
+| R10-M5 | Assessment / personal strategy features | |
+| R10-M6 | MatchingRun / global solve | |
+| R10-M7 | Invitation / mutual accept-reject | |
+| R10-M8 | Date plan + real interaction feedback | |
+| R10-M9 | Personal learning flywheel | |
+| R10-M10 | Global training data governance | Not first collection |
+| R10-M11+ | Eval / pilot prep / ops | See research roadmap |
+
+Legacy labels M02–M09 in older plans map into R10-M2+; **do not blind-continue old M02**.
+
+## Learning data through milestones
+
+| Milestone | Must accrue |
 | --- | --- |
-| M00 | Research freeze + plans + rules + branch policy |
-| M01 | Foundation: packages, Model Gateway facade, consent UX, knowledge Flyway draft |
-| M02 | User Intelligence vertical slice |
-| M03 | Relationship Intelligence vertical slice |
-| M04 | Decision Intelligence + match offer |
-| M05 | Dating flow |
-| M06 | Learning feedback loop |
-| M07 | Full MVP integration + ops |
-| M08 | Controlled users + hardening |
-| M09 | P1/P2 enhancements |
+| M2 | Knowledge, evidence, confirmation, revision, snapshots |
+| M3 | Message source, incremental knowledge, proposals, confirmation |
+| M4 | Candidate set, recall source, keep/drop, bidirectional relationship evidence |
+| M5 | Decision-time features, personal strategy, direction utility, versions |
+| M6 | Full necessary candidate graph, MatchingRun, objective, selected/unselected reasons |
+| M7 | Exposure, invite, independent accept/reject |
+| M8 | Date plan versions, real interaction, feedback |
+| M9 | Personal learning events, preference hypotheses, user confirm, knowledge/strategy evolution |
+| M10 | Auth check, temporal governance, multi-task labels, dataset mgmt, evaluation |
 
-## Evidence boundary (research branch assets)
+Forbidden: start collecting only at M10; forge historical features; store only successes; treat unexposed as negatives; use match consent as training consent.
 
-- Claude E1/E2 exact 32/31 of 48; Hy4 Flash 30/30 of 48; E0 27/48
+## Evidence boundary
+
+- Claude E1/E2 / Hy4 Flash scores are development evidence only
 - Reference is `REFERENCE_RULE_OVERLAP`, not human gold
 - `publishesMatch=false`
-- Stop receipt: research branch `B04-E1-E2-DOMESTIC-STOP-RECEIPT.md`
 
-See also: [PROJECT-STATUS.md](PROJECT-STATUS.md), [PRODUCT-SCOPE.md](PRODUCT-SCOPE.md), [ARCHITECTURE.md](ARCHITECTURE.md), [REUSE-MATRIX.md](REUSE-MATRIX.md), [MODEL-STRATEGY.md](MODEL-STRATEGY.md), [RESEARCH-BACKLOG.md](RESEARCH-BACKLOG.md), [DECISION-LOG.md](DECISION-LOG.md), [RISK-REGISTER.md](RISK-REGISTER.md), [ACCEPTANCE-MATRIX.md](ACCEPTANCE-MATRIX.md), [TASK-DEPENDENCIES.md](TASK-DEPENDENCIES.md), [GIT-BRANCH-POLICY.md](GIT-BRANCH-POLICY.md).
+See also: [PROJECT-STATUS.md](PROJECT-STATUS.md), [ARCHITECTURE.md](ARCHITECTURE.md), [ARCHITECTURE-BASELINE.md](ARCHITECTURE-BASELINE.md), [MODEL-STRATEGY.md](MODEL-STRATEGY.md), [RESEARCH-BACKLOG.md](RESEARCH-BACKLOG.md), [RISK-REGISTER.md](RISK-REGISTER.md), [ACCEPTANCE-MATRIX.md](ACCEPTANCE-MATRIX.md), [TASK-DEPENDENCIES.md](TASK-DEPENDENCIES.md).

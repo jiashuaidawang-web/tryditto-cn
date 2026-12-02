@@ -6,9 +6,14 @@ alwaysApply: true
 # V5 Architecture
 
 - Product: AI Relationship Intelligence Engine. Prefer vertical slices over horizontal layer dumps.
+- Canonical contract: `plans/v5/ARCHITECTURE-BASELINE.md` → locked V1.0 @ `98dea7a` / tag `ditto-v5-architecture-v1.0`.
+- Current milestone: **R10-M0**. Do not blind-continue old M02; next candidate is R10-M1 after M0 audit + start permit.
 - Stay on the modular monolith (`api/aiditto-domain`, `api/aiditto-app`, `web/`). Do not introduce microservices or a multi-Agent mesh by default.
-- Logical User Agent = persistent knowledge + event-driven workflows. LLM only at bounded nodes.
+- Four engines + six knowledge dims + five relationship dims + L0–L6 + constrained global match; empty match OK; hard boundaries.
+- Logical User Agent = persistent knowledge + event-driven workflows. LLM only at bounded nodes. Not a resident LLM.
 - PostgreSQL is authority. Vectors/Qdrant are derived and rebuildable.
-- Extend `LlmGateway` via Model Gateway; do not activate unused LangChain4j/langgraph4j BOM unless an ADR changes.
+- Unified Model Gateway: models cannot authorize/confirm/write trusted knowledge/publish matches/override hard boundaries/change prod strategy/bypass budget; new `runId` must not reset logical-task budget.
+- UNKNOWN must not default to 0/50. Match / personal learning / global training consents are independent. Research/synth data is not training corpus.
+- Extend `LlmGateway` via Model Gateway; LangChain4j/LangGraph4j not required this round (BOM may exist; do not activate unused stack without ADR).
 - Control plane docs live in `plans/v5/`. Update `plans/v5/PROJECT-STATUS.md` after meaningful Build work.
 - Do not enable production V5/V4 matching. Default remains `LEGACY_ONLY`.

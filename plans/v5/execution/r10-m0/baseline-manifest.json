@@ -1,0 +1,39 @@
+{
+  "milestone": "R10-M0",
+  "generatedAt": "2026-12-02T15:40:00+08:00",
+  "architecture": {
+    "version": "Ditto V5 Production Architecture V1.0",
+    "status": "ARCHITECTURE_V1.0_LOCKED",
+    "commit": "98dea7abe36c993a94f17c40b77567fad0da7b5e",
+    "tag": "ditto-v5-architecture-v1.0",
+    "researchBranch": "research/r08-b-model-validation",
+    "r09Final": "f9fff8b4f88df9492df4fa8b373aa95ce2e613b2",
+    "r09Deep": "b4382b00d3129aac865fbf898ff048e2fd58e9a8",
+    "r08b": "71f0c3dbd7594b7de6a06882655c6a66bb9d7030"
+  },
+  "engineering": {
+    "parentBranch": "feature/v5-engineering",
+    "parentSha": "5e2f0e23a01995908a1ee68d0f6decdfde72410b",
+    "workBranch": "feature/v5-r10-m0-rebaseline",
+    "javaRelease": 17,
+    "springBoot": "4.1.1",
+    "mybatisPlus": "3.5.18"
+  },
+  "gates": {
+    "semanticAccuracy": "UNRESOLVED",
+    "productEffectiveness": "NOT_RUN",
+    "productionRelease": "NO-GO",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "usableAsTrainingData": false,
+    "integrationDefault": "LEGACY_ONLY",
+    "paidCallsEnabledDefault": false
+  },
+  "frozenFilesSha256": {
+    "WeekRunner.java": "709dda572e5dbcde57e7c1b1907ba9756ff3ba8c8e93ae581730157562c85755",
+    "Scorer.java": "4fe3d51d94774ec2620c46928d1ddf6f5eb4f4a4de8eb54c825977215748b547",
+    "MatchingSolver.java": "2a3bd7414f01b5412dd51c8162c759f53b424167e760a25d6b4393849a0f8762",
+    "BlossomMatcher.java": "b336e856c098c03e39a1a0f61f77c78fa86ccc6828302822a50c00cca3703b72",
+    "V26__v5_knowledge_foundation.sql": "d0309553da6007a75579736e8afa07b88fed487e541142a952cfaf972212eeb2"
+  }
+}

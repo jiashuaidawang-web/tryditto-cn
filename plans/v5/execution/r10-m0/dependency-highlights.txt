@@ -1,0 +1,61 @@
+[INFO] +- org.jgrapht:jgrapht-core:jar:1.5.3:compile
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:6.0.3:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:6.0.3:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:6.0.3:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:6.0.3:test
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:6.0.3:test
+[INFO] |     \- org.junit.platform:junit-platform-engine:jar:6.0.3:test
+[INFO] |  \- org.jgrapht:jgrapht-core:jar:1.5.3:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-web:jar:4.1.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-jackson:jar:4.1.1:compile
+[INFO] |  |  \- org.springframework.boot:spring-boot-jackson:jar:4.1.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:4.1.1:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-tomcat-runtime:jar:4.1.1:compile
+[INFO] |  |  |  +- org.springframework.boot:spring-boot-web-server:jar:4.1.1:compile
+[INFO] |  |  \- org.springframework.boot:spring-boot-tomcat:jar:4.1.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-http-converter:jar:4.1.1:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot:jar:4.1.1:compile
+[INFO] |  \- org.springframework.boot:spring-boot-webmvc:jar:4.1.1:compile
+[INFO] |     +- org.springframework.boot:spring-boot-servlet:jar:4.1.1:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-validation:jar:4.1.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:4.1.1:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:4.1.1:compile
+[INFO] |  \- org.springframework.boot:spring-boot-validation:jar:4.1.1:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-security:jar:4.1.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-security:jar:4.1.1:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-actuator:jar:4.1.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-micrometer-metrics:jar:4.1.1:compile
+[INFO] |  |  \- org.springframework.boot:spring-boot-micrometer-metrics:jar:4.1.1:compile
+[INFO] |  |     \- org.springframework.boot:spring-boot-micrometer-observation:jar:4.1.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-actuator-autoconfigure:jar:4.1.1:compile
+[INFO] |  |  \- org.springframework.boot:spring-boot-actuator:jar:4.1.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-health:jar:4.1.1:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-flyway:jar:4.1.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:4.1.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-flyway:jar:4.1.1:compile
+[INFO] |  \- org.springframework.boot:spring-boot-jdbc:jar:4.1.1:compile
+[INFO] |     +- org.springframework.boot:spring-boot-sql:jar:4.1.1:compile
+[INFO] |     +- org.springframework.boot:spring-boot-transaction:jar:4.1.1:compile
+[INFO] |     |  +- org.springframework.boot:spring-boot-persistence:jar:4.1.1:compile
+[INFO] +- org.flywaydb:flyway-database-postgresql:jar:12.4.0:compile
+[INFO] |  \- org.flywaydb:flyway-core:jar:12.4.0:compile
+[INFO] +- org.postgresql:postgresql:jar:42.7.13:runtime
+[INFO] +- com.baomidou:mybatis-plus-spring-boot4-starter:jar:3.5.18:compile
+[INFO] |  +- com.baomidou:mybatis-plus:jar:3.5.18:compile
+[INFO] |  |  +- com.baomidou:mybatis-plus-core:jar:3.5.18:compile
+[INFO] |  |  +- com.baomidou:mybatis-plus-annotation:jar:3.5.18:compile
+[INFO] |  |  +- com.baomidou:mybatis-plus-spring:jar:3.5.18:compile
+[INFO] |  |  |  \- com.baomidou:mybatis-plus-extension:jar:3.5.18:compile
+[INFO] |  +- com.baomidou:mybatis-plus-spring-boot-autoconfigure:jar:3.5.18:compile
+[INFO] |  +- com.baomidou:mybatis-plus-spring-boot-native-image:jar:3.5.18:compile
+[INFO] |  \- org.springframework.boot:spring-boot-autoconfigure:jar:4.1.1:compile
+[INFO] \- org.springframework.boot:spring-boot-starter-test:jar:4.1.1:test
+[INFO]    +- org.springframework.boot:spring-boot-test:jar:4.1.1:test
+[INFO]    +- org.springframework.boot:spring-boot-test-autoconfigure:jar:4.1.1:test
+[INFO]    +- org.junit.jupiter:junit-jupiter:jar:6.0.3:test
+[INFO]    |  +- org.junit.jupiter:junit-jupiter-api:jar:6.0.3:test
+[INFO]    |  |  +- org.junit.platform:junit-platform-commons:jar:6.0.3:test
+[INFO]    |  +- org.junit.jupiter:junit-jupiter-params:jar:6.0.3:test
+[INFO]    |  \- org.junit.jupiter:junit-jupiter-engine:jar:6.0.3:test
+[INFO]    |     \- org.junit.platform:junit-platform-engine:jar:6.0.3:test
+[INFO]    +- org.mockito:mockito-junit-jupiter:jar:5.23.0:test

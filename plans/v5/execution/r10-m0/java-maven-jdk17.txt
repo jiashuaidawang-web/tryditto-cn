@@ -1,0 +1,10 @@
+=== M0 JDK note: ~/.mavenrc forces jdk21; verification uses MAVEN_SKIP_RC=1 + JAVA_HOME=jdk17 ===
+JAVA_HOME=/Users/null/environment/JDK/jdk17/jdk-17.0.12.jdk/Contents/Home
+java version "17.0.12" 2024-07-16 LTS
+Java(TM) SE Runtime Environment (build 17.0.12+8-LTS-286)
+Java HotSpot(TM) 64-Bit Server VM (build 17.0.12+8-LTS-286, mixed mode, sharing)
+Apache Maven 3.9.16 (2bdd9fddda4b155ebf8000e807eb73fd829a51d5)
+Maven home: /usr/local/maven/apache-maven-3.9.16
+Java version: 17.0.12, vendor: Oracle Corporation, runtime: /Users/null/environment/JDK/jdk17/jdk-17.0.12.jdk/Contents/Home
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "12.7.6", arch: "x86_64", family: "mac"

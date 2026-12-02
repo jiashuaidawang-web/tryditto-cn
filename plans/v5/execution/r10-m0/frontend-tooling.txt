@@ -1,0 +1,10 @@
+node: v22.23.2
+npm: 10.9.8
+pnpm: 11.24.0
+yarn: 1.22.22
+ls: pnpm-lock.yaml: No such file or directory
+ls: yarn.lock: No such file or directory
+package-lock.json
+scripts {'dev': 'vite', 'build': 'tsc -b && vite build', 'preview': 'vite preview --port 4173 --strictPort', 'walk': 'node scripts/walk.mjs', 'compare': 'bash scripts/compare.sh'}
+engines None
+PM=npm

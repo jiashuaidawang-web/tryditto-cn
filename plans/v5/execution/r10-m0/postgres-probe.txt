@@ -1,0 +1,18 @@
+which docker: docker not found
+which podman: podman not found
+which psql: psql not found
+which pg_isready: pg_isready not found
+(eval):8: command not found: pg_isready
+tcp:5432 closed
+95:      TEST_DB_URL: jdbc:postgresql://127.0.0.1:5432/aiditto_s01_test?stringtype=unspecified
+99:      postgres:
+100:        image: postgres:16
+104:          POSTGRES_DB: aiditto_s01_test
+108:          --health-cmd "pg_isready -U aiditto_ci -d aiditto_s01_test"
+130:          psql -h 127.0.0.1 -U aiditto_ci -d aiditto_s01_test -tAc 'SELECT version()' | tee ci-meta/postgres-version.txt
+137:            echo "database=aiditto_s01_test"
+454:              f"- postgres: {clean(pg)}",
+563:      TEST_DB_URL: jdbc:postgresql://127.0.0.1:5432/aiditto_lab_e2e?stringtype=unspecified
+567:      postgres:
+568:        image: postgres:16
+632:            DB_URL="$TEST_DB_URL" DB_USERNAME="$TEST_DB_USER" DB_PASSWORD="$TEST_DB_PASSWORD" \
