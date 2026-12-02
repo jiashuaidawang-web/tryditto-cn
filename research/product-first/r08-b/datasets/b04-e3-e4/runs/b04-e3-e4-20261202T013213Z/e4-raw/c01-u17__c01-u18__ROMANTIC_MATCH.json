@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E4",
+    "httpStatus": 200,
+    "elapsedMs": 11483.901610015891,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 4657,
+      "outputTokens": 1557,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"reviews\":[{\"reviewId\":\"R1\",\"targetHypothesisId\":\"A_TO_B__SHARED_POSSIBILITY__4\",\"targetScenarioId\":\"S2\",\"reviewDecision\":\"NARROW\",\"issueType\":\"OVERCLAIM\",\"affectedDirection\":\"A_TO_B\",\"affectedScope\":\"romantic goal and shared intention\",\"supportingEvidenceRefs\":[\"A2\",\"A3\",\"B2\",\"B3\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":\"双方对彼此的明确兴趣或同意\",\"rationale\":\"证据只支持各自目标与意向，不能扩展为彼此同意。\",\"proposedRevision\":\"限定为双方各有浪漫目标与WILLING状态。\"},{\"reviewId\":\"R2\",\"targetHypothesisId\":\"B_TO_A__SHARED_POSSIBILITY__4\",\"targetScenarioId\":\"S2\",\"reviewDecision\":\"NARROW\",\"issueType\":\"OVERCLAIM\",\"affectedDirection\":\"B_TO_A\",\"affectedScope\":\"romantic goal and shared intention\",\"supportingEvidenceRefs\":[\"B2\",\"B3\",\"A2\",\"A3\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":\"双方对彼此的明确兴趣或同意\",\"rationale\":\"B到A也不能由各自意向推出对方同意。\",\"proposedRevision\":\"限定为双方各有浪漫目标与WILLING状态。\"},{\"reviewId\":\"R3\",\"targetHypothesisId\":\"A_TO_B__SIMILARITY__0\",\"targetScenarioId\":\"S1\",\"reviewDecision\":\"KEEP\",\"issueType\":\"SCOPE_OK\",\"affectedDirection\":\"A_TO_B\",\"affectedScope\":\"reading activity\",\"supportingEvidenceRefs\":[\"A1\",\"B1\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":\"\",\"rationale\":\"仅支持reading具体活动相似，未扩展为整体关系。\",\"proposedRevision\":\"保持具体活动范围。\"},{\"reviewId\":\"R4\",\"targetHypothesisId\":\"B_TO_A__SIMILARITY__0\",\"targetScenarioId\":\"S1\",\"reviewDecision\":\"KEEP\",\"issueType\":\"SCOPE_OK\",\"affectedDirection\":\"B_TO_A\",\"affectedScope\":\"reading activity\",\"supportingEvidenceRefs\":[\"B1\",\"A1\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":\"\",\"rationale\":\"B到A有独立证据，且范围限于reading活动。\",\"proposedRevision\":\"保持具体活动范围。\"},{\"reviewId\":\"R5\",\"targetHypothesisId\":null,\"targetScenarioId\":\"S3\",\"reviewDecision\":\"KEEP\",\"issueType\":\"WITHHELD_HANDLED\",\"affectedDirection\":null,\"affectedScope\":\"clarification only\",\"supportingEvidenceRefs\":[\"A1\",\"A2\",\"A3\",\"A4\",\"B1\",\"B2\",\"B3\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":\"A4具体内容未授权\",\"rationale\":\"场景未把A4当事实，也未推演真实意愿。\",\"proposedRevision\":\"维持澄清场景与未解决状态。\"}],\"reviewedScenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"SHARED_ACTIVITY\",\"relationshipPurpose\":\"ROMANTIC_MATCH\",\"scenarioDescription\":\"假设性场景：A与B可围绕reading形成共同活动情境；不表示双方已同意共同参加或关系成立。\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B1\"],\"supportedComponents\":[\"A被确认从事reading活动\",\"B被确认从事reading活动\",\"双方在该具体活动上存在共同点\"],\"hypotheticalComponents\":[\"共同参加阅读相关活动\",\"以阅读活动作为互动场景\",\"双方愿意协调时间或地点\"],\"requiredConditions\":[\"双方均愿意将reading作为共同活动场景\",\"双方愿意就具体时间、地点、形式沟通\",\"双方对共同活动没有额外边界限制\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"是否愿意一起阅读\",\"是否愿意把阅读活动用于浪漫匹配情境\",\"是否愿意进一步协调具体安排\"],\"missingEvidence\":[\"双方对共同阅读活动的明确意愿\",\"具体活动形式、时间、地点\",\"任何边界或限制信息\"],\"clarificationQuestions\":[\"双方是否愿意把reading作为共同活动场景？\",\"如果愿意，双方可接受的活动形式和时间是什么？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"CONVERSATION_OPPORTUNITY\",\"relationshipPurpose\":\"ROMANTIC_MATCH\",\"scenarioDescription\":\"假设性场景：基于双方各自ROMANTIC目标与WILLING状态，可推演沟通机会；不表示双方已互相同意、已发生互动或关系成立。\",\"subjectEvidenceRefs\":[\"A2\",\"A3\"],\"counterpartEvidenceRefs\":[\"B2\",\"B3\"],\"supportedComponents\":[\"A被确认有ROMANTIC目标\",\"A被确认处于WILLING的共享意向状态\",\"B被确认有ROMANTIC目标\",\"B被确认处于WILLING的共享意向状态\"],\"hypotheticalComponents\":[\"双方愿意开启对话\",\"对话以浪漫匹配为目的\",\"双方愿意交换进一步信息\"],\"requiredConditions\":[\"双方愿意进入实际沟通\",\"沟通渠道和边界被明确\",\"双方对沟通目的有一致理解\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"是否愿意与对方本人沟通\",\"是否愿意披露更多信息\",\"是否接受以浪漫匹配为目的的对话\"],\"missingEvidence\":[\"双方对彼此的明确兴趣或同意\",\"沟通渠道与频率\",\"边界、禁忌或拒绝条件\"],\"clarificationQuestions\":[\"双方是否愿意开启以浪漫匹配为目的的对话？\",\"双方是否有不希望讨论的话题或边界？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S3\",\"scenarioType\":\"CLARIFICATION_ONLY\",\"relationshipPurpose\":\"ROMANTIC_MATCH\",\"scenarioDescription\":\"假设性场景：先澄清双方对reading活动、浪漫目标及WILLING状态的理解与边界；不推演吸引力、人格、心理活动或真实约会意愿。\",\"subjectEvidenceRefs\":[\"A1\",\"A2\",\"A3\",\"A4\"],\"counterpartEvidenceRefs\":[\"B1\",\"B2\",\"B3\"],\"supportedComponents\":[\"A的reading活动证据可用作澄清主题\",\"A的ROMANTIC目标与WILLING状态证据可用作澄清主题\",\"B的reading活动证据可用作澄清主题\",\"B的ROMANTIC目标与WILLING状态证据可用作澄清主题\"],\"hypotheticalComponents\":[\"双方愿意参与澄清对话\",\"澄清后可能形成下一步安排\",\"双方愿意披露未确认或保留信息\"],\"requiredConditions\":[\"双方同意进行澄清\",\"澄清问题限于授权信息范围\",\"不把未确认信息当作事实使用\"],\"potentialConflicts\":[\"A存在withheld的hobby.note信息，不能据此推断具体内容或偏好\"],\"unconfirmedWillingness\":[\"是否愿意澄清reading相关细节\",\"是否愿意说明ROMANTIC目标的具体含义\",\"是否愿意披露或继续保留未确认信息\"],\"missingEvidence\":[\"A4的具体内容未被授权确认\",\"双方对澄清问题的回答\",\"双方是否接受继续推进\"],\"clarificationQuestions\":[\"A是否愿意说明或继续保留hobby.note相关信息？\",\"双方如何理解ROMANTIC目标与WILLING状态？\",\"双方是否愿意先进行澄清而不直接进入活动安排？\"],\"scenarioStatus\":\"UNRESOLVED\"}]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "SCHEMA_FAILED",
+    "schemaDetail": "SCHEMA_FAILED:REVIEWS",
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u17__c01-u18__ROMANTIC_MATCH",
+    "modelInputDigest": "4e5a31eaec69dd1153f8cefb2a4754be093bf74062d7cff7ae0889dcc6eb2ae2"
+  },
+  "partial": true,
+  "lane": "E4",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

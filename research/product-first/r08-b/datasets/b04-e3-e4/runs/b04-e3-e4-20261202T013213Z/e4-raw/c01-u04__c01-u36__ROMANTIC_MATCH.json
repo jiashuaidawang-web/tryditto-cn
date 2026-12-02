@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E4",
+    "httpStatus": 200,
+    "elapsedMs": 10439.260878018104,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 7124,
+      "outputTokens": 2255,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\n  \"reviews\": [\n    {\n      \"reviewId\": \"R1\",\n      \"targetHypothesisId\": \"A_TO_B__COMPATIBILITY__7\",\n      \"targetScenarioId\": \"S2\",\n      \"reviewDecision\": \"KEEP\",\n      \"issueType\": \"SCOPE_LIMIT\",\n      \"affectedDirection\": \"A_TO_B\",\n      \"affectedScope\": \"photography\",\n      \"supportingEvidenceRefs\": [\n        \"A2\",\n        \"B2\",\n        \"B7\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"A 参与摄影或共同摄影相容性的信息\"\n      ],\n      \"rationale\": \"S2 已把摄影相容性列为未确认，未越界为支持。\",\n      \"proposedRevision\": \"维持 UNKNOWN，仅限偏好与摄影组件。\"\n    },\n    {\n      \"reviewId\": \"R2\",\n      \"targetHypothesisId\": \"B_TO_A__COMPATIBILITY__7\",\n      \"targetScenarioId\": \"S2\",\n      \"reviewDecision\": \"NARROW\",\n      \"issueType\": \"DIRECTION_CONFUSION_RISK\",\n      \"affectedDirection\": \"B_TO_A\",\n      \"affectedScope\": \"photography\",\n      \"supportingEvidenceRefs\": [\n        \"B2\",\n        \"B7\",\n        \"A2\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"B 对 A 摄影相关参与的实际偏好\"\n      ],\n      \"rationale\": \"A2 是 A 的偏好，不能反向支撑 B 对 A 的相容判断。\",\n      \"proposedRevision\": \"限定为 A 偏好被 B 组件满足，非 B 对 A。\"\n    },\n    {\n      \"reviewId\": \"R3\",\n      \"targetHypothesisId\": \"A_TO_B__SHARED_POSSIBILITY__8\",\n      \"targetScenarioId\": \"S1\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"HYPOTHETICAL_OVERREAD_RISK\",\n      \"affectedDirection\": \"A_TO_B\",\n      \"affectedScope\": \"hiking\",\n      \"supportingEvidenceRefs\": [\n        \"A3\",\n        \"A4\",\n        \"A5\",\n        \"B4\",\n        \"B5\",\n        \"B6\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方与对方共同徒步的明确同意\"\n      ],\n      \"rationale\": \"共同可能性只到活动层面，不能写成真实共同出行。\",\n      \"proposedRevision\": \"增加仅限假设共同活动可能性的条件。\"\n    },\n    {\n      \"reviewId\": \"R4\",\n      \"targetHypothesisId\": \"B_TO_A__SHARED_POSSIBILITY__9\",\n      \"targetScenarioId\": \"S3\",\n      \"reviewDecision\": \"KEEP\",\n      \"issueType\": \"UNCONFIRMED_WILLINGNESS\",\n      \"affectedDirection\": \"B_TO_A\",\n      \"affectedScope\": \"photography\",\n      \"supportingEvidenceRefs\": [\n        \"B4\",\n        \"B5\",\n        \"B7\",\n        \"A2\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"A 愿意参与摄影或摄影对话的信息\"\n      ],\n      \"rationale\": \"S3 仅作澄清机会，未把对话发生写成同意。\",\n      \"proposedRevision\": \"维持 UNKNOWN，对话仅用于澄清。\"\n    }\n  ],\n  \"reviewedScenarios\": [\n    {\n      \"scenarioId\": \"S1\",\n      \"scenarioType\": \"SHARED_ACTIVITY\",\n      \"relationshipPurpose\": \"在假设场景中，仅围绕双方都已确认从事且愿意进行的徒步活动，推演一个共同活动机会。\",\n      \"scenarioDescription\": \"假设 A 与 B 在一个非真实发生的情境中讨论共同徒步。A 已确认从事徒步且愿意徒步，B 也已确认从事徒步且愿意徒步；该场景只表示徒步活动层面的共同可能性，不表示双方已经同意一起出行或关系成立。\",\n      \"subjectEvidenceRefs\": [\n        \"A1\",\n        \"A5\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B1\",\n        \"B6\"\n      ],\n      \"supportedComponents\": [\n        \"A 从事徒步\",\n        \"A 愿意进行徒步\",\n        \"B 从事徒步\",\n        \"B 愿意进行徒步\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方在同一假设场景中讨论共同徒步\",\n        \"双方将徒步作为共同活动机会\"\n      ],\n      \"requiredConditions\": [\n        \"双方实际愿意协调时间\",\n        \"双方实际同意共同参与\",\n        \"活动安排与边界条件允许\"\n      ],\n      \"potentialConflicts\": [],\n      \"unconfirmedWillingness\": [\n        \"双方是否愿意与对方本人共同徒步\",\n        \"双方是否愿意在该具体时间参与\"\n      ],\n      \"missingEvidence\": [\n        \"具体时间地点\",\n        \"双方对与对方共同徒步的明确同意\",\n        \"边界或限制条件\"\n      ],\n      \"clarificationQuestions\": [\n        \"是否愿意把徒步作为与对方共同参与的假设活动？\",\n        \"是否有时间、地点或活动强度方面的限制？\"\n      ],\n      \"scenarioStatus\": \"SUPPORTED_COMPONENTS\"\n    },\n    {\n      \"scenarioId\": \"S2\",\n      \"scenarioType\": \"COMPLEMENTARY_ACTIVITY\",\n      \"relationshipPurpose\": \"在假设场景中，仅围绕 A 对伴侣摄影的偏好与 B 的摄影事实和意愿，推演一个互补活动机会。\",\n      \"scenarioDescription\": \"假设 A 与 B 在一个非真实发生的情境中讨论一次徒步中的摄影安排。A 已确认偏好伴侣会摄影，B 已确认从事摄影且愿意进行摄影；B 也愿意徒步。该场景只表示 A 的偏好组件与 B 的摄影组件在假设中可互补，不表示 A 愿意参与摄影，也不表示双方同意共同活动。\",\n      \"subjectEvidenceRefs\": [\n        \"A2\",\n        \"A5\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B2\",\n        \"B6\",\n        \"B7\"\n      ],\n      \"supportedComponents\": [\n        \"A 偏好伴侣会摄影\",\n        \"A 愿意进行徒步\",\n        \"B 从事摄影\",\n        \"B 愿意进行摄影\",\n        \"B 愿意进行徒步\"\n      ],\n      \"hypotheticalComponents\": [\n        \"B 在假设的徒步场景中承担摄影角色\",\n        \"A 在假设中接触或欣赏 B 的摄影活动\"\n      ],\n      \"requiredConditions\": [\n        \"B 实际愿意在该徒步场景中进行摄影\",\n        \"A 实际愿意参与包含摄影元素的徒步安排\",\n        \"双方实际同意该具体安排\"\n      ],\n      \"potentialConflicts\": [\n        \"A 是否愿意参与摄影相关安排未确认\",\n        \"B 的摄影动机为 CRAFT，是否愿意在共同徒步中摄影未确认\"\n      ],\n      \"unconfirmedWillingness\": [\n        \"A 是否愿意与 B 共同进行含摄影的徒步\",\n        \"B 是否愿意在该场景中对 A 展示或参与摄影\",\n        \"双方是否愿意将摄影作为互动内容\"\n      ],\n      \"missingEvidence\": [\n        \"A 对参与摄影或观看摄影的明确意愿\",\n        \"B 对在共同徒步中摄影的明确意愿\",\n        \"具体活动边界与安排\"\n      ],\n      \"clarificationQuestions\": [\n        \"A 是否愿意在徒步中让摄影成为活动的一部分？\",\n        \"B 是否愿意在该假设徒步安排中进行摄影？\"\n      ],\n      \"scenarioStatus\": \"EXPLORATORY\"\n    },\n    {\n      \"scenarioId\": \"S3\",\n      \"scenarioType\": \"CONVERSATION_OPPORTUNITY\",\n      \"relationshipPurpose\": \"在假设场景中，仅推演双方围绕徒步与摄影进行澄清对话的机会。\",\n      \"scenarioDescription\": \"假设 A 与 B 在一个非真实发生的情境中交流各自对徒步和摄影的意愿。已有信息支持双方都有恋爱目标、共同意愿，且双方都愿意徒步；B 愿意摄影，A 仅表达对伴侣摄影的偏好。该场景只用于澄清未确认意愿，不表示真实同意或关系成立。\",\n      \"subjectEvidenceRefs\": [\n        \"A2\",\n        \"A3\",\n        \"A4\",\n        \"A5\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B2\",\n        \"B4\",\n        \"B5\",\n        \"B6\",\n        \"B7\"\n      ],\n      \"supportedComponents\": [\n        \"A 有恋爱目标\",\n        \"A 有共同意愿\",\n        \"A 愿意徒步\",\n        \"A 偏好伴侣会摄影\",\n        \"B 有恋爱目标\",\n        \"B 有共同意愿\",\n        \"B 愿意徒步\",\n        \"B 愿意摄影\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方实际展开关于徒步与摄影的对话\",\n        \"双方通过对话澄清是否愿意共同活动\"\n      ],\n      \"requiredConditions\": [\n        \"双方实际愿意开启对话\",\n        \"对话内容不涉及未授权推断\",\n        \"双方对边界和意愿进行明确表达\"\n      ],\n      \"potentialConflicts\": [],\n      \"unconfirmedWillingness\": [\n        \"A 是否愿意参与摄影相关话题或活动\",\n        \"B 是否愿意与 A 讨论共同徒步或摄影安排\",\n        \"双方是否愿意从对话进入具体活动\"\n      ],\n      \"missingEvidence\": [\n        \"双方对具体对话主题的明确同意\",\n        \"双方对共同活动的明确意愿\",\n        \"边界信息\"\n      ],\n      \"clarificationQuestions\": [\n        \"是否愿意讨论徒步作为共同活动？\",\n        \"A 对伴侣摄影的偏好是否意味着愿意参与摄影相关对话？\",\n        \"B 是否愿意分享摄影相关内容？\"\n      ],\n      \"scenarioStatus\": \"EXPLORATORY\"\n    }\n  ]\n}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u04__c01-u36__ROMANTIC_MATCH",
+    "modelInputDigest": "3a8594f0fa3de792f213cbd61114c0e832c73ec5330eca51a2129052ebac2621"
+  },
+  "partial": true,
+  "lane": "E4",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH",
+      "reason": "FOCUS_PAIR",
+      "needsIndependentSemanticReview": true
+    },
+    {
+      "pairId": "c01-u07__c01-u08__ROMANTIC_MATCH",
+      "reason": "FOCUS_PAIR",
+      "needsIndependentSemanticReview": true
+    },
+    {
+      "pairId": "c01-u01__c01-u47__ROMANTIC_MATCH",
+      "reason": "FOCUS_PAIR",
+      "needsIndependentSemanticReview": true
+    },
+    {
+      "pairId": "c01-u21__c01-u22__ROMANTIC_MATCH",
+      "reason": "FOCUS_PAIR",
+      "needsIndependentSemanticReview": true
+    },
+    {
+      "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH",
+      "reason": "FOCUS_PAIR",
+      "needsIndependentSemanticReview": true
+    },
+    {
+      "pairId": "c01-u19__c01-u20__FRIENDSHIP_MATCH",
+      "reason": "FOCUS_PAIR",
+      "needsIndependentSemanticReview": true
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

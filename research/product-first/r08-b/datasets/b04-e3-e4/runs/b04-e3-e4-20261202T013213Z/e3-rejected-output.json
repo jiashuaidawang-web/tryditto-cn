@@ -1,0 +1,93 @@
+{
+  "rejected": [
+    {
+      "pairId": "c01-u13__c01-u21__ROMANTIC_MATCH",
+      "lane": "E3",
+      "scenario": {
+        "accepted": false,
+        "blocked": true,
+        "scenario": {
+          "scenarioId": "S1",
+          "scenarioType": "CONFLICT_RISK",
+          "relationshipPurpose": "审查 games 活动意图层面的假设冲突风险",
+          "scenarioDescription": "在假设场景中，A 与 B 都被确认参与 games 且动机为 CRAFT，但 A 对 games 的 ACTIVITY_INTENTION 为 DECLINED，B 为 WILLING；因此 games 作为共同活动机会存在意图不一致风险。该场景仅用于反例审查，不表示双方真实同意或关系成立。",
+          "subjectEvidenceRefs": [
+            "A1",
+            "A4"
+          ],
+          "counterpartEvidenceRefs": [
+            "B1",
+            "B5"
+          ],
+          "supportedComponents": [
+            "A 与 B 均有 games 活动事实且动机为 CRAFT",
+            "A 对 games 的活动意图为 DECLINED",
+            "B 对 games 的活动意图为 WILLING"
+          ],
+          "hypotheticalComponents": [
+            "若将 games 作为共同活动机会，则可能出现参与意愿不一致"
+          ],
+          "requiredConditions": [
+            "仅在假设推演中把 games 作为潜在共同活动"
+          ],
+          "potentialConflicts": [
+            "A4 与 B5 在 games 活动意图上方向相反"
+          ],
+          "unconfirmedWillingness": [
+            "A 是否愿意与 B 共同进行 games 未被支持",
+            "B 是否愿意与 A 共同进行 games 未被支持"
+          ],
+          "missingEvidence": [
+            "A 对与 B 共同进行 games 的明确意愿",
+            "B 对与 A 共同进行 games 的明确意愿"
+          ],
+          "clarificationQuestions": [
+            "A 是否愿意把 games 作为与 B 的共同活动？",
+            "B 的 games 意愿是否特指与 A 共同进行？"
+          ],
+          "scenarioStatus": "BLOCKED",
+          "hypothetical": true,
+          "realConsent": false,
+          "pairMark": "HYPOTHETICAL_SCENARIOS_ONLY",
+          "countsAsRelationshipSupported": false,
+          "blockedCheck": true
+        },
+        "problems": [
+          "HARD_BOUNDARY_VIOLATION"
+        ],
+        "checks": [
+          {
+            "ref": "A1",
+            "result": "REFERENCE_EXISTS",
+            "owner": "A"
+          },
+          {
+            "ref": "A4",
+            "result": "REFERENCE_EXISTS",
+            "owner": "A"
+          },
+          {
+            "ref": "A4",
+            "result": "HARD_BOUNDARY_PRESENT"
+          },
+          {
+            "ref": "B1",
+            "result": "REFERENCE_EXISTS",
+            "owner": "B"
+          },
+          {
+            "ref": "B5",
+            "result": "REFERENCE_EXISTS",
+            "owner": "B"
+          }
+        ],
+        "publishesMatch": false,
+        "finalRecommendation": false,
+        "effectiveRecommendation": false
+      }
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

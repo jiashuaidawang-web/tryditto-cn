@@ -1,0 +1,42 @@
+{
+  "response": {
+    "lane": "E3",
+    "httpStatus": 200,
+    "elapsedMs": 10106.281743035652,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 3532,
+      "outputTokens": 679,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"pairMark\":\"HYPOTHETICAL_SCENARIOS_ONLY\",\"scenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"SHARED_ACTIVITY\",\"relationshipPurpose\":\"ROMANTIC_MATCH\",\"scenarioDescription\":\"假设场景中，A 与 B 围绕阅读这一共同活动进行低承诺的交流或共同阅读安排；该场景仅基于双方均被确认从事阅读活动，不代表双方愿意共同参加或已经发生互动。\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B1\"],\"supportedComponents\":[\"A 被确认从事阅读活动\",\"B 被确认从事阅读活动\"],\"hypotheticalComponents\":[\"双方将阅读作为共同活动\",\"双方愿意协调具体阅读相关安排\",\"该活动用于浪漫关系探索\"],\"requiredConditions\":[\"双方均愿意把阅读作为共同活动基础\",\"需要确认具体时间、形式与边界\",\"需要确认 A 的年龄边界不构成阻碍\"],\"potentialConflicts\":[\"A4 显示 A 的年龄边界未确认，可能阻断任何浪漫场景\"],\"unconfirmedWillingness\":[\"A 是否愿意与 B 共同阅读\",\"B 是否愿意与 A 共同阅读\",\"双方是否愿意将阅读场景用于浪漫目的\"],\"missingEvidence\":[\"双方对共同阅读的明确意愿\",\"具体活动安排\",\"A 的年龄边界信息\"],\"clarificationQuestions\":[\"A 是否愿意把阅读作为与 B 的共同活动？\",\"B 是否愿意把阅读作为与 A 的共同活动？\",\"A 的年龄边界是否已满足？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"CONVERSATION_OPPORTUNITY\",\"relationshipPurpose\":\"ROMANTIC_MATCH\",\"scenarioDescription\":\"假设场景中，双方可围绕各自确认的浪漫目标和共享意愿进行澄清性对话；现有信息只支持存在对话主题，不支持双方对彼此的浪漫兴趣或真实约会意愿。\",\"subjectEvidenceRefs\":[\"A2\",\"A3\"],\"counterpartEvidenceRefs\":[\"B2\",\"B3\"],\"supportedComponents\":[\"A 有浪漫目标\",\"A 有共享意愿事实\",\"B 有浪漫目标\",\"B 有共享意愿事实\"],\"hypotheticalComponents\":[\"双方愿意就浪漫目标进行对话\",\"对话对象指向彼此\",\"对话会推进任何具体关系结果\"],\"requiredConditions\":[\"双方均愿意进行该澄清对话\",\"需要明确对话边界和目的\",\"需要确认 A 的年龄边界不构成阻碍\"],\"potentialConflicts\":[\"A4 显示 A 的年龄边界未确认，可能阻断浪漫对话场景\"],\"unconfirmedWillingness\":[\"A 是否愿意与 B 讨论浪漫目标\",\"B 是否愿意与 A 讨论浪漫目标\",\"双方是否愿意把对话用于彼此关系探索\"],\"missingEvidence\":[\"双方对彼此作为对话对象的明确意愿\",\"对话主题与边界\",\"A 的年龄边界信息\"],\"clarificationQuestions\":[\"A 是否愿意与 B 讨论浪漫目标？\",\"B 是否愿意与 A 讨论浪漫目标？\",\"该对话是否仅为澄清，还是包含进一步意图？\"],\"scenarioStatus\":\"EXPLORATORY\"}],\"hypothesisRevisions\":[]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH",
+    "modelInputDigest": "c444bcaef7e11884c8986a74ec015b9eaf32f7132bd2e43fef7897581044a183",
+    "promptVersion": "b04-e3-e4-prompt-0.2"
+  },
+  "partial": true,
+  "lane": "E3",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

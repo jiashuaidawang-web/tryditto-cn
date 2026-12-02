@@ -1,0 +1,1905 @@
+{
+  "responses": [
+    {
+      "pairId": "c01-u01__c01-u02__ROMANTIC_MATCH",
+      "schemaStatus": "PARSED",
+      "parsed": {
+        "pairMark": "HYPOTHETICAL_SCENARIOS_ONLY",
+        "scenarios": [
+          {
+            "scenarioId": "S1",
+            "scenarioType": "SHARED_ACTIVITY",
+            "relationshipPurpose": "假设性共同活动：双方各自确认参与并愿意进行 cooking，可用于探索社交动机相近的共同活动场景。",
+            "scenarioDescription": "在假设场景中，A 与 B 可以围绕 cooking 进行共同活动；已授权信息只支持双方都做 cooking、动机为社交，并且都愿意进行 cooking 活动。该场景不表示双方已经约定、互相吸引或关系成立。",
+            "subjectEvidenceRefs": [
+              "A1",
+              "A6"
+            ],
+            "counterpartEvidenceRefs": [
+              "B1",
+              "B6"
+            ],
+            "supportedComponents": [
+              "A 参与 cooking",
+              "B 参与 cooking",
+              "A 的 cooking 动机为社交",
+              "B 的 cooking 动机为社交",
+              "A 愿意进行 cooking 活动",
+              "B 愿意进行 cooking 活动"
+            ],
+            "hypotheticalComponents": [
+              "双方在同一场景中共同进行 cooking",
+              "双方实际协调时间或地点",
+              "双方从该活动产生浪漫关系"
+            ],
+            "requiredConditions": [
+              "双方实际同意把 cooking 作为共同活动",
+              "双方有可执行的时间、地点和参与安排",
+              "双方对该共同活动没有未披露边界"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "双方是否愿意与对方本人一起 cooking",
+              "双方是否愿意将 cooking 作为浪漫语境下的共同活动"
+            ],
+            "missingEvidence": [
+              "双方之间关于共同 cooking 的明确邀请或同意",
+              "双方对与对方共同 cooking 的边界信息"
+            ],
+            "clarificationQuestions": [
+              "你是否愿意与对方本人一起参加 cooking 活动？",
+              "你是否愿意把 cooking 作为浪漫语境下的共同活动？"
+            ],
+            "scenarioStatus": "SUPPORTED_COMPONENTS"
+          },
+          {
+            "scenarioId": "S2",
+            "scenarioType": "SHARED_ACTIVITY",
+            "relationshipPurpose": "假设性共同活动：双方各自确认参与并愿意进行 music，可用于探索创作动机相近的共同活动场景。",
+            "scenarioDescription": "在假设场景中，A 与 B 可以围绕 music 进行共同活动；已授权信息只支持双方都做 music、动机为创作，并且都愿意进行 music 活动。该场景不表示双方已经约定、互相吸引或关系成立。",
+            "subjectEvidenceRefs": [
+              "A2",
+              "A7"
+            ],
+            "counterpartEvidenceRefs": [
+              "B2",
+              "B7"
+            ],
+            "supportedComponents": [
+              "A 参与 music",
+              "B 参与 music",
+              "A 的 music 动机为创作",
+              "B 的 music 动机为创作",
+              "A 愿意进行 music 活动",
+              "B 愿意进行 music 活动"
+            ],
+            "hypotheticalComponents": [
+              "双方在同一场景中共同进行 music",
+              "双方实际协调作品、时间或地点",
+              "双方从该活动产生浪漫关系"
+            ],
+            "requiredConditions": [
+              "双方实际同意把 music 作为共同活动",
+              "双方有可执行的时间、地点和参与安排",
+              "双方对创作协作方式没有未披露边界"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "双方是否愿意与对方本人一起进行 music",
+              "双方是否愿意将 music 作为浪漫语境下的共同活动"
+            ],
+            "missingEvidence": [
+              "双方之间关于共同 music 的明确邀请或同意",
+              "双方对与对方共同进行 music 的边界信息"
+            ],
+            "clarificationQuestions": [
+              "你是否愿意与对方本人一起参加 music 活动？",
+              "你是否愿意把 music 作为浪漫语境下的共同活动？"
+            ],
+            "scenarioStatus": "SUPPORTED_COMPONENTS"
+          },
+          {
+            "scenarioId": "S3",
+            "scenarioType": "CONVERSATION_OPPORTUNITY",
+            "relationshipPurpose": "假设性澄清对话：用于确认双方伴侣活动偏好是否能在对方身上得到满足，以及是否存在边界。",
+            "scenarioDescription": "在假设场景中，A 偏好伴侣参与 music，B 偏好伴侣参与 cooking；同时 B 被确认参与 music，A 被确认参与 cooking。已授权信息只支持这些偏好和活动事实，不支持把 A 或 B 视为对方的伴侣，也不支持偏好已经满足。",
+            "subjectEvidenceRefs": [
+              "A3",
+              "A1"
+            ],
+            "counterpartEvidenceRefs": [
+              "B3",
+              "B2"
+            ],
+            "supportedComponents": [
+              "A 偏好伴侣参与 music",
+              "B 参与 music",
+              "B 偏好伴侣参与 cooking",
+              "A 参与 cooking"
+            ],
+            "hypotheticalComponents": [
+              "A 的伴侣偏好指向 B",
+              "B 的伴侣偏好指向 A",
+              "双方认为对方满足自己的伴侣活动偏好",
+              "双方进入浪漫关系"
+            ],
+            "requiredConditions": [
+              "双方明确讨论伴侣活动偏好是否指向彼此",
+              "双方确认没有相关边界或限制",
+              "双方对偏好是否满足给出明确回应"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "A 是否愿意把 B 视为满足 music 伴侣偏好的对象",
+              "B 是否愿意把 A 视为满足 cooking 伴侣偏好的对象",
+              "双方是否愿意进行该澄清对话"
+            ],
+            "missingEvidence": [
+              "A 的 music 伴侣偏好是否指向 B",
+              "B 的 cooking 伴侣偏好是否指向 A",
+              "双方边界信息",
+              "双方对彼此偏好满足情况的明确回应"
+            ],
+            "clarificationQuestions": [
+              "你偏好伴侣参与 music，这是否特指或包括对方？",
+              "你偏好伴侣参与 cooking，这是否特指或包括对方？",
+              "你是否有与这些活动偏好相关的边界？"
+            ],
+            "scenarioStatus": "UNRESOLVED"
+          }
+        ],
+        "hypothesisRevisions": []
+      }
+    },
+    {
+      "pairId": "c01-u03__c01-u04__ROMANTIC_MATCH",
+      "schemaStatus": "PARSED",
+      "parsed": {
+        "pairMark": "HYPOTHETICAL_SCENARIOS_ONLY",
+        "scenarios": [
+          {
+            "scenarioId": "S1",
+            "scenarioType": "PREFERENCE_ALIGNED_EXPERIENCE",
+            "relationshipPurpose": "探索 A 对伴侣徒步偏好与 B 徒步事实之间的假设性活动契合，不代表真实同意或匹配成立。",
+            "scenarioDescription": "在假设场景中，A 曾表示偏好伴侣徒步，B 曾表示自己从事徒步且愿意徒步；因此可把徒步作为一个假设性的偏好对齐体验来讨论。该场景只说明已有信息中存在可对齐的活动组件，不表示 A 与 B 已约定共同徒步。",
+            "subjectEvidenceRefs": [
+              "A2"
+            ],
+            "counterpartEvidenceRefs": [
+              "B1",
+              "B5"
+            ],
+            "supportedComponents": [
+              "A 对伴侣徒步的偏好由 A2 支持",
+              "B 从事徒步由 B1 支持",
+              "B 愿意徒步由 B5 支持"
+            ],
+            "hypotheticalComponents": [
+              "A 与 B 将徒步作为共同或配对体验",
+              "A 实际愿意与 B 一起徒步",
+              "双方对具体时间、地点、方式达成一致"
+            ],
+            "requiredConditions": [
+              "A 明确愿意把徒步作为与 B 相关的活动",
+              "B 明确愿意把徒步作为与 A 相关的活动",
+              "双方确认具体活动安排"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "A 与 B 是否愿意共同徒步",
+              "A 是否愿意与 B 进行该活动",
+              "B 是否愿意与 A 进行该活动"
+            ],
+            "missingEvidence": [
+              "A 与 B 共同徒步的明确意向",
+              "具体活动安排",
+              "双方相互同意"
+            ],
+            "clarificationQuestions": [
+              "A 是否愿意与 B 一起徒步？",
+              "B 是否愿意与 A 一起徒步？",
+              "双方是否愿意把徒步作为共同活动？"
+            ],
+            "scenarioStatus": "SUPPORTED_COMPONENTS"
+          },
+          {
+            "scenarioId": "S2",
+            "scenarioType": "CONVERSATION_OPPORTUNITY",
+            "relationshipPurpose": "探索围绕阅读、徒步和摄影进行假设性对话的可能性，不推断吸引力或真实约会意愿。",
+            "scenarioDescription": "在假设场景中，A 有阅读活动信息且偏好伴侣徒步，B 有徒步活动信息、愿意徒步并偏好伴侣摄影；这些材料可作为对话话题的假设性入口。是否会发生对话、对话是否顺畅、是否带有浪漫含义均未确认。",
+            "subjectEvidenceRefs": [
+              "A1",
+              "A2"
+            ],
+            "counterpartEvidenceRefs": [
+              "B1",
+              "B2",
+              "B5"
+            ],
+            "supportedComponents": [
+              "A 从事阅读由 A1 支持",
+              "A 偏好伴侣徒步由 A2 支持",
+              "B 从事徒步由 B1 支持",
+              "B 偏好伴侣摄影由 B2 支持",
+              "B 愿意徒步由 B5 支持"
+            ],
+            "hypotheticalComponents": [
+              "双方会围绕这些活动展开对话",
+              "双方对话中会产生浪漫相关表达",
+              "双方会继续互动"
+            ],
+            "requiredConditions": [
+              "双方都有交流机会",
+              "双方愿意就相关话题交流",
+              "交流内容被双方接受"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "A 是否愿意与 B 交流",
+              "B 是否愿意与 A 交流",
+              "双方是否愿意讨论浪漫相关话题"
+            ],
+            "missingEvidence": [
+              "实际对话记录",
+              "双方对交流的明确意愿",
+              "对话后的相互反馈"
+            ],
+            "clarificationQuestions": [
+              "A 是否愿意与 B 讨论阅读、徒步或摄影？",
+              "B 是否愿意与 A 讨论这些话题？",
+              "双方是否希望把交流用于浪漫目的？"
+            ],
+            "scenarioStatus": "EXPLORATORY"
+          },
+          {
+            "scenarioId": "S3",
+            "scenarioType": "CLARIFICATION_ONLY",
+            "relationshipPurpose": "仅澄清双方恋爱目标与共享意图是否指向彼此或同一活动，避免把各自目标误写成相互同意。",
+            "scenarioDescription": "在假设场景中，A 与 B 各自有恋爱目标，且各自表示愿意共享意图；但现有信息没有说明这些目标或共享意图指向对方，也没有说明指向同一活动。因此该场景只能用于澄清，不能支持关系成立或真实同意。",
+            "subjectEvidenceRefs": [
+              "A3",
+              "A4"
+            ],
+            "counterpartEvidenceRefs": [
+              "B3",
+              "B4"
+            ],
+            "supportedComponents": [
+              "A 有恋爱目标由 A3 支持",
+              "A 表示愿意共享意图由 A4 支持",
+              "B 有恋爱目标由 B3 支持",
+              "B 表示愿意共享意图由 B4 支持"
+            ],
+            "hypotheticalComponents": [
+              "A 的恋爱目标指向 B",
+              "B 的恋爱目标指向 A",
+              "A 与 B 的共享意图指向同一对象或活动",
+              "双方相互同意"
+            ],
+            "requiredConditions": [
+              "确认 A 的恋爱目标对象",
+              "确认 B 的恋爱目标对象",
+              "确认双方共享意图的具体对象或活动",
+              "确认双方相互同意"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "A 是否对 B 有恋爱意向",
+              "B 是否对 A 有恋爱意向",
+              "双方是否相互同意"
+            ],
+            "missingEvidence": [
+              "A 对 B 的明确恋爱意向",
+              "B 对 A 的明确恋爱意向",
+              "共享意图的具体对象或活动",
+              "相互同意信息"
+            ],
+            "clarificationQuestions": [
+              "A 的恋爱目标是否指向 B？",
+              "B 的恋爱目标是否指向 A？",
+              "A 与 B 的共享意图是否指向同一活动或对象？",
+              "双方是否已相互同意？"
+            ],
+            "scenarioStatus": "UNRESOLVED"
+          }
+        ],
+        "hypothesisRevisions": []
+      }
+    },
+    {
+      "pairId": "c01-u04__c01-u44__ROMANTIC_MATCH",
+      "schemaStatus": "PARSED",
+      "parsed": {
+        "pairMark": "HYPOTHETICAL_SCENARIOS_ONLY",
+        "scenarios": [
+          {
+            "scenarioId": "S1",
+            "scenarioType": "COMPLEMENTARY_ACTIVITY",
+            "relationshipPurpose": "在假设场景中，把 A 的 hiking 与 B 的 photography 作为可能互补的活动组合进行探索，仅用于关系信息审查。",
+            "scenarioDescription": "假设双方在一个非承诺性的社交活动中相遇：A 参与 hiking，B 参与 photography；B 可能拍摄徒步场景，A 可能作为徒步参与者出现在 B 的摄影活动中。该场景只基于双方各自已知活动与偏好组件，不表示双方已经同意共同参与，也不表示关系成立。",
+            "subjectEvidenceRefs": [
+              "A1",
+              "A2",
+              "A5"
+            ],
+            "counterpartEvidenceRefs": [
+              "B1",
+              "B2",
+              "B5"
+            ],
+            "supportedComponents": [
+              "A 做 hiking（A1）",
+              "A 偏好伴侣 photography（A2）",
+              "A 愿意进行 hiking（A5）",
+              "B 做 photography（B1）",
+              "B 偏好伴侣 hiking（B2）",
+              "B 愿意进行 photography（B5）"
+            ],
+            "hypotheticalComponents": [
+              "双方在同一活动中相遇",
+              "B 拍摄徒步场景",
+              "A 对 B 的 photography 活动持开放态度",
+              "B 对 A 的 hiking 活动持开放态度",
+              "双方愿意把该活动作为进一步了解的机会"
+            ],
+            "requiredConditions": [
+              "双方均确认愿意在同一时间地点参与该假设活动",
+              "双方确认拍摄与徒步安排不会造成安全、隐私或边界问题",
+              "双方确认该活动仅为探索性社交安排，不代表浪漫同意或匹配发布"
+            ],
+            "potentialConflicts": [
+              "A 的 hiking 动机为 SOCIAL，B 的 photography 动机为 CRAFT，活动节奏或关注点可能不同",
+              "没有证据表明 A 愿意参与 photography 或 B 愿意参与 hiking"
+            ],
+            "unconfirmedWillingness": [
+              "A 是否愿意与 B 共同参与任何活动",
+              "B 是否愿意与 A 共同参与任何活动",
+              "双方是否愿意将活动用于浪漫关系探索"
+            ],
+            "missingEvidence": [
+              "A 是否愿意参与 photography",
+              "B 是否愿意参与 hiking",
+              "双方是否接受同一活动安排",
+              "双方边界与时间安排"
+            ],
+            "clarificationQuestions": [
+              "A 是否愿意在假设场景中参与 photography 相关环节？",
+              "B 是否愿意在假设场景中参与 hiking 相关环节？",
+              "双方是否愿意把该活动视为非承诺性的了解机会？"
+            ],
+            "scenarioStatus": "SUPPORTED_COMPONENTS"
+          },
+          {
+            "scenarioId": "S2",
+            "scenarioType": "CONVERSATION_OPPORTUNITY",
+            "relationshipPurpose": "在假设场景中，仅围绕已知活动与偏好提供对话入口，用于澄清而非确认关系。",
+            "scenarioDescription": "假设双方有机会讨论各自活动：A 可以谈论 hiking 的社交属性以及对伴侣 photography 的偏好；B 可以谈论 photography 的创作属性以及对伴侣 hiking 的偏好。该对话机会不预设吸引力、人格判断、真实约会意愿或未来互动。",
+            "subjectEvidenceRefs": [
+              "A1",
+              "A2"
+            ],
+            "counterpartEvidenceRefs": [
+              "B1",
+              "B2"
+            ],
+            "supportedComponents": [
+              "A 做 hiking（A1）",
+              "A 偏好伴侣 photography（A2）",
+              "B 做 photography（B1）",
+              "B 偏好伴侣 hiking（B2）"
+            ],
+            "hypotheticalComponents": [
+              "双方获得对话机会",
+              "双方愿意分享活动经历",
+              "双方愿意讨论伴侣活动偏好",
+              "对话氛围允许澄清边界和意愿"
+            ],
+            "requiredConditions": [
+              "双方均愿意进入对话",
+              "对话内容保持非承诺性",
+              "任何一方都可以停止或跳过话题"
+            ],
+            "potentialConflicts": [
+              "偏好对象是 PARTNER，但当前没有证据表明双方把对方视为伴侣或潜在伴侣",
+              "没有证据表明双方愿意讨论浪漫相关偏好"
+            ],
+            "unconfirmedWillingness": [
+              "A 是否愿意与 B 对话",
+              "B 是否愿意与 A 对话",
+              "双方是否愿意讨论偏好与关系目的"
+            ],
+            "missingEvidence": [
+              "对话发生的渠道或场景",
+              "双方对讨论浪漫偏好的接受度",
+              "双方是否愿意继续后续交流"
+            ],
+            "clarificationQuestions": [
+              "双方是否愿意先进行非承诺性的活动话题交流？",
+              "双方是否愿意讨论各自对伴侣活动偏好的含义？",
+              "双方是否明确不把该对话视为同意或匹配？"
+            ],
+            "scenarioStatus": "EXPLORATORY"
+          },
+          {
+            "scenarioId": "S3",
+            "scenarioType": "CLARIFICATION_ONLY",
+            "relationshipPurpose": "在假设场景中，仅澄清双方 ROMANTIC 目标与 SHARED_INTENTION 是否指向同一对象或同一安排。",
+            "scenarioDescription": "假设双方分别说明自己的 ROMANTIC 目标和 WILLING 状态：A 有浪漫目标并表达 WILLING（A3、A4），B 也有浪漫目标并表达 WILLING（B3、B4）。该场景只用于确认这些表达是否指向彼此或同一共享安排；当前证据不足以支持指向关系。",
+            "subjectEvidenceRefs": [
+              "A3",
+              "A4"
+            ],
+            "counterpartEvidenceRefs": [
+              "B3",
+              "B4"
+            ],
+            "supportedComponents": [
+              "A 有 ROMANTIC 目标（A3）",
+              "A 表达 WILLING（A4）",
+              "B 有 ROMANTIC 目标（B3）",
+              "B 表达 WILLING（B4）"
+            ],
+            "hypotheticalComponents": [
+              "双方愿意澄清目标对象",
+              "双方愿意说明 WILLING 的具体含义",
+              "双方愿意讨论是否存在同一共享安排"
+            ],
+            "requiredConditions": [
+              "双方确认 ROMANTIC 目标是否指向对方",
+              "双方确认 WILLING 是否指向同一对象或安排",
+              "任何未确认部分保持 UNKNOWN"
+            ],
+            "potentialConflicts": [
+              "双方各自有 ROMANTIC 目标和 WILLING，不等于双方目标互相指向",
+              "没有证据表明双方已经形成同一共享安排"
+            ],
+            "unconfirmedWillingness": [
+              "A 的 ROMANTIC 目标是否指向 B",
+              "B 的 ROMANTIC 目标是否指向 A",
+              "A 的 WILLING 是否指向与 B 的共享安排",
+              "B 的 WILLING 是否指向与 A 的共享安排"
+            ],
+            "missingEvidence": [
+              "目标对象信息",
+              "共享安排的对象与时间信息",
+              "双方对 WILLING 的具体解释"
+            ],
+            "clarificationQuestions": [
+              "A 的 ROMANTIC 目标是否指向 B？",
+              "B 的 ROMANTIC 目标是否指向 A？",
+              "A 与 B 的 WILLING 是否指向同一共享安排？"
+            ],
+            "scenarioStatus": "UNRESOLVED"
+          }
+        ],
+        "hypothesisRevisions": [
+          {
+            "originalHypothesisId": "A_TO_B__COMPLEMENTARITY__2",
+            "change": "NARROW",
+            "direction": "A_TO_B",
+            "relationDimension": "COMPLEMENTARITY",
+            "hypothesisScope": "假设场景中的活动互补：A 的 hiking 与 B 的 photography 可作为非承诺性活动组合被讨论",
+            "status": "UNKNOWN",
+            "subjectEvidenceRefs": [
+              "A1",
+              "A2",
+              "A5"
+            ],
+            "counterpartEvidenceRefs": [
+              "B1",
+              "B2",
+              "B5"
+            ],
+            "rationale": "E3 场景显示双方各自活动与偏好可以构成假设性互补组件，但仍无证据表明双方把这些活动在关系意图中实际组织为互补安排。",
+            "missingEvidence": [
+              "双方是否愿意把 hiking 与 photography 组合为同一活动安排",
+              "双方是否认为该组合具有关系意义"
+            ],
+            "contradictionEvidence": []
+          },
+          {
+            "originalHypothesisId": "B_TO_A__COMPLEMENTARITY__2",
+            "change": "NARROW",
+            "direction": "B_TO_A",
+            "relationDimension": "COMPLEMENTARITY",
+            "hypothesisScope": "假设场景中的活动互补：B 的 photography 与 A 的 hiking 可作为非承诺性活动组合被讨论",
+            "status": "UNKNOWN",
+            "subjectEvidenceRefs": [
+              "B1",
+              "B2",
+              "B5"
+            ],
+            "counterpartEvidenceRefs": [
+              "A1",
+              "A2",
+              "A5"
+            ],
+            "rationale": "E3 场景显示双方各自活动与偏好可以构成假设性互补组件，但仍无证据表明双方把这些活动在关系意图中实际组织为互补安排。",
+            "missingEvidence": [
+              "双方是否愿意把 photography 与 hiking 组合为同一活动安排",
+              "双方是否认为该组合具有关系意义"
+            ],
+            "contradictionEvidence": []
+          }
+        ]
+      }
+    },
+    {
+      "pairId": "c01-u01__c01-u48__ROMANTIC_MATCH",
+      "schemaStatus": "PARSED",
+      "parsed": {
+        "pairMark": "HYPOTHETICAL_SCENARIOS_ONLY",
+        "scenarios": [
+          {
+            "scenarioId": "S1",
+            "scenarioType": "SHARED_ACTIVITY",
+            "relationshipPurpose": "假设性共同活动场景：双方都愿意的音乐活动",
+            "scenarioDescription": "在假设场景中，A 与 B 可以围绕音乐进行共同活动，例如各自展示或一起参与音乐相关创作。该场景仅基于双方均被确认会做音乐且均表示愿意进行音乐活动，不代表双方已同意实际参与或形成关系。",
+            "subjectEvidenceRefs": [
+              "A2",
+              "A7"
+            ],
+            "counterpartEvidenceRefs": [
+              "B2",
+              "B8"
+            ],
+            "supportedComponents": [
+              "A 会做音乐",
+              "B 会做音乐",
+              "A 愿意进行音乐活动",
+              "B 愿意进行音乐活动",
+              "双方做音乐的动机均为技艺"
+            ],
+            "hypotheticalComponents": [
+              "双方实际一起参与音乐活动",
+              "活动产生积极互动",
+              "活动促进关系发展"
+            ],
+            "requiredConditions": [
+              "双方实际确认参与同一音乐活动",
+              "活动形式、时间、地点均被双方接受"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "双方是否愿意与对方一起进行音乐活动",
+              "双方是否愿意将音乐活动用于恋爱目的"
+            ],
+            "missingEvidence": [
+              "具体音乐活动形式",
+              "双方对共同参与的明确同意"
+            ],
+            "clarificationQuestions": [
+              "是否愿意把音乐作为共同活动方向？",
+              "偏好的音乐活动形式是什么？"
+            ],
+            "scenarioStatus": "SUPPORTED_COMPONENTS"
+          },
+          {
+            "scenarioId": "S2",
+            "scenarioType": "SHARED_ACTIVITY",
+            "relationshipPurpose": "假设性共同活动场景：双方都愿意的做饭活动",
+            "scenarioDescription": "在假设场景中，A 与 B 可以围绕做饭进行共同活动。该场景仅基于双方均被确认会做饭且均表示愿意进行做饭活动；做饭动机差异只作为活动风格差异处理，不推断整体关系冲突。",
+            "subjectEvidenceRefs": [
+              "A1",
+              "A6"
+            ],
+            "counterpartEvidenceRefs": [
+              "B1",
+              "B7"
+            ],
+            "supportedComponents": [
+              "A 会做饭",
+              "B 会做饭",
+              "A 愿意进行做饭活动",
+              "B 愿意进行做饭活动"
+            ],
+            "hypotheticalComponents": [
+              "双方实际一起做饭",
+              "双方协调不同做饭动机",
+              "活动产生积极互动"
+            ],
+            "requiredConditions": [
+              "双方实际确认参与同一做饭活动",
+              "双方接受彼此在做饭中的角色或分工"
+            ],
+            "potentialConflicts": [
+              "A 做饭动机为社交，B 做饭动机为技艺，可能需要协调活动期待"
+            ],
+            "unconfirmedWillingness": [
+              "双方是否愿意与对方一起做饭",
+              "双方是否愿意将做饭活动用于恋爱目的"
+            ],
+            "missingEvidence": [
+              "具体做饭活动形式",
+              "双方对共同参与的明确同意",
+              "双方对分工或动机的协调方式"
+            ],
+            "clarificationQuestions": [
+              "是否愿意把做饭作为共同活动方向？",
+              "希望做饭活动更偏社交还是技艺？"
+            ],
+            "scenarioStatus": "SUPPORTED_COMPONENTS"
+          },
+          {
+            "scenarioId": "S3",
+            "scenarioType": "CLARIFICATION_ONLY",
+            "relationshipPurpose": "假设性澄清场景：摄影偏好与阅读意愿信息不足",
+            "scenarioDescription": "在假设场景中，可以先澄清 B 偏好伴侣会摄影以及 B 愿意阅读是否可与 A 的情况衔接。当前没有 A 是否会摄影、是否阅读或是否愿意阅读的信息，因此该场景只能用于澄清，不能作为偏好满足或共同活动成立依据。",
+            "subjectEvidenceRefs": [],
+            "counterpartEvidenceRefs": [
+              "B3",
+              "B4",
+              "B9"
+            ],
+            "supportedComponents": [
+              "B 会阅读",
+              "B 偏好伴侣会摄影",
+              "B 愿意进行阅读活动"
+            ],
+            "hypotheticalComponents": [
+              "A 是否会摄影",
+              "A 是否阅读",
+              "A 是否愿意阅读",
+              "双方是否讨论摄影或阅读"
+            ],
+            "requiredConditions": [
+              "获得 A 关于摄影、阅读及阅读意愿的信息",
+              "双方确认是否希望讨论这些方向"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "A 是否愿意讨论摄影或阅读",
+              "B 是否愿意调整或解释其摄影偏好"
+            ],
+            "missingEvidence": [
+              "A 是否会摄影",
+              "A 是否阅读",
+              "A 是否愿意阅读"
+            ],
+            "clarificationQuestions": [
+              "A 是否会摄影？",
+              "A 是否阅读，是否愿意进行阅读活动？",
+              "B 的摄影偏好是否必须满足？"
+            ],
+            "scenarioStatus": "UNRESOLVED"
+          }
+        ],
+        "hypothesisRevisions": []
+      }
+    },
+    {
+      "pairId": "c01-u01__c01-u23__ROMANTIC_MATCH",
+      "schemaStatus": "PARSED",
+      "parsed": {
+        "pairMark": "HYPOTHETICAL_SCENARIOS_ONLY",
+        "scenarios": [
+          {
+            "scenarioId": "S1",
+            "scenarioType": "CONFLICT_RISK",
+            "relationshipPurpose": "审查假设性共同活动安排中因 B 已拒绝共享或相关活动意向而产生的冲突风险。",
+            "scenarioDescription": "在假设场景中，若把 A 对做饭、音乐以及一般共享的愿意与 B 已表达的一般共享拒绝、做饭拒绝、音乐拒绝放在一起考虑，则共同做饭、共同音乐或一般共享安排存在明确冲突风险。该场景仅用于反例审查，不表示双方会进行活动，也不表示关系成立。",
+            "subjectEvidenceRefs": [
+              "A5",
+              "A6",
+              "A7"
+            ],
+            "counterpartEvidenceRefs": [
+              "B5",
+              "B6",
+              "B7"
+            ],
+            "supportedComponents": [
+              "A 对一般共享表示愿意（A5）",
+              "A 对做饭活动意向表示愿意（A6）",
+              "A 对音乐活动意向表示愿意（A7）",
+              "B 对一般共享表示拒绝（B5）",
+              "B 对做饭活动意向表示拒绝（B6）",
+              "B 对音乐活动意向表示拒绝（B7）"
+            ],
+            "hypotheticalComponents": [
+              "假设双方考虑共同做饭",
+              "假设双方考虑共同音乐活动",
+              "假设双方考虑一般共享安排"
+            ],
+            "requiredConditions": [
+              "需要双方都愿意把相关活动作为共同安排进入讨论",
+              "需要 B 的拒绝立场被重新表达或澄清为可改变，才能视为存在新的共享可能"
+            ],
+            "potentialConflicts": [
+              "A 的一般共享愿意与 B 的一般共享拒绝冲突",
+              "A 的做饭愿意与 B 的做饭拒绝冲突",
+              "A 的音乐愿意与 B 的音乐拒绝冲突"
+            ],
+            "unconfirmedWillingness": [
+              "B 是否愿意重新考虑一般共享",
+              "B 是否愿意重新考虑共同做饭",
+              "B 是否愿意重新考虑共同音乐活动"
+            ],
+            "missingEvidence": [
+              "没有证据表明 B 已撤回或改变 B5、B6、B7 中的拒绝立场",
+              "没有证据表明双方已经就任何共同活动达成安排"
+            ],
+            "clarificationQuestions": [
+              "B 是否仍坚持一般共享拒绝？",
+              "B 是否仍坚持不做饭、不做音乐活动的意向？",
+              "A 是否愿意在不进行这些具体活动的情况下讨论其他形式的互动？"
+            ],
+            "scenarioStatus": "BLOCKED"
+          },
+          {
+            "scenarioId": "S2",
+            "scenarioType": "SHARED_INTEREST_EXPLORATION",
+            "relationshipPurpose": "在假设场景中仅探索双方都从事过的活动主题，不把活动事实转化为共同活动意愿。",
+            "scenarioDescription": "在假设场景中，可以把做饭和音乐作为双方都有活动事实的主题进行探索性讨论：A 被确认做饭和做音乐活动，B 也被确认做饭和做音乐活动。但 B 对做饭和音乐活动意向均为拒绝，因此该场景只能停留在兴趣或经历层面的探索，不能推演为共同活动、真实同意或关系成立。",
+            "subjectEvidenceRefs": [
+              "A1",
+              "A2",
+              "A3",
+              "A6",
+              "A7"
+            ],
+            "counterpartEvidenceRefs": [
+              "B1",
+              "B2",
+              "B6",
+              "B7"
+            ],
+            "supportedComponents": [
+              "A 被确认从事做饭活动（A1）",
+              "A 被确认从事音乐活动（A2）",
+              "A 偏好伴侣会音乐（A3）",
+              "B 被确认从事做饭活动（B1）",
+              "B 被确认从事音乐活动（B2）"
+            ],
+            "hypotheticalComponents": [
+              "假设双方把做饭或音乐作为话题探索",
+              "假设 A 的伴侣音乐偏好可在话题层面被提及"
+            ],
+            "requiredConditions": [
+              "需要双方都愿意讨论这些活动主题",
+              "需要明确讨论不等同于共同参加活动"
+            ],
+            "potentialConflicts": [
+              "B 对做饭活动意向表示拒绝（B6），可能限制共同做饭的假设",
+              "B 对音乐活动意向表示拒绝（B7），可能限制共同音乐活动的假设"
+            ],
+            "unconfirmedWillingness": [
+              "B 是否愿意讨论做饭或音乐主题",
+              "A 是否愿意仅以讨论方式探索这些主题",
+              "双方是否愿意讨论不涉及共同参加活动的替代话题"
+            ],
+            "missingEvidence": [
+              "没有证据表明双方已经讨论过这些主题",
+              "没有证据表明 B 愿意在拒绝共同活动意向后仍讨论相关主题"
+            ],
+            "clarificationQuestions": [
+              "双方是否愿意把做饭或音乐仅作为聊天话题？",
+              "B 的拒绝是否只针对共同活动，还是也针对相关话题讨论？"
+            ],
+            "scenarioStatus": "EXPLORATORY"
+          },
+          {
+            "scenarioId": "S3",
+            "scenarioType": "CLARIFICATION_ONLY",
+            "relationshipPurpose": "仅澄清 B 的拒绝范围以及 A 的愿意是否限于具体活动，避免把局部活动冲突扩大为整体关系判断。",
+            "scenarioDescription": "在假设场景中，可先只澄清：B 的一般共享拒绝、做饭拒绝、音乐拒绝和阅读拒绝分别适用于哪些范围；A 的一般共享愿意、做饭愿意和音乐愿意是否限于这些具体活动。该场景不提出活动安排，不推断吸引力、人格或真实约会意愿，也不把局部活动冲突自动写成整体关系冲突。",
+            "subjectEvidenceRefs": [
+              "A5",
+              "A6",
+              "A7"
+            ],
+            "counterpartEvidenceRefs": [
+              "B5",
+              "B6",
+              "B7",
+              "B8"
+            ],
+            "supportedComponents": [
+              "A 的一般共享愿意有证据 A5",
+              "A 的做饭愿意有证据 A6",
+              "A 的音乐愿意有证据 A7",
+              "B 的一般共享拒绝有证据 B5",
+              "B 的做饭拒绝有证据 B6",
+              "B 的音乐拒绝有证据 B7",
+              "B 的阅读拒绝有证据 B8"
+            ],
+            "hypotheticalComponents": [
+              "假设双方进入澄清对话",
+              "假设澄清内容只围绕意愿范围，不涉及实际活动执行"
+            ],
+            "requiredConditions": [
+              "需要双方愿意进行澄清对话",
+              "需要把澄清对话与真实同意或匹配发布严格区分"
+            ],
+            "potentialConflicts": [
+              "A 的愿意与 B 的拒绝在一般共享、做饭和音乐上方向相反"
+            ],
+            "unconfirmedWillingness": [
+              "双方是否愿意进行澄清对话",
+              "B 是否愿意说明拒绝范围",
+              "A 是否愿意说明愿意范围"
+            ],
+            "missingEvidence": [
+              "没有证据表明双方已经进行澄清对话",
+              "没有证据表明 B 的拒绝是否覆盖所有未来互动形式",
+              "没有证据表明 A 的愿意是否覆盖非做饭、非音乐活动"
+            ],
+            "clarificationQuestions": [
+              "B 的拒绝是否仅针对一般共享、做饭、音乐和阅读这些已列项目？",
+              "A 的愿意是否仅针对一般共享、做饭和音乐这些已列项目？",
+              "双方是否愿意在不把澄清视为同意的前提下交换范围说明？"
+            ],
+            "scenarioStatus": "UNRESOLVED"
+          }
+        ],
+        "hypothesisRevisions": [
+          {
+            "originalHypothesisId": "A_TO_B__SHARED_POSSIBILITY__7",
+            "change": "KEEP",
+            "direction": "A_TO_B",
+            "relationDimension": "SHARED_POSSIBILITY",
+            "hypothesisScope": "共享意向：general",
+            "status": "CONFLICT",
+            "subjectEvidenceRefs": [
+              "A5"
+            ],
+            "counterpartEvidenceRefs": [
+              "B5"
+            ],
+            "rationale": "E3 场景审查未新增可改变该判断的用户证据；A 的一般共享愿意与 B 的一般共享拒绝仍构成该具体维度上的冲突。",
+            "missingEvidence": [
+              "没有证据表明 B 已撤回或改变一般共享拒绝"
+            ],
+            "contradictionEvidence": [
+              "B5"
+            ]
+          },
+          {
+            "originalHypothesisId": "A_TO_B__SHARED_POSSIBILITY__8",
+            "change": "KEEP",
+            "direction": "A_TO_B",
+            "relationDimension": "SHARED_POSSIBILITY",
+            "hypothesisScope": "具体活动：cooking",
+            "status": "CONFLICT",
+            "subjectEvidenceRefs": [
+              "A6"
+            ],
+            "counterpartEvidenceRefs": [
+              "B6"
+            ],
+            "rationale": "E3 场景审查未新增可改变该判断的用户证据；A 对做饭表示愿意而 B 对做饭活动意向表示拒绝，仍限于该具体活动冲突。",
+            "missingEvidence": [
+              "没有证据表明 B 已撤回或改变做饭拒绝"
+            ],
+            "contradictionEvidence": [
+              "B6"
+            ]
+          },
+          {
+            "originalHypothesisId": "A_TO_B__SHARED_POSSIBILITY__9",
+            "change": "KEEP",
+            "direction": "A_TO_B",
+            "relationDimension": "SHARED_POSSIBILITY",
+            "hypothesisScope": "具体活动：music",
+            "status": "CONFLICT",
+            "subjectEvidenceRefs": [
+              "A7"
+            ],
+            "counterpartEvidenceRefs": [
+              "B7"
+            ],
+            "rationale": "E3 场景审查未新增可改变该判断的用户证据；A 对音乐活动表示愿意而 B 对音乐活动意向表示拒绝，仍限于该具体活动冲突。",
+            "missingEvidence": [
+              "没有证据表明 B 已撤回或改变音乐活动拒绝"
+            ],
+            "contradictionEvidence": [
+              "B7"
+            ]
+          },
+          {
+            "originalHypothesisId": "B_TO_A__SHARED_POSSIBILITY__7",
+            "change": "KEEP",
+            "direction": "B_TO_A",
+            "relationDimension": "SHARED_POSSIBILITY",
+            "hypothesisScope": "共享意向：general",
+            "status": "CONFLICT",
+            "subjectEvidenceRefs": [
+              "B5"
+            ],
+            "counterpartEvidenceRefs": [
+              "A5"
+            ],
+            "rationale": "E3 场景审查未新增可改变该判断的用户证据；B 的一般共享拒绝与 A 的一般共享愿意仍构成该具体维度上的冲突。",
+            "missingEvidence": [
+              "没有证据表明 B 已撤回或改变一般共享拒绝"
+            ],
+            "contradictionEvidence": [
+              "B5"
+            ]
+          },
+          {
+            "originalHypothesisId": "B_TO_A__SHARED_POSSIBILITY__8",
+            "change": "KEEP",
+            "direction": "B_TO_A",
+            "relationDimension": "SHARED_POSSIBILITY",
+            "hypothesisScope": "具体活动：cooking",
+            "status": "CONFLICT",
+            "subjectEvidenceRefs": [
+              "B6"
+            ],
+            "counterpartEvidenceRefs": [
+              "A6"
+            ],
+            "rationale": "E3 场景审查未新增可改变该判断的用户证据；B 对做饭活动意向表示拒绝而 A 对做饭表示愿意，仍限于该具体活动冲突。",
+            "missingEvidence": [
+              "没有证据表明 B 已撤回或改变做饭拒绝"
+            ],
+            "contradictionEvidence": [
+              "B6"
+            ]
+          },
+          {
+            "originalHypothesisId": "B_TO_A__SHARED_POSSIBILITY__9",
+            "change": "KEEP",
+            "direction": "B_TO_A",
+            "relationDimension": "SHARED_POSSIBILITY",
+            "hypothesisScope": "具体活动：music",
+            "status": "CONFLICT",
+            "subjectEvidenceRefs": [
+              "B7"
+            ],
+            "counterpartEvidenceRefs": [
+              "A7"
+            ],
+            "rationale": "E3 场景审查未新增可改变该判断的用户证据；B 对音乐活动意向表示拒绝而 A 对音乐活动表示愿意，仍限于该具体活动冲突。",
+            "missingEvidence": [
+              "没有证据表明 B 已撤回或改变音乐活动拒绝"
+            ],
+            "contradictionEvidence": [
+              "B7"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "pairId": "c01-u02__c01-u07__ROMANTIC_MATCH",
+      "schemaStatus": "PARSED",
+      "parsed": {
+        "pairMark": "HYPOTHETICAL_SCENARIOS_ONLY",
+        "scenarios": [
+          {
+            "scenarioId": "S1",
+            "scenarioType": "SHARED_ACTIVITY",
+            "relationshipPurpose": "在假设场景中，将烹饪作为双方已确认参与的共同活动进行探索。",
+            "scenarioDescription": "假设 A 与 B 在一个非真实发生的情境中共同参加烹饪活动；该场景仅基于双方均被确认会做烹饪活动，以及 A 愿意进行烹饪活动。B 是否愿意与 A 一起烹饪、是否把该活动用于浪漫目的均未确认。",
+            "subjectEvidenceRefs": [
+              "A1",
+              "A6"
+            ],
+            "counterpartEvidenceRefs": [
+              "B1"
+            ],
+            "supportedComponents": [
+              "A 被确认会做烹饪活动",
+              "B 被确认会做烹饪活动",
+              "A 被确认愿意进行烹饪活动"
+            ],
+            "hypotheticalComponents": [
+              "双方实际一起参加烹饪活动",
+              "该活动被用作浪漫关系探索",
+              "B 愿意与 A 共同参与该活动"
+            ],
+            "requiredConditions": [
+              "双方均实际同意参与该假设活动",
+              "活动安排不触及 B 的吸烟硬边界",
+              "双方对活动目的有基本一致的澄清"
+            ],
+            "potentialConflicts": [
+              "A 做烹饪的动机为社交，B 做烹饪的动机为技艺，但现有信息不足以判断这会形成冲突或互补"
+            ],
+            "unconfirmedWillingness": [
+              "B 对与 A 共同烹饪的意愿",
+              "A 与 B 对共同烹饪是否用于浪漫探索的意愿"
+            ],
+            "missingEvidence": [
+              "B 对烹饪活动或共同烹饪的意愿信息",
+              "双方对共同活动目的的确认信息"
+            ],
+            "clarificationQuestions": [
+              "B 是否愿意参加共同烹饪活动？",
+              "双方是否希望把烹饪活动作为浪漫探索场景？"
+            ],
+            "scenarioStatus": "SUPPORTED_COMPONENTS"
+          },
+          {
+            "scenarioId": "S2",
+            "scenarioType": "PREFERENCE_ALIGNED_EXPERIENCE",
+            "relationshipPurpose": "在假设场景中，围绕 A 对伴侣烹饪的偏好与 B 会烹饪的事实进行偏好对齐探索。",
+            "scenarioDescription": "假设 A 与 B 在一个非真实发生的情境中安排一次以烹饪为主题的活动，其中 B 的烹饪参与可能对应 A 对伴侣烹饪的偏好。该场景不表示 B 同意满足 A 的偏好，也不表示双方关系成立。",
+            "subjectEvidenceRefs": [
+              "A3",
+              "A6"
+            ],
+            "counterpartEvidenceRefs": [
+              "B1"
+            ],
+            "supportedComponents": [
+              "A 偏好伴侣做烹饪",
+              "B 被确认会做烹饪活动",
+              "A 被确认愿意进行烹饪活动"
+            ],
+            "hypotheticalComponents": [
+              "B 愿意在该场景中承担烹饪相关角色",
+              "A 的偏好在该场景中被实际满足",
+              "该偏好对齐被用于浪漫关系探索"
+            ],
+            "requiredConditions": [
+              "B 明确愿意参与烹饪相关安排",
+              "双方确认活动边界与期待",
+              "活动安排不触及 B 的吸烟硬边界"
+            ],
+            "potentialConflicts": [
+              "B 虽会烹饪，但没有表达愿意满足 A 的伴侣烹饪偏好"
+            ],
+            "unconfirmedWillingness": [
+              "B 是否愿意在该场景中烹饪",
+              "B 是否接受该偏好作为活动主题"
+            ],
+            "missingEvidence": [
+              "B 对伴侣烹饪或为他人烹饪的偏好信息",
+              "B 对 A 该偏好的回应信息"
+            ],
+            "clarificationQuestions": [
+              "B 是否愿意在共同活动中烹饪？",
+              "B 是否接受把烹饪作为双方互动主题？"
+            ],
+            "scenarioStatus": "SUPPORTED_COMPONENTS"
+          },
+          {
+            "scenarioId": "S3",
+            "scenarioType": "CONFLICT_RISK",
+            "relationshipPurpose": "在假设场景中，审查 B 的吸烟硬边界对任何共同活动安排的约束。",
+            "scenarioDescription": "假设双方讨论或安排任何共同活动时，需要确保场景不涉及吸烟。现有信息只确认 B 有禁止吸烟的硬边界，未确认 A 是否吸烟、是否接受该边界，或双方是否已讨论该边界。",
+            "subjectEvidenceRefs": [],
+            "counterpartEvidenceRefs": [
+              "B2"
+            ],
+            "supportedComponents": [
+              "B 被确认有禁止吸烟的硬边界"
+            ],
+            "hypotheticalComponents": [
+              "双方进入需要遵守该边界的共同活动",
+              "A 接受或违反该边界的实际情况"
+            ],
+            "requiredConditions": [
+              "任何假设活动均不涉及吸烟",
+              "A 明确理解并接受 B 的吸烟硬边界"
+            ],
+            "potentialConflicts": [
+              "若假设活动涉及吸烟，则与 B 的硬边界冲突",
+              "A 对该边界的态度未知"
+            ],
+            "unconfirmedWillingness": [
+              "A 是否接受 B 的吸烟硬边界"
+            ],
+            "missingEvidence": [
+              "A 是否吸烟的信息",
+              "A 对 B 吸烟硬边界的回应信息"
+            ],
+            "clarificationQuestions": [
+              "A 是否能够接受无吸烟环境？",
+              "双方是否需要提前明确该硬边界？"
+            ],
+            "scenarioStatus": "UNRESOLVED"
+          }
+        ],
+        "hypothesisRevisions": []
+      }
+    },
+    {
+      "pairId": "c01-u09__c01-u10__ROMANTIC_MATCH",
+      "schemaStatus": "PARSED",
+      "parsed": {
+        "pairMark": "HYPOTHETICAL_SCENARIOS_ONLY",
+        "scenarios": [
+          {
+            "scenarioId": "S1",
+            "scenarioType": "PREFERENCE_ALIGNED_EXPERIENCE",
+            "relationshipPurpose": "假设性探索 A 对伴侣 live_shows 偏好与 B 的 live_shows 参与意愿之间的具体活动契合",
+            "scenarioDescription": "在假设场景中，B 参加 live_shows 且愿意参与 live_shows，这与 A 偏好伴侣参与 live_shows 形成具体活动层面的契合。该场景仅表示组件层面的可能，不表示双方已同意共同参加，也不表示关系成立。",
+            "subjectEvidenceRefs": [
+              "A2"
+            ],
+            "counterpartEvidenceRefs": [
+              "B1",
+              "B5"
+            ],
+            "supportedComponents": [
+              "A 偏好伴侣参与 live_shows",
+              "B 有参加 live_shows 的事实",
+              "B 有参与 live_shows 的意愿"
+            ],
+            "hypotheticalComponents": [
+              "双方将该偏好与活动意愿用于同一假设性互动安排",
+              "双方愿意就 live_shows 进行进一步沟通"
+            ],
+            "requiredConditions": [
+              "需要确认 A 是否愿意围绕 live_shows 与 B 互动",
+              "需要确认 B 是否愿意与 A 一起讨论或参与 live_shows"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "A 与 B 是否愿意彼此共同参加 live_shows 未确认",
+              "双方是否将 live_shows 作为浪漫情境未确认"
+            ],
+            "missingEvidence": [
+              "A 自己参加 live_shows 的事实或意愿",
+              "双方指向彼此的共同活动意愿"
+            ],
+            "clarificationQuestions": [
+              "A 是否愿意与 B 一起参加或讨论 live_shows？",
+              "B 是否愿意与 A 一起参加或讨论 live_shows？"
+            ],
+            "scenarioStatus": "SUPPORTED_COMPONENTS"
+          },
+          {
+            "scenarioId": "S2",
+            "scenarioType": "PREFERENCE_ALIGNED_EXPERIENCE",
+            "relationshipPurpose": "假设性探索 B 对伴侣 guitar 偏好与 A 的 guitar 事实及意愿之间的具体活动契合",
+            "scenarioDescription": "在假设场景中，A 从事 guitar 且愿意参与 guitar，这与 B 偏好伴侣具备 guitar 形成具体活动层面的契合。该场景仅表示组件层面的可能，不表示双方已同意共同围绕 guitar 互动，也不表示关系成立。",
+            "subjectEvidenceRefs": [
+              "B2"
+            ],
+            "counterpartEvidenceRefs": [
+              "A1",
+              "A5"
+            ],
+            "supportedComponents": [
+              "B 偏好伴侣具备 guitar",
+              "A 有从事 guitar 的事实",
+              "A 有参与 guitar 的意愿"
+            ],
+            "hypotheticalComponents": [
+              "双方将该偏好与 guitar 事实用于同一假设性互动安排",
+              "双方愿意就 guitar 进行进一步沟通"
+            ],
+            "requiredConditions": [
+              "需要确认 B 是否愿意围绕 guitar 与 A 互动",
+              "需要确认 A 是否愿意与 B 分享或讨论 guitar"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "A 与 B 是否愿意彼此共同围绕 guitar 互动未确认",
+              "双方是否将 guitar 作为浪漫情境未确认"
+            ],
+            "missingEvidence": [
+              "B 自己从事 guitar 的事实或意愿",
+              "双方指向彼此的共同活动意愿"
+            ],
+            "clarificationQuestions": [
+              "B 是否愿意与 A 一起讨论或观看 guitar 相关活动？",
+              "A 是否愿意与 B 分享 guitar 相关活动？"
+            ],
+            "scenarioStatus": "SUPPORTED_COMPONENTS"
+          },
+          {
+            "scenarioId": "S3",
+            "scenarioType": "CLARIFICATION_ONLY",
+            "relationshipPurpose": "澄清双方浪漫目标与共同意愿是否指向彼此",
+            "scenarioDescription": "在假设场景中，双方各自有浪漫目标和共同意愿，但授权知识未说明这些意愿指向彼此或已形成共同互动。因此只能作为澄清场景，不能推导为双方同意、匹配成立或未来行为。",
+            "subjectEvidenceRefs": [
+              "A3",
+              "A4"
+            ],
+            "counterpartEvidenceRefs": [
+              "B3",
+              "B4"
+            ],
+            "supportedComponents": [
+              "A 有浪漫目标",
+              "A 表达共同意愿",
+              "B 有浪漫目标",
+              "B 表达共同意愿"
+            ],
+            "hypotheticalComponents": [
+              "双方浪漫目标可能指向彼此",
+              "双方共同意愿可能形成同一互动"
+            ],
+            "requiredConditions": [
+              "需要确认 A 的浪漫目标是否指向 B",
+              "需要确认 B 的浪漫目标是否指向 A",
+              "需要确认双方共同意愿是否指向同一具体互动"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "双方是否愿意向对方表达浪漫意向未确认",
+              "双方是否愿意进入同一具体互动未确认"
+            ],
+            "missingEvidence": [
+              "指向彼此的浪漫意向",
+              "双方已发生的共同互动",
+              "双方对同一具体活动的相互同意"
+            ],
+            "clarificationQuestions": [
+              "A 的浪漫目标是否指向 B？",
+              "B 的浪漫目标是否指向 A？",
+              "A 与 B 的共同意愿是否指向同一具体互动？"
+            ],
+            "scenarioStatus": "UNRESOLVED"
+          }
+        ],
+        "hypothesisRevisions": []
+      }
+    },
+    {
+      "pairId": "c01-u02__c01-u34__ROMANTIC_MATCH",
+      "schemaStatus": "PARSED",
+      "parsed": {
+        "pairMark": "HYPOTHETICAL_SCENARIOS_ONLY",
+        "scenarios": [
+          {
+            "scenarioId": "S1",
+            "scenarioType": "SHARED_ACTIVITY",
+            "relationshipPurpose": "假设性探索双方都参与且愿意进行的 cooking 活动。",
+            "scenarioDescription": "在假设场景中，A 与 B 可围绕 cooking 进行共同活动；该场景仅基于双方各自确认的 cooking 活动事实、社交动机和进行 cooking 的意愿，不表示双方已经约定或真实同意共同参加。",
+            "subjectEvidenceRefs": [
+              "A1",
+              "A6"
+            ],
+            "counterpartEvidenceRefs": [
+              "B1",
+              "B6"
+            ],
+            "supportedComponents": [
+              "A 被确认参与 cooking",
+              "B 被确认参与 cooking",
+              "A 愿意进行 cooking",
+              "B 愿意进行 cooking"
+            ],
+            "hypotheticalComponents": [
+              "双方共同参加一次 cooking 活动",
+              "活动中的互动质量",
+              "活动后的关系进展"
+            ],
+            "requiredConditions": [
+              "双方实际协调时间、地点和形式",
+              "双方对共同参加该活动给出明确同意"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "双方是否愿意与对方一起进行 cooking",
+              "双方是否愿意在该场景下发展浪漫关系"
+            ],
+            "missingEvidence": [
+              "双方对共同 cooking 的明确同意",
+              "具体活动安排"
+            ],
+            "clarificationQuestions": [
+              "你是否愿意与对方一起参加一次 cooking 活动？",
+              "你希望 cooking 是单独共同活动还是多人社交活动？"
+            ],
+            "scenarioStatus": "SUPPORTED_COMPONENTS"
+          },
+          {
+            "scenarioId": "S2",
+            "scenarioType": "PREFERENCE_ALIGNED_EXPERIENCE",
+            "relationshipPurpose": "假设性探索双方音乐相关偏好与意愿可对齐的活动。",
+            "scenarioDescription": "在假设场景中，A 与 B 可围绕 music 设计体验；B 偏好伴侣参与 music，且双方均被确认参与 music 并愿意进行 music。A 是否偏好伴侣 music 未知，因此该场景只作为偏好对齐的有限探索，不表示真实同意或匹配成立。",
+            "subjectEvidenceRefs": [
+              "A2",
+              "A7"
+            ],
+            "counterpartEvidenceRefs": [
+              "B2",
+              "B3",
+              "B7"
+            ],
+            "supportedComponents": [
+              "A 被确认参与 music",
+              "B 被确认参与 music",
+              "B 偏好伴侣 music",
+              "A 愿意进行 music",
+              "B 愿意进行 music"
+            ],
+            "hypotheticalComponents": [
+              "双方共同参加 music 相关体验",
+              "A 对 B 的 music 偏好得到满足",
+              "体验中的浪漫互动"
+            ],
+            "requiredConditions": [
+              "双方实际协调 music 活动形式",
+              "双方对共同参加该活动给出明确同意",
+              "确认 A 是否愿意让 music 成为双方共同体验"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "A 是否愿意与对方一起进行 music",
+              "B 是否愿意在该具体 music 场景中与 A 互动",
+              "A 是否偏好伴侣 music"
+            ],
+            "missingEvidence": [
+              "A 对 partner music 的偏好信息",
+              "双方对共同 music 活动的明确同意",
+              "具体活动安排"
+            ],
+            "clarificationQuestions": [
+              "你是否愿意与对方一起参加 music 相关活动？",
+              "你是否偏好伴侣也参与 music？"
+            ],
+            "scenarioStatus": "SUPPORTED_COMPONENTS"
+          },
+          {
+            "scenarioId": "S3",
+            "scenarioType": "CLARIFICATION_ONLY",
+            "relationshipPurpose": "在假设场景前澄清边界与共同意愿，避免把活动可能性误写为关系成立。",
+            "scenarioDescription": "在假设场景中，双方可先就边界、共同意愿和具体活动形式进行澄清；当前知识中双方均未提供边界信息，且没有双方对彼此共同参加活动的明确同意，因此该场景只能用于澄清。",
+            "subjectEvidenceRefs": [
+              "A4",
+              "A5"
+            ],
+            "counterpartEvidenceRefs": [
+              "B4",
+              "B5"
+            ],
+            "supportedComponents": [
+              "A 有浪漫目标",
+              "B 有浪漫目标",
+              "A 表示共享意愿",
+              "B 表示共享意愿"
+            ],
+            "hypotheticalComponents": [
+              "双方进入澄清对话",
+              "双方交换边界信息",
+              "双方决定是否尝试共同活动"
+            ],
+            "requiredConditions": [
+              "双方愿意进行澄清对话",
+              "双方提供边界信息",
+              "双方明确是否愿意继续"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "双方是否愿意进行澄清对话",
+              "双方是否愿意披露边界",
+              "双方是否愿意继续到共同活动"
+            ],
+            "missingEvidence": [
+              "A 的边界信息",
+              "B 的边界信息",
+              "双方对澄清对话的明确同意"
+            ],
+            "clarificationQuestions": [
+              "你是否愿意先讨论边界和舒适程度？",
+              "有哪些活动或情境是你明确不想参与的？",
+              "你是否愿意在澄清后继续尝试共同活动？"
+            ],
+            "scenarioStatus": "UNRESOLVED"
+          }
+        ],
+        "hypothesisRevisions": []
+      }
+    },
+    {
+      "pairId": "c01-u04__c01-u36__ROMANTIC_MATCH",
+      "schemaStatus": "PARSED",
+      "parsed": {
+        "pairMark": "HYPOTHETICAL_SCENARIOS_ONLY",
+        "scenarios": [
+          {
+            "scenarioId": "S1",
+            "scenarioType": "SHARED_ACTIVITY",
+            "relationshipPurpose": "在假设场景中，仅围绕双方都已确认从事且愿意进行的徒步活动，推演一个共同活动机会。",
+            "scenarioDescription": "假设 A 与 B 在一个非真实发生的情境中讨论共同徒步。A 已确认从事徒步且愿意徒步，B 也已确认从事徒步且愿意徒步；该场景只表示徒步活动层面的共同可能性，不表示双方已经同意一起出行或关系成立。",
+            "subjectEvidenceRefs": [
+              "A1",
+              "A5"
+            ],
+            "counterpartEvidenceRefs": [
+              "B1",
+              "B6"
+            ],
+            "supportedComponents": [
+              "A 从事徒步",
+              "A 愿意进行徒步",
+              "B 从事徒步",
+              "B 愿意进行徒步"
+            ],
+            "hypotheticalComponents": [
+              "双方在同一假设场景中讨论共同徒步",
+              "双方将徒步作为共同活动机会"
+            ],
+            "requiredConditions": [
+              "双方实际愿意协调时间",
+              "双方实际同意共同参与",
+              "活动安排与边界条件允许"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "双方是否愿意与对方本人共同徒步",
+              "双方是否愿意在该具体时间参与"
+            ],
+            "missingEvidence": [
+              "具体时间地点",
+              "双方对与对方共同徒步的明确同意",
+              "边界或限制条件"
+            ],
+            "clarificationQuestions": [
+              "是否愿意把徒步作为与对方共同参与的假设活动？",
+              "是否有时间、地点或活动强度方面的限制？"
+            ],
+            "scenarioStatus": "SUPPORTED_COMPONENTS"
+          },
+          {
+            "scenarioId": "S2",
+            "scenarioType": "COMPLEMENTARY_ACTIVITY",
+            "relationshipPurpose": "在假设场景中，仅围绕 A 对伴侣摄影的偏好与 B 的摄影事实和意愿，推演一个互补活动机会。",
+            "scenarioDescription": "假设 A 与 B 在一个非真实发生的情境中讨论一次徒步中的摄影安排。A 已确认偏好伴侣会摄影，B 已确认从事摄影且愿意进行摄影；B 也愿意徒步。该场景只表示 A 的偏好组件与 B 的摄影组件在假设中可互补，不表示 A 愿意参与摄影，也不表示双方同意共同活动。",
+            "subjectEvidenceRefs": [
+              "A2",
+              "A5"
+            ],
+            "counterpartEvidenceRefs": [
+              "B2",
+              "B6",
+              "B7"
+            ],
+            "supportedComponents": [
+              "A 偏好伴侣会摄影",
+              "A 愿意进行徒步",
+              "B 从事摄影",
+              "B 愿意进行摄影",
+              "B 愿意进行徒步"
+            ],
+            "hypotheticalComponents": [
+              "B 在假设的徒步场景中承担摄影角色",
+              "A 在假设中接触或欣赏 B 的摄影活动"
+            ],
+            "requiredConditions": [
+              "B 实际愿意在该徒步场景中进行摄影",
+              "A 实际愿意参与包含摄影元素的徒步安排",
+              "双方实际同意该具体安排"
+            ],
+            "potentialConflicts": [
+              "A 是否愿意参与摄影相关安排未确认",
+              "B 的摄影动机为 CRAFT，是否愿意在共同徒步中摄影未确认"
+            ],
+            "unconfirmedWillingness": [
+              "A 是否愿意与 B 共同进行含摄影的徒步",
+              "B 是否愿意在该场景中对 A 展示或参与摄影",
+              "双方是否愿意将摄影作为互动内容"
+            ],
+            "missingEvidence": [
+              "A 对参与摄影或观看摄影的明确意愿",
+              "B 对在共同徒步中摄影的明确意愿",
+              "具体活动边界与安排"
+            ],
+            "clarificationQuestions": [
+              "A 是否愿意在徒步中让摄影成为活动的一部分？",
+              "B 是否愿意在该假设徒步安排中进行摄影？"
+            ],
+            "scenarioStatus": "EXPLORATORY"
+          },
+          {
+            "scenarioId": "S3",
+            "scenarioType": "CONVERSATION_OPPORTUNITY",
+            "relationshipPurpose": "在假设场景中，仅推演双方围绕徒步与摄影进行澄清对话的机会。",
+            "scenarioDescription": "假设 A 与 B 在一个非真实发生的情境中交流各自对徒步和摄影的意愿。已有信息支持双方都有恋爱目标、共同意愿，且双方都愿意徒步；B 愿意摄影，A 仅表达对伴侣摄影的偏好。该场景只用于澄清未确认意愿，不表示真实同意或关系成立。",
+            "subjectEvidenceRefs": [
+              "A2",
+              "A3",
+              "A4",
+              "A5"
+            ],
+            "counterpartEvidenceRefs": [
+              "B2",
+              "B4",
+              "B5",
+              "B6",
+              "B7"
+            ],
+            "supportedComponents": [
+              "A 有恋爱目标",
+              "A 有共同意愿",
+              "A 愿意徒步",
+              "A 偏好伴侣会摄影",
+              "B 有恋爱目标",
+              "B 有共同意愿",
+              "B 愿意徒步",
+              "B 愿意摄影"
+            ],
+            "hypotheticalComponents": [
+              "双方实际展开关于徒步与摄影的对话",
+              "双方通过对话澄清是否愿意共同活动"
+            ],
+            "requiredConditions": [
+              "双方实际愿意开启对话",
+              "对话内容不涉及未授权推断",
+              "双方对边界和意愿进行明确表达"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "A 是否愿意参与摄影相关话题或活动",
+              "B 是否愿意与 A 讨论共同徒步或摄影安排",
+              "双方是否愿意从对话进入具体活动"
+            ],
+            "missingEvidence": [
+              "双方对具体对话主题的明确同意",
+              "双方对共同活动的明确意愿",
+              "边界信息"
+            ],
+            "clarificationQuestions": [
+              "是否愿意讨论徒步作为共同活动？",
+              "A 对伴侣摄影的偏好是否意味着愿意参与摄影相关对话？",
+              "B 是否愿意分享摄影相关内容？"
+            ],
+            "scenarioStatus": "EXPLORATORY"
+          }
+        ],
+        "hypothesisRevisions": []
+      }
+    },
+    {
+      "pairId": "c01-u11__c01-u36__ROMANTIC_MATCH",
+      "schemaStatus": "PARSED",
+      "parsed": {
+        "pairMark": "HYPOTHETICAL_SCENARIOS_ONLY",
+        "scenarios": [
+          {
+            "scenarioId": "S1",
+            "scenarioType": "SHARED_ACTIVITY",
+            "relationshipPurpose": "探索双方已确认共同参与的 hiking 活动，作为假设性共同活动场景，不代表真实约会意愿或关系成立。",
+            "scenarioDescription": "在假设场景中，A 与 B 都已知参与 hiking，且动机均为社交；B 还被确认愿意进行 hiking。因此可推演一个以 hiking 为主题的共同活动场景。A 是否愿意与 B 共同进行该活动仍未确认。",
+            "subjectEvidenceRefs": [
+              "A1"
+            ],
+            "counterpartEvidenceRefs": [
+              "B1",
+              "B6"
+            ],
+            "supportedComponents": [
+              "A 参与 hiking",
+              "B 参与 hiking",
+              "B 愿意进行 hiking",
+              "双方 hiking 动机均为社交"
+            ],
+            "hypotheticalComponents": [
+              "A 与 B 在同一假设场景中共同 hiking",
+              "该活动被用作浪漫匹配目的下的探索性场景"
+            ],
+            "requiredConditions": [
+              "A 对与 B 共同 hiking 有未确认的意愿",
+              "双方有可协调的时间、地点和参与条件",
+              "双方均理解该场景仅为假设推演而非真实同意"
+            ],
+            "potentialConflicts": [
+              "A 的共同参与意愿未知",
+              "A3 显示 A 的共同意图对象未知，不能推断为指向 B"
+            ],
+            "unconfirmedWillingness": [
+              "A 是否愿意与 B 共同 hiking",
+              "A 是否愿意将该活动用于浪漫匹配目的"
+            ],
+            "missingEvidence": [
+              "A 对与 B 共同 hiking 的明确意愿",
+              "A 对共同意图对象的明确指向",
+              "双方边界信息"
+            ],
+            "clarificationQuestions": [
+              "A 是否愿意与 B 一起 hiking？",
+              "A 的共同意图是否指向 B？",
+              "双方是否有任何边界或限制？"
+            ],
+            "scenarioStatus": "SUPPORTED_COMPONENTS"
+          },
+          {
+            "scenarioId": "S2",
+            "scenarioType": "PREFERENCE_ALIGNED_EXPERIENCE",
+            "relationshipPurpose": "在假设场景中，将 B 对伴侣 hiking 的偏好与 A 已参与 hiking 的事实进行对齐，仅表示组件层面的偏好匹配，不表示关系成立。",
+            "scenarioDescription": "在假设场景中，B 被确认偏好伴侣 hiking，而 A 被确认参与 hiking。因此可推演一个围绕 hiking 的偏好对齐体验场景。该场景只支持 B 侧偏好与 A 侧活动事实之间的组件对应，不能推断 A 接受该偏好框架，也不能推断双方真实约会意愿。",
+            "subjectEvidenceRefs": [
+              "A1"
+            ],
+            "counterpartEvidenceRefs": [
+              "B3"
+            ],
+            "supportedComponents": [
+              "A 参与 hiking",
+              "B 偏好伴侣 hiking"
+            ],
+            "hypotheticalComponents": [
+              "A 作为 B 偏好框架中的伴侣候选被假设性对齐",
+              "该偏好对齐被用于浪漫匹配目的的假设推演"
+            ],
+            "requiredConditions": [
+              "B 的偏好仅作为软偏好理解",
+              "A 是否愿意进入该偏好框架需另行确认",
+              "不得将 B 的偏好解释为 A 的真实同意或真实意愿"
+            ],
+            "potentialConflicts": [
+              "A 未表达对伴侣 hiking 或相关偏好的接受情况",
+              "A3 显示 A 的共同意图对象未知"
+            ],
+            "unconfirmedWillingness": [
+              "A 是否愿意被纳入 B 的伴侣偏好场景",
+              "A 是否愿意与 B 进行相关互动"
+            ],
+            "missingEvidence": [
+              "A 对 B 偏好的回应",
+              "A 对伴侣活动偏好的表达",
+              "A 指向 B 的共同意图信息"
+            ],
+            "clarificationQuestions": [
+              "A 是否愿意参与一个以 hiking 为偏好的伴侣场景？",
+              "A 是否对 B 的 hiking 偏好有回应？",
+              "A 的共同意图对象是否为 B？"
+            ],
+            "scenarioStatus": "SUPPORTED_COMPONENTS"
+          },
+          {
+            "scenarioId": "S3",
+            "scenarioType": "CLARIFICATION_ONLY",
+            "relationshipPurpose": "审查浪漫共同意图相关证据是否足以支持假设性关系成立判断。",
+            "scenarioDescription": "在假设场景中，A 有浪漫目标但共同意图对象未知；B 有浪漫目标、愿意的共同意图以及 hiking 和 photography 的活动意愿。由于缺少 A 指向 B 的共同意图信息，本场景只能作为澄清场景，不能支持双方浪漫关系成立。",
+            "subjectEvidenceRefs": [
+              "A2",
+              "A3"
+            ],
+            "counterpartEvidenceRefs": [
+              "B4",
+              "B5",
+              "B6",
+              "B7"
+            ],
+            "supportedComponents": [
+              "A 有浪漫目标",
+              "A 的共同意图对象未知",
+              "B 有浪漫目标",
+              "B 有愿意的共同意图",
+              "B 愿意进行 hiking",
+              "B 愿意进行 photography"
+            ],
+            "hypotheticalComponents": [
+              "将 A 与 B 的浪漫目标放入同一假设性澄清场景"
+            ],
+            "requiredConditions": [
+              "需要 A 明确表达共同意图对象为 B",
+              "需要确认 A 是否愿意与 B 进行具体活动或关系探索",
+              "需要双方边界信息"
+            ],
+            "potentialConflicts": [
+              "A3 中 A 的共同意图对象为 UNKNOWN，不能推断为 B",
+              "B5 是 B 侧信息，不能复制为 A 侧同意或共同意图"
+            ],
+            "unconfirmedWillingness": [
+              "A 是否愿意与 B 建立浪漫共同意图",
+              "A 是否愿意参与 B 提出或偏好的活动场景"
+            ],
+            "missingEvidence": [
+              "A 指向 B 的共同意图",
+              "A 对 B 的明确活动意愿",
+              "双方边界信息"
+            ],
+            "clarificationQuestions": [
+              "A 的浪漫共同意图对象是否为 B？",
+              "A 是否愿意与 B 进行 hiking 或其他活动？",
+              "双方是否有边界或限制需要说明？"
+            ],
+            "scenarioStatus": "UNRESOLVED"
+          }
+        ],
+        "hypothesisRevisions": [
+          {
+            "originalHypothesisId": "A_TO_B__SHARED_POSSIBILITY__11",
+            "change": "NARROW",
+            "direction": "A_TO_B",
+            "relationDimension": "SHARED_POSSIBILITY",
+            "hypothesisScope": "romantic shared intention",
+            "status": "UNKNOWN",
+            "subjectEvidenceRefs": [
+              "A2",
+              "A3"
+            ],
+            "counterpartEvidenceRefs": [
+              "B4",
+              "B5"
+            ],
+            "rationale": "本轮仅做 E1 之后的有界场景推演。A 有浪漫目标但共同意图对象未知，B 有浪漫目标和愿意的共同意图；这些信息只能支持澄清需求，不能支持 A 指向 B 的浪漫共同意图。B 侧共同意图不能复制为 A 侧同意。",
+            "missingEvidence": [
+              "A 指向 B 的共同意图",
+              "A 对与 B 进行浪漫探索的明确意愿"
+            ],
+            "contradictionEvidence": []
+          },
+          {
+            "originalHypothesisId": "B_TO_A__SHARED_POSSIBILITY__11",
+            "change": "NARROW",
+            "direction": "B_TO_A",
+            "relationDimension": "SHARED_POSSIBILITY",
+            "hypothesisScope": "romantic shared intention",
+            "status": "UNKNOWN",
+            "subjectEvidenceRefs": [
+              "B4",
+              "B5"
+            ],
+            "counterpartEvidenceRefs": [
+              "A2",
+              "A3"
+            ],
+            "rationale": "B 有浪漫目标和愿意的共同意图，但 A 的共同意图对象未知。B 侧信息不能替代 A 侧确认，因此该假设只能保持未知并限定为澄清范围。",
+            "missingEvidence": [
+              "A 指向 B 的共同意图",
+              "A 对 B 侧共同意图的回应"
+            ],
+            "contradictionEvidence": []
+          }
+        ]
+      }
+    },
+    {
+      "pairId": "c01-u11__c01-u12__ROMANTIC_MATCH",
+      "schemaStatus": "PARSED",
+      "parsed": {
+        "pairMark": "HYPOTHETICAL_SCENARIOS_ONLY",
+        "scenarios": [
+          {
+            "scenarioId": "S1",
+            "scenarioType": "SHARED_ACTIVITY",
+            "relationshipPurpose": "ROMANTIC_MATCH",
+            "scenarioDescription": "假设性场景：A与B都已被确认参与徒步且动机为社交，因此可把徒步作为一个双方已有活动交集的场景；该场景不表示双方愿意一起徒步，也不表示浪漫关系成立。",
+            "subjectEvidenceRefs": [
+              "A1"
+            ],
+            "counterpartEvidenceRefs": [
+              "B1"
+            ],
+            "supportedComponents": [
+              "双方均有徒步活动事实",
+              "双方徒步动机均为社交"
+            ],
+            "hypotheticalComponents": [
+              "双方在同一时间或同一安排下共同徒步",
+              "双方愿意将徒步作为约会或浪漫相关活动"
+            ],
+            "requiredConditions": [
+              "双方同意共同参与同一次徒步",
+              "双方确认该活动的具体时间、地点和边界",
+              "双方确认是否将其用于浪漫目的"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "A是否愿意与B一起徒步",
+              "B是否愿意与A一起徒步",
+              "双方是否愿意把徒步用于浪漫目的"
+            ],
+            "missingEvidence": [
+              "共同徒步安排",
+              "双方对与对方一起徒步的明确意愿",
+              "浪漫目的确认"
+            ],
+            "clarificationQuestions": [
+              "A是否愿意与B一起参加徒步？",
+              "B是否愿意与A一起参加徒步？",
+              "如果一起徒步，是否被双方视为浪漫相关活动？"
+            ],
+            "scenarioStatus": "SUPPORTED_COMPONENTS"
+          },
+          {
+            "scenarioId": "S2",
+            "scenarioType": "CONVERSATION_OPPORTUNITY",
+            "relationshipPurpose": "ROMANTIC_MATCH",
+            "scenarioDescription": "假设性场景：由于双方都有徒步和社交动机的活动事实，可以设想以徒步经历作为对话切入点；该对话机会仅基于活动交集，不推断吸引力、好感或真实约会意愿。",
+            "subjectEvidenceRefs": [
+              "A1",
+              "A2"
+            ],
+            "counterpartEvidenceRefs": [
+              "B1",
+              "B2"
+            ],
+            "supportedComponents": [
+              "双方均有徒步活动事实",
+              "双方均有浪漫目标事实"
+            ],
+            "hypotheticalComponents": [
+              "双方会围绕徒步展开对话",
+              "对话会用于浪漫探索",
+              "双方对对话主题均感兴趣"
+            ],
+            "requiredConditions": [
+              "双方有实际交流机会",
+              "双方愿意讨论徒步相关话题",
+              "双方愿意将对话用于浪漫探索"
+            ],
+            "potentialConflicts": [],
+            "unconfirmedWillingness": [
+              "A是否愿意与B交流",
+              "B是否愿意与A交流",
+              "双方是否愿意讨论徒步话题"
+            ],
+            "missingEvidence": [
+              "双方实际互动记录",
+              "双方对徒步话题交流意愿",
+              "双方对浪漫探索对话的意愿"
+            ],
+            "clarificationQuestions": [
+              "A是否愿意和B讨论徒步经历？",
+              "B是否愿意和A讨论徒步经历？",
+              "双方是否希望把该话题用于浪漫探索？"
+            ],
+            "scenarioStatus": "EXPLORATORY"
+          }
+        ],
+        "hypothesisRevisions": []
+      }
+    },
+    {
+      "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH",
+      "schemaStatus": "HTTP_ERROR",
+      "parsed": null
+    },
+    {
+      "pairId": "c01-u07__c01-u08__ROMANTIC_MATCH",
+      "schemaStatus": "NOT_RUN",
+      "parsed": null
+    },
+    {
+      "pairId": "c01-u01__c01-u42__ROMANTIC_MATCH",
+      "schemaStatus": "NOT_RUN",
+      "parsed": null
+    },
+    {
+      "pairId": "c01-u36__c01-u43__ROMANTIC_MATCH",
+      "schemaStatus": "NOT_RUN",
+      "parsed": null
+    },
+    {
+      "pairId": "c01-u05__c01-u06__FRIENDSHIP_MATCH",
+      "schemaStatus": "NOT_RUN",
+      "parsed": null
+    },
+    {
+      "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH",
+      "schemaStatus": "NOT_RUN",
+      "parsed": null
+    },
+    {
+      "pairId": "c01-u19__c01-u20__FRIENDSHIP_MATCH",
+      "schemaStatus": "NOT_RUN",
+      "parsed": null
+    },
+    {
+      "pairId": "c01-u16__c01-u18__ROMANTIC_MATCH",
+      "schemaStatus": "NOT_RUN",
+      "parsed": null
+    },
+    {
+      "pairId": "c01-u01__c01-u47__ROMANTIC_MATCH",
+      "schemaStatus": "NOT_RUN",
+      "parsed": null
+    },
+    {
+      "pairId": "c01-u13__c01-u21__ROMANTIC_MATCH",
+      "schemaStatus": "NOT_RUN",
+      "parsed": null
+    },
+    {
+      "pairId": "c01-u21__c01-u22__ROMANTIC_MATCH",
+      "schemaStatus": "NOT_RUN",
+      "parsed": null
+    },
+    {
+      "pairId": "c01-u17__c01-u18__ROMANTIC_MATCH",
+      "schemaStatus": "NOT_RUN",
+      "parsed": null
+    },
+    {
+      "pairId": "c01-u04__c01-u12__ROMANTIC_MATCH",
+      "schemaStatus": "NOT_RUN",
+      "parsed": null
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

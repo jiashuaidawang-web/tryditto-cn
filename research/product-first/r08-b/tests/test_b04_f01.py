@@ -792,10 +792,15 @@ class FreezeTests(unittest.TestCase):
                     names.extend(alias.name for alias in node.names)
                 else:
                     names.append(node.module or "")
-            # urllib stays in the audited L1 adapter and the E1/E2 chat runner.
-            # The runner is not imported by scoring, and unit tests do not send.
+            # urllib stays in the audited L1 adapter and the E1/E2/E3/E4 chat runners.
+            # The runners are not imported by scoring, and unit tests do not send.
             banned = {"openai", "requests", "httpx"}
-            if path.name not in {"embedding_openai_adapter.py", "e1_e2_execute.py"}:
+            if path.name not in {
+                "embedding_openai_adapter.py",
+                "e1_e2_execute.py",
+                "e1_e2_domestic_execute.py",
+                "e3_e4_execute.py",
+            }:
                 banned.add("urllib")
             self.assertFalse(any(name.split(".")[0] in banned for name in names), path.name)
 

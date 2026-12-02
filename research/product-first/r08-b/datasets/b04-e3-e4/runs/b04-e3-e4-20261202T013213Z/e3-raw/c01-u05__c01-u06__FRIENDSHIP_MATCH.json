@@ -1,0 +1,42 @@
+{
+  "response": {
+    "lane": "E3",
+    "httpStatus": 200,
+    "elapsedMs": 9129.217086010613,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 3680,
+      "outputTokens": 611,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"pairMark\":\"HYPOTHETICAL_SCENARIOS_ONLY\",\"scenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"SHARED_ACTIVITY\",\"relationshipPurpose\":\"FRIENDSHIP_MATCH\",\"scenarioDescription\":\"假设性场景：A 与 B 在已确认都参与且愿意参与的 music 活动中共同出现；该场景仅用于检验具体活动层面的共同可能性，不代表真实会面、真实同意或关系成立。\",\"subjectEvidenceRefs\":[\"A1\",\"A3\",\"A4\"],\"counterpartEvidenceRefs\":[\"B1\",\"B3\",\"B4\"],\"supportedComponents\":[\"A 被确认参与 music 活动\",\"B 被确认参与 music 活动\",\"A 被确认愿意共享且愿意参与 music\",\"B 被确认愿意共享且愿意参与 music\"],\"hypotheticalComponents\":[\"A 与 B 实际共同参加同一 music 活动\",\"活动中的互动质量\",\"活动后的持续联系\"],\"requiredConditions\":[\"双方实际选择同一具体 music 活动\",\"具体时间、地点和形式被确定\",\"双方在实际执行时仍保持参与意愿\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"是否愿意与对方本人一起参加该活动\",\"是否愿意在活动后继续互动\"],\"missingEvidence\":[\"没有关于具体 music 活动安排的信息\",\"没有关于双方对彼此参与该活动的实际同意信息\"],\"clarificationQuestions\":[\"双方是否愿意把 music 作为共同活动选项？\",\"若作为共同活动，具体活动形式是什么？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"CONVERSATION_OPPORTUNITY\",\"relationshipPurpose\":\"FRIENDSHIP_MATCH\",\"scenarioDescription\":\"假设性场景：围绕 music 提供一个对话切入口，用于探索双方是否能在友谊匹配语境下交流；该对话机会不等于双方已有真实交流意愿或关系成立。\",\"subjectEvidenceRefs\":[\"A1\",\"A4\"],\"counterpartEvidenceRefs\":[\"B1\",\"B4\"],\"supportedComponents\":[\"A 与 B 均有 music 活动相关确认信息\",\"A 与 B 均有 music 活动意愿相关确认信息\"],\"hypotheticalComponents\":[\"双方愿意就 music 展开对话\",\"对话能顺利进行\",\"对话能支持友谊探索\"],\"requiredConditions\":[\"双方愿意开启与 music 相关的对话\",\"对话边界和频率被双方接受\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"是否愿意与对方讨论 music\",\"是否愿意通过 music 话题发展友谊\"],\"missingEvidence\":[\"没有关于双方沟通偏好的信息\",\"没有关于双方对彼此对话意愿的信息\"],\"clarificationQuestions\":[\"是否愿意以 music 作为聊天话题？\",\"是否希望仅停留在活动信息交流，还是扩展到友谊探索？\"],\"scenarioStatus\":\"EXPLORATORY\"}],\"hypothesisRevisions\":[]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u05__c01-u06__FRIENDSHIP_MATCH",
+    "modelInputDigest": "67ce8ff89a6128447ab20f184395825a025bfa58def29302ad6ae44422295dfd",
+    "promptVersion": "b04-e3-e4-prompt-0.2"
+  },
+  "partial": true,
+  "lane": "E3",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

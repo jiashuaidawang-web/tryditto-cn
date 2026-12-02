@@ -1,0 +1,42 @@
+{
+  "response": {
+    "lane": "E3",
+    "httpStatus": 200,
+    "elapsedMs": 12630.229053029325,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 4673,
+      "outputTokens": 958,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"pairMark\":\"HYPOTHETICAL_SCENARIOS_ONLY\",\"scenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"SHARED_ACTIVITY\",\"relationshipPurpose\":\"假设性探索双方都愿意参与的做饭活动，仅用于观察活动层面的共同可能性，不代表真实约会或同意。\",\"scenarioDescription\":\"在一个假设场景中，A和B都被描述为愿意进行做饭活动；该场景只利用双方做饭活动意愿的已确认组件，不把A的社交动机与B的独处动机改写为一致。\",\"subjectEvidenceRefs\":[\"A6\"],\"counterpartEvidenceRefs\":[\"B4\"],\"supportedComponents\":[\"A确认愿意进行做饭活动\",\"B确认愿意进行做饭活动\"],\"hypotheticalComponents\":[\"双方在同一假设场景中共同做饭\",\"该活动被用于浪漫匹配情境中的探索\"],\"requiredConditions\":[\"双方各自确认实际参与同一活动\",\"活动形式能容纳A的社交动机与B的独处动机\",\"双方对共同进行该活动有明确同意\"],\"potentialConflicts\":[\"A做饭动机为社交，B做饭动机为独处，可能影响共同活动体验\"],\"unconfirmedWillingness\":[\"双方是否愿意与对方一起做饭\",\"双方是否愿意将该活动用于浪漫目的\"],\"missingEvidence\":[\"共同做饭的实际安排\",\"双方对共同做饭的明确同意\",\"动机差异如何协调的信息\"],\"clarificationQuestions\":[\"A是否愿意与B一起做饭，而不是仅愿意做饭活动本身？\",\"B是否愿意与A一起做饭，而不是仅愿意独处式做饭？\",\"若共同做饭，活动形式是否能兼顾社交与独处需求？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"CONFLICT_RISK\",\"relationshipPurpose\":\"假设性审查做饭活动中的动机差异风险，仅作为反例审查，不推导整体关系冲突。\",\"scenarioDescription\":\"在一个假设场景中，若把做饭活动设定为高度社交化的共同活动，A的社交动机与B的独处动机可能形成局部冲突风险；该风险只限于做饭动机层面。\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B1\"],\"supportedComponents\":[\"A做饭动机为社交\",\"B做饭动机为独处\",\"双方均确认从事做饭活动\"],\"hypotheticalComponents\":[\"双方在同一高度社交化做饭场景中互动\",\"动机差异实际影响活动体验\"],\"requiredConditions\":[\"活动被设定为需要持续社交互动\",\"双方没有可接受的独处或低互动安排\"],\"potentialConflicts\":[\"社交动机与独处动机在同一活动中的节奏不一致\"],\"unconfirmedWillingness\":[\"双方是否愿意调整活动形式\",\"双方是否愿意面对该动机差异\"],\"missingEvidence\":[\"具体做饭活动形式\",\"双方对互动强度的偏好\",\"双方是否已有协调方式\"],\"clarificationQuestions\":[\"做饭活动是偏社交聚会式，还是偏独立完成任务式？\",\"B是否能接受共同做饭中的社交成分？\",\"A是否能接受共同做饭中的独处或低互动成分？\"],\"scenarioStatus\":\"UNRESOLVED\"},{\"scenarioId\":\"S3\",\"scenarioType\":\"CLARIFICATION_ONLY\",\"relationshipPurpose\":\"假设性澄清音乐相关信息缺口，不把A的音乐活动或伴侣音乐偏好推断为B的意愿或偏好。\",\"scenarioDescription\":\"在一个假设场景中，A从事音乐活动且偏好伴侣涉及音乐，但B没有音乐活动、音乐偏好或音乐活动意愿的信息；因此该场景只能作为澄清项存在。\",\"subjectEvidenceRefs\":[\"A2\",\"A3\",\"A7\"],\"counterpartEvidenceRefs\":[],\"supportedComponents\":[\"A确认从事音乐活动\",\"A确认偏好伴侣涉及音乐\",\"A确认愿意进行音乐活动\"],\"hypotheticalComponents\":[\"音乐相关活动可能成为双方讨论话题\",\"B可能具有音乐相关兴趣或意愿\"],\"requiredConditions\":[\"获得B是否从事或喜欢音乐的信息\",\"获得B是否愿意参与音乐活动的信息\",\"获得双方是否愿意讨论音乐偏好的信息\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"B是否愿意参与音乐活动\",\"B是否符合A关于伴侣音乐的偏好\",\"双方是否愿意讨论该偏好\"],\"missingEvidence\":[\"B的音乐活动信息\",\"B的音乐偏好信息\",\"B的音乐活动意愿信息\"],\"clarificationQuestions\":[\"B是否从事音乐活动？\",\"B是否喜欢音乐或愿意参与音乐相关活动？\",\"B是否愿意讨论A对伴侣音乐方面的偏好？\"],\"scenarioStatus\":\"BLOCKED\"}],\"hypothesisRevisions\":[]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u01__c01-u42__ROMANTIC_MATCH",
+    "modelInputDigest": "3b9aabaf0dbce2a67024620ff151b7b32fd7f4b6c779f1d901d0a2908c2c59ed",
+    "promptVersion": "b04-e3-e4-prompt-0.2"
+  },
+  "partial": true,
+  "lane": "E3",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

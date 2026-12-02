@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E3",
+    "httpStatus": 402,
+    "elapsedMs": 2255.467512004543,
+    "transport": "HTTP_ERROR",
+    "modelRequested": "hy4-flash",
+    "modelReturned": null,
+    "finishReason": null,
+    "structure": "NO_CHOICES",
+    "jsonAbility": false,
+    "usage": {
+      "inputTokens": null,
+      "outputTokens": null,
+      "reasoningTokens": null
+    },
+    "providerReportedCost": null,
+    "rawText": "",
+    "reasoningContent": "",
+    "contentStatus": "EMPTY_CONTENT",
+    "errorBody": "{\"error\":{\"type\":\"permission_error\",\"code\":\"401008\",\"message\":\"The free trial quota for the service has been exhausted and postpaid billing is not enabled, so the service cannot be accessed. Please go to Console \\u003e Online Inference Service to enable postpaid billing. See: https://console.cloud.tencent.com/tokenhub/inference\",\"message_zh\":\"服务免费体验额度已耗尽，且未开启后付费，无法正常访问。请前往控制台 \\u003e 在线推理服务开启后付费，查看链接：https://console.cloud.tencent.com/tokenhub/inference\",\"source\":\"gateway\",\"request_id\":\"a26ba658-fda4-4fc4-81d0-d418bd53e519\"}}",
+    "schemaStatus": "HTTP_ERROR",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": "INSUFFICIENT_BALANCE",
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH",
+    "modelInputDigest": "c444bcaef7e11884c8986a74ec015b9eaf32f7132bd2e43fef7897581044a183"
+  },
+  "partial": true,
+  "lane": "E3",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

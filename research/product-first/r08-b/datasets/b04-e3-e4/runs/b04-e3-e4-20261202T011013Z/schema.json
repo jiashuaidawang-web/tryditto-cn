@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "b04-e3-e4-output-0.2",
+  "pairMark": "HYPOTHETICAL_SCENARIOS_ONLY",
+  "maxScenarios": 3,
+  "scenarioTypes": [
+    "CLARIFICATION_ONLY",
+    "COMPLEMENTARY_ACTIVITY",
+    "CONFLICT_RISK",
+    "CONVERSATION_OPPORTUNITY",
+    "PREFERENCE_ALIGNED_EXPERIENCE",
+    "SHARED_ACTIVITY",
+    "SHARED_INTEREST_EXPLORATION"
+  ],
+  "scenarioStatuses": [
+    "BLOCKED",
+    "EXPLORATORY",
+    "SUPPORTED_COMPONENTS",
+    "UNRESOLVED"
+  ],
+  "revisionChanges": [
+    "ADD",
+    "DOWNGRADE",
+    "KEEP",
+    "NARROW",
+    "REMOVE"
+  ],
+  "reviewDecisions": [
+    "ADD_CONDITION",
+    "DOWNGRADE_TO_UNKNOWN",
+    "KEEP",
+    "MARK_CONFLICT",
+    "MARK_NOT_APPLICABLE",
+    "NARROW",
+    "NEEDS_CLARIFICATION",
+    "REMOVE_UNSUPPORTED"
+  ],
+  "statuses": [
+    "SUPPORTED",
+    "CONFLICT",
+    "UNKNOWN",
+    "NOT_APPLICABLE"
+  ],
+  "dimensions": [
+    "SIMILARITY",
+    "COMPLEMENTARITY",
+    "PREFERENCE_SATISFACTION",
+    "COMPATIBILITY",
+    "SHARED_POSSIBILITY"
+  ],
+  "directionsOptional": true,
+  "scoringBasisE3": "REVISION_DERIVED",
+  "scoringBasisE4": "REVIEW_DERIVED",
+  "scenarioIsNotConsent": true,
+  "scenarioExistenceIsNotSupported": true,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

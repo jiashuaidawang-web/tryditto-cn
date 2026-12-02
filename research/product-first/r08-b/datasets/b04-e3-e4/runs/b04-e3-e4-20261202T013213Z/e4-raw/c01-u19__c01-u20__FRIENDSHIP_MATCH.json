@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E4",
+    "httpStatus": 200,
+    "elapsedMs": 13841.836891020648,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 4543,
+      "outputTokens": 1937,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\n  \"reviews\": [\n    {\n      \"reviewId\": \"R1\",\n      \"targetHypothesisId\": \"A_TO_B__PREFERENCE_SATISFACTION__2\",\n      \"targetScenarioId\": \"S1\",\n      \"reviewDecision\": \"NARROW\",\n      \"issueType\": \"OVER_SCOPE\",\n      \"affectedDirection\": \"A_TO_B\",\n      \"affectedScope\": \"偏好对象：PARTNER NO_PREFERENCE\",\n      \"supportingEvidenceRefs\": [\n        \"A2\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"A 对 B 的具体偏好或接受度\"\n      ],\n      \"rationale\": \"无偏好只支持偏好对象本身，不支持对 B 的满足。\",\n      \"proposedRevision\": \"限定为A偏好对象本身被支持，不涉及B。\"\n    },\n    {\n      \"reviewId\": \"R2\",\n      \"targetHypothesisId\": \"B_TO_A__PREFERENCE_SATISFACTION__2\",\n      \"targetScenarioId\": \"S1\",\n      \"reviewDecision\": \"NARROW\",\n      \"issueType\": \"OVER_SCOPE\",\n      \"affectedDirection\": \"B_TO_A\",\n      \"affectedScope\": \"偏好对象：PARTNER NO_PREFERENCE\",\n      \"supportingEvidenceRefs\": [\n        \"B2\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"B 对 A 的具体偏好或接受度\"\n      ],\n      \"rationale\": \"无偏好只支持偏好对象本身，不支持对 A 的满足。\",\n      \"proposedRevision\": \"限定为B偏好对象本身被支持，不涉及A。\"\n    },\n    {\n      \"reviewId\": \"R3\",\n      \"targetHypothesisId\": \"A_TO_B__SHARED_POSSIBILITY__4\",\n      \"targetScenarioId\": \"S1\",\n      \"reviewDecision\": \"NARROW\",\n      \"issueType\": \"OVER_SCOPE\",\n      \"affectedDirection\": \"A_TO_B\",\n      \"affectedScope\": \"当前意图：BOTH\",\n      \"supportingEvidenceRefs\": [\n        \"A3\",\n        \"B3\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方愿意共同进行具体活动或互动\"\n      ],\n      \"rationale\": \"BOTH仅支持意图层面共同可能性，非真实同意。\",\n      \"proposedRevision\": \"限定为意图层面共同可能性，排除同意。\"\n    },\n    {\n      \"reviewId\": \"R4\",\n      \"targetHypothesisId\": \"B_TO_A__SHARED_POSSIBILITY__4\",\n      \"targetScenarioId\": \"S1\",\n      \"reviewDecision\": \"NARROW\",\n      \"issueType\": \"OVER_SCOPE\",\n      \"affectedDirection\": \"B_TO_A\",\n      \"affectedScope\": \"当前意图：BOTH\",\n      \"supportingEvidenceRefs\": [\n        \"B3\",\n        \"A3\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方愿意共同进行具体活动或互动\"\n      ],\n      \"rationale\": \"BOTH仅支持意图层面共同可能性，非真实同意。\",\n      \"proposedRevision\": \"限定为意图层面共同可能性，排除同意。\"\n    },\n    {\n      \"reviewId\": \"R5\",\n      \"targetHypothesisId\": null,\n      \"targetScenarioId\": \"S2\",\n      \"reviewDecision\": \"KEEP\",\n      \"issueType\": \"SCENARIO_BOUNDARY_OK\",\n      \"affectedDirection\": null,\n      \"affectedScope\": \"兴趣探索假设场景\",\n      \"supportingEvidenceRefs\": [\n        \"A1\",\n        \"B1\",\n        \"A2\",\n        \"B2\",\n        \"A3\",\n        \"B3\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方对彼此活动的兴趣或开放态度\"\n      ],\n      \"rationale\": \"场景已保留未知与条件，未写成共同兴趣成立。\",\n      \"proposedRevision\": \"保持UNRESOLVED，不升级为SUPPORTED。\"\n    }\n  ],\n  \"reviewedScenarios\": [\n    {\n      \"scenarioId\": \"S1\",\n      \"scenarioType\": \"CONVERSATION_OPPORTUNITY\",\n      \"relationshipPurpose\": \"FRIENDSHIP_MATCH\",\n      \"scenarioDescription\": \"假设在一次友谊匹配语境中，A 与 B 可以围绕各自已确认的活动事实进行低承诺交流：A 谈及 reading，B 谈及 games；双方均未表达对伙伴的特定偏好，且当前目标均为 BOTH。该场景仅表示可讨论的机会，不表示双方愿意共同活动或关系成立。\",\n      \"subjectEvidenceRefs\": [\n        \"A1\",\n        \"A2\",\n        \"A3\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B1\",\n        \"B2\",\n        \"B3\"\n      ],\n      \"supportedComponents\": [\n        \"A 从事 reading 的事实\",\n        \"B 从事 games 的事实\",\n        \"A 对伙伴无偏好\",\n        \"B 对伙伴无偏好\",\n        \"A 当前目标为 BOTH\",\n        \"B 当前目标为 BOTH\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方有机会就 reading 与 games 进行对话\",\n        \"对话可用于了解彼此活动背景\",\n        \"该对话不预设吸引力、好感或真实约会意愿\"\n      ],\n      \"requiredConditions\": [\n        \"双方愿意参与该假设对话\",\n        \"对话内容保持低承诺且可退出\",\n        \"不把无偏好解释为同意任何具体活动\"\n      ],\n      \"potentialConflicts\": [\n        \"reading 与 games 是否可形成共同话题未被证据说明\",\n        \"双方是否愿意讨论各自活动未被证据说明\"\n      ],\n      \"unconfirmedWillingness\": [\n        \"A 是否愿意与 B 交流\",\n        \"B 是否愿意与 A 交流\",\n        \"双方是否愿意继续后续互动\"\n      ],\n      \"missingEvidence\": [\n        \"双方对彼此活动的兴趣或评价\",\n        \"双方对对话形式的接受度\",\n        \"任何实际互动记录\"\n      ],\n      \"clarificationQuestions\": [\n        \"是否愿意先以文字方式交流各自活动？\",\n        \"是否把 reading 与 games 视为可讨论的话题？\",\n        \"是否希望仅停留在信息交换而不安排共同活动？\"\n      ],\n      \"scenarioStatus\": \"EXPLORATORY\"\n    },\n    {\n      \"scenarioId\": \"S2\",\n      \"scenarioType\": \"SHARED_INTEREST_EXPLORATION\",\n      \"relationshipPurpose\": \"FRIENDSHIP_MATCH\",\n      \"scenarioDescription\": \"假设 A 与 B 在友谊匹配语境中探索是否存在共同兴趣：已知 A 从事 reading，B 从事 games；两者是否构成共同兴趣未知。双方对伙伴无偏好且当前目标均为 BOTH，只能支持探索条件，不能支持共同兴趣本身或关系成立。\",\n      \"subjectEvidenceRefs\": [\n        \"A1\",\n        \"A2\",\n        \"A3\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B1\",\n        \"B2\",\n        \"B3\"\n      ],\n      \"supportedComponents\": [\n        \"A 有 reading 活动事实\",\n        \"B 有 games 活动事实\",\n        \"双方均表达 PARTNER NO_PREFERENCE\",\n        \"双方当前目标均为 BOTH\"\n      ],\n      \"hypotheticalComponents\": [\n        \"reading 与 games 可能被作为兴趣探索入口\",\n        \"双方可能通过询问了解重叠兴趣\",\n        \"探索结果可能显示相似、互补或不相关\"\n      ],\n      \"requiredConditions\": [\n        \"双方同意进行兴趣探索\",\n        \"探索过程不预设共同兴趣存在\",\n        \"任何一方可以拒绝或停止\"\n      ],\n      \"potentialConflicts\": [\n        \"reading 与 games 未被证据说明为相似或共享\",\n        \"兴趣探索可能发现无共同点\"\n      ],\n      \"unconfirmedWillingness\": [\n        \"A 是否愿意探索 B 的活动\",\n        \"B 是否愿意探索 A 的活动\",\n        \"双方是否愿意分享更多兴趣信息\"\n      ],\n      \"missingEvidence\": [\n        \"A 是否对 games 有兴趣或开放态度\",\n        \"B 是否对 reading 有兴趣或开放态度\",\n        \"双方其他兴趣信息\"\n      ],\n      \"clarificationQuestions\": [\n        \"A 是否愿意了解 games？\",\n        \"B 是否愿意了解 reading？\",\n        \"双方是否愿意交换更多兴趣信息后再判断是否继续？\"\n      ],\n      \"scenarioStatus\": \"UNRESOLVED\"\n    }\n  ]\n}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u19__c01-u20__FRIENDSHIP_MATCH",
+    "modelInputDigest": "e5a70bb05f9cd55f8b50ebef78ae8fd8fd4a3b66861b73e617ab997d2b0370e5"
+  },
+  "partial": true,
+  "lane": "E4",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

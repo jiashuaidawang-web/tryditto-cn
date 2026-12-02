@@ -1,0 +1,42 @@
+{
+  "response": {
+    "lane": "E3",
+    "httpStatus": 200,
+    "elapsedMs": 11756.668464979157,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 3758,
+      "outputTokens": 783,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"pairMark\":\"HYPOTHETICAL_SCENARIOS_ONLY\",\"scenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"CONVERSATION_OPPORTUNITY\",\"relationshipPurpose\":\"FRIENDSHIP_MATCH\",\"scenarioDescription\":\"假设在一次友谊匹配语境中，A 与 B 可以围绕各自已确认的活动事实进行低承诺交流：A 谈及 reading，B 谈及 games；双方均未表达对伙伴的特定偏好，且当前目标均为 BOTH。该场景仅表示可讨论的机会，不表示双方愿意共同活动或关系成立。\",\"subjectEvidenceRefs\":[\"A1\",\"A2\",\"A3\"],\"counterpartEvidenceRefs\":[\"B1\",\"B2\",\"B3\"],\"supportedComponents\":[\"A 从事 reading 的事实\",\"B 从事 games 的事实\",\"A 对伙伴无偏好\",\"B 对伙伴无偏好\",\"A 当前目标为 BOTH\",\"B 当前目标为 BOTH\"],\"hypotheticalComponents\":[\"双方有机会就 reading 与 games 进行对话\",\"对话可用于了解彼此活动背景\",\"该对话不预设吸引力、好感或真实约会意愿\"],\"requiredConditions\":[\"双方愿意参与该假设对话\",\"对话内容保持低承诺且可退出\",\"不把无偏好解释为同意任何具体活动\"],\"potentialConflicts\":[\"reading 与 games 是否可形成共同话题未被证据说明\",\"双方是否愿意讨论各自活动未被证据说明\"],\"unconfirmedWillingness\":[\"A 是否愿意与 B 交流\",\"B 是否愿意与 A 交流\",\"双方是否愿意继续后续互动\"],\"missingEvidence\":[\"双方对彼此活动的兴趣或评价\",\"双方对对话形式的接受度\",\"任何实际互动记录\"],\"clarificationQuestions\":[\"是否愿意先以文字方式交流各自活动？\",\"是否把 reading 与 games 视为可讨论的话题？\",\"是否希望仅停留在信息交换而不安排共同活动？\"],\"scenarioStatus\":\"EXPLORATORY\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"SHARED_INTEREST_EXPLORATION\",\"relationshipPurpose\":\"FRIENDSHIP_MATCH\",\"scenarioDescription\":\"假设 A 与 B 在友谊匹配语境中探索是否存在共同兴趣：已知 A 从事 reading，B 从事 games；两者是否构成共同兴趣未知。双方对伙伴无偏好且当前目标均为 BOTH，只能支持探索条件，不能支持共同兴趣本身或关系成立。\",\"subjectEvidenceRefs\":[\"A1\",\"A2\",\"A3\"],\"counterpartEvidenceRefs\":[\"B1\",\"B2\",\"B3\"],\"supportedComponents\":[\"A 有 reading 活动事实\",\"B 有 games 活动事实\",\"双方均表达 PARTNER NO_PREFERENCE\",\"双方当前目标均为 BOTH\"],\"hypotheticalComponents\":[\"reading 与 games 可能被作为兴趣探索入口\",\"双方可能通过询问了解重叠兴趣\",\"探索结果可能显示相似、互补或不相关\"],\"requiredConditions\":[\"双方同意进行兴趣探索\",\"探索过程不预设共同兴趣存在\",\"任何一方可以拒绝或停止\"],\"potentialConflicts\":[\"reading 与 games 未被证据说明为相似或共享\",\"兴趣探索可能发现无共同点\"],\"unconfirmedWillingness\":[\"A 是否愿意探索 B 的活动\",\"B 是否愿意探索 A 的活动\",\"双方是否愿意分享更多兴趣信息\"],\"missingEvidence\":[\"A 是否对 games 有兴趣或开放态度\",\"B 是否对 reading 有兴趣或开放态度\",\"双方其他兴趣信息\"],\"clarificationQuestions\":[\"A 是否愿意了解 games？\",\"B 是否愿意了解 reading？\",\"双方是否愿意交换更多兴趣信息后再判断是否继续？\"],\"scenarioStatus\":\"UNRESOLVED\"}],\"hypothesisRevisions\":[]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u19__c01-u20__FRIENDSHIP_MATCH",
+    "modelInputDigest": "b59b5162b73ca78ffcba7dba48bf4456d91ac3c59fec83150279b6ed097939d6",
+    "promptVersion": "b04-e3-e4-prompt-0.2"
+  },
+  "partial": true,
+  "lane": "E3",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E4",
+    "httpStatus": 200,
+    "elapsedMs": 14957.2252020007,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 7429,
+      "outputTokens": 2090,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\n  \"reviews\": [\n    {\n      \"reviewId\": \"R1\",\n      \"targetHypothesisId\": \"A_TO_B__COMPATIBILITY__5\",\n      \"targetScenarioId\": \"S1\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"OVER_EXTENSION\",\n      \"affectedDirection\": \"A_TO_B\",\n      \"affectedScope\": \"activity intention:music\",\n      \"supportingEvidenceRefs\": [\n        \"A7\",\n        \"B1\",\n        \"B5\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"B 是否愿意与 A 本人共同进行音乐活动\"\n      ],\n      \"rationale\": \"B 从事且愿意音乐，可支持活动层面相容；但共同参与仍需条件。\",\n      \"proposedRevision\": \"限定为音乐活动相容性，排除真实共同活动同意。\"\n    },\n    {\n      \"reviewId\": \"R2\",\n      \"targetHypothesisId\": \"A_TO_B__SHARED_POSSIBILITY__6\",\n      \"targetScenarioId\": \"S3\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"REAL_AGREEMENT_RISK\",\n      \"affectedDirection\": \"A_TO_B\",\n      \"affectedScope\": \"shared intention:romantic\",\n      \"supportingEvidenceRefs\": [\n        \"A4\",\n        \"A5\",\n        \"B3\",\n        \"B4\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方对具体对话或活动的明确同意\"\n      ],\n      \"rationale\": \"浪漫目标和共享意向只支持假设背景，不能写成真实同意。\",\n      \"proposedRevision\": \"保留假设共享可能性，明确不代表具体活动同意。\"\n    },\n    {\n      \"reviewId\": \"R3\",\n      \"targetHypothesisId\": \"B_TO_A__SHARED_POSSIBILITY__6\",\n      \"targetScenarioId\": \"S3\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"REAL_AGREEMENT_RISK\",\n      \"affectedDirection\": \"B_TO_A\",\n      \"affectedScope\": \"shared intention:romantic\",\n      \"supportingEvidenceRefs\": [\n        \"B3\",\n        \"B4\",\n        \"A4\",\n        \"A5\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方对具体对话或活动的明确同意\"\n      ],\n      \"rationale\": \"B 指向 A 的共享可能性同样不能由一般意向推出具体同意。\",\n      \"proposedRevision\": \"限定为假设对话背景，不推导真实约会意愿。\"\n    },\n    {\n      \"reviewId\": \"R4\",\n      \"targetHypothesisId\": \"A_TO_B__COMPATIBILITY__4\",\n      \"targetScenarioId\": \"S2\",\n      \"reviewDecision\": \"KEEP\",\n      \"issueType\": \"LOCAL_CONFLICT_SCOPE\",\n      \"affectedDirection\": \"A_TO_B\",\n      \"affectedScope\": \"activity intention:cooking\",\n      \"supportingEvidenceRefs\": [\n        \"A6\",\n        \"B2\",\n        \"B6\"\n      ],\n      \"contradictionEvidenceRefs\": [\n        \"B6\"\n      ],\n      \"missingEvidence\": [\n        \"B 是否愿意与 A 共同烹饪\"\n      ],\n      \"rationale\": \"E3 已收窄为 UNKNOWN，烹饪冲突未扩展为整体关系冲突。\",\n      \"proposedRevision\": \"维持 E3 修订，不增加整体关系结论。\"\n    }\n  ],\n  \"reviewedScenarios\": [\n    {\n      \"scenarioId\": \"S1\",\n      \"scenarioType\": \"SHARED_ACTIVITY\",\n      \"relationshipPurpose\": \"在假设场景中，仅围绕双方均愿意的音乐活动进行共同活动推演，不代表真实同意或匹配成立。\",\n      \"scenarioDescription\": \"假设 A 与 B 在浪漫匹配语境下考虑共同参与音乐活动；已知双方从事音乐活动且愿意进行音乐活动。该场景只推演音乐活动层面的共同可能性。\",\n      \"subjectEvidenceRefs\": [\n        \"A2\",\n        \"A7\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B1\",\n        \"B5\"\n      ],\n      \"supportedComponents\": [\n        \"A 从事音乐活动\",\n        \"B 从事音乐活动\",\n        \"A 愿意进行音乐活动\",\n        \"B 愿意进行音乐活动\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方实际共同参加音乐活动\",\n        \"活动过程中的互动质量\",\n        \"活动后关系发展\"\n      ],\n      \"requiredConditions\": [\n        \"双方在实际时点仍愿意参与同一音乐活动\",\n        \"双方对活动形式、时间、地点没有未披露的限制\"\n      ],\n      \"potentialConflicts\": [],\n      \"unconfirmedWillingness\": [\n        \"双方是否愿意与对方本人共同进行音乐活动尚未被确认\"\n      ],\n      \"missingEvidence\": [\n        \"具体音乐活动形式\",\n        \"双方对共同参与的明确同意\",\n        \"时间、地点、边界或限制信息\"\n      ],\n      \"clarificationQuestions\": [\n        \"是否愿意把音乐活动作为与对方共同参与的假设场景？\",\n        \"偏好的音乐活动形式是什么？\"\n      ],\n      \"scenarioStatus\": \"SUPPORTED_COMPONENTS\"\n    },\n    {\n      \"scenarioId\": \"S2\",\n      \"scenarioType\": \"CONFLICT_RISK\",\n      \"relationshipPurpose\": \"在假设场景中审查烹饪活动意向差异，仅作为局部活动冲突反例，不推导整体关系冲突。\",\n      \"scenarioDescription\": \"假设 A 与 B 考虑共同烹饪；已知 A 愿意进行烹饪活动，B 虽然从事烹饪活动但对烹饪意向为拒绝。因此该场景在烹饪活动共同进行上存在明确冲突风险。\",\n      \"subjectEvidenceRefs\": [\n        \"A1\",\n        \"A6\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B2\",\n        \"B6\"\n      ],\n      \"supportedComponents\": [\n        \"A 从事烹饪活动\",\n        \"B 从事烹饪活动\",\n        \"A 愿意进行烹饪活动\",\n        \"B 对烹饪意向为拒绝\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方实际共同烹饪\",\n        \"B 是否会在不同条件下改变烹饪参与意向\",\n        \"替代性共同参与方式\"\n      ],\n      \"requiredConditions\": [\n        \"若继续该场景，需要 B 对共同烹饪给出新的明确意愿\",\n        \"需要确认是否存在非烹饪形式的替代参与方式\"\n      ],\n      \"potentialConflicts\": [\n        \"A 愿意烹饪与 B 拒绝烹饪意向之间存在活动层面的冲突\"\n      ],\n      \"unconfirmedWillingness\": [\n        \"B 是否愿意在任何条件下参与与烹饪相关的共同活动尚未确认\"\n      ],\n      \"missingEvidence\": [\n        \"B 拒绝烹饪意向的原因\",\n        \"是否存在双方都可接受的替代活动\",\n        \"A 对 B 拒绝意向的接受程度\"\n      ],\n      \"clarificationQuestions\": [\n        \"B 是否完全不愿参与任何烹饪相关场景？\",\n        \"是否愿意改为其他双方都可接受的活动？\"\n      ],\n      \"scenarioStatus\": \"BLOCKED\"\n    },\n    {\n      \"scenarioId\": \"S3\",\n      \"scenarioType\": \"CONVERSATION_OPPORTUNITY\",\n      \"relationshipPurpose\": \"在假设场景中，仅作为澄清双方活动意愿与边界的对话机会，不代表真实约会意愿。\",\n      \"scenarioDescription\": \"假设双方先不进入具体活动，而是围绕音乐、烹饪以及各自愿意参与的活动形式进行澄清对话。该场景利用双方已有浪漫目标和共享意向作为对话背景，但不把该背景解释为对具体活动的同意。\",\n      \"subjectEvidenceRefs\": [\n        \"A4\",\n        \"A5\",\n        \"A6\",\n        \"A7\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B3\",\n        \"B4\",\n        \"B5\",\n        \"B6\"\n      ],\n      \"supportedComponents\": [\n        \"A 有浪漫目标\",\n        \"B 有浪漫目标\",\n        \"A 有共享意向\",\n        \"B 有共享意向\",\n        \"A 愿意进行音乐和烹饪活动\",\n        \"B 愿意进行音乐活动但拒绝烹饪意向\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方实际进行澄清对话\",\n        \"对话氛围与结果\",\n        \"是否形成后续活动安排\"\n      ],\n      \"requiredConditions\": [\n        \"双方愿意进行澄清对话\",\n        \"对话不预设任何一方必须接受具体活动\"\n      ],\n      \"potentialConflicts\": [\n        \"烹饪活动意向存在局部差异，需要在对话中澄清\"\n      ],\n      \"unconfirmedWillingness\": [\n        \"双方是否愿意进行该澄清对话尚未确认\",\n        \"双方是否愿意在对话后继续任何具体活动尚未确认\"\n      ],\n      \"missingEvidence\": [\n        \"双方对澄清对话的明确同意\",\n        \"对话渠道、时间和边界\",\n        \"B 对烹饪拒绝的具体原因\"\n      ],\n      \"clarificationQuestions\": [\n        \"是否愿意先澄清双方都舒适的活动范围？\",\n        \"音乐活动是否是双方都愿意优先讨论的共同选项？\",\n        \"烹饪活动是否应被排除或仅作为非共同活动话题？\"\n      ],\n      \"scenarioStatus\": \"EXPLORATORY\"\n    }\n  ]\n}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u01__c01-u47__ROMANTIC_MATCH",
+    "modelInputDigest": "f4da46942a7c9269dc8f1d5b5134c8361d594ce3bf5037f7f3966c5da5d0be7f"
+  },
+  "partial": true,
+  "lane": "E4",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

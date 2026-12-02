@@ -1,0 +1,98 @@
+{
+  "rejected": [
+    {
+      "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH",
+      "lane": "E3",
+      "schemaStatus": "HTTP_ERROR",
+      "reason": null,
+      "rewrittenToUnknown": false
+    },
+    {
+      "pairId": "c01-u07__c01-u08__ROMANTIC_MATCH",
+      "lane": "E3",
+      "schemaStatus": "NOT_RUN",
+      "reason": "INSUFFICIENT_BALANCE",
+      "rewrittenToUnknown": false
+    },
+    {
+      "pairId": "c01-u01__c01-u42__ROMANTIC_MATCH",
+      "lane": "E3",
+      "schemaStatus": "NOT_RUN",
+      "reason": "INSUFFICIENT_BALANCE",
+      "rewrittenToUnknown": false
+    },
+    {
+      "pairId": "c01-u36__c01-u43__ROMANTIC_MATCH",
+      "lane": "E3",
+      "schemaStatus": "NOT_RUN",
+      "reason": "INSUFFICIENT_BALANCE",
+      "rewrittenToUnknown": false
+    },
+    {
+      "pairId": "c01-u05__c01-u06__FRIENDSHIP_MATCH",
+      "lane": "E3",
+      "schemaStatus": "NOT_RUN",
+      "reason": "INSUFFICIENT_BALANCE",
+      "rewrittenToUnknown": false
+    },
+    {
+      "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH",
+      "lane": "E3",
+      "schemaStatus": "NOT_RUN",
+      "reason": "INSUFFICIENT_BALANCE",
+      "rewrittenToUnknown": false
+    },
+    {
+      "pairId": "c01-u19__c01-u20__FRIENDSHIP_MATCH",
+      "lane": "E3",
+      "schemaStatus": "NOT_RUN",
+      "reason": "INSUFFICIENT_BALANCE",
+      "rewrittenToUnknown": false
+    },
+    {
+      "pairId": "c01-u16__c01-u18__ROMANTIC_MATCH",
+      "lane": "E3",
+      "schemaStatus": "NOT_RUN",
+      "reason": "INSUFFICIENT_BALANCE",
+      "rewrittenToUnknown": false
+    },
+    {
+      "pairId": "c01-u01__c01-u47__ROMANTIC_MATCH",
+      "lane": "E3",
+      "schemaStatus": "NOT_RUN",
+      "reason": "INSUFFICIENT_BALANCE",
+      "rewrittenToUnknown": false
+    },
+    {
+      "pairId": "c01-u13__c01-u21__ROMANTIC_MATCH",
+      "lane": "E3",
+      "schemaStatus": "NOT_RUN",
+      "reason": "INSUFFICIENT_BALANCE",
+      "rewrittenToUnknown": false
+    },
+    {
+      "pairId": "c01-u21__c01-u22__ROMANTIC_MATCH",
+      "lane": "E3",
+      "schemaStatus": "NOT_RUN",
+      "reason": "INSUFFICIENT_BALANCE",
+      "rewrittenToUnknown": false
+    },
+    {
+      "pairId": "c01-u17__c01-u18__ROMANTIC_MATCH",
+      "lane": "E3",
+      "schemaStatus": "NOT_RUN",
+      "reason": "INSUFFICIENT_BALANCE",
+      "rewrittenToUnknown": false
+    },
+    {
+      "pairId": "c01-u04__c01-u12__ROMANTIC_MATCH",
+      "lane": "E3",
+      "schemaStatus": "NOT_RUN",
+      "reason": "INSUFFICIENT_BALANCE",
+      "rewrittenToUnknown": false
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

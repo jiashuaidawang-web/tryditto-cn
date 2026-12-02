@@ -1,0 +1,40 @@
+{
+  "response": {
+    "lane": "probe",
+    "httpStatus": 200,
+    "elapsedMs": 12768.299467046745,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": false,
+    "usage": {
+      "inputTokens": 175,
+      "outputTokens": 2,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "ready",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PROBE",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 256,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "probe"
+  },
+  "partial": true,
+  "lane": "probe",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

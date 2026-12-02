@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E3",
+    "httpStatus": 200,
+    "elapsedMs": 12541.86708200723,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 4699,
+      "outputTokens": 1149,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"pairMark\":\"HYPOTHETICAL_SCENARIOS_ONLY\",\"scenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"PREFERENCE_ALIGNED_EXPERIENCE\",\"relationshipPurpose\":\"探索 A 对伴侣徒步偏好与 B 徒步事实之间的假设性活动契合，不代表真实同意或匹配成立。\",\"scenarioDescription\":\"在假设场景中，A 曾表示偏好伴侣徒步，B 曾表示自己从事徒步且愿意徒步；因此可把徒步作为一个假设性的偏好对齐体验来讨论。该场景只说明已有信息中存在可对齐的活动组件，不表示 A 与 B 已约定共同徒步。\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[\"B1\",\"B5\"],\"supportedComponents\":[\"A 对伴侣徒步的偏好由 A2 支持\",\"B 从事徒步由 B1 支持\",\"B 愿意徒步由 B5 支持\"],\"hypotheticalComponents\":[\"A 与 B 将徒步作为共同或配对体验\",\"A 实际愿意与 B 一起徒步\",\"双方对具体时间、地点、方式达成一致\"],\"requiredConditions\":[\"A 明确愿意把徒步作为与 B 相关的活动\",\"B 明确愿意把徒步作为与 A 相关的活动\",\"双方确认具体活动安排\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"A 与 B 是否愿意共同徒步\",\"A 是否愿意与 B 进行该活动\",\"B 是否愿意与 A 进行该活动\"],\"missingEvidence\":[\"A 与 B 共同徒步的明确意向\",\"具体活动安排\",\"双方相互同意\"],\"clarificationQuestions\":[\"A 是否愿意与 B 一起徒步？\",\"B 是否愿意与 A 一起徒步？\",\"双方是否愿意把徒步作为共同活动？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"CONVERSATION_OPPORTUNITY\",\"relationshipPurpose\":\"探索围绕阅读、徒步和摄影进行假设性对话的可能性，不推断吸引力或真实约会意愿。\",\"scenarioDescription\":\"在假设场景中，A 有阅读活动信息且偏好伴侣徒步，B 有徒步活动信息、愿意徒步并偏好伴侣摄影；这些材料可作为对话话题的假设性入口。是否会发生对话、对话是否顺畅、是否带有浪漫含义均未确认。\",\"subjectEvidenceRefs\":[\"A1\",\"A2\"],\"counterpartEvidenceRefs\":[\"B1\",\"B2\",\"B5\"],\"supportedComponents\":[\"A 从事阅读由 A1 支持\",\"A 偏好伴侣徒步由 A2 支持\",\"B 从事徒步由 B1 支持\",\"B 偏好伴侣摄影由 B2 支持\",\"B 愿意徒步由 B5 支持\"],\"hypotheticalComponents\":[\"双方会围绕这些活动展开对话\",\"双方对话中会产生浪漫相关表达\",\"双方会继续互动\"],\"requiredConditions\":[\"双方都有交流机会\",\"双方愿意就相关话题交流\",\"交流内容被双方接受\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"A 是否愿意与 B 交流\",\"B 是否愿意与 A 交流\",\"双方是否愿意讨论浪漫相关话题\"],\"missingEvidence\":[\"实际对话记录\",\"双方对交流的明确意愿\",\"对话后的相互反馈\"],\"clarificationQuestions\":[\"A 是否愿意与 B 讨论阅读、徒步或摄影？\",\"B 是否愿意与 A 讨论这些话题？\",\"双方是否希望把交流用于浪漫目的？\"],\"scenarioStatus\":\"EXPLORATORY\"},{\"scenarioId\":\"S3\",\"scenarioType\":\"CLARIFICATION_ONLY\",\"relationshipPurpose\":\"仅澄清双方恋爱目标与共享意图是否指向彼此或同一活动，避免把各自目标误写成相互同意。\",\"scenarioDescription\":\"在假设场景中，A 与 B 各自有恋爱目标，且各自表示愿意共享意图；但现有信息没有说明这些目标或共享意图指向对方，也没有说明指向同一活动。因此该场景只能用于澄清，不能支持关系成立或真实同意。\",\"subjectEvidenceRefs\":[\"A3\",\"A4\"],\"counterpartEvidenceRefs\":[\"B3\",\"B4\"],\"supportedComponents\":[\"A 有恋爱目标由 A3 支持\",\"A 表示愿意共享意图由 A4 支持\",\"B 有恋爱目标由 B3 支持\",\"B 表示愿意共享意图由 B4 支持\"],\"hypotheticalComponents\":[\"A 的恋爱目标指向 B\",\"B 的恋爱目标指向 A\",\"A 与 B 的共享意图指向同一对象或活动\",\"双方相互同意\"],\"requiredConditions\":[\"确认 A 的恋爱目标对象\",\"确认 B 的恋爱目标对象\",\"确认双方共享意图的具体对象或活动\",\"确认双方相互同意\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"A 是否对 B 有恋爱意向\",\"B 是否对 A 有恋爱意向\",\"双方是否相互同意\"],\"missingEvidence\":[\"A 对 B 的明确恋爱意向\",\"B 对 A 的明确恋爱意向\",\"共享意图的具体对象或活动\",\"相互同意信息\"],\"clarificationQuestions\":[\"A 的恋爱目标是否指向 B？\",\"B 的恋爱目标是否指向 A？\",\"A 与 B 的共享意图是否指向同一活动或对象？\",\"双方是否已相互同意？\"],\"scenarioStatus\":\"UNRESOLVED\"}],\"hypothesisRevisions\":[]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u03__c01-u04__ROMANTIC_MATCH",
+    "modelInputDigest": "ebbb09398b55503088a6fb4bb3952f9a5a4901d40af6e9d73b06e29dd069b803"
+  },
+  "partial": true,
+  "lane": "E3",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

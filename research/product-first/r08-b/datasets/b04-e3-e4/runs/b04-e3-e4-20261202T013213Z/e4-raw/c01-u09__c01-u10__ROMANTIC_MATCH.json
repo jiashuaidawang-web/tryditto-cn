@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E4",
+    "httpStatus": 200,
+    "elapsedMs": 14767.57904002443,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 6934,
+      "outputTokens": 1728,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"reviews\":[{\"reviewId\":\"R1\",\"targetHypothesisId\":\"A_TO_B__PREFERENCE_SATISFACTION__3\",\"targetScenarioId\":\"S1\",\"reviewDecision\":\"NARROW\",\"issueType\":\"OVER_GENERALIZATION\",\"affectedDirection\":\"A_TO_B\",\"affectedScope\":\"偏好对象：partner 的 live_shows\",\"supportingEvidenceRefs\":[\"A2\",\"B1\",\"B5\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"B 是否愿意与 A 共同参与 live_shows\"],\"rationale\":\"证据只支持偏好与B活动事实一致，不支持指向A的满足。\",\"proposedRevision\":\"限定为B自身live_shows事实和意愿满足A偏好。\"},{\"reviewId\":\"R2\",\"targetHypothesisId\":\"A_TO_B__COMPATIBILITY__6\",\"targetScenarioId\":\"S1\",\"reviewDecision\":\"NARROW\",\"issueType\":\"OVER_GENERALIZATION\",\"affectedDirection\":\"A_TO_B\",\"affectedScope\":\"具体活动：live_shows\",\"supportingEvidenceRefs\":[\"A2\",\"B1\",\"B5\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"A与B指向彼此的互动意愿\"],\"rationale\":\"兼容性只能限于组件一致，不能推为双方互动兼容。\",\"proposedRevision\":\"改为组件层面偏好与活动事实一致。\"},{\"reviewId\":\"R3\",\"targetHypothesisId\":\"A_TO_B__SHARED_POSSIBILITY__8\",\"targetScenarioId\":\"S1\",\"reviewDecision\":\"DOWNGRADE_TO_UNKNOWN\",\"issueType\":\"UNSUPPORTED_SHARED_INTENT\",\"affectedDirection\":\"A_TO_B\",\"affectedScope\":\"具体活动：live_shows\",\"supportingEvidenceRefs\":[\"A2\",\"B1\",\"B5\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"A参与live_shows意愿\",\"双方指向彼此的共同活动意愿\"],\"rationale\":\"单方偏好与对方意愿不足以支持共同可能。\",\"proposedRevision\":\"状态改为UNKNOWN，保留为假设性探索。\"},{\"reviewId\":\"R4\",\"targetHypothesisId\":\"B_TO_A__PREFERENCE_SATISFACTION__3\",\"targetScenarioId\":\"S2\",\"reviewDecision\":\"NARROW\",\"issueType\":\"OVER_GENERALIZATION\",\"affectedDirection\":\"B_TO_A\",\"affectedScope\":\"偏好对象：partner 的 guitar\",\"supportingEvidenceRefs\":[\"B2\",\"A1\",\"A5\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"A是否愿意与B围绕guitar互动\"],\"rationale\":\"证据支持A具备guitar，不支持已满足B的互动偏好。\",\"proposedRevision\":\"限定为A自身guitar事实和意愿符合B偏好。\"},{\"reviewId\":\"R5\",\"targetHypothesisId\":\"B_TO_A__SHARED_POSSIBILITY__8\",\"targetScenarioId\":\"S2\",\"reviewDecision\":\"DOWNGRADE_TO_UNKNOWN\",\"issueType\":\"UNSUPPORTED_SHARED_INTENT\",\"affectedDirection\":\"B_TO_A\",\"affectedScope\":\"具体活动：guitar\",\"supportingEvidenceRefs\":[\"B2\",\"A1\",\"A5\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"B参与guitar相关活动意愿\",\"双方指向彼此的共同活动意愿\"],\"rationale\":\"B偏好与A事实不能推出共同活动可能。\",\"proposedRevision\":\"状态改为UNKNOWN，仅保留组件契合。\"}],\"reviewedScenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"PREFERENCE_ALIGNED_EXPERIENCE\",\"relationshipPurpose\":\"假设性探索 A 对伴侣 live_shows 偏好与 B 的 live_shows 参与意愿之间的具体活动契合\",\"scenarioDescription\":\"在假设场景中，B 参加 live_shows 且愿意参与 live_shows，这与 A 偏好伴侣参与 live_shows 形成具体活动层面的契合。该场景仅表示组件层面的可能，不表示双方已同意共同参加，也不表示关系成立。\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[\"B1\",\"B5\"],\"supportedComponents\":[\"A 偏好伴侣参与 live_shows\",\"B 有参加 live_shows 的事实\",\"B 有参与 live_shows 的意愿\"],\"hypotheticalComponents\":[\"双方将该偏好与活动意愿用于同一假设性互动安排\",\"双方愿意就 live_shows 进行进一步沟通\"],\"requiredConditions\":[\"需要确认 A 是否愿意围绕 live_shows 与 B 互动\",\"需要确认 B 是否愿意与 A 一起讨论或参与 live_shows\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"A 与 B 是否愿意彼此共同参加 live_shows 未确认\",\"双方是否将 live_shows 作为浪漫情境未确认\"],\"missingEvidence\":[\"A 自己参加 live_shows 的事实或意愿\",\"双方指向彼此的共同活动意愿\"],\"clarificationQuestions\":[\"A 是否愿意与 B 一起参加或讨论 live_shows？\",\"B 是否愿意与 A 一起参加或讨论 live_shows？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"PREFERENCE_ALIGNED_EXPERIENCE\",\"relationshipPurpose\":\"假设性探索 B 对伴侣 guitar 偏好与 A 的 guitar 事实及意愿之间的具体活动契合\",\"scenarioDescription\":\"在假设场景中，A 从事 guitar 且愿意参与 guitar，这与 B 偏好伴侣具备 guitar 形成具体活动层面的契合。该场景仅表示组件层面的可能，不表示双方已同意共同围绕 guitar 互动，也不表示关系成立。\",\"subjectEvidenceRefs\":[\"B2\"],\"counterpartEvidenceRefs\":[\"A1\",\"A5\"],\"supportedComponents\":[\"B 偏好伴侣具备 guitar\",\"A 有从事 guitar 的事实\",\"A 有参与 guitar 的意愿\"],\"hypotheticalComponents\":[\"双方将该偏好与 guitar 事实用于同一假设性互动安排\",\"双方愿意就 guitar 进行进一步沟通\"],\"requiredConditions\":[\"需要确认 B 是否愿意围绕 guitar 与 A 互动\",\"需要确认 A 是否愿意与 B 分享或讨论 guitar\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"A 与 B 是否愿意彼此共同围绕 guitar 互动未确认\",\"双方是否将 guitar 作为浪漫情境未确认\"],\"missingEvidence\":[\"B 自己从事 guitar 的事实或意愿\",\"双方指向彼此的共同活动意愿\"],\"clarificationQuestions\":[\"B 是否愿意与 A 一起讨论或观看 guitar 相关活动？\",\"A 是否愿意与 B 分享 guitar 相关活动？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S3\",\"scenarioType\":\"CLARIFICATION_ONLY\",\"relationshipPurpose\":\"澄清双方浪漫目标与共同意愿是否指向彼此\",\"scenarioDescription\":\"在假设场景中，双方各自有浪漫目标和共同意愿，但授权知识未说明这些意愿指向彼此或已形成共同互动。因此只能作为澄清场景，不能推导为双方同意、匹配成立或未来行为。\",\"subjectEvidenceRefs\":[\"A3\",\"A4\"],\"counterpartEvidenceRefs\":[\"B3\",\"B4\"],\"supportedComponents\":[\"A 有浪漫目标\",\"A 表达共同意愿\",\"B 有浪漫目标\",\"B 表达共同意愿\"],\"hypotheticalComponents\":[\"双方浪漫目标可能指向彼此\",\"双方共同意愿可能形成同一互动\"],\"requiredConditions\":[\"需要确认 A 的浪漫目标是否指向 B\",\"需要确认 B 的浪漫目标是否指向 A\",\"需要确认双方共同意愿是否指向同一具体互动\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"双方是否愿意向对方表达浪漫意向未确认\",\"双方是否愿意进入同一具体互动未确认\"],\"missingEvidence\":[\"指向彼此的浪漫意向\",\"双方已发生的共同互动\",\"双方对同一具体活动的相互同意\"],\"clarificationQuestions\":[\"A 的浪漫目标是否指向 B？\",\"B 的浪漫目标是否指向 A？\",\"A 与 B 的共同意愿是否指向同一具体互动？\"],\"scenarioStatus\":\"UNRESOLVED\"}]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u09__c01-u10__ROMANTIC_MATCH",
+    "modelInputDigest": "7e569d62b41dbb3bbf5ed7f60a53f61e381be496c3332334a9cc9f663221e946"
+  },
+  "partial": true,
+  "lane": "E4",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

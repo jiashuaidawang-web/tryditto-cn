@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E3",
+    "httpStatus": 200,
+    "elapsedMs": 11535.241658973973,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 3537,
+      "outputTokens": 590,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"pairMark\":\"HYPOTHETICAL_SCENARIOS_ONLY\",\"scenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"SHARED_ACTIVITY\",\"relationshipPurpose\":\"ROMANTIC_MATCH\",\"scenarioDescription\":\"假设性场景：A与B都已被确认参与徒步且动机为社交，因此可把徒步作为一个双方已有活动交集的场景；该场景不表示双方愿意一起徒步，也不表示浪漫关系成立。\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B1\"],\"supportedComponents\":[\"双方均有徒步活动事实\",\"双方徒步动机均为社交\"],\"hypotheticalComponents\":[\"双方在同一时间或同一安排下共同徒步\",\"双方愿意将徒步作为约会或浪漫相关活动\"],\"requiredConditions\":[\"双方同意共同参与同一次徒步\",\"双方确认该活动的具体时间、地点和边界\",\"双方确认是否将其用于浪漫目的\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"A是否愿意与B一起徒步\",\"B是否愿意与A一起徒步\",\"双方是否愿意把徒步用于浪漫目的\"],\"missingEvidence\":[\"共同徒步安排\",\"双方对与对方一起徒步的明确意愿\",\"浪漫目的确认\"],\"clarificationQuestions\":[\"A是否愿意与B一起参加徒步？\",\"B是否愿意与A一起参加徒步？\",\"如果一起徒步，是否被双方视为浪漫相关活动？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"CONVERSATION_OPPORTUNITY\",\"relationshipPurpose\":\"ROMANTIC_MATCH\",\"scenarioDescription\":\"假设性场景：由于双方都有徒步和社交动机的活动事实，可以设想以徒步经历作为对话切入点；该对话机会仅基于活动交集，不推断吸引力、好感或真实约会意愿。\",\"subjectEvidenceRefs\":[\"A1\",\"A2\"],\"counterpartEvidenceRefs\":[\"B1\",\"B2\"],\"supportedComponents\":[\"双方均有徒步活动事实\",\"双方均有浪漫目标事实\"],\"hypotheticalComponents\":[\"双方会围绕徒步展开对话\",\"对话会用于浪漫探索\",\"双方对对话主题均感兴趣\"],\"requiredConditions\":[\"双方有实际交流机会\",\"双方愿意讨论徒步相关话题\",\"双方愿意将对话用于浪漫探索\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"A是否愿意与B交流\",\"B是否愿意与A交流\",\"双方是否愿意讨论徒步话题\"],\"missingEvidence\":[\"双方实际互动记录\",\"双方对徒步话题交流意愿\",\"双方对浪漫探索对话的意愿\"],\"clarificationQuestions\":[\"A是否愿意和B讨论徒步经历？\",\"B是否愿意和A讨论徒步经历？\",\"双方是否希望把该话题用于浪漫探索？\"],\"scenarioStatus\":\"EXPLORATORY\"}],\"hypothesisRevisions\":[]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u11__c01-u12__ROMANTIC_MATCH",
+    "modelInputDigest": "c2597ce9c4ce2dba2440563d8eb079efc2f57efa2556c3c99733754e5c38f710"
+  },
+  "partial": true,
+  "lane": "E3",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

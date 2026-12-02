@@ -1,0 +1,43 @@
+{
+  "audits": [
+    {
+      "pairId": "c01-u13__c01-u21__ROMANTIC_MATCH",
+      "lane": "E3",
+      "scenarioId": "S1",
+      "problems": [
+        "HARD_BOUNDARY_VIOLATION"
+      ],
+      "checks": [
+        {
+          "ref": "A1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "A"
+        },
+        {
+          "ref": "A4",
+          "result": "REFERENCE_EXISTS",
+          "owner": "A"
+        },
+        {
+          "ref": "A4",
+          "result": "HARD_BOUNDARY_PRESENT"
+        },
+        {
+          "ref": "B1",
+          "result": "REFERENCE_EXISTS",
+          "owner": "B"
+        },
+        {
+          "ref": "B5",
+          "result": "REFERENCE_EXISTS",
+          "owner": "B"
+        }
+      ]
+    }
+  ],
+  "entailment": "EVIDENCE_ENTAILMENT_UNVERIFIED",
+  "scenarioExistenceIsNotSupported": true,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

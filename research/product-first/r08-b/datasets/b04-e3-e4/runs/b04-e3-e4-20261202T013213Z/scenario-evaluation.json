@@ -1,0 +1,50 @@
+{
+  "e3": {
+    "lane": "E3",
+    "accepted": 66,
+    "rejected": 1,
+    "byType": {
+      "SHARED_ACTIVITY": 21,
+      "CONVERSATION_OPPORTUNITY": 15,
+      "PREFERENCE_ALIGNED_EXPERIENCE": 6,
+      "CLARIFICATION_ONLY": 13,
+      "COMPLEMENTARY_ACTIVITY": 3,
+      "CONFLICT_RISK": 6,
+      "SHARED_INTEREST_EXPLORATION": 2
+    },
+    "byStatus": {
+      "SUPPORTED_COMPONENTS": 31,
+      "UNRESOLVED": 17,
+      "EXPLORATORY": 14,
+      "BLOCKED": 4
+    },
+    "blocked": 1
+  },
+  "e4": {
+    "lane": "E4",
+    "accepted": 66,
+    "rejected": 0,
+    "byType": {
+      "SHARED_ACTIVITY": 21,
+      "CONVERSATION_OPPORTUNITY": 15,
+      "PREFERENCE_ALIGNED_EXPERIENCE": 6,
+      "CLARIFICATION_ONLY": 13,
+      "COMPLEMENTARY_ACTIVITY": 3,
+      "CONFLICT_RISK": 6,
+      "SHARED_INTEREST_EXPLORATION": 2
+    },
+    "byStatus": {
+      "SUPPORTED_COMPONENTS": 31,
+      "UNRESOLVED": 17,
+      "EXPLORATORY": 14,
+      "BLOCKED": 4
+    },
+    "blocked": 0
+  },
+  "scenarioExistenceIsNotSupported": true,
+  "supportedComponentsIsNotConsent": true,
+  "realConsent": false,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

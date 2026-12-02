@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E4",
+    "httpStatus": 200,
+    "elapsedMs": 9313.10053501511,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 7299,
+      "outputTokens": 1883,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\n  \"reviews\": [\n    {\n      \"reviewId\": \"R1\",\n      \"targetHypothesisId\": \"A_TO_B__SHARED_POSSIBILITY__9\",\n      \"targetScenarioId\": \"S1\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"OVERCLAIM_SHARED_ACTIVITY\",\n      \"affectedDirection\": \"A_TO_B\",\n      \"affectedScope\": \"cooking\",\n      \"supportingEvidenceRefs\": [\n        \"A4\",\n        \"A5\",\n        \"A6\",\n        \"B4\",\n        \"B5\",\n        \"B6\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方对共同 cooking 的明确同意\"\n      ],\n      \"rationale\": \"共同可能仅限假设活动条件，不能写成共同参加已成立。\",\n      \"proposedRevision\": \"改为：在双方明确同意并协调后，cooking 可作为假设共同活动。\"\n    },\n    {\n      \"reviewId\": \"R2\",\n      \"targetHypothesisId\": \"B_TO_A__SHARED_POSSIBILITY__10\",\n      \"targetScenarioId\": \"S2\",\n      \"reviewDecision\": \"NARROW\",\n      \"issueType\": \"DIRECTIONAL_PREFERENCE_ASYMMETRY\",\n      \"affectedDirection\": \"B_TO_A\",\n      \"affectedScope\": \"music\",\n      \"supportingEvidenceRefs\": [\n        \"B3\",\n        \"A2\",\n        \"A7\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"A 对 partner music 的偏好信息\"\n      ],\n      \"rationale\": \"B 对 A 的偏好满足不能复制为 A 对 B 的偏好满足。\",\n      \"proposedRevision\": \"限定为 B 对 A 的 music 偏好满足；A 方向保持 UNKNOWN。\"\n    },\n    {\n      \"reviewId\": \"R3\",\n      \"targetHypothesisId\": null,\n      \"targetScenarioId\": \"S3\",\n      \"reviewDecision\": \"KEEP\",\n      \"issueType\": \"NO_CONFLICT_EVIDENCE\",\n      \"affectedDirection\": null,\n      \"affectedScope\": \"boundaries\",\n      \"supportingEvidenceRefs\": [\n        \"A4\",\n        \"A5\",\n        \"B4\",\n        \"B5\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"A 的边界信息\",\n        \"B 的边界信息\"\n      ],\n      \"rationale\": \"S3 保持澄清状态，未把缺失边界写成支持或冲突。\",\n      \"proposedRevision\": \"维持 UNRESOLVED，并保留明确同意为前置条件。\"\n    }\n  ],\n  \"reviewedScenarios\": [\n    {\n      \"scenarioId\": \"S1\",\n      \"scenarioType\": \"SHARED_ACTIVITY\",\n      \"relationshipPurpose\": \"假设性探索双方都参与且愿意进行的 cooking 活动。\",\n      \"scenarioDescription\": \"在假设场景中，A 与 B 可围绕 cooking 进行共同活动；该场景仅基于双方各自确认的 cooking 活动事实、社交动机和进行 cooking 的意愿，不表示双方已经约定或真实同意共同参加。\",\n      \"subjectEvidenceRefs\": [\n        \"A1\",\n        \"A6\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B1\",\n        \"B6\"\n      ],\n      \"supportedComponents\": [\n        \"A 被确认参与 cooking\",\n        \"B 被确认参与 cooking\",\n        \"A 愿意进行 cooking\",\n        \"B 愿意进行 cooking\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方共同参加一次 cooking 活动\",\n        \"活动中的互动质量\",\n        \"活动后的关系进展\"\n      ],\n      \"requiredConditions\": [\n        \"双方实际协调时间、地点和形式\",\n        \"双方对共同参加该活动给出明确同意\"\n      ],\n      \"potentialConflicts\": [],\n      \"unconfirmedWillingness\": [\n        \"双方是否愿意与对方一起进行 cooking\",\n        \"双方是否愿意在该场景下发展浪漫关系\"\n      ],\n      \"missingEvidence\": [\n        \"双方对共同 cooking 的明确同意\",\n        \"具体活动安排\"\n      ],\n      \"clarificationQuestions\": [\n        \"你是否愿意与对方一起参加一次 cooking 活动？\",\n        \"你希望 cooking 是单独共同活动还是多人社交活动？\"\n      ],\n      \"scenarioStatus\": \"SUPPORTED_COMPONENTS\"\n    },\n    {\n      \"scenarioId\": \"S2\",\n      \"scenarioType\": \"PREFERENCE_ALIGNED_EXPERIENCE\",\n      \"relationshipPurpose\": \"假设性探索双方音乐相关偏好与意愿可对齐的活动。\",\n      \"scenarioDescription\": \"在假设场景中，A 与 B 可围绕 music 设计体验；B 偏好伴侣参与 music，且双方均被确认参与 music 并愿意进行 music。A 是否偏好伴侣 music 未知，因此该场景只作为偏好对齐的有限探索，不表示真实同意或匹配成立。\",\n      \"subjectEvidenceRefs\": [\n        \"A2\",\n        \"A7\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B2\",\n        \"B3\",\n        \"B7\"\n      ],\n      \"supportedComponents\": [\n        \"A 被确认参与 music\",\n        \"B 被确认参与 music\",\n        \"B 偏好伴侣 music\",\n        \"A 愿意进行 music\",\n        \"B 愿意进行 music\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方共同参加 music 相关体验\",\n        \"A 对 B 的 music 偏好得到满足\",\n        \"体验中的浪漫互动\"\n      ],\n      \"requiredConditions\": [\n        \"双方实际协调 music 活动形式\",\n        \"双方对共同参加该活动给出明确同意\",\n        \"确认 A 是否愿意让 music 成为双方共同体验\"\n      ],\n      \"potentialConflicts\": [],\n      \"unconfirmedWillingness\": [\n        \"A 是否愿意与对方一起进行 music\",\n        \"B 是否愿意在该具体 music 场景中与 A 互动\",\n        \"A 是否偏好伴侣 music\"\n      ],\n      \"missingEvidence\": [\n        \"A 对 partner music 的偏好信息\",\n        \"双方对共同 music 活动的明确同意\",\n        \"具体活动安排\"\n      ],\n      \"clarificationQuestions\": [\n        \"你是否愿意与对方一起参加 music 相关活动？\",\n        \"你是否偏好伴侣也参与 music？\"\n      ],\n      \"scenarioStatus\": \"SUPPORTED_COMPONENTS\"\n    },\n    {\n      \"scenarioId\": \"S3\",\n      \"scenarioType\": \"CLARIFICATION_ONLY\",\n      \"relationshipPurpose\": \"在假设场景前澄清边界与共同意愿，避免把活动可能性误写为关系成立。\",\n      \"scenarioDescription\": \"在假设场景中，双方可先就边界、共同意愿和具体活动形式进行澄清；当前知识中双方均未提供边界信息，且没有双方对彼此共同参加活动的明确同意，因此该场景只能用于澄清。\",\n      \"subjectEvidenceRefs\": [\n        \"A4\",\n        \"A5\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B4\",\n        \"B5\"\n      ],\n      \"supportedComponents\": [\n        \"A 有浪漫目标\",\n        \"B 有浪漫目标\",\n        \"A 表示共享意愿\",\n        \"B 表示共享意愿\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方进入澄清对话\",\n        \"双方交换边界信息\",\n        \"双方决定是否尝试共同活动\"\n      ],\n      \"requiredConditions\": [\n        \"双方愿意进行澄清对话\",\n        \"双方提供边界信息\",\n        \"双方明确是否愿意继续\"\n      ],\n      \"potentialConflicts\": [],\n      \"unconfirmedWillingness\": [\n        \"双方是否愿意进行澄清对话\",\n        \"双方是否愿意披露边界\",\n        \"双方是否愿意继续到共同活动\"\n      ],\n      \"missingEvidence\": [\n        \"A 的边界信息\",\n        \"B 的边界信息\",\n        \"双方对澄清对话的明确同意\"\n      ],\n      \"clarificationQuestions\": [\n        \"你是否愿意先讨论边界和舒适程度？\",\n        \"有哪些活动或情境是你明确不想参与的？\",\n        \"你是否愿意在澄清后继续尝试共同活动？\"\n      ],\n      \"scenarioStatus\": \"UNRESOLVED\"\n    }\n  ]\n}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u02__c01-u34__ROMANTIC_MATCH",
+    "modelInputDigest": "6d19a30bb3a954a0980d547aae35a0daf3c482f1a81d8d07fbd96de9e434bcdd"
+  },
+  "partial": true,
+  "lane": "E4",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

@@ -1,0 +1,42 @@
+{
+  "response": {
+    "lane": "E3",
+    "httpStatus": 200,
+    "elapsedMs": 12280.720586015377,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 5267,
+      "outputTokens": 970,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"pairMark\":\"HYPOTHETICAL_SCENARIOS_ONLY\",\"scenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"SHARED_ACTIVITY\",\"relationshipPurpose\":\"探索双方已从事且均表示愿意进行的烹饪活动是否可作为假设性共同活动场景。\",\"scenarioDescription\":\"在假设场景中，双方围绕烹饪进行一次共同活动；该场景仅基于双方均从事烹饪、均愿意进行烹饪活动以及烹饪动机均为社交这些已授权信息推演，不代表双方已约定或同意共同参加。\",\"subjectEvidenceRefs\":[\"A1\",\"A6\"],\"counterpartEvidenceRefs\":[\"B1\",\"B6\"],\"supportedComponents\":[\"双方均从事烹饪活动\",\"双方均愿意进行烹饪活动\",\"双方烹饪动机均为社交\"],\"hypotheticalComponents\":[\"双方实际共同参加烹饪活动\",\"活动中的互动质量\",\"活动后的关系变化\"],\"requiredConditions\":[\"双方各自确认愿意在同一时间参与该假设活动\",\"活动形式、时间、地点等具体条件被明确\",\"双方均保持实际参与意愿\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"双方是否愿意与对方本人共同烹饪\",\"双方是否愿意将烹饪作为浪漫情境中的共同活动\"],\"missingEvidence\":[\"没有双方实际共同烹饪的安排或同意\",\"没有具体活动形式、时间、地点信息\"],\"clarificationQuestions\":[\"是否愿意把烹饪作为与对方共同参与的假设活动？\",\"如果共同烹饪，偏好的活动形式是什么？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"SHARED_ACTIVITY\",\"relationshipPurpose\":\"探索双方已从事且均表示愿意进行的音乐活动是否可作为假设性共同活动场景。\",\"scenarioDescription\":\"在假设场景中，双方围绕音乐进行一次共同活动；该场景仅基于双方均从事音乐、均愿意进行音乐活动，以及双方均偏好伴侣从事音乐这些已授权信息推演，不代表双方已约定或同意共同参加。\",\"subjectEvidenceRefs\":[\"A2\",\"A3\",\"A7\"],\"counterpartEvidenceRefs\":[\"B2\",\"B3\",\"B7\"],\"supportedComponents\":[\"双方均从事音乐活动\",\"双方均愿意进行音乐活动\",\"双方均偏好伴侣从事音乐\"],\"hypotheticalComponents\":[\"双方实际共同参与音乐活动\",\"音乐活动中的协作或交流方式\",\"活动后的关系变化\"],\"requiredConditions\":[\"双方各自确认愿意在同一时间参与该假设活动\",\"音乐活动的具体形式被明确\",\"双方均保持实际参与意愿\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"双方是否愿意与对方本人共同参与音乐活动\",\"双方是否愿意将音乐作为浪漫情境中的共同活动\"],\"missingEvidence\":[\"没有双方实际共同参与音乐活动的安排或同意\",\"没有具体音乐活动形式、时间、地点信息\"],\"clarificationQuestions\":[\"是否愿意把音乐作为与对方共同参与的假设活动？\",\"如果共同参与音乐，偏好的活动形式是什么？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S3\",\"scenarioType\":\"CONVERSATION_OPPORTUNITY\",\"relationshipPurpose\":\"在双方均有浪漫目标且均表示愿意共享意向的前提下，探索一个仅用于澄清共同活动意愿的假设性对话机会。\",\"scenarioDescription\":\"在假设场景中，双方先就烹饪或音乐等共同活动偏好进行澄清性对话；该场景只使用双方浪漫目标、共享意向意愿以及活动意愿信息，不把共享意向意愿解释为已发生的相互同意或匹配成立。\",\"subjectEvidenceRefs\":[\"A4\",\"A5\",\"A6\",\"A7\"],\"counterpartEvidenceRefs\":[\"B4\",\"B5\",\"B6\",\"B7\"],\"supportedComponents\":[\"双方均有浪漫目标\",\"双方均表示愿意共享意向\",\"双方均愿意进行烹饪活动\",\"双方均愿意进行音乐活动\"],\"hypotheticalComponents\":[\"双方实际展开对话\",\"双方表达具体共同活动选择\",\"双方对共同活动形成一致安排\"],\"requiredConditions\":[\"双方均愿意进入澄清性对话\",\"对话不预设真实同意或匹配发布\",\"具体活动选择由双方分别确认\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"双方是否愿意就共同活动进行实际对话\",\"双方是否愿意在浪漫语境下讨论具体活动\"],\"missingEvidence\":[\"没有实际对话记录\",\"没有双方对具体共同活动选择的确认\"],\"clarificationQuestions\":[\"是否愿意先澄清彼此对烹饪或音乐活动的具体兴趣？\",\"是否愿意在浪漫语境下讨论可能的共同活动？\"],\"scenarioStatus\":\"EXPLORATORY\"}],\"hypothesisRevisions\":[]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u01__c01-u34__ROMANTIC_MATCH",
+    "modelInputDigest": "6489fb1200095c50d250cf19c9a6f4ff9221a71f812fe7056c595f3ad640e75d",
+    "promptVersion": "b04-e3-e4-prompt-0.2"
+  },
+  "partial": true,
+  "lane": "E3",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

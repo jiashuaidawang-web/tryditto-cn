@@ -1,0 +1,42 @@
+{
+  "response": {
+    "lane": "E3",
+    "httpStatus": 200,
+    "elapsedMs": 14360.687207023147,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 5419,
+      "outputTokens": 1252,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"pairMark\":\"HYPOTHETICAL_SCENARIOS_ONLY\",\"scenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"COMPLEMENTARY_ACTIVITY\",\"relationshipPurpose\":\"假设性探索双方活动偏好互补：A 的 games 对应 B 对伴侣 games 的偏好，B 的 photography 对应 A 对伴侣 photography 的偏好。\",\"scenarioDescription\":\"在假设场景中，A 参与 games，B 参与 photography；双方各自把对方正在进行的活动视为自己偏好的伴侣活动对象。该场景仅描述组件对应，不表示双方已同意共同活动或关系成立。\",\"subjectEvidenceRefs\":[\"A1\",\"A2\",\"A5\"],\"counterpartEvidenceRefs\":[\"B1\",\"B2\",\"B5\"],\"supportedComponents\":[\"A 做 games 且愿意进行 games\",\"A 偏好伴侣 photography\",\"B 做 photography 且愿意进行 photography\",\"B 偏好伴侣 games\"],\"hypotheticalComponents\":[\"双方在同一场合分别进行 games 与 photography\",\"双方将这种活动对应体验为互补\"],\"requiredConditions\":[\"双方愿意在同一时间空间安排各自活动\",\"双方愿意把对方活动视为可接受的伴侣偏好满足\",\"双方愿意就活动边界和时间进行协调\"],\"potentialConflicts\":[\"未确认 A 是否愿意观看或支持 photography\",\"未确认 B 是否愿意观看或支持 games\",\"未确认双方是否愿意把互补活动作为共同相处形式\"],\"unconfirmedWillingness\":[\"A 对与 B 一起进行或围绕 photography 互动的意愿\",\"B 对与 A 一起进行或围绕 games 互动的意愿\",\"双方对将该安排用于浪漫情境的意愿\"],\"missingEvidence\":[\"A 是否参与 photography\",\"B 是否参与 games\",\"双方是否实际共同安排过活动\",\"双方对具体活动形式的同意\"],\"clarificationQuestions\":[\"如果 A 做 games、B 做 photography，双方是否愿意把这种安排作为一次共同相处？\",\"A 是否愿意参与或观看 photography？\",\"B 是否愿意参与或观看 games？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"CONVERSATION_OPPORTUNITY\",\"relationshipPurpose\":\"假设性提供围绕 games 与 photography 的对话入口，用于确认偏好细节，而非确认匹配或真实约会意愿。\",\"scenarioDescription\":\"在假设场景中，双方可以围绕 A 的 games 与 B 的 photography 交流各自活动体验，并进一步确认对方偏好中的具体含义。该场景只基于已确认活动与偏好对象，不推断吸引力或未来行为。\",\"subjectEvidenceRefs\":[\"A1\",\"A2\",\"A5\"],\"counterpartEvidenceRefs\":[\"B1\",\"B2\",\"B5\"],\"supportedComponents\":[\"A 有 games 活动事实和活动意愿\",\"A 有伴侣 photography 偏好\",\"B 有 photography 活动事实和活动意愿\",\"B 有伴侣 games 偏好\"],\"hypotheticalComponents\":[\"双方获得对话机会\",\"双方愿意讨论活动细节\",\"对话被用于浪漫情境探索\"],\"requiredConditions\":[\"双方愿意开启对话\",\"双方愿意披露活动细节\",\"双方愿意保持尊重边界\"],\"potentialConflicts\":[\"偏好为 SOFT，不能推出强要求或排他期待\",\"未确认双方是否愿意讨论浪漫相关话题\"],\"unconfirmedWillingness\":[\"A 是否愿意与 B 讨论 photography\",\"B 是否愿意与 A 讨论 games\",\"双方是否愿意将对话用于浪漫目的\"],\"missingEvidence\":[\"对话是否已发生\",\"双方沟通风格\",\"双方对浪漫话题的接受度\"],\"clarificationQuestions\":[\"双方是否愿意先就 games 和 photography 做轻松交流？\",\"A 偏好伴侣 photography 具体指参与、观看还是欣赏？\",\"B 偏好伴侣 games 具体指参与、观看还是支持？\"],\"scenarioStatus\":\"EXPLORATORY\"},{\"scenarioId\":\"S3\",\"scenarioType\":\"CLARIFICATION_ONLY\",\"relationshipPurpose\":\"仅澄清共享意图与活动意愿的边界，避免把 ROMANTIC 目标和 SHARED_INTENTION WILLING 写成真实同意或匹配发布。\",\"scenarioDescription\":\"在假设场景中，双方可确认 ROMANTIC 目标与 SHARED_INTENTION WILLING 的含义、边界和下一步条件。该场景不把双方目标相同解释为已经互相同意，也不把活动意愿解释为具体活动承诺。\",\"subjectEvidenceRefs\":[\"A3\",\"A4\",\"A5\"],\"counterpartEvidenceRefs\":[\"B3\",\"B4\",\"B5\"],\"supportedComponents\":[\"A 有 ROMANTIC 目标\",\"A 有 SHARED_INTENTION WILLING\",\"A 有 games 活动意愿\",\"B 有 ROMANTIC 目标\",\"B 有 SHARED_INTENTION WILLING\",\"B 有 photography 活动意愿\"],\"hypotheticalComponents\":[\"双方愿意澄清共享意图的具体含义\",\"双方愿意讨论是否进入任何具体互动\",\"澄清过程被用于浪漫匹配判断\"],\"requiredConditions\":[\"双方愿意进行澄清\",\"澄清内容被准确记录且不超出证据\",\"任何后续互动都需另行确认\"],\"potentialConflicts\":[\"ROMANTIC 目标和 SHARED_INTENTION WILLING 不指定对象或具体互动\",\"活动意愿不指定共同参与者或时间\",\"缺少边界信息\"],\"unconfirmedWillingness\":[\"A 是否愿意与 B 本人进行下一步互动\",\"B 是否愿意与 A 本人进行下一步互动\",\"双方是否愿意形成任何具体安排\"],\"missingEvidence\":[\"共享意图是否指向彼此\",\"具体互动形式\",\"双方边界和拒绝条件\",\"真实同意证据\"],\"clarificationQuestions\":[\"ROMANTIC 目标是否指向特定对象，还是一般性目标？\",\"SHARED_INTENTION WILLING 是否表示愿意与对方本人探索？\",\"games 或 photography 的活动意愿是否包含与对方共同参与？\"],\"scenarioStatus\":\"UNRESOLVED\"}],\"hypothesisRevisions\":[]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u21__c01-u22__ROMANTIC_MATCH",
+    "modelInputDigest": "88ae05dfd858e8934d9cfb6c5540a20330808055bc4e5ee441827455678818ea",
+    "promptVersion": "b04-e3-e4-prompt-0.2"
+  },
+  "partial": true,
+  "lane": "E3",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

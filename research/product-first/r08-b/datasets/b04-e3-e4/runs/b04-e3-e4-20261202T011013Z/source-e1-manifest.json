@@ -1,0 +1,104 @@
+{
+  "before": {
+    "sourceRun": "b04-e1-e2-domestic-20261201T085423Z",
+    "sourceModel": "hy4-flash",
+    "files": [
+      {
+        "name": "e1-validated-assessments.json",
+        "path": "datasets/b04-e1-e2-domestic/runs/b04-e1-e2-domestic-20261201T085423Z/models/hy4-flash/e1-validated-assessments.json",
+        "sha256": "4fa333725ecba701be9aae43d90b5eb606375e61040d12b7998ee5cf20582b9f",
+        "bytes": 492450
+      },
+      {
+        "name": "e2-validated-assessments.json",
+        "path": "datasets/b04-e1-e2-domestic/runs/b04-e1-e2-domestic-20261201T085423Z/models/hy4-flash/e2-validated-assessments.json",
+        "sha256": "b9dc23d79bbf723bd77126123e6e2250f9a90590e3d69a274dd14cbb315d76c3",
+        "bytes": 504780
+      },
+      {
+        "name": "frozen-config.json",
+        "path": "datasets/b04-e1-e2-domestic/runs/b04-e1-e2-domestic-20261201T085423Z/models/hy4-flash/frozen-config.json",
+        "sha256": "810eea61e3fb81212a57181f8738c0c92ca2a64a5ed9c51e7722c24ee123e90a",
+        "bytes": 1179
+      },
+      {
+        "name": "e1-raw-responses.json",
+        "path": "datasets/b04-e1-e2-domestic/runs/b04-e1-e2-domestic-20261201T085423Z/models/hy4-flash/e1-raw-responses.json",
+        "sha256": "a0d15c7b90f2b0b948f8ddebed7340fd00a66dee49b2a492a57a906b07aea119",
+        "bytes": 161743
+      },
+      {
+        "name": "e2-raw-responses.json",
+        "path": "datasets/b04-e1-e2-domestic/runs/b04-e1-e2-domestic-20261201T085423Z/models/hy4-flash/e2-raw-responses.json",
+        "sha256": "22c474dd1c90f7aaa234eaf90bee29e61a1211018310761866789bf95d9e7032",
+        "bytes": 200505
+      },
+      {
+        "name": "request-ledger.json",
+        "path": "datasets/b04-e1-e2-domestic/runs/b04-e1-e2-domestic-20261201T085423Z/models/hy4-flash/request-ledger.json",
+        "sha256": "a163686ba03be8082008f88618abf96f993fc131312d684ea76ea66e6bca710d",
+        "bytes": 363226
+      },
+      {
+        "name": "model-input-manifest.json",
+        "path": "datasets/b04-e1-e2-domestic/runs/b04-e1-e2-domestic-20261201T085423Z/model-input-manifest.json",
+        "sha256": "70db9d3c846eba887a4cdd29dd6fb7b79a1f8101a883467f10b8f5ab37d93061",
+        "bytes": 17132
+      }
+    ],
+    "readOnly": true
+  },
+  "after": {
+    "sourceRun": "b04-e1-e2-domestic-20261201T085423Z",
+    "sourceModel": "hy4-flash",
+    "files": [
+      {
+        "name": "e1-validated-assessments.json",
+        "path": "datasets/b04-e1-e2-domestic/runs/b04-e1-e2-domestic-20261201T085423Z/models/hy4-flash/e1-validated-assessments.json",
+        "sha256": "4fa333725ecba701be9aae43d90b5eb606375e61040d12b7998ee5cf20582b9f",
+        "bytes": 492450
+      },
+      {
+        "name": "e2-validated-assessments.json",
+        "path": "datasets/b04-e1-e2-domestic/runs/b04-e1-e2-domestic-20261201T085423Z/models/hy4-flash/e2-validated-assessments.json",
+        "sha256": "b9dc23d79bbf723bd77126123e6e2250f9a90590e3d69a274dd14cbb315d76c3",
+        "bytes": 504780
+      },
+      {
+        "name": "frozen-config.json",
+        "path": "datasets/b04-e1-e2-domestic/runs/b04-e1-e2-domestic-20261201T085423Z/models/hy4-flash/frozen-config.json",
+        "sha256": "810eea61e3fb81212a57181f8738c0c92ca2a64a5ed9c51e7722c24ee123e90a",
+        "bytes": 1179
+      },
+      {
+        "name": "e1-raw-responses.json",
+        "path": "datasets/b04-e1-e2-domestic/runs/b04-e1-e2-domestic-20261201T085423Z/models/hy4-flash/e1-raw-responses.json",
+        "sha256": "a0d15c7b90f2b0b948f8ddebed7340fd00a66dee49b2a492a57a906b07aea119",
+        "bytes": 161743
+      },
+      {
+        "name": "e2-raw-responses.json",
+        "path": "datasets/b04-e1-e2-domestic/runs/b04-e1-e2-domestic-20261201T085423Z/models/hy4-flash/e2-raw-responses.json",
+        "sha256": "22c474dd1c90f7aaa234eaf90bee29e61a1211018310761866789bf95d9e7032",
+        "bytes": 200505
+      },
+      {
+        "name": "request-ledger.json",
+        "path": "datasets/b04-e1-e2-domestic/runs/b04-e1-e2-domestic-20261201T085423Z/models/hy4-flash/request-ledger.json",
+        "sha256": "a163686ba03be8082008f88618abf96f993fc131312d684ea76ea66e6bca710d",
+        "bytes": 363226
+      },
+      {
+        "name": "model-input-manifest.json",
+        "path": "datasets/b04-e1-e2-domestic/runs/b04-e1-e2-domestic-20261201T085423Z/model-input-manifest.json",
+        "sha256": "70db9d3c846eba887a4cdd29dd6fb7b79a1f8101a883467f10b8f5ab37d93061",
+        "bytes": 17132
+      }
+    ],
+    "readOnly": true
+  },
+  "unchanged": true,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

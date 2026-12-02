@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E4",
+    "httpStatus": 200,
+    "elapsedMs": 14468.709632987157,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 5996,
+      "outputTokens": 2004,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\n  \"reviews\": [\n    {\n      \"reviewId\": \"R1\",\n      \"targetHypothesisId\": \"A_TO_B__SHARED_POSSIBILITY__6\",\n      \"targetScenarioId\": \"S3\",\n      \"reviewDecision\": \"NARROW\",\n      \"issueType\": \"OVERCLAIM_SHARED_INTENTION\",\n      \"affectedDirection\": \"BOTH\",\n      \"affectedScope\": \"shared romantic intention\",\n      \"supportingEvidenceRefs\": [\n        \"A4\",\n        \"A5\",\n        \"B3\",\n        \"B4\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方共享意愿是否指向对方\"\n      ],\n      \"rationale\": \"各自浪漫目标和共享意愿不等于彼此共享意图，应缩窄为可讨论入口。\",\n      \"proposedRevision\": \"改为：双方各有浪漫目标与共享意愿，存在假设对话入口。\"\n    },\n    {\n      \"reviewId\": \"R2\",\n      \"targetHypothesisId\": \"B_TO_A__SHARED_POSSIBILITY__6\",\n      \"targetScenarioId\": \"S3\",\n      \"reviewDecision\": \"NARROW\",\n      \"issueType\": \"OVERCLAIM_SHARED_INTENTION\",\n      \"affectedDirection\": \"B_TO_A\",\n      \"affectedScope\": \"shared romantic intention\",\n      \"supportingEvidenceRefs\": [\n        \"B3\",\n        \"B4\",\n        \"A4\",\n        \"A5\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"B 的共享意愿是否指向 A\"\n      ],\n      \"rationale\": \"B 到 A 不能由双方各自意愿直接推出针对对方的共享意图。\",\n      \"proposedRevision\": \"改为：B 有浪漫目标和共享意愿，A 亦有，仅支持假设对话可能。\"\n    },\n    {\n      \"reviewId\": \"R3\",\n      \"targetHypothesisId\": null,\n      \"targetScenarioId\": \"S1\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"HYPOTHETICAL_CO_ACTIVITY\",\n      \"affectedDirection\": \"BOTH\",\n      \"affectedScope\": \"hiking\",\n      \"supportingEvidenceRefs\": [\n        \"A1\",\n        \"A3\",\n        \"A6\",\n        \"B2\",\n        \"B6\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方与对方共同徒步的真实同意\"\n      ],\n      \"rationale\": \"场景可保留，但共同徒步仍依赖同场参与和对象指向条件。\",\n      \"proposedRevision\": \"保留场景，明确仅为假设共同活动，不构成真实约定。\"\n    },\n    {\n      \"reviewId\": \"R4\",\n      \"targetHypothesisId\": null,\n      \"targetScenarioId\": \"S2\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"HYPOTHETICAL_CO_ACTIVITY\",\n      \"affectedDirection\": \"BOTH\",\n      \"affectedScope\": \"photography\",\n      \"supportingEvidenceRefs\": [\n        \"A2\",\n        \"A7\",\n        \"B1\",\n        \"B5\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方与对方共同摄影的真实同意\"\n      ],\n      \"rationale\": \"摄影组件有据，但共同摄影和浪漫互动机会仍属假设。\",\n      \"proposedRevision\": \"保留场景，限定为共同活动基础而非关系成立。\"\n    }\n  ],\n  \"reviewedScenarios\": [\n    {\n      \"scenarioId\": \"S1\",\n      \"scenarioType\": \"SHARED_ACTIVITY\",\n      \"relationshipPurpose\": \"在假设场景中，将徒步作为双方都可能参与的共同活动，用于观察共同活动基础。\",\n      \"scenarioDescription\": \"假设 A 与 B 在一个非真实发生的场景中一起徒步；该场景仅基于双方各自参与徒步、愿意徒步以及 A 偏好伴侣徒步的已知组件推演，不代表双方已经约定或真实同意共同出行。\",\n      \"subjectEvidenceRefs\": [\n        \"A1\",\n        \"A3\",\n        \"A6\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B2\",\n        \"B6\"\n      ],\n      \"supportedComponents\": [\n        \"A 参与徒步\",\n        \"B 参加徒步\",\n        \"A 偏好伴侣徒步\",\n        \"A 愿意徒步\",\n        \"B 愿意徒步\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方在同一场景中共同徒步\",\n        \"双方将共同徒步作为浪漫情境中的互动机会\"\n      ],\n      \"requiredConditions\": [\n        \"双方实际愿意在同一时间参与同一场徒步\",\n        \"双方愿意将共同徒步作为互动场景\"\n      ],\n      \"potentialConflicts\": [],\n      \"unconfirmedWillingness\": [\n        \"双方是否愿意与对方本人共同徒步\",\n        \"双方是否愿意在浪漫匹配语境下共同徒步\"\n      ],\n      \"missingEvidence\": [\n        \"双方对与对方共同徒步的真实同意\",\n        \"具体时间、地点和参与方式\"\n      ],\n      \"clarificationQuestions\": [\n        \"是否愿意把徒步作为与对方共同参与的假设场景？\",\n        \"是否愿意在浪漫目的下讨论共同徒步？\"\n      ],\n      \"scenarioStatus\": \"SUPPORTED_COMPONENTS\"\n    },\n    {\n      \"scenarioId\": \"S2\",\n      \"scenarioType\": \"SHARED_ACTIVITY\",\n      \"relationshipPurpose\": \"在假设场景中，将摄影作为双方都可能参与的共同活动，用于观察共同活动基础。\",\n      \"scenarioDescription\": \"假设 A 与 B 在一个非真实发生的场景中一起进行摄影活动；该场景仅基于 A 从事摄影、B 参加摄影以及双方各自愿意摄影的已知组件推演，不代表双方已经约定或真实同意共同拍摄。\",\n      \"subjectEvidenceRefs\": [\n        \"A2\",\n        \"A7\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B1\",\n        \"B5\"\n      ],\n      \"supportedComponents\": [\n        \"A 从事摄影\",\n        \"B 参加摄影\",\n        \"A 愿意摄影\",\n        \"B 愿意摄影\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方在同一场景中共同摄影\",\n        \"双方将共同摄影作为浪漫情境中的互动机会\"\n      ],\n      \"requiredConditions\": [\n        \"双方实际愿意在同一时间参与同一场摄影活动\",\n        \"双方愿意将共同摄影作为互动场景\"\n      ],\n      \"potentialConflicts\": [],\n      \"unconfirmedWillingness\": [\n        \"双方是否愿意与对方本人共同摄影\",\n        \"双方是否愿意在浪漫匹配语境下共同摄影\"\n      ],\n      \"missingEvidence\": [\n        \"双方对与对方共同摄影的真实同意\",\n        \"具体时间、地点和参与方式\"\n      ],\n      \"clarificationQuestions\": [\n        \"是否愿意把摄影作为与对方共同参与的假设场景？\",\n        \"是否愿意在浪漫目的下讨论共同摄影？\"\n      ],\n      \"scenarioStatus\": \"SUPPORTED_COMPONENTS\"\n    },\n    {\n      \"scenarioId\": \"S3\",\n      \"scenarioType\": \"CONVERSATION_OPPORTUNITY\",\n      \"relationshipPurpose\": \"在假设场景中，以双方各自的浪漫目标和共享意愿为对话背景，观察是否存在可讨论的互动入口。\",\n      \"scenarioDescription\": \"假设 A 与 B 在一个非真实发生的场景中讨论各自对浪漫关系与共同活动的开放态度；该场景仅基于双方均有浪漫目标并愿意共享的已知组件推演，不代表双方已经互相表达同意、产生匹配或形成关系。\",\n      \"subjectEvidenceRefs\": [\n        \"A4\",\n        \"A5\",\n        \"A6\",\n        \"A7\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B3\",\n        \"B4\",\n        \"B5\",\n        \"B6\"\n      ],\n      \"supportedComponents\": [\n        \"A 有浪漫目标\",\n        \"A 愿意共享\",\n        \"B 有浪漫目标\",\n        \"B 愿意共享\",\n        \"双方各自愿意徒步和摄影\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方将浪漫目标作为彼此对话主题\",\n        \"双方把共同活动意愿转化为具体对话机会\"\n      ],\n      \"requiredConditions\": [\n        \"双方愿意就浪漫目标进行对话\",\n        \"双方愿意讨论共同活动意愿\"\n      ],\n      \"potentialConflicts\": [],\n      \"unconfirmedWillingness\": [\n        \"双方是否愿意与对方讨论浪漫目标\",\n        \"双方是否愿意把共享意愿理解为针对对方的互动意愿\"\n      ],\n      \"missingEvidence\": [\n        \"双方对彼此展开浪漫对话的真实同意\",\n        \"双方是否将共享意愿指向对方\"\n      ],\n      \"clarificationQuestions\": [\n        \"是否愿意与对方讨论浪漫目标？\",\n        \"是否愿意把共同活动意愿作为进一步对话的入口？\"\n      ],\n      \"scenarioStatus\": \"EXPLORATORY\"\n    }\n  ]\n}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u36__c01-u43__ROMANTIC_MATCH",
+    "modelInputDigest": "9c16e168c37cf4a9f84e460063c72a851dd13009a6fcdb1783c5e92f7552ccb4"
+  },
+  "partial": true,
+  "lane": "E4",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

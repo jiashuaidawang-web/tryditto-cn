@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E4",
+    "httpStatus": 200,
+    "elapsedMs": 14469.179395004176,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 6877,
+      "outputTokens": 1770,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"reviews\":[{\"reviewId\":\"R1\",\"targetHypothesisId\":\"A_TO_B__PREFERENCE_SATISFACTION__3\",\"targetScenarioId\":\"S3\",\"reviewDecision\":\"KEEP\",\"issueType\":\"NO_COUNTEREXAMPLE\",\"affectedDirection\":\"A_TO_B\",\"affectedScope\":\"偏好对象：partner music\",\"supportingEvidenceRefs\":[\"A3\",\"B2\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"A 的 music 伴侣偏好是否指向 B\"],\"rationale\":\"场景仅澄清偏好指向，未推翻 UNKNOWN。\",\"proposedRevision\":\"保持 UNKNOWN，不写偏好已满足。\"},{\"reviewId\":\"R2\",\"targetHypothesisId\":\"B_TO_A__PREFERENCE_SATISFACTION__3\",\"targetScenarioId\":\"S3\",\"reviewDecision\":\"KEEP\",\"issueType\":\"NO_COUNTEREXAMPLE\",\"affectedDirection\":\"B_TO_A\",\"affectedScope\":\"偏好对象：partner cooking\",\"supportingEvidenceRefs\":[\"B3\",\"A1\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"B 的 cooking 伴侣偏好是否指向 A\"],\"rationale\":\"场景未证明偏好指向 A，原判断仍成立。\",\"proposedRevision\":\"保持 UNKNOWN，不写偏好已满足。\"},{\"reviewId\":\"R3\",\"targetHypothesisId\":\"A_TO_B__SHARED_POSSIBILITY__7\",\"targetScenarioId\":\"S1\",\"reviewDecision\":\"ADD_CONDITION\",\"issueType\":\"SCOPE_TOO_BROAD\",\"affectedDirection\":\"A_TO_B\",\"affectedScope\":\"共同意向：willing\",\"supportingEvidenceRefs\":[\"A5\",\"B5\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"WILLING 是否指向对方本人或具体共同活动\"],\"rationale\":\"WILLING 未显示对象，不能扩为彼此共同意向。\",\"proposedRevision\":\"限定为双方各自处于 WILLING 状态。\"},{\"reviewId\":\"R4\",\"targetHypothesisId\":\"B_TO_A__SHARED_POSSIBILITY__7\",\"targetScenarioId\":\"S2\",\"reviewDecision\":\"ADD_CONDITION\",\"issueType\":\"SCOPE_TOO_BROAD\",\"affectedDirection\":\"B_TO_A\",\"affectedScope\":\"共同意向：willing\",\"supportingEvidenceRefs\":[\"B5\",\"A5\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"WILLING 是否指向对方本人或具体共同活动\"],\"rationale\":\"WILLING 未显示对象，不能扩为彼此共同意向。\",\"proposedRevision\":\"限定为双方各自处于 WILLING 状态。\"},{\"reviewId\":\"R5\",\"targetHypothesisId\":null,\"targetScenarioId\":\"S3\",\"reviewDecision\":\"KEEP\",\"issueType\":\"SCENARIO_STATUS_CHECK\",\"affectedDirection\":null,\"affectedScope\":\"澄清对话场景\",\"supportingEvidenceRefs\":[\"A3\",\"A1\",\"B3\",\"B2\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"双方是否愿意进行该澄清对话\"],\"rationale\":\"场景保持 UNRESOLVED，未写成真实同意。\",\"proposedRevision\":\"保留假设性澄清对话与未确认项。\"}],\"reviewedScenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"SHARED_ACTIVITY\",\"relationshipPurpose\":\"假设性共同活动：双方各自确认参与并愿意进行 cooking，可用于探索社交动机相近的共同活动场景。\",\"scenarioDescription\":\"在假设场景中，A 与 B 可以围绕 cooking 进行共同活动；已授权信息只支持双方都做 cooking、动机为社交，并且都愿意进行 cooking 活动。该场景不表示双方已经约定、互相吸引或关系成立。\",\"subjectEvidenceRefs\":[\"A1\",\"A6\"],\"counterpartEvidenceRefs\":[\"B1\",\"B6\"],\"supportedComponents\":[\"A 参与 cooking\",\"B 参与 cooking\",\"A 的 cooking 动机为社交\",\"B 的 cooking 动机为社交\",\"A 愿意进行 cooking 活动\",\"B 愿意进行 cooking 活动\"],\"hypotheticalComponents\":[\"双方在同一场景中共同进行 cooking\",\"双方实际协调时间或地点\",\"双方从该活动产生浪漫关系\"],\"requiredConditions\":[\"双方实际同意把 cooking 作为共同活动\",\"双方有可执行的时间、地点和参与安排\",\"双方对该共同活动没有未披露边界\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"双方是否愿意与对方本人一起 cooking\",\"双方是否愿意将 cooking 作为浪漫语境下的共同活动\"],\"missingEvidence\":[\"双方之间关于共同 cooking 的明确邀请或同意\",\"双方对与对方共同 cooking 的边界信息\"],\"clarificationQuestions\":[\"你是否愿意与对方本人一起参加 cooking 活动？\",\"你是否愿意把 cooking 作为浪漫语境下的共同活动？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"SHARED_ACTIVITY\",\"relationshipPurpose\":\"假设性共同活动：双方各自确认参与并愿意进行 music，可用于探索创作动机相近的共同活动场景。\",\"scenarioDescription\":\"在假设场景中，A 与 B 可以围绕 music 进行共同活动；已授权信息只支持双方都做 music、动机为创作，并且都愿意进行 music 活动。该场景不表示双方已经约定、互相吸引或关系成立。\",\"subjectEvidenceRefs\":[\"A2\",\"A7\"],\"counterpartEvidenceRefs\":[\"B2\",\"B7\"],\"supportedComponents\":[\"A 参与 music\",\"B 参与 music\",\"A 的 music 动机为创作\",\"B 的 music 动机为创作\",\"A 愿意进行 music 活动\",\"B 愿意进行 music 活动\"],\"hypotheticalComponents\":[\"双方在同一场景中共同进行 music\",\"双方实际协调作品、时间或地点\",\"双方从该活动产生浪漫关系\"],\"requiredConditions\":[\"双方实际同意把 music 作为共同活动\",\"双方有可执行的时间、地点和参与安排\",\"双方对创作协作方式没有未披露边界\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"双方是否愿意与对方本人一起进行 music\",\"双方是否愿意将 music 作为浪漫语境下的共同活动\"],\"missingEvidence\":[\"双方之间关于共同 music 的明确邀请或同意\",\"双方对与对方共同进行 music 的边界信息\"],\"clarificationQuestions\":[\"你是否愿意与对方本人一起参加 music 活动？\",\"你是否愿意把 music 作为浪漫语境下的共同活动？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S3\",\"scenarioType\":\"CONVERSATION_OPPORTUNITY\",\"relationshipPurpose\":\"假设性澄清对话：用于确认双方伴侣活动偏好是否能在对方身上得到满足，以及是否存在边界。\",\"scenarioDescription\":\"在假设场景中，A 偏好伴侣参与 music，B 偏好伴侣参与 cooking；同时 B 被确认参与 music，A 被确认参与 cooking。已授权信息只支持这些偏好和活动事实，不支持把 A 或 B 视为对方的伴侣，也不支持偏好已经满足。\",\"subjectEvidenceRefs\":[\"A3\",\"A1\"],\"counterpartEvidenceRefs\":[\"B3\",\"B2\"],\"supportedComponents\":[\"A 偏好伴侣参与 music\",\"B 参与 music\",\"B 偏好伴侣参与 cooking\",\"A 参与 cooking\"],\"hypotheticalComponents\":[\"A 的伴侣偏好指向 B\",\"B 的伴侣偏好指向 A\",\"双方认为对方满足自己的伴侣活动偏好\",\"双方进入浪漫关系\"],\"requiredConditions\":[\"双方明确讨论伴侣活动偏好是否指向彼此\",\"双方确认没有相关边界或限制\",\"双方对偏好是否满足给出明确回应\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"A 是否愿意把 B 视为满足 music 伴侣偏好的对象\",\"B 是否愿意把 A 视为满足 cooking 伴侣偏好的对象\",\"双方是否愿意进行该澄清对话\"],\"missingEvidence\":[\"A 的 music 伴侣偏好是否指向 B\",\"B 的 cooking 伴侣偏好是否指向 A\",\"双方边界信息\",\"双方对彼此偏好满足情况的明确回应\"],\"clarificationQuestions\":[\"你偏好伴侣参与 music，这是否特指或包括对方？\",\"你偏好伴侣参与 cooking，这是否特指或包括对方？\",\"你是否有与这些活动偏好相关的边界？\"],\"scenarioStatus\":\"UNRESOLVED\"}]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u01__c01-u02__ROMANTIC_MATCH",
+    "modelInputDigest": "fa7d44d519efde622acd2fa0ece7934d97318b59dcabade31d344fc192951877"
+  },
+  "partial": true,
+  "lane": "E4",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

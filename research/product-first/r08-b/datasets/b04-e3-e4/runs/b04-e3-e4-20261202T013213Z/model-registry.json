@@ -1,0 +1,37 @@
+{
+  "model": "hy4-flash",
+  "provider": "tokenhub.tencentmaas.com",
+  "endpoint": "https://tokenhub.tencentmaas.com/v1/chat/completions",
+  "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+  "sourceRun": "b04-e1-e2-domestic-20261201T085423Z",
+  "modelReturned": [
+    "hy4-flash"
+  ],
+  "listed": true,
+  "codesCalled": [
+    "D01"
+  ],
+  "modelsNotCalled": [
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07",
+    "D08",
+    "D09",
+    "D10",
+    "D11",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "D16",
+    "D17",
+    "D18"
+  ],
+  "claudeCalled": false,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

@@ -1,0 +1,29 @@
+{
+  "model": "hy4-flash",
+  "sourceRun": "b04-e1-e2-domestic-20261201T085423Z",
+  "historicalRequest": {
+    "thinking": {
+      "type": "disabled"
+    },
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "temperature": 0,
+    "e1MaxTokens": 4096,
+    "frozenConfigMatchesDisabledLabel": true
+  },
+  "archiveReport": "reports/B04-E1-E2-DOMESTIC-REPORT.md",
+  "archiveSentence": "思考模式保持服务默认，没有强制关闭。评分只看 content。reasoning_content 和 reasoning_tokens 单独记录。",
+  "inconsistency": "The archive domestic report says Hy4 Flash thinking stayed at the service default and was not forced off. Frozen-config.json and the E1 request records for this run label thinking DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS, and the sender attaches thinking {\"type\":\"disabled\"}. E3 and E4 follow the request records: thinking disabled, temperature 0, max_tokens 4096. The archive report was not rewritten.",
+  "e3e4": {
+    "thinking": {
+      "type": "disabled"
+    },
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "temperature": 0,
+    "maxTokens": 4096,
+    "probeMaxTokens": 256,
+    "retry": false
+  },
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

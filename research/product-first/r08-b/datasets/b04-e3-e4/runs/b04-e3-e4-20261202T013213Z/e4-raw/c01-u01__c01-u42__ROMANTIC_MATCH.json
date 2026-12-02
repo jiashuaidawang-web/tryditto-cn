@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E4",
+    "httpStatus": 200,
+    "elapsedMs": 15766.915645974223,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 5674,
+      "outputTokens": 2126,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\n  \"reviews\": [\n    {\n      \"reviewId\": \"R1\",\n      \"targetHypothesisId\": \"A_TO_B__COMPATIBILITY__4\",\n      \"targetScenarioId\": \"S1\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"OVER_EXTENSION\",\n      \"affectedDirection\": \"A_TO_B\",\n      \"affectedScope\": \"cooking activity intention\",\n      \"supportingEvidenceRefs\": [\n        \"A6\",\n        \"B4\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方是否愿意与对方一起做饭\",\n        \"双方对共同做饭的明确同意\"\n      ],\n      \"rationale\": \"仅支持各自愿做饭，不能推出共同活动兼容。\",\n      \"proposedRevision\": \"限定为各自做饭意愿可并存，共同做饭兼容待澄清。\"\n    },\n    {\n      \"reviewId\": \"R2\",\n      \"targetHypothesisId\": \"B_TO_A__COMPATIBILITY__4\",\n      \"targetScenarioId\": \"S1\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"OVER_EXTENSION\",\n      \"affectedDirection\": \"B_TO_A\",\n      \"affectedScope\": \"cooking activity intention\",\n      \"supportingEvidenceRefs\": [\n        \"B4\",\n        \"A6\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方是否愿意与对方一起做饭\",\n        \"双方对共同做饭的明确同意\"\n      ],\n      \"rationale\": \"B愿做饭与A愿做饭不等于双方共同意愿。\",\n      \"proposedRevision\": \"限定为各自活动意愿并存，不写成共同活动兼容。\"\n    },\n    {\n      \"reviewId\": \"R3\",\n      \"targetHypothesisId\": \"A_TO_B__SHARED_POSSIBILITY__6\",\n      \"targetScenarioId\": null,\n      \"reviewDecision\": \"NARROW\",\n      \"issueType\": \"SCOPE_TOO_BROAD\",\n      \"affectedDirection\": \"A_TO_B\",\n      \"affectedScope\": \"shared romantic intention\",\n      \"supportingEvidenceRefs\": [\n        \"A4\",\n        \"A5\",\n        \"B2\",\n        \"B3\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方是否愿意彼此共享浪漫意向\"\n      ],\n      \"rationale\": \"双方各有浪漫目标，不等于彼此共享意向。\",\n      \"proposedRevision\": \"改为双方均有浪漫目标且各自愿共享，对象未明。\"\n    },\n    {\n      \"reviewId\": \"R4\",\n      \"targetHypothesisId\": \"B_TO_A__SHARED_POSSIBILITY__6\",\n      \"targetScenarioId\": null,\n      \"reviewDecision\": \"NARROW\",\n      \"issueType\": \"SCOPE_TOO_BROAD\",\n      \"affectedDirection\": \"B_TO_A\",\n      \"affectedScope\": \"shared romantic intention\",\n      \"supportingEvidenceRefs\": [\n        \"B2\",\n        \"B3\",\n        \"A4\",\n        \"A5\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方是否愿意彼此共享浪漫意向\"\n      ],\n      \"rationale\": \"各自愿共享不能证明以对方为对象。\",\n      \"proposedRevision\": \"限定为双方分别具备浪漫目标与共享意愿。\"\n    },\n    {\n      \"reviewId\": \"R5\",\n      \"targetHypothesisId\": null,\n      \"targetScenarioId\": \"S2\",\n      \"reviewDecision\": \"KEEP\",\n      \"issueType\": \"NONE\",\n      \"affectedDirection\": null,\n      \"affectedScope\": \"cooking motivation\",\n      \"supportingEvidenceRefs\": [\n        \"A1\",\n        \"B1\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [],\n      \"rationale\": \"场景已限定局部动机风险，未推导整体冲突。\",\n      \"proposedRevision\": \"保持原场景边界。\"\n    }\n  ],\n  \"reviewedScenarios\": [\n    {\n      \"scenarioId\": \"S1\",\n      \"scenarioType\": \"SHARED_ACTIVITY\",\n      \"relationshipPurpose\": \"假设性探索双方都愿意参与的做饭活动，仅用于观察活动层面的共同可能性，不代表真实约会或同意。\",\n      \"scenarioDescription\": \"在一个假设场景中，A和B都被描述为愿意进行做饭活动；该场景只利用双方做饭活动意愿的已确认组件，不把A的社交动机与B的独处动机改写为一致。\",\n      \"subjectEvidenceRefs\": [\n        \"A6\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B4\"\n      ],\n      \"supportedComponents\": [\n        \"A确认愿意进行做饭活动\",\n        \"B确认愿意进行做饭活动\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方在同一假设场景中共同做饭\",\n        \"该活动被用于浪漫匹配情境中的探索\"\n      ],\n      \"requiredConditions\": [\n        \"双方各自确认实际参与同一活动\",\n        \"活动形式能容纳A的社交动机与B的独处动机\",\n        \"双方对共同进行该活动有明确同意\"\n      ],\n      \"potentialConflicts\": [\n        \"A做饭动机为社交，B做饭动机为独处，可能影响共同活动体验\"\n      ],\n      \"unconfirmedWillingness\": [\n        \"双方是否愿意与对方一起做饭\",\n        \"双方是否愿意将该活动用于浪漫目的\"\n      ],\n      \"missingEvidence\": [\n        \"共同做饭的实际安排\",\n        \"双方对共同做饭的明确同意\",\n        \"动机差异如何协调的信息\"\n      ],\n      \"clarificationQuestions\": [\n        \"A是否愿意与B一起做饭，而不是仅愿意做饭活动本身？\",\n        \"B是否愿意与A一起做饭，而不是仅愿意独处式做饭？\",\n        \"若共同做饭，活动形式是否能兼顾社交与独处需求？\"\n      ],\n      \"scenarioStatus\": \"SUPPORTED_COMPONENTS\"\n    },\n    {\n      \"scenarioId\": \"S2\",\n      \"scenarioType\": \"CONFLICT_RISK\",\n      \"relationshipPurpose\": \"假设性审查做饭活动中的动机差异风险，仅作为反例审查，不推导整体关系冲突。\",\n      \"scenarioDescription\": \"在一个假设场景中，若把做饭活动设定为高度社交化的共同活动，A的社交动机与B的独处动机可能形成局部冲突风险；该风险只限于做饭动机层面。\",\n      \"subjectEvidenceRefs\": [\n        \"A1\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B1\"\n      ],\n      \"supportedComponents\": [\n        \"A做饭动机为社交\",\n        \"B做饭动机为独处\",\n        \"双方均确认从事做饭活动\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方在同一高度社交化做饭场景中互动\",\n        \"动机差异实际影响活动体验\"\n      ],\n      \"requiredConditions\": [\n        \"活动被设定为需要持续社交互动\",\n        \"双方没有可接受的独处或低互动安排\"\n      ],\n      \"potentialConflicts\": [\n        \"社交动机与独处动机在同一活动中的节奏不一致\"\n      ],\n      \"unconfirmedWillingness\": [\n        \"双方是否愿意调整活动形式\",\n        \"双方是否愿意面对该动机差异\"\n      ],\n      \"missingEvidence\": [\n        \"具体做饭活动形式\",\n        \"双方对互动强度的偏好\",\n        \"双方是否已有协调方式\"\n      ],\n      \"clarificationQuestions\": [\n        \"做饭活动是偏社交聚会式，还是偏独立完成任务式？\",\n        \"B是否能接受共同做饭中的社交成分？\",\n        \"A是否能接受共同做饭中的独处或低互动成分？\"\n      ],\n      \"scenarioStatus\": \"UNRESOLVED\"\n    },\n    {\n      \"scenarioId\": \"S3\",\n      \"scenarioType\": \"CLARIFICATION_ONLY\",\n      \"relationshipPurpose\": \"假设性澄清音乐相关信息缺口，不把A的音乐活动或伴侣音乐偏好推断为B的意愿或偏好。\",\n      \"scenarioDescription\": \"在一个假设场景中，A从事音乐活动且偏好伴侣涉及音乐，但B没有音乐活动、音乐偏好或音乐活动意愿的信息；因此该场景只能作为澄清项存在。\",\n      \"subjectEvidenceRefs\": [\n        \"A2\",\n        \"A3\",\n        \"A7\"\n      ],\n      \"counterpartEvidenceRefs\": [],\n      \"supportedComponents\": [\n        \"A确认从事音乐活动\",\n        \"A确认偏好伴侣涉及音乐\",\n        \"A确认愿意进行音乐活动\"\n      ],\n      \"hypotheticalComponents\": [\n        \"音乐相关活动可能成为双方讨论话题\",\n        \"B可能具有音乐相关兴趣或意愿\"\n      ],\n      \"requiredConditions\": [\n        \"获得B是否从事或喜欢音乐的信息\",\n        \"获得B是否愿意参与音乐活动的信息\",\n        \"获得双方是否愿意讨论音乐偏好的信息\"\n      ],\n      \"potentialConflicts\": [],\n      \"unconfirmedWillingness\": [\n        \"B是否愿意参与音乐活动\",\n        \"B是否符合A关于伴侣音乐的偏好\",\n        \"双方是否愿意讨论该偏好\"\n      ],\n      \"missingEvidence\": [\n        \"B的音乐活动信息\",\n        \"B的音乐偏好信息\",\n        \"B的音乐活动意愿信息\"\n      ],\n      \"clarificationQuestions\": [\n        \"B是否从事音乐活动？\",\n        \"B是否喜欢音乐或愿意参与音乐相关活动？\",\n        \"B是否愿意讨论A对伴侣音乐方面的偏好？\"\n      ],\n      \"scenarioStatus\": \"BLOCKED\"\n    }\n  ]\n}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u01__c01-u42__ROMANTIC_MATCH",
+    "modelInputDigest": "63492c21d1e1ad4da6cebf18129e9226754266f2aada6756a128fe83705d6c36"
+  },
+  "partial": true,
+  "lane": "E4",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

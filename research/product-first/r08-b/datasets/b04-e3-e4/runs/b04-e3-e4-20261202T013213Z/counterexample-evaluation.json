@@ -1,0 +1,15 @@
+{
+  "reviews": 106,
+  "byDecision": {
+    "KEEP": 27,
+    "ADD_CONDITION": 40,
+    "NARROW": 35,
+    "MARK_NOT_APPLICABLE": 1,
+    "DOWNGRADE_TO_UNKNOWN": 3
+  },
+  "notRunPairs": 0,
+  "schemaFailedPairs": 0,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

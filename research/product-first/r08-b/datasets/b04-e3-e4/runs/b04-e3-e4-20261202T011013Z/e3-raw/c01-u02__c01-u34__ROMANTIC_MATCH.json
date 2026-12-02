@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E3",
+    "httpStatus": 200,
+    "elapsedMs": 14927.820532000624,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 6270,
+      "outputTokens": 968,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"pairMark\":\"HYPOTHETICAL_SCENARIOS_ONLY\",\"scenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"SHARED_ACTIVITY\",\"relationshipPurpose\":\"假设性探索双方都参与且愿意进行的 cooking 活动。\",\"scenarioDescription\":\"在假设场景中，A 与 B 可围绕 cooking 进行共同活动；该场景仅基于双方各自确认的 cooking 活动事实、社交动机和进行 cooking 的意愿，不表示双方已经约定或真实同意共同参加。\",\"subjectEvidenceRefs\":[\"A1\",\"A6\"],\"counterpartEvidenceRefs\":[\"B1\",\"B6\"],\"supportedComponents\":[\"A 被确认参与 cooking\",\"B 被确认参与 cooking\",\"A 愿意进行 cooking\",\"B 愿意进行 cooking\"],\"hypotheticalComponents\":[\"双方共同参加一次 cooking 活动\",\"活动中的互动质量\",\"活动后的关系进展\"],\"requiredConditions\":[\"双方实际协调时间、地点和形式\",\"双方对共同参加该活动给出明确同意\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"双方是否愿意与对方一起进行 cooking\",\"双方是否愿意在该场景下发展浪漫关系\"],\"missingEvidence\":[\"双方对共同 cooking 的明确同意\",\"具体活动安排\"],\"clarificationQuestions\":[\"你是否愿意与对方一起参加一次 cooking 活动？\",\"你希望 cooking 是单独共同活动还是多人社交活动？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"PREFERENCE_ALIGNED_EXPERIENCE\",\"relationshipPurpose\":\"假设性探索双方音乐相关偏好与意愿可对齐的活动。\",\"scenarioDescription\":\"在假设场景中，A 与 B 可围绕 music 设计体验；B 偏好伴侣参与 music，且双方均被确认参与 music 并愿意进行 music。A 是否偏好伴侣 music 未知，因此该场景只作为偏好对齐的有限探索，不表示真实同意或匹配成立。\",\"subjectEvidenceRefs\":[\"A2\",\"A7\"],\"counterpartEvidenceRefs\":[\"B2\",\"B3\",\"B7\"],\"supportedComponents\":[\"A 被确认参与 music\",\"B 被确认参与 music\",\"B 偏好伴侣 music\",\"A 愿意进行 music\",\"B 愿意进行 music\"],\"hypotheticalComponents\":[\"双方共同参加 music 相关体验\",\"A 对 B 的 music 偏好得到满足\",\"体验中的浪漫互动\"],\"requiredConditions\":[\"双方实际协调 music 活动形式\",\"双方对共同参加该活动给出明确同意\",\"确认 A 是否愿意让 music 成为双方共同体验\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"A 是否愿意与对方一起进行 music\",\"B 是否愿意在该具体 music 场景中与 A 互动\",\"A 是否偏好伴侣 music\"],\"missingEvidence\":[\"A 对 partner music 的偏好信息\",\"双方对共同 music 活动的明确同意\",\"具体活动安排\"],\"clarificationQuestions\":[\"你是否愿意与对方一起参加 music 相关活动？\",\"你是否偏好伴侣也参与 music？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S3\",\"scenarioType\":\"CLARIFICATION_ONLY\",\"relationshipPurpose\":\"在假设场景前澄清边界与共同意愿，避免把活动可能性误写为关系成立。\",\"scenarioDescription\":\"在假设场景中，双方可先就边界、共同意愿和具体活动形式进行澄清；当前知识中双方均未提供边界信息，且没有双方对彼此共同参加活动的明确同意，因此该场景只能用于澄清。\",\"subjectEvidenceRefs\":[\"A4\",\"A5\"],\"counterpartEvidenceRefs\":[\"B4\",\"B5\"],\"supportedComponents\":[\"A 有浪漫目标\",\"B 有浪漫目标\",\"A 表示共享意愿\",\"B 表示共享意愿\"],\"hypotheticalComponents\":[\"双方进入澄清对话\",\"双方交换边界信息\",\"双方决定是否尝试共同活动\"],\"requiredConditions\":[\"双方愿意进行澄清对话\",\"双方提供边界信息\",\"双方明确是否愿意继续\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"双方是否愿意进行澄清对话\",\"双方是否愿意披露边界\",\"双方是否愿意继续到共同活动\"],\"missingEvidence\":[\"A 的边界信息\",\"B 的边界信息\",\"双方对澄清对话的明确同意\"],\"clarificationQuestions\":[\"你是否愿意先讨论边界和舒适程度？\",\"有哪些活动或情境是你明确不想参与的？\",\"你是否愿意在澄清后继续尝试共同活动？\"],\"scenarioStatus\":\"UNRESOLVED\"}],\"hypothesisRevisions\":[]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u02__c01-u34__ROMANTIC_MATCH",
+    "modelInputDigest": "e521d78fae8486a3692a475aa61a0dea92cf72f6555e0090a1b0b15dade87803"
+  },
+  "partial": true,
+  "lane": "E3",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

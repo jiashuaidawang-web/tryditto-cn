@@ -1,0 +1,42 @@
+{
+  "response": {
+    "lane": "E3",
+    "httpStatus": 200,
+    "elapsedMs": 11647.44602603605,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 3387,
+      "outputTokens": 721,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"pairMark\":\"HYPOTHETICAL_SCENARIOS_ONLY\",\"scenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"SHARED_ACTIVITY\",\"relationshipPurpose\":\"ROMANTIC_MATCH\",\"scenarioDescription\":\"假设场景中，A与B围绕阅读这一双方均被确认从事的具体活动安排一次共同阅读或阅读主题交流；该场景仅用于检验具体活动层面的共同基础，不代表双方真实同意、真实约会意愿或匹配成立。\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B1\"],\"supportedComponents\":[\"A被确认从事阅读活动\",\"B被确认从事阅读活动\",\"阅读作为双方共同出现的具体活动\"],\"hypotheticalComponents\":[\"共同阅读安排\",\"阅读主题交流\",\"双方愿意参与该共同活动\",\"该活动用于浪漫关系探索\"],\"requiredConditions\":[\"双方各自确认愿意参与该具体活动\",\"活动形式、时间、地点等细节获得双方确认\",\"不得将活动参与推断为浪漫同意\"],\"potentialConflicts\":[\"双方虽都从事阅读，但未确认阅读偏好、节奏、书目或交流方式相容\",\"未确认双方是否愿意与对方共同进行该活动\"],\"unconfirmedWillingness\":[\"A是否愿意与B共同阅读\",\"B是否愿意与A共同阅读\",\"双方是否愿意将该活动用于浪漫关系探索\"],\"missingEvidence\":[\"A对共同阅读或阅读交流的明确意愿\",\"B对共同阅读或阅读交流的明确意愿\",\"双方阅读偏好与互动方式信息\"],\"clarificationQuestions\":[\"A是否愿意把阅读作为与B共同进行的活动？\",\"B是否愿意把阅读作为与A共同进行的活动？\",\"双方是否愿意进行阅读主题交流，而非仅各自阅读？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"CONVERSATION_OPPORTUNITY\",\"relationshipPurpose\":\"ROMANTIC_MATCH\",\"scenarioDescription\":\"假设场景中，A与B以阅读为话题进行一次低承诺对话，了解彼此的阅读习惯或兴趣；该对话机会只基于双方均有阅读活动记录，不推断吸引力、人格、心理活动或真实约会意愿。\",\"subjectEvidenceRefs\":[\"A1\",\"A2\",\"A3\"],\"counterpartEvidenceRefs\":[\"B1\",\"B2\",\"B3\"],\"supportedComponents\":[\"A有阅读活动记录\",\"B有阅读活动记录\",\"双方各有恋爱目标和愿意共享意图的记录\"],\"hypotheticalComponents\":[\"以阅读为话题展开对话\",\"双方愿意交流阅读习惯\",\"对话用于浪漫关系探索\",\"对话后产生进一步互动\"],\"requiredConditions\":[\"双方均同意进行对话\",\"对话内容限于已授权或双方愿意分享的信息\",\"不得把一般共享意图解释为对特定对象的同意\"],\"potentialConflicts\":[\"双方虽有恋爱目标和共享意图，但没有指向彼此的具体意愿\",\"未确认双方是否愿意讨论阅读或进行任何对话\"],\"unconfirmedWillingness\":[\"A是否愿意与B对话\",\"B是否愿意与A对话\",\"双方是否愿意讨论阅读话题\"],\"missingEvidence\":[\"A对B的对话意愿\",\"B对A的对话意愿\",\"双方对阅读话题的交流偏好\"],\"clarificationQuestions\":[\"A是否愿意与B讨论阅读话题？\",\"B是否愿意与A讨论阅读话题？\",\"双方是否希望将对话限定为一般兴趣交流？\"],\"scenarioStatus\":\"EXPLORATORY\"}],\"hypothesisRevisions\":[]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u16__c01-u18__ROMANTIC_MATCH",
+    "modelInputDigest": "1ecc9e83ba22aeb87c49d22c1b149788fba14fdb9a96b7a37032a90efbe3dfbc",
+    "promptVersion": "b04-e3-e4-prompt-0.2"
+  },
+  "partial": true,
+  "lane": "E3",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

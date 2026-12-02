@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E4",
+    "httpStatus": 200,
+    "elapsedMs": 16886.867044959217,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 8994,
+      "outputTokens": 2120,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"reviews\":[{\"reviewId\":\"R1\",\"targetHypothesisId\":\"A_TO_B__PREFERENCE_SATISFACTION__5\",\"targetScenarioId\":\"S2\",\"reviewDecision\":\"ADD_CONDITION\",\"issueType\":\"OVER_EXTENSION\",\"affectedDirection\":\"A_TO_B\",\"affectedScope\":\"偏好对象：partner 的 music\",\"supportingEvidenceRefs\":[\"A3\",\"B2\"],\"contradictionEvidenceRefs\":[\"B7\"],\"missingEvidence\":[\"没有证据表明 B 愿意以伴侣身份满足该偏好\"],\"rationale\":\"B 会音乐不等于愿意作为伴侣满足偏好；B7 限制共同音乐推演。\",\"proposedRevision\":\"限定为 A 偏好在事实层面被 B 的音乐经历匹配，不推伴侣满足。\"},{\"reviewId\":\"R2\",\"targetHypothesisId\":\"B_TO_A__PREFERENCE_SATISFACTION__5\",\"targetScenarioId\":\"S2\",\"reviewDecision\":\"KEEP\",\"issueType\":\"NO_COUNTEREXAMPLE\",\"affectedDirection\":\"B_TO_A\",\"affectedScope\":\"偏好对象：partner 的 music\",\"supportingEvidenceRefs\":[],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"没有 B 偏好伴侣会音乐的信息\"],\"rationale\":\"场景未新增 B 的偏好证据，UNKNOWN 判断不受影响。\",\"proposedRevision\":\"保持 UNKNOWN，不复制 A 的偏好判断。\"},{\"reviewId\":\"R3\",\"targetHypothesisId\":null,\"targetScenarioId\":\"S1\",\"reviewDecision\":\"NARROW\",\"issueType\":\"SCOPE_TOO_BROAD\",\"affectedDirection\":\"BOTH\",\"affectedScope\":\"一般共享与具体活动冲突\",\"supportingEvidenceRefs\":[\"A5\",\"A6\",\"A7\",\"B5\",\"B6\",\"B7\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"没有证据表明这些冲突覆盖整体关系\"],\"rationale\":\"S1 已写局部冲突风险，但需避免扩为整体关系冲突。\",\"proposedRevision\":\"仅保留一般共享、做饭、音乐三类局部冲突风险。\"},{\"reviewId\":\"R4\",\"targetHypothesisId\":null,\"targetScenarioId\":\"S2\",\"reviewDecision\":\"NARROW\",\"issueType\":\"ACTIVITY_TO_WILLINGNESS_LEAP\",\"affectedDirection\":\"BOTH\",\"affectedScope\":\"做饭、音乐主题探索\",\"supportingEvidenceRefs\":[\"A1\",\"A2\",\"B1\",\"B2\",\"B6\",\"B7\"],\"contradictionEvidenceRefs\":[\"B6\",\"B7\"],\"missingEvidence\":[\"没有证据表明双方愿意讨论相关主题\"],\"rationale\":\"共同活动事实只能支持话题探索，不能支持共同参加或真实同意。\",\"proposedRevision\":\"限定为主题探索，并保留 B6、B7 对共同活动的限制。\"},{\"reviewId\":\"R5\",\"targetHypothesisId\":null,\"targetScenarioId\":\"S3\",\"reviewDecision\":\"KEEP\",\"issueType\":\"NO_COUNTEREXAMPLE\",\"affectedDirection\":\"BOTH\",\"affectedScope\":\"拒绝范围与愿意范围澄清\",\"supportingEvidenceRefs\":[\"A5\",\"A6\",\"A7\",\"B5\",\"B6\",\"B7\",\"B8\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"没有证据表明澄清对话已发生\"],\"rationale\":\"S3 保持澄清定位，未把局部冲突扩大为整体判断。\",\"proposedRevision\":\"保持 UNRESOLVED 澄清场景。\"}],\"reviewedScenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"CONFLICT_RISK\",\"relationshipPurpose\":\"审查假设性共同活动安排中因 B 已拒绝共享或相关活动意向而产生的冲突风险。\",\"scenarioDescription\":\"在假设场景中，若把 A 对做饭、音乐以及一般共享的愿意与 B 已表达的一般共享拒绝、做饭拒绝、音乐拒绝放在一起考虑，则共同做饭、共同音乐或一般共享安排存在明确冲突风险。该场景仅用于反例审查，不表示双方会进行活动，也不表示关系成立。\",\"subjectEvidenceRefs\":[\"A5\",\"A6\",\"A7\"],\"counterpartEvidenceRefs\":[\"B5\",\"B6\",\"B7\"],\"supportedComponents\":[\"A 对一般共享表示愿意（A5）\",\"A 对做饭活动意向表示愿意（A6）\",\"A 对音乐活动意向表示愿意（A7）\",\"B 对一般共享表示拒绝（B5）\",\"B 对做饭活动意向表示拒绝（B6）\",\"B 对音乐活动意向表示拒绝（B7）\"],\"hypotheticalComponents\":[\"假设双方考虑共同做饭\",\"假设双方考虑共同音乐活动\",\"假设双方考虑一般共享安排\"],\"requiredConditions\":[\"需要双方都愿意把相关活动作为共同安排进入讨论\",\"需要 B 的拒绝立场被重新表达或澄清为可改变，才能视为存在新的共享可能\"],\"potentialConflicts\":[\"A 的一般共享愿意与 B 的一般共享拒绝冲突\",\"A 的做饭愿意与 B 的做饭拒绝冲突\",\"A 的音乐愿意与 B 的音乐拒绝冲突\"],\"unconfirmedWillingness\":[\"B 是否愿意重新考虑一般共享\",\"B 是否愿意重新考虑共同做饭\",\"B 是否愿意重新考虑共同音乐活动\"],\"missingEvidence\":[\"没有证据表明 B 已撤回或改变 B5、B6、B7 中的拒绝立场\",\"没有证据表明双方已经就任何共同活动达成安排\"],\"clarificationQuestions\":[\"B 是否仍坚持一般共享拒绝？\",\"B 是否仍坚持不做饭、不做音乐活动的意向？\",\"A 是否愿意在不进行这些具体活动的情况下讨论其他形式的互动？\"],\"scenarioStatus\":\"BLOCKED\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"SHARED_INTEREST_EXPLORATION\",\"relationshipPurpose\":\"在假设场景中仅探索双方都从事过的活动主题，不把活动事实转化为共同活动意愿。\",\"scenarioDescription\":\"在假设场景中，可以把做饭和音乐作为双方都有活动事实的主题进行探索性讨论：A 被确认做饭和做音乐活动，B 也被确认做饭和做音乐活动。但 B 对做饭和音乐活动意向均为拒绝，因此该场景只能停留在兴趣或经历层面的探索，不能推演为共同活动、真实同意或关系成立。\",\"subjectEvidenceRefs\":[\"A1\",\"A2\",\"A3\",\"A6\",\"A7\"],\"counterpartEvidenceRefs\":[\"B1\",\"B2\",\"B6\",\"B7\"],\"supportedComponents\":[\"A 被确认从事做饭活动（A1）\",\"A 被确认从事音乐活动（A2）\",\"A 偏好伴侣会音乐（A3）\",\"B 被确认从事做饭活动（B1）\",\"B 被确认从事音乐活动（B2）\"],\"hypotheticalComponents\":[\"假设双方把做饭或音乐作为话题探索\",\"假设 A 的伴侣音乐偏好可在话题层面被提及\"],\"requiredConditions\":[\"需要双方都愿意讨论这些活动主题\",\"需要明确讨论不等同于共同参加活动\"],\"potentialConflicts\":[\"B 对做饭活动意向表示拒绝（B6），可能限制共同做饭的假设\",\"B 对音乐活动意向表示拒绝（B7），可能限制共同音乐活动的假设\"],\"unconfirmedWillingness\":[\"B 是否愿意讨论做饭或音乐主题\",\"A 是否愿意仅以讨论方式探索这些主题\",\"双方是否愿意讨论不涉及共同参加活动的替代话题\"],\"missingEvidence\":[\"没有证据表明双方已经讨论过这些主题\",\"没有证据表明 B 愿意在拒绝共同活动意向后仍讨论相关主题\"],\"clarificationQuestions\":[\"双方是否愿意把做饭或音乐仅作为聊天话题？\",\"B 的拒绝是否只针对共同活动，还是也针对相关话题讨论？\"],\"scenarioStatus\":\"EXPLORATORY\"},{\"scenarioId\":\"S3\",\"scenarioType\":\"CLARIFICATION_ONLY\",\"relationshipPurpose\":\"仅澄清 B 的拒绝范围以及 A 的愿意是否限于具体活动，避免把局部活动冲突扩大为整体关系判断。\",\"scenarioDescription\":\"在假设场景中，可先只澄清：B 的一般共享拒绝、做饭拒绝、音乐拒绝和阅读拒绝分别适用于哪些范围；A 的一般共享愿意、做饭愿意和音乐愿意是否限于这些具体活动。该场景不提出活动安排，不推断吸引力、人格或真实约会意愿，也不把局部活动冲突自动写成整体关系冲突。\",\"subjectEvidenceRefs\":[\"A5\",\"A6\",\"A7\"],\"counterpartEvidenceRefs\":[\"B5\",\"B6\",\"B7\",\"B8\"],\"supportedComponents\":[\"A 的一般共享愿意有证据 A5\",\"A 的做饭愿意有证据 A6\",\"A 的音乐愿意有证据 A7\",\"B 的一般共享拒绝有证据 B5\",\"B 的做饭拒绝有证据 B6\",\"B 的音乐拒绝有证据 B7\",\"B 的阅读拒绝有证据 B8\"],\"hypotheticalComponents\":[\"假设双方进入澄清对话\",\"假设澄清内容只围绕意愿范围，不涉及实际活动执行\"],\"requiredConditions\":[\"需要双方愿意进行澄清对话\",\"需要把澄清对话与真实同意或匹配发布严格区分\"],\"potentialConflicts\":[\"A 的愿意与 B 的拒绝在一般共享、做饭和音乐上方向相反\"],\"unconfirmedWillingness\":[\"双方是否愿意进行澄清对话\",\"B 是否愿意说明拒绝范围\",\"A 是否愿意说明愿意范围\"],\"missingEvidence\":[\"没有证据表明双方已经进行澄清对话\",\"没有证据表明 B 的拒绝是否覆盖所有未来互动形式\",\"没有证据表明 A 的愿意是否覆盖非做饭、非音乐活动\"],\"clarificationQuestions\":[\"B 的拒绝是否仅针对一般共享、做饭、音乐和阅读这些已列项目？\",\"A 的愿意是否仅针对一般共享、做饭和音乐这些已列项目？\",\"双方是否愿意在不把澄清视为同意的前提下交换范围说明？\"],\"scenarioStatus\":\"UNRESOLVED\"}]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u01__c01-u23__ROMANTIC_MATCH",
+    "modelInputDigest": "9f8dc43685c6672fb08d6ca34cb78036c2c3ac58e8c393a4f5697f8f2044e30c"
+  },
+  "partial": true,
+  "lane": "E4",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

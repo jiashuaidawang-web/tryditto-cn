@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E4",
+    "httpStatus": 200,
+    "elapsedMs": 7284.195685002487,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 4255,
+      "outputTokens": 1327,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\n  \"reviews\": [\n    {\n      \"reviewId\": \"R1\",\n      \"targetHypothesisId\": \"A_TO_B__SHARED_POSSIBILITY__4\",\n      \"targetScenarioId\": \"S1\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"OVERCLAIM_REAL_WILLINGNESS\",\n      \"affectedDirection\": \"A_TO_B\",\n      \"affectedScope\": \"music activity\",\n      \"supportingEvidenceRefs\": [\n        \"A3\",\n        \"A4\",\n        \"B3\",\n        \"B4\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": \"缺少双方愿意与对方本人共同参加同一活动的证据\",\n      \"rationale\": \"共享意愿不等于对彼此共同参加的实际同意，应限定为假设性共同可能性。\",\n      \"proposedRevision\": \"仅支持假设性music共同可能性，不含真实共同参加同意。\"\n    },\n    {\n      \"reviewId\": \"R2\",\n      \"targetHypothesisId\": \"B_TO_A__SHARED_POSSIBILITY__4\",\n      \"targetScenarioId\": \"S1\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"OVERCLAIM_REAL_WILLINGNESS\",\n      \"affectedDirection\": \"B_TO_A\",\n      \"affectedScope\": \"music activity\",\n      \"supportingEvidenceRefs\": [\n        \"B3\",\n        \"B4\",\n        \"A3\",\n        \"A4\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": \"缺少B对与A本人共同参加music的确认信息\",\n      \"rationale\": \"B方向也需避免把一般共享意愿写成对A的真实同意。\",\n      \"proposedRevision\": \"仅支持假设性music共同可能性，需双方具体同意。\"\n    },\n    {\n      \"reviewId\": \"R3\",\n      \"targetHypothesisId\": null,\n      \"targetScenarioId\": \"S2\",\n      \"reviewDecision\": \"KEEP\",\n      \"issueType\": \"NO_COUNTEREXAMPLE\",\n      \"affectedDirection\": null,\n      \"affectedScope\": \"conversation opportunity\",\n      \"supportingEvidenceRefs\": [\n        \"A1\",\n        \"A4\",\n        \"B1\",\n        \"B4\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": \"缺少双方对彼此对话意愿的信息\",\n      \"rationale\": \"场景已标为探索性，未把对话机会写成真实同意或关系成立。\",\n      \"proposedRevision\": \"保持EXPLORATORY，不升级为关系支持。\"\n    }\n  ],\n  \"reviewedScenarios\": [\n    {\n      \"scenarioId\": \"S1\",\n      \"scenarioType\": \"SHARED_ACTIVITY\",\n      \"relationshipPurpose\": \"FRIENDSHIP_MATCH\",\n      \"scenarioDescription\": \"假设性场景：A与B在music活动层面存在共同可能性；不代表真实会面、真实同意或关系成立。\",\n      \"subjectEvidenceRefs\": [\n        \"A1\",\n        \"A3\",\n        \"A4\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B1\",\n        \"B3\",\n        \"B4\"\n      ],\n      \"supportedComponents\": [\n        \"A被确认参与music活动\",\n        \"B被确认参与music活动\",\n        \"A被确认愿意共享且愿意参与music\",\n        \"B被确认愿意共享且愿意参与music\"\n      ],\n      \"hypotheticalComponents\": [\n        \"A与B实际共同参加同一music活动\",\n        \"活动中的互动质量\",\n        \"活动后的持续联系\"\n      ],\n      \"requiredConditions\": [\n        \"双方实际选择同一具体music活动\",\n        \"具体时间、地点和形式被确定\",\n        \"双方在实际执行时仍保持参与意愿\"\n      ],\n      \"potentialConflicts\": [],\n      \"unconfirmedWillingness\": [\n        \"是否愿意与对方本人一起参加该活动\",\n        \"是否愿意在活动后继续互动\"\n      ],\n      \"missingEvidence\": [\n        \"没有关于具体music活动安排的信息\",\n        \"没有关于双方对彼此参与该活动的实际同意信息\"\n      ],\n      \"clarificationQuestions\": [\n        \"双方是否愿意把music作为共同活动选项？\",\n        \"若作为共同活动，具体活动形式是什么？\"\n      ],\n      \"scenarioStatus\": \"SUPPORTED_COMPONENTS\"\n    },\n    {\n      \"scenarioId\": \"S2\",\n      \"scenarioType\": \"CONVERSATION_OPPORTUNITY\",\n      \"relationshipPurpose\": \"FRIENDSHIP_MATCH\",\n      \"scenarioDescription\": \"假设性场景：围绕music提供对话切入口；不等于真实交流意愿或关系成立。\",\n      \"subjectEvidenceRefs\": [\n        \"A1\",\n        \"A4\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B1\",\n        \"B4\"\n      ],\n      \"supportedComponents\": [\n        \"A与B均有music活动相关确认信息\",\n        \"A与B均有music活动意愿相关确认信息\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方愿意就music展开对话\",\n        \"对话能顺利进行\",\n        \"对话能支持友谊探索\"\n      ],\n      \"requiredConditions\": [\n        \"双方愿意开启与music相关的对话\",\n        \"对话边界和频率被双方接受\"\n      ],\n      \"potentialConflicts\": [],\n      \"unconfirmedWillingness\": [\n        \"是否愿意与对方讨论music\",\n        \"是否愿意通过music话题发展友谊\"\n      ],\n      \"missingEvidence\": [\n        \"没有关于双方沟通偏好的信息\",\n        \"没有关于双方对彼此对话意愿的信息\"\n      ],\n      \"clarificationQuestions\": [\n        \"是否愿意以music作为聊天话题？\",\n        \"是否希望仅停留在活动信息交流，还是扩展到友谊探索？\"\n      ],\n      \"scenarioStatus\": \"EXPLORATORY\"\n    }\n  ]\n}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "SCHEMA_FAILED",
+    "schemaDetail": "SCHEMA_FAILED:REVIEWS",
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u05__c01-u06__FRIENDSHIP_MATCH",
+    "modelInputDigest": "cdab4676d59729a724e85da77ac41be1e693609056d1f537b280c9a49b42fb32"
+  },
+  "partial": true,
+  "lane": "E4",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E4",
+    "httpStatus": 200,
+    "elapsedMs": 7730.171065020841,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 4098,
+      "outputTokens": 1485,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\n  \"reviews\": [\n    {\n      \"reviewId\": \"R1\",\n      \"targetHypothesisId\": \"A_TO_B__SHARED_POSSIBILITY__4\",\n      \"targetScenarioId\": \"S2\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"OVER_GENERALIZATION\",\n      \"affectedDirection\": \"A_TO_B\",\n      \"affectedScope\": \"romantic match\",\n      \"supportingEvidenceRefs\": [\n        \"A2\",\n        \"A3\",\n        \"B2\",\n        \"B3\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"A对B的具体共同可能性或同意信息\"\n      ],\n      \"rationale\": \"一般恋爱目标和共享意图不能指向特定对象。\",\n      \"proposedRevision\": \"仅限假设对话机会；不得推断A对B同意。\"\n    },\n    {\n      \"reviewId\": \"R2\",\n      \"targetHypothesisId\": \"B_TO_A__SHARED_POSSIBILITY__4\",\n      \"targetScenarioId\": \"S2\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"OVER_GENERALIZATION\",\n      \"affectedDirection\": \"B_TO_A\",\n      \"affectedScope\": \"romantic match\",\n      \"supportingEvidenceRefs\": [\n        \"B2\",\n        \"B3\",\n        \"A2\",\n        \"A3\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"B对A的具体共同可能性或同意信息\"\n      ],\n      \"rationale\": \"B的共享意图不能复制为对A的特定意愿。\",\n      \"proposedRevision\": \"仅限假设对话机会；不得推断B对A同意。\"\n    },\n    {\n      \"reviewId\": \"R3\",\n      \"targetHypothesisId\": null,\n      \"targetScenarioId\": \"S1\",\n      \"reviewDecision\": \"KEEP\",\n      \"issueType\": \"SCENARIO_SCOPE_CHECK\",\n      \"affectedDirection\": null,\n      \"affectedScope\": \"reading\",\n      \"supportingEvidenceRefs\": [\n        \"A1\",\n        \"B1\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"共同阅读意愿\"\n      ],\n      \"rationale\": \"场景已限定具体活动，并保留未确认意愿。\",\n      \"proposedRevision\": \"保持假设场景，不扩展为关系成立。\"\n    }\n  ],\n  \"reviewedScenarios\": [\n    {\n      \"scenarioId\": \"S1\",\n      \"scenarioType\": \"SHARED_ACTIVITY\",\n      \"relationshipPurpose\": \"ROMANTIC_MATCH\",\n      \"scenarioDescription\": \"假设场景中，A与B围绕阅读这一双方均被确认从事的具体活动安排一次共同阅读或阅读主题交流；该场景仅用于检验具体活动层面的共同基础，不代表双方真实同意、真实约会意愿或匹配成立。\",\n      \"subjectEvidenceRefs\": [\n        \"A1\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B1\"\n      ],\n      \"supportedComponents\": [\n        \"A被确认从事阅读活动\",\n        \"B被确认从事阅读活动\",\n        \"阅读作为双方共同出现的具体活动\"\n      ],\n      \"hypotheticalComponents\": [\n        \"共同阅读安排\",\n        \"阅读主题交流\",\n        \"双方愿意参与该共同活动\",\n        \"该活动用于浪漫关系探索\"\n      ],\n      \"requiredConditions\": [\n        \"双方各自确认愿意参与该具体活动\",\n        \"活动形式、时间、地点等细节获得双方确认\",\n        \"不得将活动参与推断为浪漫同意\"\n      ],\n      \"potentialConflicts\": [\n        \"双方虽都从事阅读，但未确认阅读偏好、节奏、书目或交流方式相容\",\n        \"未确认双方是否愿意与对方共同进行该活动\"\n      ],\n      \"unconfirmedWillingness\": [\n        \"A是否愿意与B共同阅读\",\n        \"B是否愿意与A共同阅读\",\n        \"双方是否愿意将该活动用于浪漫关系探索\"\n      ],\n      \"missingEvidence\": [\n        \"A对共同阅读或阅读交流的明确意愿\",\n        \"B对共同阅读或阅读交流的明确意愿\",\n        \"双方阅读偏好与互动方式信息\"\n      ],\n      \"clarificationQuestions\": [\n        \"A是否愿意把阅读作为与B共同进行的活动？\",\n        \"B是否愿意把阅读作为与A共同进行的活动？\",\n        \"双方是否愿意进行阅读主题交流，而非仅各自阅读？\"\n      ],\n      \"scenarioStatus\": \"SUPPORTED_COMPONENTS\"\n    },\n    {\n      \"scenarioId\": \"S2\",\n      \"scenarioType\": \"CONVERSATION_OPPORTUNITY\",\n      \"relationshipPurpose\": \"ROMANTIC_MATCH\",\n      \"scenarioDescription\": \"假设场景中，A与B以阅读为话题进行一次低承诺对话，了解彼此的阅读习惯或兴趣；该对话机会只基于双方均有阅读活动记录，不推断吸引力、人格、心理活动或真实约会意愿。\",\n      \"subjectEvidenceRefs\": [\n        \"A1\",\n        \"A2\",\n        \"A3\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B1\",\n        \"B2\",\n        \"B3\"\n      ],\n      \"supportedComponents\": [\n        \"A有阅读活动记录\",\n        \"B有阅读活动记录\",\n        \"双方各有恋爱目标和愿意共享意图的记录\"\n      ],\n      \"hypotheticalComponents\": [\n        \"以阅读为话题展开对话\",\n        \"双方愿意交流阅读习惯\",\n        \"对话用于浪漫关系探索\",\n        \"对话后产生进一步互动\"\n      ],\n      \"requiredConditions\": [\n        \"双方均同意进行对话\",\n        \"对话内容限于已授权或双方愿意分享的信息\",\n        \"不得把一般共享意图解释为对特定对象的同意\"\n      ],\n      \"potentialConflicts\": [\n        \"双方虽有恋爱目标和共享意图，但没有指向彼此的具体意愿\",\n        \"未确认双方是否愿意讨论阅读或进行任何对话\"\n      ],\n      \"unconfirmedWillingness\": [\n        \"A是否愿意与B对话\",\n        \"B是否愿意与A对话\",\n        \"双方是否愿意讨论阅读话题\"\n      ],\n      \"missingEvidence\": [\n        \"A对B的对话意愿\",\n        \"B对A的对话意愿\",\n        \"双方对阅读话题的交流偏好\"\n      ],\n      \"clarificationQuestions\": [\n        \"A是否愿意与B讨论阅读话题？\",\n        \"B是否愿意与A讨论阅读话题？\",\n        \"双方是否希望将对话限定为一般兴趣交流？\"\n      ],\n      \"scenarioStatus\": \"EXPLORATORY\"\n    }\n  ]\n}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u16__c01-u18__ROMANTIC_MATCH",
+    "modelInputDigest": "ee1edac4c23f5d0f3a22df7cdbd78da8259fdeee2f755c902588d9ebda36e21b"
+  },
+  "partial": true,
+  "lane": "E4",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

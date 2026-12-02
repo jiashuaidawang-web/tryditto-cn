@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E4",
+    "httpStatus": 200,
+    "elapsedMs": 13382.691951992456,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 5339,
+      "outputTokens": 1630,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"reviews\":[{\"reviewId\":\"R1\",\"targetHypothesisId\":\"A_TO_B__COMPATIBILITY__3\",\"targetScenarioId\":\"S1\",\"reviewDecision\":\"NARROW\",\"issueType\":\"OVER_GENERALIZATION\",\"affectedDirection\":\"A_TO_B\",\"affectedScope\":\"hiking\",\"supportingEvidenceRefs\":[\"A1\",\"A5\",\"B1\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"B 对与 A 共同 hiking 的明确意愿\"],\"rationale\":\"相容仅限双方参与 hiking，不能扩展到共同出行同意。\",\"proposedRevision\":\"限定为活动层面相容，不含共同安排同意。\"},{\"reviewId\":\"R2\",\"targetHypothesisId\":\"B_TO_A__COMPATIBILITY__3\",\"targetScenarioId\":\"S1\",\"reviewDecision\":\"NARROW\",\"issueType\":\"OVER_GENERALIZATION\",\"affectedDirection\":\"B_TO_A\",\"affectedScope\":\"hiking\",\"supportingEvidenceRefs\":[\"B1\",\"A1\",\"A5\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"B 是否愿与 A 共同 hiking\"],\"rationale\":\"B 参与 hiking 不能推出对 A 的共同活动相容。\",\"proposedRevision\":\"限定为双方均参与 hiking 的活动相容。\"},{\"reviewId\":\"R3\",\"targetHypothesisId\":\"A_TO_B__SHARED_POSSIBILITY__4\",\"targetScenarioId\":\"S1\",\"reviewDecision\":\"ADD_CONDITION\",\"issueType\":\"MISSING_CONDITION\",\"affectedDirection\":\"A_TO_B\",\"affectedScope\":\"hiking\",\"supportingEvidenceRefs\":[\"A5\",\"B1\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"B 与 A 共同 hiking 的意愿\",\"具体安排确认\"],\"rationale\":\"共同可能只可由假设条件支持，不能写成已成立。\",\"proposedRevision\":\"增加需双方确认共同参与安排。\"},{\"reviewId\":\"R4\",\"targetHypothesisId\":\"B_TO_A__SHARED_POSSIBILITY__4\",\"targetScenarioId\":\"S1\",\"reviewDecision\":\"ADD_CONDITION\",\"issueType\":\"MISSING_CONDITION\",\"affectedDirection\":\"B_TO_A\",\"affectedScope\":\"hiking\",\"supportingEvidenceRefs\":[\"B1\",\"A5\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"B 对 A 的共同活动意愿\",\"具体安排确认\"],\"rationale\":\"B 参与 hiking 不等于与 A 的共同可能已确认。\",\"proposedRevision\":\"增加需 B 明确共同参与意愿。\"},{\"reviewId\":\"R5\",\"targetHypothesisId\":null,\"targetScenarioId\":\"S3\",\"reviewDecision\":\"KEEP\",\"issueType\":\"NO_COUNTEREXAMPLE\",\"affectedDirection\":null,\"affectedScope\":\"romantic goal\",\"supportingEvidenceRefs\":[\"A3\",\"A4\",\"B2\",\"B3\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"B 浪漫目标对象\",\"B 共享意愿内容\"],\"rationale\":\"场景已保留未知边界，未写成真实同意。\",\"proposedRevision\":\"维持澄清场景与未知状态。\"}],\"reviewedScenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"SHARED_ACTIVITY\",\"relationshipPurpose\":\"探索双方已确认共同参与的 hiking 活动是否可以作为假设性共同活动场景\",\"scenarioDescription\":\"在假设场景中，A 与 B 可围绕 hiking 安排一次共同活动；该场景仅基于双方均被确认参与 hiking 且动机为社交，以及 A 对 hiking 有活动意愿。场景不表示双方已经同意共同出行，也不表示关系成立。\",\"subjectEvidenceRefs\":[\"A1\",\"A5\"],\"counterpartEvidenceRefs\":[\"B1\"],\"supportedComponents\":[\"A 被确认参与 hiking\",\"B 被确认参与 hiking\",\"A 对 hiking 有活动意愿\",\"双方 hiking 动机均为社交\"],\"hypotheticalComponents\":[\"双方实际共同参加 hiking\",\"双方对具体时间地点达成一致\",\"该活动用于浪漫关系推进\"],\"requiredConditions\":[\"双方均愿意将 hiking 作为共同活动\",\"具体时间地点和参与方式得到双方确认\",\"双方对活动性质有相同理解\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"B 是否愿意与 A 共同 hiking 未确认\",\"双方是否愿意把该活动用于浪漫目的未确认\"],\"missingEvidence\":[\"B 对与 A 共同 hiking 的明确意愿\",\"具体活动安排\",\"双方对活动浪漫性质的共同理解\"],\"clarificationQuestions\":[\"B 是否愿意与 A 一起 hiking？\",\"双方是否把 hiking 视为可共同参加的活动？\",\"若作为浪漫场景，双方是否都接受该活动性质？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"CLARIFICATION_ONLY\",\"relationshipPurpose\":\"澄清 A 对伴侣 photography 偏好与 B 是否具备或参与 photography 之间的信息缺口\",\"scenarioDescription\":\"在假设场景中，可先仅就 photography 相关信息进行澄清：A 表达过偏好伴侣具备 photography，但当前没有 B 是否具备、参与或喜欢 photography 的证据。该场景不假设 B 满足 A 的偏好，也不把澄清机会写成偏好满足。\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[],\"supportedComponents\":[\"A 表达了对伴侣 photography 的偏好\"],\"hypotheticalComponents\":[\"B 可能具备或参与 photography\",\"双方可能讨论 photography\"],\"requiredConditions\":[\"获得 B 关于 photography 的真实信息\",\"双方愿意讨论该话题\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"B 是否愿意讨论 photography 未确认\",\"B 是否具备或参与 photography 未确认\"],\"missingEvidence\":[\"B 是否具备 photography 相关能力、经历或兴趣\",\"B 是否愿意讨论该偏好\"],\"clarificationQuestions\":[\"B 是否具备或参与 photography？\",\"B 是否愿意讨论 photography 相关话题？\"],\"scenarioStatus\":\"UNRESOLVED\"},{\"scenarioId\":\"S3\",\"scenarioType\":\"CONVERSATION_OPPORTUNITY\",\"relationshipPurpose\":\"在双方各有浪漫目标的前提下，仅探索是否存在澄清彼此意图的对话机会\",\"scenarioDescription\":\"在假设场景中，A 与 B 可围绕各自浪漫目标进行意图澄清；当前仅确认双方各有浪漫目标，且 A 有共享意愿，B 的共享意愿未知。该场景不表示 B 的浪漫目标指向 A，也不表示双方已经形成共享意图。\",\"subjectEvidenceRefs\":[\"A3\",\"A4\"],\"counterpartEvidenceRefs\":[\"B2\",\"B3\"],\"supportedComponents\":[\"A 有浪漫目标\",\"B 有浪漫目标\",\"A 有共享意愿\",\"B 的共享意愿状态未知\"],\"hypotheticalComponents\":[\"双方愿意进行意图澄清对话\",\"双方浪漫目标可能指向彼此\",\"双方可能形成共享意图\"],\"requiredConditions\":[\"双方均愿意讨论浪漫意图\",\"B 的共享意愿状态得到确认\",\"双方目标对象得到明确说明\"],\"potentialConflicts\":[],\"unconfirmedWillingness\":[\"B 是否愿意与 A 进行浪漫意图澄清未确认\",\"B 的浪漫目标是否指向 A 未确认\",\"B 是否具有与 A 的共享意愿未确认\"],\"missingEvidence\":[\"B 的共享意愿具体内容\",\"双方浪漫目标是否指向对方\",\"双方是否愿意进行该对话\"],\"clarificationQuestions\":[\"B 的浪漫目标是否指向 A？\",\"B 是否具有与 A 的共享意愿？\",\"双方是否愿意进行浪漫意图澄清？\"],\"scenarioStatus\":\"UNRESOLVED\"}]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u04__c01-u12__ROMANTIC_MATCH",
+    "modelInputDigest": "ff854bd0e539fd82d5c166f041bace1017d9cf853cd3caf25d15f6b66adf44d7"
+  },
+  "partial": true,
+  "lane": "E4",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

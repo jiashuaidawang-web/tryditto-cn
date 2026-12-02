@@ -1,0 +1,20 @@
+{
+  "runId": "b04-e3-e4-20261202T013213Z",
+  "chain": "E1→E3→E4",
+  "labels": [
+    "E3-E1-BASED",
+    "E4-E1-BASED"
+  ],
+  "model": "hy4-flash",
+  "sourceE1Run": "b04-e1-e2-domestic-20261201T085423Z",
+  "offlineReprocess": "STRING_LIST_COERCION",
+  "noNewModelCalls": true,
+  "priorE3Reused": 11,
+  "externalModelCalls": 38,
+  "sourceUnchanged": true,
+  "cohortHashUnchanged": true,
+  "winnerDeclared": false,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

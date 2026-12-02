@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E4",
+    "httpStatus": 200,
+    "elapsedMs": 8200.050286017358,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 4436,
+      "outputTokens": 1640,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\n  \"reviews\": [\n    {\n      \"reviewId\": \"R1\",\n      \"targetHypothesisId\": \"A_TO_B__COMPATIBILITY__3\",\n      \"targetScenarioId\": \"S2\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"SCOPE_OVEREXTENSION\",\n      \"affectedDirection\": \"A_TO_B\",\n      \"affectedScope\": \"shared intention\",\n      \"supportingEvidenceRefs\": [\n        \"A3\",\n        \"B4\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": \"A3与B4是否指向同一对象或情境\",\n      \"rationale\": \"场景已指出对象未明，冲突应限于同一情境假设。\",\n      \"proposedRevision\": \"仅在同对象同情境假设下为CONFLICT\"\n    },\n    {\n      \"reviewId\": \"R2\",\n      \"targetHypothesisId\": \"B_TO_A__COMPATIBILITY__3\",\n      \"targetScenarioId\": \"S2\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"SCOPE_OVEREXTENSION\",\n      \"affectedDirection\": \"B_TO_A\",\n      \"affectedScope\": \"shared intention\",\n      \"supportingEvidenceRefs\": [\n        \"B4\",\n        \"A3\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": \"B4与A3是否指向同一对象或情境\",\n      \"rationale\": \"不能从状态相反直接推出针对彼此的冲突。\",\n      \"proposedRevision\": \"仅在同对象同情境假设下为CONFLICT\"\n    },\n    {\n      \"reviewId\": \"R3\",\n      \"targetHypothesisId\": \"A_TO_B__SHARED_POSSIBILITY__4\",\n      \"targetScenarioId\": null,\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"ACTIVITY_INTENTION_SCOPE\",\n      \"affectedDirection\": \"A_TO_B\",\n      \"affectedScope\": \"games activity intention\",\n      \"supportingEvidenceRefs\": [\n        \"A4\",\n        \"B5\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": \"A4拒绝与B5愿意是否针对共同games活动\",\n      \"rationale\": \"games意向相反只支持具体活动层面的条件性冲突。\",\n      \"proposedRevision\": \"限于共同games活动假设下为CONFLICT\"\n    },\n    {\n      \"reviewId\": \"R4\",\n      \"targetHypothesisId\": \"B_TO_A__SHARED_POSSIBILITY__4\",\n      \"targetScenarioId\": null,\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"ACTIVITY_INTENTION_SCOPE\",\n      \"affectedDirection\": \"B_TO_A\",\n      \"affectedScope\": \"games activity intention\",\n      \"supportingEvidenceRefs\": [\n        \"B5\",\n        \"A4\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": \"B5愿意与A4拒绝是否针对共同games活动\",\n      \"rationale\": \"不能把games活动意向冲突扩展为整体关系冲突。\",\n      \"proposedRevision\": \"限于共同games活动假设下为CONFLICT\"\n    },\n    {\n      \"reviewId\": \"R5\",\n      \"targetHypothesisId\": \"A_TO_B__PREFERENCE_SATISFACTION__2\",\n      \"targetScenarioId\": \"S3\",\n      \"reviewDecision\": \"KEEP\",\n      \"issueType\": \"NO_COUNTEREXAMPLE\",\n      \"affectedDirection\": \"A_TO_B\",\n      \"affectedScope\": \"partner photography preference\",\n      \"supportingEvidenceRefs\": [\n        \"B2\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": \"A的photography活动、偏好或意愿信息\",\n      \"rationale\": \"S3仅澄清信息不足，未推翻UNKNOWN判断。\",\n      \"proposedRevision\": \"维持UNKNOWN\"\n    }\n  ],\n  \"reviewedScenarios\": [\n    {\n      \"scenarioId\": \"S2\",\n      \"scenarioType\": \"CONFLICT_RISK\",\n      \"relationshipPurpose\": \"审查 shared intention 层面的假设冲突风险\",\n      \"scenarioDescription\": \"在假设场景中，A 的 SHARED_INTENTION 为 DECLINED，B 的 SHARED_INTENTION 为 WILLING；因此关于共同意图的兼容性存在冲突风险。该场景仅用于反例审查，不表示双方真实同意或匹配发布。\",\n      \"subjectEvidenceRefs\": [\n        \"A3\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B4\"\n      ],\n      \"supportedComponents\": [\n        \"A 的 SHARED_INTENTION 为 DECLINED\",\n        \"B 的 SHARED_INTENTION 为 WILLING\"\n      ],\n      \"hypotheticalComponents\": [\n        \"若把 shared intention 作为关系推进条件，则双方状态不一致\"\n      ],\n      \"requiredConditions\": [\n        \"仅在假设推演中把 shared intention 作为兼容性审查维度\"\n      ],\n      \"potentialConflicts\": [\n        \"A3 与 B4 在 shared intention 上方向相反\"\n      ],\n      \"unconfirmedWillingness\": [\n        \"A 是否愿意与 B 建立共同意图未被支持\",\n        \"B 是否愿意与 A 建立共同意图未被支持\"\n      ],\n      \"missingEvidence\": [\n        \"A3 与 B4 所指对象是否确为同一关系或同一情境\",\n        \"双方对共同意图的具体条件说明\"\n      ],\n      \"clarificationQuestions\": [\n        \"A 拒绝的 shared intention 是否针对 B？\",\n        \"B 愿意的 shared intention 是否针对 A？\"\n      ],\n      \"scenarioStatus\": \"SUPPORTED_COMPONENTS\"\n    },\n    {\n      \"scenarioId\": \"S3\",\n      \"scenarioType\": \"CLARIFICATION_ONLY\",\n      \"relationshipPurpose\": \"澄清 B 的 photography 伴侣偏好与 A 之间是否存在可评估信息\",\n      \"scenarioDescription\": \"在假设场景中，B 被确认偏好伴侣 photography，但已授权知识没有 A 是否满足该偏好或 A 对 photography 的相关信息；因此只能作为澄清场景，不能推导偏好满足。\",\n      \"subjectEvidenceRefs\": [],\n      \"counterpartEvidenceRefs\": [\n        \"B2\"\n      ],\n      \"supportedComponents\": [\n        \"B 有对伴侣 photography 的偏好\"\n      ],\n      \"hypotheticalComponents\": [\n        \"若 A 具备或愿意参与 photography，才可能进入偏好满足评估\"\n      ],\n      \"requiredConditions\": [\n        \"需要 A 的 photography 活动、偏好或意愿信息\"\n      ],\n      \"potentialConflicts\": [],\n      \"unconfirmedWillingness\": [\n        \"A 是否愿意参与 photography 未被支持\",\n        \"B 是否希望与 A 共同进行 photography 未被支持\"\n      ],\n      \"missingEvidence\": [\n        \"A 是否满足 photography 偏好或相关活动的信息\",\n        \"B 的 photography 偏好是否指向 A 的信息\"\n      ],\n      \"clarificationQuestions\": [\n        \"A 是否有 photography 活动或偏好？\",\n        \"B 的 photography 伴侣偏好是否用于评估 A？\"\n      ],\n      \"scenarioStatus\": \"UNRESOLVED\"\n    }\n  ]\n}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "SCHEMA_FAILED",
+    "schemaDetail": "SCHEMA_FAILED:REVIEWS",
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u13__c01-u21__ROMANTIC_MATCH",
+    "modelInputDigest": "541e9764d5fced060054f9a38e5e5cb43651afaf932669561c6e771da1b9933d"
+  },
+  "partial": true,
+  "lane": "E4",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

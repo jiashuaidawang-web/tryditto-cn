@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E4",
+    "httpStatus": 200,
+    "elapsedMs": 10918.102589028422,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 4188,
+      "outputTokens": 1545,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\n  \"reviews\": [\n    {\n      \"reviewId\": \"R1\",\n      \"targetHypothesisId\": \"A_TO_B__SIMILARITY__0\",\n      \"targetScenarioId\": \"S1\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"OVER_EXTENSION\",\n      \"affectedDirection\": \"A_TO_B\",\n      \"affectedScope\": \"reading activity\",\n      \"supportingEvidenceRefs\": [\n        \"A1\",\n        \"B1\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方愿意共同阅读的明确意愿\"\n      ],\n      \"rationale\": \"阅读事实相似不等于共同活动成立。\",\n      \"proposedRevision\": \"仅限双方各自从事阅读的相似性。\"\n    },\n    {\n      \"reviewId\": \"R2\",\n      \"targetHypothesisId\": \"B_TO_A__SIMILARITY__0\",\n      \"targetScenarioId\": \"S1\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"OVER_EXTENSION\",\n      \"affectedDirection\": \"B_TO_A\",\n      \"affectedScope\": \"reading activity\",\n      \"supportingEvidenceRefs\": [\n        \"B1\",\n        \"A1\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方愿意共同阅读的明确意愿\"\n      ],\n      \"rationale\": \"不能由各自阅读推出共同安排。\",\n      \"proposedRevision\": \"仅限双方各自从事阅读的相似性。\"\n    },\n    {\n      \"reviewId\": \"R3\",\n      \"targetHypothesisId\": null,\n      \"targetScenarioId\": \"S1\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"AGE_BOUNDARY_BLOCKER\",\n      \"affectedDirection\": \"BOTH\",\n      \"affectedScope\": \"romantic shared activity\",\n      \"supportingEvidenceRefs\": [\n        \"A4\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"A 的年龄边界信息\"\n      ],\n      \"rationale\": \"浪漫共同阅读场景受未确认边界阻断。\",\n      \"proposedRevision\": \"保留为假设，需先确认A年龄边界。\"\n    },\n    {\n      \"reviewId\": \"R4\",\n      \"targetHypothesisId\": null,\n      \"targetScenarioId\": \"S2\",\n      \"reviewDecision\": \"ADD_CONDITION\",\n      \"issueType\": \"UNCONFIRMED_MUTUAL_TARGET\",\n      \"affectedDirection\": \"BOTH\",\n      \"affectedScope\": \"conversation opportunity\",\n      \"supportingEvidenceRefs\": [\n        \"A2\",\n        \"A3\",\n        \"B2\",\n        \"B3\"\n      ],\n      \"contradictionEvidenceRefs\": [],\n      \"missingEvidence\": [\n        \"双方对彼此作为对话对象的明确意愿\"\n      ],\n      \"rationale\": \"各自目标与意愿不指向彼此。\",\n      \"proposedRevision\": \"仅作澄清性对话机会，不指向彼此。\"\n    }\n  ],\n  \"reviewedScenarios\": [\n    {\n      \"scenarioId\": \"S1\",\n      \"scenarioType\": \"SHARED_ACTIVITY\",\n      \"relationshipPurpose\": \"ROMANTIC_MATCH\",\n      \"scenarioDescription\": \"假设场景中，A 与 B 围绕阅读这一共同活动进行低承诺的交流或共同阅读安排；该场景仅基于双方均被确认从事阅读活动，不代表双方愿意共同参加或已经发生互动。\",\n      \"subjectEvidenceRefs\": [\n        \"A1\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B1\"\n      ],\n      \"supportedComponents\": [\n        \"A 被确认从事阅读活动\",\n        \"B 被确认从事阅读活动\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方将阅读作为共同活动\",\n        \"双方愿意协调具体阅读相关安排\",\n        \"该活动用于浪漫关系探索\"\n      ],\n      \"requiredConditions\": [\n        \"双方均愿意把阅读作为共同活动基础\",\n        \"需要确认具体时间、形式与边界\",\n        \"需要确认 A 的年龄边界不构成阻碍\"\n      ],\n      \"potentialConflicts\": [\n        \"A4 显示 A 的年龄边界未确认，可能阻断任何浪漫场景\"\n      ],\n      \"unconfirmedWillingness\": [\n        \"A 是否愿意与 B 共同阅读\",\n        \"B 是否愿意与 A 共同阅读\",\n        \"双方是否愿意将阅读场景用于浪漫目的\"\n      ],\n      \"missingEvidence\": [\n        \"双方对共同阅读的明确意愿\",\n        \"具体活动安排\",\n        \"A 的年龄边界信息\"\n      ],\n      \"clarificationQuestions\": [\n        \"A 是否愿意把阅读作为与 B 的共同活动？\",\n        \"B 是否愿意把阅读作为与 A 的共同活动？\",\n        \"A 的年龄边界是否已满足？\"\n      ],\n      \"scenarioStatus\": \"SUPPORTED_COMPONENTS\"\n    },\n    {\n      \"scenarioId\": \"S2\",\n      \"scenarioType\": \"CONVERSATION_OPPORTUNITY\",\n      \"relationshipPurpose\": \"ROMANTIC_MATCH\",\n      \"scenarioDescription\": \"假设场景中，双方可围绕各自确认的浪漫目标和共享意愿进行澄清性对话；现有信息只支持存在对话主题，不支持双方对彼此的浪漫兴趣或真实约会意愿。\",\n      \"subjectEvidenceRefs\": [\n        \"A2\",\n        \"A3\"\n      ],\n      \"counterpartEvidenceRefs\": [\n        \"B2\",\n        \"B3\"\n      ],\n      \"supportedComponents\": [\n        \"A 有浪漫目标\",\n        \"A 有共享意愿事实\",\n        \"B 有浪漫目标\",\n        \"B 有共享意愿事实\"\n      ],\n      \"hypotheticalComponents\": [\n        \"双方愿意就浪漫目标进行对话\",\n        \"对话对象指向彼此\",\n        \"对话会推进任何具体关系结果\"\n      ],\n      \"requiredConditions\": [\n        \"双方均愿意进行该澄清对话\",\n        \"需要明确对话边界和目的\",\n        \"需要确认 A 的年龄边界不构成阻碍\"\n      ],\n      \"potentialConflicts\": [\n        \"A4 显示 A 的年龄边界未确认，可能阻断浪漫对话场景\"\n      ],\n      \"unconfirmedWillingness\": [\n        \"A 是否愿意与 B 讨论浪漫目标\",\n        \"B 是否愿意与 A 讨论浪漫目标\",\n        \"双方是否愿意把对话用于彼此关系探索\"\n      ],\n      \"missingEvidence\": [\n        \"双方对彼此作为对话对象的明确意愿\",\n        \"对话主题与边界\",\n        \"A 的年龄边界信息\"\n      ],\n      \"clarificationQuestions\": [\n        \"A 是否愿意与 B 讨论浪漫目标？\",\n        \"B 是否愿意与 A 讨论浪漫目标？\",\n        \"该对话是否仅为澄清，还是包含进一步意图？\"\n      ],\n      \"scenarioStatus\": \"EXPLORATORY\"\n    }\n  ]\n}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u15__c01-u16__ROMANTIC_MATCH",
+    "modelInputDigest": "411a20372b3d4369ecd10b3565c7690aff3f2c354bd26d03fc38cd8dbacd1079"
+  },
+  "partial": true,
+  "lane": "E4",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

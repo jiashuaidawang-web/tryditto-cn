@@ -1,0 +1,42 @@
+{
+  "response": {
+    "lane": "E3",
+    "httpStatus": 200,
+    "elapsedMs": 13087.215180043131,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 3143,
+      "outputTokens": 984,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"pairMark\":\"HYPOTHETICAL_SCENARIOS_ONLY\",\"scenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"SHARED_ACTIVITY\",\"relationshipPurpose\":\"ROMANTIC_MATCH\",\"scenarioDescription\":\"假设在一个不涉及吸烟的场景中，A 与 B 可以围绕烹饪这一共同活动进行假设性共同体验；该场景仅基于双方均被确认从事烹饪且动机为工艺，不表示双方愿意共同参加或已经达成任何匹配。\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B1\"],\"supportedComponents\":[\"A 被确认从事烹饪活动且动机为工艺\",\"B 被确认从事烹饪活动且动机为工艺\"],\"hypotheticalComponents\":[\"共同参加烹饪活动\",\"在活动中互动\",\"活动带来浪漫相关体验\"],\"requiredConditions\":[\"双方均自愿参加\",\"活动环境不涉及吸烟\",\"双方对共同活动安排达成一致\"],\"potentialConflicts\":[\"A 对吸烟有硬性边界，B 有吸烟习惯；若场景涉及吸烟或二手烟暴露，则存在冲突风险\"],\"unconfirmedWillingness\":[\"A 是否愿意与 B 共同烹饪\",\"B 是否愿意与 A 共同烹饪\",\"双方是否愿意将共同烹饪用于浪漫目的\"],\"missingEvidence\":[\"双方对共同烹饪的明确意愿\",\"具体活动时间地点与吸烟相关条件\",\"双方对浪漫场景的同意\"],\"clarificationQuestions\":[\"双方是否愿意在不涉及吸烟的环境中共同烹饪？\",\"双方是否把共同烹饪视为可探索的浪漫相关活动？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"CONFLICT_RISK\",\"relationshipPurpose\":\"ROMANTIC_MATCH\",\"scenarioDescription\":\"假设双方考虑任何可能包含吸烟或吸烟暴露的共同活动，则 A 的硬性边界与 B 的吸烟习惯构成明确冲突风险；该场景只审查假设风险，不表示双方已经发生互动或关系冲突。\",\"subjectEvidenceRefs\":[\"A2\"],\"counterpartEvidenceRefs\":[\"B2\"],\"supportedComponents\":[\"A 明确设定不接受吸烟的硬性边界\",\"B 被确认有吸烟习惯\"],\"hypotheticalComponents\":[\"双方考虑包含吸烟或吸烟暴露的活动\",\"该风险影响浪漫相关场景推进\"],\"requiredConditions\":[\"需要确认 B 是否愿意在该场景中避免吸烟或吸烟暴露\",\"需要确认 A 是否接受任何相关条件说明\"],\"potentialConflicts\":[\"A 的吸烟硬性边界与 B 的吸烟习惯直接相冲突\"],\"unconfirmedWillingness\":[\"B 是否愿意避免吸烟或吸烟暴露\",\"A 是否愿意继续讨论任何替代条件\",\"双方是否愿意澄清边界\"],\"missingEvidence\":[\"B 是否愿意或能够避免吸烟\",\"A 对避免吸烟条件下是否仍视为冲突的说明\",\"双方关于吸烟边界的沟通结果\"],\"clarificationQuestions\":[\"B 是否愿意在共同活动中完全避免吸烟和吸烟暴露？\",\"A 是否认为在完全无烟条件下该硬性边界仍被触发？\"],\"scenarioStatus\":\"BLOCKED\"},{\"scenarioId\":\"S3\",\"scenarioType\":\"CLARIFICATION_ONLY\",\"relationshipPurpose\":\"ROMANTIC_MATCH\",\"scenarioDescription\":\"假设双方先澄清恋爱目标、共享意向与吸烟边界之间的关系，再决定是否探索任何共同活动；该场景仅用于信息澄清，不表示双方已经同意推进关系或发布匹配。\",\"subjectEvidenceRefs\":[\"A2\",\"A3\",\"A4\"],\"counterpartEvidenceRefs\":[\"B2\",\"B3\",\"B4\"],\"supportedComponents\":[\"A 被确认有恋爱目标并愿意共享意向\",\"B 被确认有恋爱目标并愿意共享意向\",\"A 明确设定不接受吸烟的硬性边界\",\"B 被确认有吸烟习惯\"],\"hypotheticalComponents\":[\"双方进行澄清对话\",\"澄清结果影响是否继续探索共同活动\"],\"requiredConditions\":[\"双方愿意进行澄清对话\",\"对话中明确吸烟边界是否可协调\",\"对话中明确任何后续探索均需双方自愿\"],\"potentialConflicts\":[\"吸烟硬性边界与吸烟习惯可能使澄清无法继续推进\"],\"unconfirmedWillingness\":[\"A 是否愿意就吸烟边界进行澄清\",\"B 是否愿意就吸烟习惯进行澄清\",\"双方是否愿意在澄清后继续探索\"],\"missingEvidence\":[\"双方对吸烟边界可协调性的明确说明\",\"双方是否愿意进行澄清对话\",\"澄清后是否仍有共同活动意愿\"],\"clarificationQuestions\":[\"双方是否愿意先澄清吸烟边界？\",\"若边界不可协调，双方是否同意不推进浪漫相关场景？\"],\"scenarioStatus\":\"UNRESOLVED\"}],\"hypothesisRevisions\":[]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u07__c01-u08__ROMANTIC_MATCH",
+    "modelInputDigest": "210cc2fb94d5afbe8b32fcd3d462654a3a2fc3caa17d3f7756d57d25f98b578c",
+    "promptVersion": "b04-e3-e4-prompt-0.2"
+  },
+  "partial": true,
+  "lane": "E3",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}

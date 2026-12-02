@@ -1,0 +1,41 @@
+{
+  "response": {
+    "lane": "E4",
+    "httpStatus": 200,
+    "elapsedMs": 16035.966305003967,
+    "transport": "OK",
+    "modelRequested": "hy4-flash",
+    "modelReturned": "hy4-flash",
+    "finishReason": "stop",
+    "structure": "CHAT_MESSAGE",
+    "jsonAbility": true,
+    "usage": {
+      "inputTokens": 7666,
+      "outputTokens": 1860,
+      "reasoningTokens": 0
+    },
+    "providerReportedCost": null,
+    "rawText": "{\"reviews\":[{\"reviewId\":\"R1\",\"targetHypothesisId\":\"A_TO_B__COMPATIBILITY__6\",\"targetScenarioId\":\"S1\",\"reviewDecision\":\"ADD_CONDITION\",\"issueType\":\"OVERCLAIM\",\"affectedDirection\":\"A_TO_B\",\"affectedScope\":\"hiking\",\"supportingEvidenceRefs\":[\"A1\",\"B1\",\"B6\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"A 对与 B 共同 hiking 的明确意愿\"],\"rationale\":\"A 参与与 B 意愿只支持组件兼容，需限定为假设活动兼容。\",\"proposedRevision\":\"限定为 hiking 组件兼容，不含真实共同活动同意。\"},{\"reviewId\":\"R2\",\"targetHypothesisId\":\"B_TO_A__COMPATIBILITY__6\",\"targetScenarioId\":\"S1\",\"reviewDecision\":\"ADD_CONDITION\",\"issueType\":\"OVERCLAIM\",\"affectedDirection\":\"B_TO_A\",\"affectedScope\":\"hiking\",\"supportingEvidenceRefs\":[\"B1\",\"B6\",\"A1\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"A 对与 B 共同 hiking 的明确意愿\"],\"rationale\":\"B 侧意愿不能推出 A 接受共同活动，需保留假设条件。\",\"proposedRevision\":\"限定为 B 侧 hiking 组件兼容，A 共同意愿未知。\"},{\"reviewId\":\"R3\",\"targetHypothesisId\":\"A_TO_B__PREFERENCE_SATISFACTION__4\",\"targetScenarioId\":\"S2\",\"reviewDecision\":\"ADD_CONDITION\",\"issueType\":\"DIRECTION_SCOPE\",\"affectedDirection\":\"A_TO_B\",\"affectedScope\":\"B 对伴侣 hiking 的偏好\",\"supportingEvidenceRefs\":[\"A1\",\"B3\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"A 对进入 B 偏好框架的回应\"],\"rationale\":\"该偏好满足仅从 B 视角对齐 A 活动事实，不能写成 A 同意。\",\"proposedRevision\":\"限定为 B 侧软偏好与 A 活动事实的组件对齐。\"},{\"reviewId\":\"R4\",\"targetHypothesisId\":\"B_TO_A__PREFERENCE_SATISFACTION__4\",\"targetScenarioId\":\"S2\",\"reviewDecision\":\"KEEP\",\"issueType\":\"NO_CHANGE\",\"affectedDirection\":\"B_TO_A\",\"affectedScope\":\"B 对伴侣 hiking 的偏好\",\"supportingEvidenceRefs\":[\"B3\",\"A1\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[],\"rationale\":\"B 侧偏好与 A 参与 hiking 对应，方向限定清楚。\",\"proposedRevision\":\"保持原假设，仅作假设性组件判断。\"},{\"reviewId\":\"R5\",\"targetHypothesisId\":null,\"targetScenarioId\":\"S3\",\"reviewDecision\":\"KEEP\",\"issueType\":\"NO_CHANGE\",\"affectedDirection\":null,\"affectedScope\":\"romantic shared intention\",\"supportingEvidenceRefs\":[\"A2\",\"A3\",\"B4\",\"B5\"],\"contradictionEvidenceRefs\":[],\"missingEvidence\":[\"A 指向 B 的共同意图\"],\"rationale\":\"澄清场景正确阻止 B 侧共同意图复制为 A 侧同意。\",\"proposedRevision\":\"保持澄清状态，不推断关系成立。\"}],\"reviewedScenarios\":[{\"scenarioId\":\"S1\",\"scenarioType\":\"SHARED_ACTIVITY\",\"relationshipPurpose\":\"探索双方已确认共同参与的 hiking 活动，作为假设性共同活动场景，不代表真实约会意愿或关系成立。\",\"scenarioDescription\":\"在假设场景中，A 与 B 都已知参与 hiking，且动机均为社交；B 还被确认愿意进行 hiking。因此可推演一个以 hiking 为主题的共同活动场景。A 是否愿意与 B 共同进行该活动仍未确认。\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B1\",\"B6\"],\"supportedComponents\":[\"A 参与 hiking\",\"B 参与 hiking\",\"B 愿意进行 hiking\",\"双方 hiking 动机均为社交\"],\"hypotheticalComponents\":[\"A 与 B 在同一假设场景中共同 hiking\",\"该活动被用作浪漫匹配目的下的探索性场景\"],\"requiredConditions\":[\"A 对与 B 共同 hiking 有未确认的意愿\",\"双方有可协调的时间、地点和参与条件\",\"双方均理解该场景仅为假设推演而非真实同意\"],\"potentialConflicts\":[\"A 的共同参与意愿未知\",\"A3 显示 A 的共同意图对象未知，不能推断为指向 B\"],\"unconfirmedWillingness\":[\"A 是否愿意与 B 共同 hiking\",\"A 是否愿意将该活动用于浪漫匹配目的\"],\"missingEvidence\":[\"A 对与 B 共同 hiking 的明确意愿\",\"A 对共同意图对象的明确指向\",\"双方边界信息\"],\"clarificationQuestions\":[\"A 是否愿意与 B 一起 hiking？\",\"A 的共同意图是否指向 B？\",\"双方是否有任何边界或限制？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S2\",\"scenarioType\":\"PREFERENCE_ALIGNED_EXPERIENCE\",\"relationshipPurpose\":\"在假设场景中，将 B 对伴侣 hiking 的偏好与 A 已参与 hiking 的事实进行对齐，仅表示组件层面的偏好匹配，不表示关系成立。\",\"scenarioDescription\":\"在假设场景中，B 被确认偏好伴侣 hiking，而 A 被确认参与 hiking。因此可推演一个围绕 hiking 的偏好对齐体验场景。该场景只支持 B 侧偏好与 A 侧活动事实之间的组件对应，不能推断 A 接受该偏好框架，也不能推断双方真实约会意愿。\",\"subjectEvidenceRefs\":[\"A1\"],\"counterpartEvidenceRefs\":[\"B3\"],\"supportedComponents\":[\"A 参与 hiking\",\"B 偏好伴侣 hiking\"],\"hypotheticalComponents\":[\"A 作为 B 偏好框架中的伴侣候选被假设性对齐\",\"该偏好对齐被用于浪漫匹配目的的假设推演\"],\"requiredConditions\":[\"B 的偏好仅作为软偏好理解\",\"A 是否愿意进入该偏好框架需另行确认\",\"不得将 B 的偏好解释为 A 的真实同意或真实意愿\"],\"potentialConflicts\":[\"A 未表达对伴侣 hiking 或相关偏好的接受情况\",\"A3 显示 A 的共同意图对象未知\"],\"unconfirmedWillingness\":[\"A 是否愿意被纳入 B 的伴侣偏好场景\",\"A 是否愿意与 B 进行相关互动\"],\"missingEvidence\":[\"A 对 B 偏好的回应\",\"A 对伴侣活动偏好的表达\",\"A 指向 B 的共同意图信息\"],\"clarificationQuestions\":[\"A 是否愿意参与一个以 hiking 为偏好的伴侣场景？\",\"A 是否对 B 的 hiking 偏好有回应？\",\"A 的共同意图对象是否为 B？\"],\"scenarioStatus\":\"SUPPORTED_COMPONENTS\"},{\"scenarioId\":\"S3\",\"scenarioType\":\"CLARIFICATION_ONLY\",\"relationshipPurpose\":\"审查浪漫共同意图相关证据是否足以支持假设性关系成立判断。\",\"scenarioDescription\":\"在假设场景中，A 有浪漫目标但共同意图对象未知；B 有浪漫目标、愿意的共同意图以及 hiking 和 photography 的活动意愿。由于缺少 A 指向 B 的共同意图信息，本场景只能作为澄清场景，不能支持双方浪漫关系成立。\",\"subjectEvidenceRefs\":[\"A2\",\"A3\"],\"counterpartEvidenceRefs\":[\"B4\",\"B5\",\"B6\",\"B7\"],\"supportedComponents\":[\"A 有浪漫目标\",\"A 的共同意图对象未知\",\"B 有浪漫目标\",\"B 有愿意的共同意图\",\"B 愿意进行 hiking\",\"B 愿意进行 photography\"],\"hypotheticalComponents\":[\"将 A 与 B 的浪漫目标放入同一假设性澄清场景\"],\"requiredConditions\":[\"需要 A 明确表达共同意图对象为 B\",\"需要确认 A 是否愿意与 B 进行具体活动或关系探索\",\"需要双方边界信息\"],\"potentialConflicts\":[\"A3 中 A 的共同意图对象为 UNKNOWN，不能推断为 B\",\"B5 是 B 侧信息，不能复制为 A 侧同意或共同意图\"],\"unconfirmedWillingness\":[\"A 是否愿意与 B 建立浪漫共同意图\",\"A 是否愿意参与 B 提出或偏好的活动场景\"],\"missingEvidence\":[\"A 指向 B 的共同意图\",\"A 对 B 的明确活动意愿\",\"双方边界信息\"],\"clarificationQuestions\":[\"A 的浪漫共同意图对象是否为 B？\",\"A 是否愿意与 B 进行 hiking 或其他活动？\",\"双方是否有边界或限制需要说明？\"],\"scenarioStatus\":\"UNRESOLVED\"}]}",
+    "reasoningContent": "",
+    "contentStatus": "PRESENT",
+    "errorBody": null,
+    "schemaStatus": "PARSED",
+    "schemaDetail": null,
+    "temperature": 0,
+    "maxTokens": 4096,
+    "thinkingRequest": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "thinking": "DISABLED_FOR_CONTENT_UNDER_CLAUDE_COMPARABLE_MAX_TOKENS",
+    "fatalStop": null,
+    "identityStatus": "PROVIDER_DECLARED/BACKEND_UNVERIFIED",
+    "publishesMatch": false,
+    "finalRecommendation": false,
+    "effectiveRecommendation": false,
+    "pairId": "c01-u11__c01-u36__ROMANTIC_MATCH",
+    "modelInputDigest": "789f7c8f9fdabe8d4c28550e9dab809de8ecdf2db7ede29a7dbad889236d35c8"
+  },
+  "partial": true,
+  "lane": "E4",
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "effectiveRecommendation": false
+}
