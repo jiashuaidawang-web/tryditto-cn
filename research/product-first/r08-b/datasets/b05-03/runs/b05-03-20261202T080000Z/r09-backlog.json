@@ -1,0 +1,23 @@
+{
+  "backlog": [
+    "full sparse graph solve at 10k+",
+    "connected-component decomposition",
+    "forcibly terminable solver runtime",
+    "multi-purpose edge identity + shared capacity",
+    "capacity>1 / b-matching constraints",
+    "production bidirectional eligibility/auth",
+    "complete candidate/decision history storage",
+    "full graph and event replay",
+    "DB transactions and concurrency",
+    "outbox / event delivery",
+    "training-purpose auth and deletion audits",
+    "dynamic funnel budgets",
+    "real place/feasibility tools"
+  ],
+  "fromStages": [
+    "B05-02",
+    "B05-03"
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

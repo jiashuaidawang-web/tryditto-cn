@@ -1,0 +1,11 @@
+{
+  "matchCount": 23,
+  "eventCount": 108,
+  "feedbackCount": 4,
+  "incompleteLinks": [],
+  "complete": true,
+  "distinguishesDecisionTimeVsEventTime": true,
+  "noFabricatedExposureForUnselected": true,
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

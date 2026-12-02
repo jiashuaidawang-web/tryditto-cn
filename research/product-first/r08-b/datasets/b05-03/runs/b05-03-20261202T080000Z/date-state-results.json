@@ -1,0 +1,215 @@
+{
+  "rows": [
+    {
+      "matchId": "match3__p00100_00000__p00100_00036__ROMANTIC_MATCH",
+      "date_state": "DATE_COMPLETED",
+      "planVersion": 1,
+      "confirmA": true,
+      "confirmB": true,
+      "occurrence": {
+        "reports": {
+          "p00100_00000": true,
+          "p00100_00036": true
+        },
+        "occurred": true,
+        "consistent": true
+      }
+    },
+    {
+      "matchId": "match3__p00100_00002__p00100_00052__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00003__p00100_00065__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00004__p00100_00071__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00005__p00100_00029__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00008__p00100_00043__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00009__p00100_00044__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00011__p00100_00041__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00012__p00100_00053__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00006__p00100_00057__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00007__p00100_00026__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00010__p00100_00034__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00014__p00100_00025__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00015__p00100_00083__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00016__p00100_00037__ROMANTIC_MATCH",
+      "date_state": "DATE_CONFIRMED",
+      "planVersion": 2,
+      "confirmA": true,
+      "confirmB": true,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00017__p00100_00093__ROMANTIC_MATCH",
+      "date_state": "CANCELLED",
+      "planVersion": 1,
+      "confirmA": true,
+      "confirmB": true,
+      "occurrence": {
+        "occurred": false,
+        "cancelActor": "p00100_00017",
+        "cancelReason": "TIME_FEASIBILITY",
+        "reschedule": false
+      }
+    },
+    {
+      "matchId": "match3__p00100_00018__p00100_00082__ROMANTIC_MATCH",
+      "date_state": "OCCURRENCE_UNCONFIRMED",
+      "planVersion": 1,
+      "confirmA": true,
+      "confirmB": true,
+      "occurrence": {
+        "reports": {
+          "p00100_00018": true,
+          "p00100_00082": false
+        },
+        "consistent": false
+      }
+    },
+    {
+      "matchId": "match3__p00100_00020__p00100_00024__ROMANTIC_MATCH",
+      "date_state": "DATE_COMPLETED",
+      "planVersion": 1,
+      "confirmA": true,
+      "confirmB": true,
+      "occurrence": {
+        "reports": {
+          "p00100_00020": true,
+          "p00100_00024": true
+        },
+        "occurred": true,
+        "consistent": true
+      }
+    },
+    {
+      "matchId": "empty3__b05-03__extra_05",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00021__p00100_00068__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00023__p00100_00027__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00028__p00100_00070__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    },
+    {
+      "matchId": "match3__p00100_00030__p00100_00059__ROMANTIC_MATCH",
+      "date_state": "NOT_PROPOSED",
+      "planVersion": 0,
+      "confirmA": false,
+      "confirmB": false,
+      "occurrence": null
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

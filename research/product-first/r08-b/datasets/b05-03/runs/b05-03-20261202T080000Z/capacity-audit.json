@@ -1,0 +1,466 @@
+{
+  "snapshot": {
+    "capacity": 1,
+    "reserved": {
+      "extra_00": null,
+      "extra_01": null,
+      "extra_02": null,
+      "extra_03": null,
+      "extra_04": null,
+      "extra_05": null,
+      "p00100_00000": null,
+      "p00100_00002": null,
+      "p00100_00003": null,
+      "p00100_00004": null,
+      "p00100_00005": null,
+      "p00100_00006": "rsv__match3__p00100_00006__p00100_00057__ROMANTIC_MATCH",
+      "p00100_00007": null,
+      "p00100_00008": "rsv__match3__p00100_00008__p00100_00043__ROMANTIC_MATCH",
+      "p00100_00009": "rsv__match3__p00100_00009__p00100_00044__ROMANTIC_MATCH",
+      "p00100_00010": null,
+      "p00100_00011": null,
+      "p00100_00012": null,
+      "p00100_00026": null,
+      "p00100_00029": null,
+      "p00100_00034": null,
+      "p00100_00036": null,
+      "p00100_00041": null,
+      "p00100_00043": "rsv__match3__p00100_00008__p00100_00043__ROMANTIC_MATCH",
+      "p00100_00044": "rsv__match3__p00100_00009__p00100_00044__ROMANTIC_MATCH",
+      "p00100_00052": null,
+      "p00100_00053": null,
+      "p00100_00057": "rsv__match3__p00100_00006__p00100_00057__ROMANTIC_MATCH",
+      "p00100_00065": null,
+      "p00100_00071": null,
+      "p00100_00014": null,
+      "p00100_00025": null,
+      "p00100_00015": null,
+      "p00100_00083": null,
+      "p00100_00016": null,
+      "p00100_00037": null,
+      "p00100_00017": null,
+      "p00100_00093": null,
+      "p00100_00018": null,
+      "p00100_00082": null,
+      "p00100_00020": null,
+      "p00100_00024": null,
+      "p00100_00021": null,
+      "p00100_00068": null,
+      "p00100_00023": "rsv__match3__p00100_00023__p00100_00027__ROMANTIC_MATCH",
+      "p00100_00027": "rsv__match3__p00100_00023__p00100_00027__ROMANTIC_MATCH",
+      "p00100_00028": "rsv__match3__p00100_00028__p00100_00070__ROMANTIC_MATCH",
+      "p00100_00070": "rsv__match3__p00100_00028__p00100_00070__ROMANTIC_MATCH",
+      "p00100_00030": "rsv__match3__p00100_00030__p00100_00059__ROMANTIC_MATCH",
+      "p00100_00059": "rsv__match3__p00100_00030__p00100_00059__ROMANTIC_MATCH"
+    },
+    "versions": {
+      "extra_00": 0,
+      "extra_01": 0,
+      "extra_02": 0,
+      "extra_03": 0,
+      "extra_04": 0,
+      "extra_05": 0,
+      "p00100_00000": 2,
+      "p00100_00002": 2,
+      "p00100_00003": 2,
+      "p00100_00004": 2,
+      "p00100_00005": 2,
+      "p00100_00006": 1,
+      "p00100_00007": 2,
+      "p00100_00008": 2,
+      "p00100_00009": 1,
+      "p00100_00010": 2,
+      "p00100_00011": 2,
+      "p00100_00012": 2,
+      "p00100_00026": 2,
+      "p00100_00029": 2,
+      "p00100_00034": 2,
+      "p00100_00036": 2,
+      "p00100_00041": 2,
+      "p00100_00043": 2,
+      "p00100_00044": 1,
+      "p00100_00052": 2,
+      "p00100_00053": 2,
+      "p00100_00057": 1,
+      "p00100_00065": 2,
+      "p00100_00071": 2,
+      "p00100_00014": 2,
+      "p00100_00025": 2,
+      "p00100_00015": 2,
+      "p00100_00083": 2,
+      "p00100_00016": 2,
+      "p00100_00037": 2,
+      "p00100_00017": 2,
+      "p00100_00093": 2,
+      "p00100_00018": 2,
+      "p00100_00082": 2,
+      "p00100_00020": 2,
+      "p00100_00024": 2,
+      "p00100_00021": 2,
+      "p00100_00068": 2,
+      "p00100_00023": 1,
+      "p00100_00027": 1,
+      "p00100_00028": 1,
+      "p00100_00070": 1,
+      "p00100_00030": 1,
+      "p00100_00059": 1
+    }
+  },
+  "history": [
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00000__p00100_00036__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00000",
+        "p00100_00036"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RELEASE",
+      "reservationId": "rsv__match3__p00100_00000__p00100_00036__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00000",
+        "p00100_00036"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00002__p00100_00052__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00002",
+        "p00100_00052"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RELEASE",
+      "reservationId": "rsv__match3__p00100_00002__p00100_00052__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00002",
+        "p00100_00052"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00003__p00100_00065__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00003",
+        "p00100_00065"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RELEASE",
+      "reservationId": "rsv__match3__p00100_00003__p00100_00065__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00003",
+        "p00100_00065"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00004__p00100_00071__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00004",
+        "p00100_00071"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RELEASE",
+      "reservationId": "rsv__match3__p00100_00004__p00100_00071__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00004",
+        "p00100_00071"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00005__p00100_00029__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00005",
+        "p00100_00029"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RELEASE",
+      "reservationId": "rsv__match3__p00100_00005__p00100_00029__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00005",
+        "p00100_00029"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00008__p00100_00043__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00008",
+        "p00100_00043"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00008__p00100_00043__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00008",
+        "p00100_00043"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00009__p00100_00044__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00009",
+        "p00100_00044"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00011__p00100_00041__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00011",
+        "p00100_00041"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RELEASE",
+      "reservationId": "rsv__match3__p00100_00011__p00100_00041__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00011",
+        "p00100_00041"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00012__p00100_00053__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00012",
+        "p00100_00053"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RELEASE",
+      "reservationId": "rsv__match3__p00100_00012__p00100_00053__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00012",
+        "p00100_00053"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00006__p00100_00057__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00006",
+        "p00100_00057"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00007__p00100_00026__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00007",
+        "p00100_00026"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RELEASE",
+      "reservationId": "rsv__match3__p00100_00007__p00100_00026__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00007",
+        "p00100_00026"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00010__p00100_00034__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00010",
+        "p00100_00034"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RELEASE",
+      "reservationId": "rsv__match3__p00100_00010__p00100_00034__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00010",
+        "p00100_00034"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00014__p00100_00025__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00014",
+        "p00100_00025"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RELEASE",
+      "reservationId": "rsv__match3__p00100_00014__p00100_00025__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00014",
+        "p00100_00025"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00015__p00100_00083__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00015",
+        "p00100_00083"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RELEASE",
+      "reservationId": "rsv__match3__p00100_00015__p00100_00083__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00015",
+        "p00100_00083"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00016__p00100_00037__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00016",
+        "p00100_00037"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RELEASE",
+      "reservationId": "rsv__match3__p00100_00016__p00100_00037__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00016",
+        "p00100_00037"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00017__p00100_00093__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00017",
+        "p00100_00093"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RELEASE",
+      "reservationId": "rsv__match3__p00100_00017__p00100_00093__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00017",
+        "p00100_00093"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00018__p00100_00082__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00018",
+        "p00100_00082"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RELEASE",
+      "reservationId": "rsv__match3__p00100_00018__p00100_00082__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00018",
+        "p00100_00082"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00020__p00100_00024__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00020",
+        "p00100_00024"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RELEASE",
+      "reservationId": "rsv__match3__p00100_00020__p00100_00024__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00020",
+        "p00100_00024"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00021__p00100_00068__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00021",
+        "p00100_00068"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RELEASE",
+      "reservationId": "rsv__match3__p00100_00021__p00100_00068__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00021",
+        "p00100_00068"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00023__p00100_00027__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00023",
+        "p00100_00027"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00028__p00100_00070__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00028",
+        "p00100_00070"
+      ],
+      "ok": true
+    },
+    {
+      "op": "RESERVE",
+      "reservationId": "rsv__match3__p00100_00030__p00100_00059__ROMANTIC_MATCH",
+      "userIds": [
+        "p00100_00030",
+        "p00100_00059"
+      ],
+      "ok": true
+    }
+  ],
+  "violations": [],
+  "note": "Research in-memory ledger; not production transaction proof",
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

@@ -1,0 +1,33 @@
+{
+  "runId": "b05-03-20261202T080000Z",
+  "externalModelCalls": 0,
+  "flowCount": 27,
+  "eventCount": 108,
+  "feedbackCount": 4,
+  "safetyAllZeroPass": true,
+  "replayInvariantHold": true,
+  "lineageComplete": true,
+  "usableAsTrainingData": false,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "artifacts": [
+    "b06-input-contract.json",
+    "capacity-audit.json",
+    "concurrency-and-idempotency-audit.json",
+    "date-feasibility-results.json",
+    "date-opportunities.json",
+    "date-state-results.json",
+    "delivery-gate-results.json",
+    "event-ledger.json",
+    "event-lineage-audit.json",
+    "event-replay-results.json",
+    "experiment-protocol.json",
+    "feedback-event-records.json",
+    "frozen-flow-fixtures.json",
+    "invitation-state-results.json",
+    "manifest.json",
+    "r09-backlog.json",
+    "safety-verifier.json",
+    "source-decision-reconciliation.json"
+  ]
+}

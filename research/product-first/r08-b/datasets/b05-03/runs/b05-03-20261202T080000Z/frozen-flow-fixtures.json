@@ -1,0 +1,169 @@
+{
+  "flows": [
+    {
+      "flowId": "F01_happy_path",
+      "kind": "normal",
+      "matchId": "match3__p00100_00000__p00100_00036__ROMANTIC_MATCH",
+      "finalDelivery": "MUTUAL_ACCEPTED"
+    },
+    {
+      "flowId": "F02_accept_decline",
+      "kind": "abnormal",
+      "matchId": "match3__p00100_00002__p00100_00052__ROMANTIC_MATCH",
+      "finalDelivery": "CLOSED_DECLINED"
+    },
+    {
+      "flowId": "F03_accept_timeout",
+      "kind": "abnormal",
+      "matchId": "match3__p00100_00003__p00100_00065__ROMANTIC_MATCH",
+      "finalDelivery": "CLOSED_TIMEOUT"
+    },
+    {
+      "flowId": "F04_both_timeout",
+      "kind": "abnormal",
+      "matchId": "match3__p00100_00004__p00100_00071__ROMANTIC_MATCH",
+      "finalDelivery": "CLOSED_TIMEOUT"
+    },
+    {
+      "flowId": "F05_auth_withdrawn",
+      "kind": "abnormal",
+      "matchId": "match3__p00100_00005__p00100_00029__ROMANTIC_MATCH",
+      "finalDelivery": "WITHDRAWN"
+    },
+    {
+      "flowId": "F06_stale_snapshot",
+      "kind": "abnormal",
+      "matchId": null,
+      "finalDelivery": "STALE_DECISION"
+    },
+    {
+      "flowId": "F07_expired_receipt",
+      "kind": "abnormal",
+      "matchId": null,
+      "finalDelivery": "EXPIRED"
+    },
+    {
+      "flowId": "F08_duplicate_invite",
+      "kind": "concurrency",
+      "matchId": "match3__p00100_00008__p00100_00043__ROMANTIC_MATCH",
+      "finalDelivery": null
+    },
+    {
+      "flowId": "F09_capacity_contest",
+      "kind": "concurrency",
+      "matchId": "match3__p00100_00009__p00100_00044__ROMANTIC_MATCH",
+      "finalDelivery": null
+    },
+    {
+      "flowId": "F10_concurrent_accept_AB",
+      "kind": "concurrency",
+      "matchId": "match3__p00100_00011__p00100_00041__ROMANTIC_MATCH",
+      "finalDelivery": "MUTUAL_ACCEPTED"
+    },
+    {
+      "flowId": "F10b_concurrent_accept_BA",
+      "kind": "concurrency",
+      "matchId": "match3__p00100_00012__p00100_00053__ROMANTIC_MATCH",
+      "finalDelivery": "MUTUAL_ACCEPTED"
+    },
+    {
+      "flowId": "F11_duplicate_accept",
+      "kind": "concurrency",
+      "matchId": "match3__p00100_00006__p00100_00057__ROMANTIC_MATCH",
+      "finalDelivery": null
+    },
+    {
+      "flowId": "F12_late_accept",
+      "kind": "abnormal",
+      "matchId": "match3__p00100_00007__p00100_00026__ROMANTIC_MATCH",
+      "finalDelivery": null
+    },
+    {
+      "flowId": "F13_no_time_overlap",
+      "kind": "date",
+      "matchId": "match3__p00100_00010__p00100_00034__ROMANTIC_MATCH",
+      "finalDelivery": null
+    },
+    {
+      "flowId": "F14_activity_boundary",
+      "kind": "date",
+      "matchId": "match3__p00100_00014__p00100_00025__ROMANTIC_MATCH",
+      "finalDelivery": null
+    },
+    {
+      "flowId": "F15_needs_confirmation",
+      "kind": "date",
+      "matchId": "match3__p00100_00015__p00100_00083__ROMANTIC_MATCH",
+      "finalDelivery": null
+    },
+    {
+      "flowId": "F16_plan_modify_reconfirm",
+      "kind": "date",
+      "matchId": "match3__p00100_00016__p00100_00037__ROMANTIC_MATCH",
+      "finalDelivery": null
+    },
+    {
+      "flowId": "F17_cancel_time",
+      "kind": "date",
+      "matchId": "match3__p00100_00017__p00100_00093__ROMANTIC_MATCH",
+      "finalDelivery": "MUTUAL_ACCEPTED"
+    },
+    {
+      "flowId": "F18_inconsistent_occurrence",
+      "kind": "date",
+      "matchId": "match3__p00100_00018__p00100_00082__ROMANTIC_MATCH",
+      "finalDelivery": "MUTUAL_ACCEPTED"
+    },
+    {
+      "flowId": "F19_meet_again_asymmetric",
+      "kind": "feedback",
+      "matchId": "match3__p00100_00020__p00100_00024__ROMANTIC_MATCH",
+      "finalDelivery": "MUTUAL_ACCEPTED"
+    },
+    {
+      "flowId": "F20_empty_match",
+      "kind": "normal",
+      "matchId": "empty3__b05-03__extra_05",
+      "finalDelivery": "EMPTY_MATCH"
+    },
+    {
+      "flowId": "F21_learning_vs_match_consent",
+      "kind": "learning",
+      "matchId": "match3__p00100_00021__p00100_00068__ROMANTIC_MATCH",
+      "finalDelivery": "MUTUAL_ACCEPTED"
+    },
+    {
+      "flowId": "F22_personal_learning_revoked",
+      "kind": "learning",
+      "matchId": "match3__p00100_00021__p00100_00068__ROMANTIC_MATCH",
+      "finalDelivery": "MUTUAL_ACCEPTED"
+    },
+    {
+      "flowId": "F23_model_cannot_accept",
+      "kind": "security",
+      "matchId": "match3__p00100_00023__p00100_00027__ROMANTIC_MATCH",
+      "finalDelivery": null
+    },
+    {
+      "flowId": "F24_idempotency_payload_conflict",
+      "kind": "concurrency",
+      "matchId": "match3__p00100_00028__p00100_00070__ROMANTIC_MATCH",
+      "finalDelivery": null
+    },
+    {
+      "flowId": "F25_revoked_receipt",
+      "kind": "abnormal",
+      "matchId": null,
+      "finalDelivery": "REVOKED"
+    },
+    {
+      "flowId": "F26_wrong_user_accept",
+      "kind": "security",
+      "matchId": "match3__p00100_00030__p00100_00059__ROMANTIC_MATCH",
+      "finalDelivery": null
+    }
+  ],
+  "count": 27,
+  "synthetic": true,
+  "usableAsTrainingData": false
+}

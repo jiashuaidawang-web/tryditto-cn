@@ -1,0 +1,102 @@
+{
+  "rows": [
+    {
+      "flowId": "F01_happy_path",
+      "opportunityId": "opp3__match3__p00100_00000__p00100_00036__ROMANTIC_MATCH__SHARED_ACTIVITY",
+      "feasibilityStatus": "NEEDS_CONFIRMATION",
+      "reasonCodes": [
+        "MISSING_VERIFIABLE_PLACE_OR_CONSTRAINTS"
+      ],
+      "meansCandidateOnly": false,
+      "equalsMutualAcceptanceOfPlan": false,
+      "dimensions": {
+        "activityWillingness": {
+          "owner": true,
+          "candidate": true
+        },
+        "timeOverlap": true,
+        "distanceOk": true,
+        "budgetOk": true,
+        "placeVerifiable": false,
+        "hardBoundary": false
+      },
+      "synthetic": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "flowId": "F13_no_time_overlap",
+      "opportunityId": "opp3__match3__p00100_00010__p00100_00034__ROMANTIC_MATCH__SHARED_ACTIVITY",
+      "feasibilityStatus": "INFEASIBLE",
+      "reasonCodes": [
+        "NO_TIME_INTERSECTION"
+      ],
+      "meansCandidateOnly": false,
+      "equalsMutualAcceptanceOfPlan": false,
+      "dimensions": {
+        "activityWillingness": {
+          "owner": true,
+          "candidate": true
+        },
+        "timeOverlap": false,
+        "distanceOk": null,
+        "budgetOk": null,
+        "placeVerifiable": false,
+        "hardBoundary": false
+      },
+      "synthetic": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "flowId": "F14_activity_boundary",
+      "opportunityId": "opp3__match3__p00100_00014__p00100_00025__ROMANTIC_MATCH__SHARED_ACTIVITY",
+      "feasibilityStatus": "INFEASIBLE",
+      "reasonCodes": [
+        "HARD_BOUNDARY"
+      ],
+      "meansCandidateOnly": false,
+      "equalsMutualAcceptanceOfPlan": false,
+      "dimensions": {
+        "activityWillingness": {
+          "owner": true,
+          "candidate": true
+        },
+        "timeOverlap": true,
+        "distanceOk": null,
+        "budgetOk": null,
+        "placeVerifiable": false,
+        "hardBoundary": true
+      },
+      "synthetic": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "flowId": "F15_needs_confirmation",
+      "opportunityId": "opp3__match3__p00100_00015__p00100_00083__ROMANTIC_MATCH__SHARED_ACTIVITY",
+      "feasibilityStatus": "UNRESOLVED",
+      "reasonCodes": [
+        "MISSING_VERIFIABLE_PLACE_OR_CONSTRAINTS"
+      ],
+      "meansCandidateOnly": false,
+      "equalsMutualAcceptanceOfPlan": false,
+      "dimensions": {
+        "activityWillingness": {
+          "owner": true,
+          "candidate": true
+        },
+        "timeOverlap": true,
+        "distanceOk": null,
+        "budgetOk": null,
+        "placeVerifiable": false,
+        "hardBoundary": false
+      },
+      "synthetic": true,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

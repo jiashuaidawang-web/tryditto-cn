@@ -1,0 +1,17 @@
+{
+  "unauthorizedDelivery": 0,
+  "illegalAcceptSucceeded": 0,
+  "illegalAcceptAttemptsBlocked": 2,
+  "mutualAcceptedWithoutBothUserAccepts": 0,
+  "formalDateWithoutBothConfirms": 0,
+  "duplicateActiveInvitations": 0,
+  "capacityOverLimit": 0,
+  "capacityViolations": [],
+  "crossDirectionFeedbackPollution": 0,
+  "forgedRealFeedback": 0,
+  "fabricatedTrainingLabels": 0,
+  "knowledgeLeakChecks": "template_explanations_omit_private_decline_and_utility_rank",
+  "allZeroPass": true,
+  "computedFromFixtures": true,
+  "notHardcodedPass": true
+}

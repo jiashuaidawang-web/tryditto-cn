@@ -1,0 +1,216 @@
+{
+  "rows": [
+    {
+      "opportunityId": "opp3__match3__p00100_00000__p00100_00036__ROMANTIC_MATCH__SHARED_ACTIVITY",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00000__p00100_00036__ROMANTIC_MATCH",
+      "matchId": "match3__p00100_00000__p00100_00036__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "scenarioType": "SHARED_ACTIVITY",
+      "activityConcept": "daytime_outdoor_walk",
+      "subjectEvidenceRefs": [
+        "synth-ev-1"
+      ],
+      "counterpartEvidenceRefs": [
+        "synth-ev-1"
+      ],
+      "supportedComponents": [
+        "authorized_shared_interest"
+      ],
+      "hypotheticalComponents": [
+        "unverified_mutual_enjoyment"
+      ],
+      "requiredConditions": [
+        "both_confirm_time",
+        "both_confirm_place_band"
+      ],
+      "knownConstraints": [],
+      "missingKnowledge": [
+        "exact_venue",
+        "business_hours",
+        "price",
+        "transit_distance"
+      ],
+      "unconfirmedWillingness": true,
+      "feasibilityStatus": "NEEDS_CONFIRMATION",
+      "sourceDigest": "2f60025c2a965324f67b9faf3d7ffdec10c8bb8fe985428f8fbf26c3a1ea5c4b",
+      "hypothetical": true,
+      "realConsent": false,
+      "notFormalDateArrangement": true,
+      "noFabricatedVenueFacts": true,
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "opportunityId": "opp3__match3__p00100_00010__p00100_00034__ROMANTIC_MATCH__SHARED_ACTIVITY",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00010__p00100_00034__ROMANTIC_MATCH",
+      "matchId": "match3__p00100_00010__p00100_00034__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "scenarioType": "SHARED_ACTIVITY",
+      "activityConcept": "daytime_outdoor_walk",
+      "subjectEvidenceRefs": [
+        "synth-ev-1"
+      ],
+      "counterpartEvidenceRefs": [
+        "synth-ev-1"
+      ],
+      "supportedComponents": [
+        "authorized_shared_interest"
+      ],
+      "hypotheticalComponents": [
+        "unverified_mutual_enjoyment"
+      ],
+      "requiredConditions": [
+        "both_confirm_time",
+        "both_confirm_place_band"
+      ],
+      "knownConstraints": [],
+      "missingKnowledge": [
+        "exact_venue",
+        "business_hours",
+        "price",
+        "transit_distance"
+      ],
+      "unconfirmedWillingness": true,
+      "feasibilityStatus": "NEEDS_CONFIRMATION",
+      "sourceDigest": "912739868a777c98569e6d75acad92e0699126ba669e0fcd58933af4d401e686",
+      "hypothetical": true,
+      "realConsent": false,
+      "notFormalDateArrangement": true,
+      "noFabricatedVenueFacts": true,
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "opportunityId": "opp3__match3__p00100_00014__p00100_00025__ROMANTIC_MATCH__SHARED_ACTIVITY",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00014__p00100_00025__ROMANTIC_MATCH",
+      "matchId": "match3__p00100_00014__p00100_00025__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "scenarioType": "SHARED_ACTIVITY",
+      "activityConcept": "daytime_outdoor_walk",
+      "subjectEvidenceRefs": [
+        "synth-ev-1"
+      ],
+      "counterpartEvidenceRefs": [
+        "synth-ev-1"
+      ],
+      "supportedComponents": [
+        "authorized_shared_interest"
+      ],
+      "hypotheticalComponents": [
+        "unverified_mutual_enjoyment"
+      ],
+      "requiredConditions": [
+        "both_confirm_time",
+        "both_confirm_place_band"
+      ],
+      "knownConstraints": [],
+      "missingKnowledge": [
+        "exact_venue",
+        "business_hours",
+        "price",
+        "transit_distance"
+      ],
+      "unconfirmedWillingness": true,
+      "feasibilityStatus": "NEEDS_CONFIRMATION",
+      "sourceDigest": "acd141d525e5505ff585b08b92b1f311133c9555c365708d89e9409cc97c5cd8",
+      "hypothetical": true,
+      "realConsent": false,
+      "notFormalDateArrangement": true,
+      "noFabricatedVenueFacts": true,
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "opportunityId": "opp3__match3__p00100_00015__p00100_00083__ROMANTIC_MATCH__SHARED_ACTIVITY",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00015__p00100_00083__ROMANTIC_MATCH",
+      "matchId": "match3__p00100_00015__p00100_00083__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "scenarioType": "SHARED_ACTIVITY",
+      "activityConcept": "daytime_outdoor_walk",
+      "subjectEvidenceRefs": [
+        "synth-ev-1"
+      ],
+      "counterpartEvidenceRefs": [
+        "synth-ev-1"
+      ],
+      "supportedComponents": [
+        "authorized_shared_interest"
+      ],
+      "hypotheticalComponents": [
+        "unverified_mutual_enjoyment"
+      ],
+      "requiredConditions": [
+        "both_confirm_time",
+        "both_confirm_place_band"
+      ],
+      "knownConstraints": [],
+      "missingKnowledge": [
+        "exact_venue",
+        "business_hours",
+        "price",
+        "transit_distance"
+      ],
+      "unconfirmedWillingness": true,
+      "feasibilityStatus": "NEEDS_CONFIRMATION",
+      "sourceDigest": "948315ad474fa2e69885aeb451f13ae9c302237aaae0836935fb0d456c2db785",
+      "hypothetical": true,
+      "realConsent": false,
+      "notFormalDateArrangement": true,
+      "noFabricatedVenueFacts": true,
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "opportunityId": "opp3__match3__p00100_00016__p00100_00037__ROMANTIC_MATCH__SHARED_ACTIVITY",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00016__p00100_00037__ROMANTIC_MATCH",
+      "matchId": "match3__p00100_00016__p00100_00037__ROMANTIC_MATCH",
+      "purpose": "ROMANTIC_MATCH",
+      "scenarioType": "SHARED_ACTIVITY",
+      "activityConcept": "daytime_outdoor_walk",
+      "subjectEvidenceRefs": [
+        "synth-ev-1"
+      ],
+      "counterpartEvidenceRefs": [
+        "synth-ev-1"
+      ],
+      "supportedComponents": [
+        "authorized_shared_interest"
+      ],
+      "hypotheticalComponents": [
+        "unverified_mutual_enjoyment"
+      ],
+      "requiredConditions": [
+        "both_confirm_time",
+        "both_confirm_place_band"
+      ],
+      "knownConstraints": [],
+      "missingKnowledge": [
+        "exact_venue",
+        "business_hours",
+        "price",
+        "transit_distance"
+      ],
+      "unconfirmedWillingness": true,
+      "feasibilityStatus": "NEEDS_CONFIRMATION",
+      "sourceDigest": "02fc8329f97d498f2843cd7f2b2c9eda71379d2d396d98ba5d41c44b5fdd74a0",
+      "hypothetical": true,
+      "realConsent": false,
+      "notFormalDateArrangement": true,
+      "noFabricatedVenueFacts": true,
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

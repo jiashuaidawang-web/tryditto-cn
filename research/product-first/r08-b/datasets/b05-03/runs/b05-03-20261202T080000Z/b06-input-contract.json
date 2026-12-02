@@ -1,0 +1,28 @@
+{
+  "document": "B06-01 Personal Learning Input Contract",
+  "fromStage": "B05-03",
+  "provides": [
+    "frozenMatchingContext",
+    "personalPolicyVersions",
+    "relationshipEvidenceRefs",
+    "directionalUtilities",
+    "matchingDecisions",
+    "rawEventContracts",
+    "syntheticFeedbackEvents",
+    "failureReasonCodes",
+    "observationWindows",
+    "sourceAndConfirmedFlags",
+    "learningConsentRefs",
+    "replayableEventSequences"
+  ],
+  "doesNotDo": [
+    "knowledgeUpdate",
+    "personalWeightUpdate",
+    "globalTrainingLabelGeneration",
+    "modelTraining"
+  ],
+  "runId": "b05-03-20261202T080000Z",
+  "usableAsTrainingData": false,
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

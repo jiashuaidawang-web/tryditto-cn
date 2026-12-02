@@ -1,0 +1,29 @@
+{
+  "sequences": [
+    {
+      "label": "replay_AB",
+      "delivery_state": "MUTUAL_ACCEPTED",
+      "invite_a": "ACCEPTED",
+      "invite_b": "ACCEPTED",
+      "version": 4,
+      "capacityReserved": false,
+      "mutual": true,
+      "idempotentAcceptPreserved": true
+    },
+    {
+      "label": "replay_BA",
+      "delivery_state": "MUTUAL_ACCEPTED",
+      "invite_a": "ACCEPTED",
+      "invite_b": "ACCEPTED",
+      "version": 4,
+      "capacityReserved": false,
+      "mutual": true,
+      "idempotentAcceptPreserved": true
+    }
+  ],
+  "concurrentOrderInvariantHold": true,
+  "note": "Intermediate order may differ; final mutual-accept invariants compared.",
+  "historicalSnapshotsNotOverwritten": true,
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

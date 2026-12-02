@@ -1,0 +1,18 @@
+{
+  "document": "B05-03-EXPERIMENT-PROTOCOL",
+  "runId": "b05-03-20261202T080000Z",
+  "externalModelCalls": 0,
+  "baselineCommit": "8cd1879d331e3743aff4c7a18094548afbe5e5a8",
+  "b05_02_limitationsRecorded": [
+    "N10000 G2 was top-800 truncated; not production scale strategy",
+    "B05-02 scale path did not fully reuse strict edge validator; B05-03 re-validates delivery auth",
+    "N10000 retained selected+200 unselected only; not complete training history",
+    "B05-02 replay-validation was summary-level only",
+    "G2 objective was rawPairUtility; fairnessWeight diagnostic unless G3",
+    "ThreadPoolExecutor timeout not forcibly terminating; multi-purpose edge key overwrite risk → R09"
+  ],
+  "flowCount": 27,
+  "publishesMatch": false,
+  "finalRecommendation": false,
+  "usableAsTrainingData": false
+}

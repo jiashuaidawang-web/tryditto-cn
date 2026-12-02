@@ -1,0 +1,16 @@
+{
+  "rows": [
+    {
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00000__p00100_00036__ROMANTIC_MATCH",
+      "pairId": "p00100_00000__p00100_00036__ROMANTIC_MATCH",
+      "historicalSelected": true,
+      "historicalReceiptVerifiable": false,
+      "gateStatus": "INELIGIBLE",
+      "consumableForDelivery": false,
+      "note": "B05-02 eligibilityReceipt is id-only; fail-closed without complete synthetic receipt."
+    }
+  ],
+  "note": "Historical B05-02 selected ≠ delivery-ready without complete verifiable receipt",
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

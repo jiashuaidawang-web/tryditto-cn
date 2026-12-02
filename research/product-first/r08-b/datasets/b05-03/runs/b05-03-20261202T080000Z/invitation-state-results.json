@@ -1,0 +1,1940 @@
+{
+  "matches": [
+    {
+      "matchId": "match3__p00100_00000__p00100_00036__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00000__p00100_00036__ROMANTIC_MATCH",
+      "pairId": "p00100_00000__p00100_00036__ROMANTIC_MATCH",
+      "ownerId": "p00100_00000",
+      "candidateId": "p00100_00036",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "MUTUAL_ACCEPTED",
+      "invite_a": "ACCEPTED",
+      "invite_b": "ACCEPTED",
+      "date_state": "DATE_COMPLETED",
+      "date_plan_version": 1,
+      "date_confirm_a": true,
+      "date_confirm_b": true,
+      "version": 13,
+      "reservation_id": null,
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00000__p00100_00036__ROMANTIC_MATCH",
+        "pairId": "p00100_00000__p00100_00036__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": {
+        "activityConcept": "daytime_outdoor_walk",
+        "scenarioType": "SHARED_ACTIVITY",
+        "proposedWindow": "weekend_afternoon_window",
+        "placeBand": "mutually_convenient_outdoor_area",
+        "venueExact": null,
+        "priceExact": null,
+        "hypothetical": true,
+        "requiresMutualConfirm": true,
+        "planVersion": 1
+      },
+      "occurrence": {
+        "reports": {
+          "p00100_00000": true,
+          "p00100_00036": true
+        },
+        "occurred": true,
+        "consistent": true
+      },
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 64.96456329432019,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 69.96456329432019,
+        "fairnessUsedAsSelectionObjective": false,
+        "matchSlotOccupied": true,
+        "invitationCapacityReleasedOnMutualAccept": true
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00002__p00100_00052__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00002__p00100_00052__ROMANTIC_MATCH",
+      "pairId": "p00100_00002__p00100_00052__ROMANTIC_MATCH",
+      "ownerId": "p00100_00002",
+      "candidateId": "p00100_00052",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "CLOSED_DECLINED",
+      "invite_a": "ACCEPTED",
+      "invite_b": "DECLINED",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 4,
+      "reservation_id": null,
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00002__p00100_00052__ROMANTIC_MATCH",
+        "pairId": "p00100_00002__p00100_00052__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": true,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 72.46862609063781,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 76.46862609063781,
+        "fairnessUsedAsSelectionObjective": false
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00003__p00100_00065__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00003__p00100_00065__ROMANTIC_MATCH",
+      "pairId": "p00100_00003__p00100_00065__ROMANTIC_MATCH",
+      "ownerId": "p00100_00003",
+      "candidateId": "p00100_00065",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "CLOSED_TIMEOUT",
+      "invite_a": "ACCEPTED",
+      "invite_b": "EXPIRED",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 4,
+      "reservation_id": null,
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00003__p00100_00065__ROMANTIC_MATCH",
+        "pairId": "p00100_00003__p00100_00065__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": true,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 66.89301672879992,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 68.89301672879992,
+        "fairnessUsedAsSelectionObjective": false
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00004__p00100_00071__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00004__p00100_00071__ROMANTIC_MATCH",
+      "pairId": "p00100_00004__p00100_00071__ROMANTIC_MATCH",
+      "ownerId": "p00100_00004",
+      "candidateId": "p00100_00071",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "CLOSED_TIMEOUT",
+      "invite_a": "EXPIRED",
+      "invite_b": "EXPIRED",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 3,
+      "reservation_id": null,
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00004__p00100_00071__ROMANTIC_MATCH",
+        "pairId": "p00100_00004__p00100_00071__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": true,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 61.806200333428514,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 66.8062003334285,
+        "fairnessUsedAsSelectionObjective": false
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00005__p00100_00029__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00005__p00100_00029__ROMANTIC_MATCH",
+      "pairId": "p00100_00005__p00100_00029__ROMANTIC_MATCH",
+      "ownerId": "p00100_00005",
+      "candidateId": "p00100_00029",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "WITHDRAWN",
+      "invite_a": "WITHDRAWN",
+      "invite_b": "PENDING",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 3,
+      "reservation_id": null,
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00005__p00100_00029__ROMANTIC_MATCH",
+        "pairId": "p00100_00005__p00100_00029__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": true,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 65.09977197032362,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 70.09977197032362,
+        "fairnessUsedAsSelectionObjective": false
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00008__p00100_00043__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00008__p00100_00043__ROMANTIC_MATCH",
+      "pairId": "p00100_00008__p00100_00043__ROMANTIC_MATCH",
+      "ownerId": "p00100_00008",
+      "candidateId": "p00100_00043",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "INVITATION_OPEN",
+      "invite_a": "PENDING",
+      "invite_b": "PENDING",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 2,
+      "reservation_id": "rsv__match3__p00100_00008__p00100_00043__ROMANTIC_MATCH",
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00008__p00100_00043__ROMANTIC_MATCH",
+        "pairId": "p00100_00008__p00100_00043__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 75.23268168297489,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 79.73268168297489,
+        "fairnessUsedAsSelectionObjective": false
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00009__p00100_00044__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00009__p00100_00044__ROMANTIC_MATCH",
+      "pairId": "p00100_00009__p00100_00044__ROMANTIC_MATCH",
+      "ownerId": "p00100_00009",
+      "candidateId": "p00100_00044",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "INVITATION_OPEN",
+      "invite_a": "PENDING",
+      "invite_b": "PENDING",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 2,
+      "reservation_id": "rsv__match3__p00100_00009__p00100_00044__ROMANTIC_MATCH",
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00009__p00100_00044__ROMANTIC_MATCH",
+        "pairId": "p00100_00009__p00100_00044__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 71.12077936570536,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 76.12077936570536,
+        "fairnessUsedAsSelectionObjective": false
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00011__p00100_00041__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00011__p00100_00041__ROMANTIC_MATCH",
+      "pairId": "p00100_00011__p00100_00041__ROMANTIC_MATCH",
+      "ownerId": "p00100_00011",
+      "candidateId": "p00100_00041",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "MUTUAL_ACCEPTED",
+      "invite_a": "ACCEPTED",
+      "invite_b": "ACCEPTED",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 4,
+      "reservation_id": null,
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00011__p00100_00041__ROMANTIC_MATCH",
+        "pairId": "p00100_00011__p00100_00041__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 63.04276947405578,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 66.54276947405577,
+        "fairnessUsedAsSelectionObjective": false,
+        "matchSlotOccupied": true,
+        "invitationCapacityReleasedOnMutualAccept": true
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00012__p00100_00053__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00012__p00100_00053__ROMANTIC_MATCH",
+      "pairId": "p00100_00012__p00100_00053__ROMANTIC_MATCH",
+      "ownerId": "p00100_00012",
+      "candidateId": "p00100_00053",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "MUTUAL_ACCEPTED",
+      "invite_a": "ACCEPTED",
+      "invite_b": "ACCEPTED",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 4,
+      "reservation_id": null,
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00012__p00100_00053__ROMANTIC_MATCH",
+        "pairId": "p00100_00012__p00100_00053__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 74.51481631079417,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 77.01481631079417,
+        "fairnessUsedAsSelectionObjective": false,
+        "matchSlotOccupied": true,
+        "invitationCapacityReleasedOnMutualAccept": true
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00006__p00100_00057__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00006__p00100_00057__ROMANTIC_MATCH",
+      "pairId": "p00100_00006__p00100_00057__ROMANTIC_MATCH",
+      "ownerId": "p00100_00006",
+      "candidateId": "p00100_00057",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "INVITATION_OPEN",
+      "invite_a": "ACCEPTED",
+      "invite_b": "PENDING",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 3,
+      "reservation_id": "rsv__match3__p00100_00006__p00100_00057__ROMANTIC_MATCH",
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00006__p00100_00057__ROMANTIC_MATCH",
+        "pairId": "p00100_00006__p00100_00057__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 66.10132557828162,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 68.60132557828162,
+        "fairnessUsedAsSelectionObjective": false
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00007__p00100_00026__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00007__p00100_00026__ROMANTIC_MATCH",
+      "pairId": "p00100_00007__p00100_00026__ROMANTIC_MATCH",
+      "ownerId": "p00100_00007",
+      "candidateId": "p00100_00026",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "CLOSED_TIMEOUT",
+      "invite_a": "EXPIRED",
+      "invite_b": "EXPIRED",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 4,
+      "reservation_id": null,
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00007__p00100_00026__ROMANTIC_MATCH",
+        "pairId": "p00100_00007__p00100_00026__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": true,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 61.63183866308843,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 64.13183866308843,
+        "fairnessUsedAsSelectionObjective": false
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00010__p00100_00034__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00010__p00100_00034__ROMANTIC_MATCH",
+      "pairId": "p00100_00010__p00100_00034__ROMANTIC_MATCH",
+      "ownerId": "p00100_00010",
+      "candidateId": "p00100_00034",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "MUTUAL_ACCEPTED",
+      "invite_a": "ACCEPTED",
+      "invite_b": "ACCEPTED",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 4,
+      "reservation_id": null,
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00010__p00100_00034__ROMANTIC_MATCH",
+        "pairId": "p00100_00010__p00100_00034__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 70.44040553980976,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 75.44040553980976,
+        "fairnessUsedAsSelectionObjective": false,
+        "matchSlotOccupied": true,
+        "invitationCapacityReleasedOnMutualAccept": true
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00014__p00100_00025__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00014__p00100_00025__ROMANTIC_MATCH",
+      "pairId": "p00100_00014__p00100_00025__ROMANTIC_MATCH",
+      "ownerId": "p00100_00014",
+      "candidateId": "p00100_00025",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "MUTUAL_ACCEPTED",
+      "invite_a": "ACCEPTED",
+      "invite_b": "ACCEPTED",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 4,
+      "reservation_id": null,
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00014__p00100_00025__ROMANTIC_MATCH",
+        "pairId": "p00100_00014__p00100_00025__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 72.77060844545701,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 77.77060844545701,
+        "fairnessUsedAsSelectionObjective": false,
+        "matchSlotOccupied": true,
+        "invitationCapacityReleasedOnMutualAccept": true
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00015__p00100_00083__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00015__p00100_00083__ROMANTIC_MATCH",
+      "pairId": "p00100_00015__p00100_00083__ROMANTIC_MATCH",
+      "ownerId": "p00100_00015",
+      "candidateId": "p00100_00083",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "MUTUAL_ACCEPTED",
+      "invite_a": "ACCEPTED",
+      "invite_b": "ACCEPTED",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 4,
+      "reservation_id": null,
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00015__p00100_00083__ROMANTIC_MATCH",
+        "pairId": "p00100_00015__p00100_00083__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 75.26764801823319,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 76.26764801823319,
+        "fairnessUsedAsSelectionObjective": false,
+        "matchSlotOccupied": true,
+        "invitationCapacityReleasedOnMutualAccept": true
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00016__p00100_00037__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00016__p00100_00037__ROMANTIC_MATCH",
+      "pairId": "p00100_00016__p00100_00037__ROMANTIC_MATCH",
+      "ownerId": "p00100_00016",
+      "candidateId": "p00100_00037",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "MUTUAL_ACCEPTED",
+      "invite_a": "ACCEPTED",
+      "invite_b": "ACCEPTED",
+      "date_state": "DATE_CONFIRMED",
+      "date_plan_version": 2,
+      "date_confirm_a": true,
+      "date_confirm_b": true,
+      "version": 9,
+      "reservation_id": null,
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00016__p00100_00037__ROMANTIC_MATCH",
+        "pairId": "p00100_00016__p00100_00037__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": {
+        "activityConcept": "daytime_outdoor_walk",
+        "scenarioType": "SHARED_ACTIVITY",
+        "proposedWindow": "evening_window",
+        "placeBand": "mutually_convenient_outdoor_area",
+        "venueExact": null,
+        "priceExact": null,
+        "hypothetical": true,
+        "requiresMutualConfirm": true,
+        "planVersion": 2
+      },
+      "occurrence": null,
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 69.34885043258113,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 71.84885043258113,
+        "fairnessUsedAsSelectionObjective": false,
+        "matchSlotOccupied": true,
+        "invitationCapacityReleasedOnMutualAccept": true
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00017__p00100_00093__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00017__p00100_00093__ROMANTIC_MATCH",
+      "pairId": "p00100_00017__p00100_00093__ROMANTIC_MATCH",
+      "ownerId": "p00100_00017",
+      "candidateId": "p00100_00093",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "MUTUAL_ACCEPTED",
+      "invite_a": "ACCEPTED",
+      "invite_b": "ACCEPTED",
+      "date_state": "CANCELLED",
+      "date_plan_version": 1,
+      "date_confirm_a": true,
+      "date_confirm_b": true,
+      "version": 8,
+      "reservation_id": null,
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00017__p00100_00093__ROMANTIC_MATCH",
+        "pairId": "p00100_00017__p00100_00093__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": {
+        "activityConcept": "daytime_outdoor_walk",
+        "scenarioType": "SHARED_ACTIVITY",
+        "proposedWindow": "weekend_afternoon_window",
+        "placeBand": "mutually_convenient_outdoor_area",
+        "venueExact": null,
+        "priceExact": null,
+        "hypothetical": true,
+        "requiresMutualConfirm": true,
+        "planVersion": 1
+      },
+      "occurrence": {
+        "occurred": false,
+        "cancelActor": "p00100_00017",
+        "cancelReason": "TIME_FEASIBILITY",
+        "reschedule": false
+      },
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 72.11165811091709,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 76.11165811091709,
+        "fairnessUsedAsSelectionObjective": false,
+        "matchSlotOccupied": true,
+        "invitationCapacityReleasedOnMutualAccept": true
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00018__p00100_00082__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00018__p00100_00082__ROMANTIC_MATCH",
+      "pairId": "p00100_00018__p00100_00082__ROMANTIC_MATCH",
+      "ownerId": "p00100_00018",
+      "candidateId": "p00100_00082",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "MUTUAL_ACCEPTED",
+      "invite_a": "ACCEPTED",
+      "invite_b": "ACCEPTED",
+      "date_state": "OCCURRENCE_UNCONFIRMED",
+      "date_plan_version": 1,
+      "date_confirm_a": true,
+      "date_confirm_b": true,
+      "version": 9,
+      "reservation_id": null,
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00018__p00100_00082__ROMANTIC_MATCH",
+        "pairId": "p00100_00018__p00100_00082__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": {
+        "activityConcept": "daytime_outdoor_walk",
+        "scenarioType": "SHARED_ACTIVITY",
+        "proposedWindow": "weekend_afternoon_window",
+        "placeBand": "mutually_convenient_outdoor_area",
+        "venueExact": null,
+        "priceExact": null,
+        "hypothetical": true,
+        "requiresMutualConfirm": true,
+        "planVersion": 1
+      },
+      "occurrence": {
+        "reports": {
+          "p00100_00018": true,
+          "p00100_00082": false
+        },
+        "consistent": false
+      },
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 79.24483634342097,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 84.24483634342097,
+        "fairnessUsedAsSelectionObjective": false,
+        "matchSlotOccupied": true,
+        "invitationCapacityReleasedOnMutualAccept": true
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00020__p00100_00024__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00020__p00100_00024__ROMANTIC_MATCH",
+      "pairId": "p00100_00020__p00100_00024__ROMANTIC_MATCH",
+      "ownerId": "p00100_00020",
+      "candidateId": "p00100_00024",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "MUTUAL_ACCEPTED",
+      "invite_a": "ACCEPTED",
+      "invite_b": "ACCEPTED",
+      "date_state": "DATE_COMPLETED",
+      "date_plan_version": 1,
+      "date_confirm_a": true,
+      "date_confirm_b": true,
+      "version": 11,
+      "reservation_id": null,
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00020__p00100_00024__ROMANTIC_MATCH",
+        "pairId": "p00100_00020__p00100_00024__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": {
+        "activityConcept": "daytime_outdoor_walk",
+        "scenarioType": "SHARED_ACTIVITY",
+        "proposedWindow": "weekend_afternoon_window",
+        "placeBand": "mutually_convenient_outdoor_area",
+        "venueExact": null,
+        "priceExact": null,
+        "hypothetical": true,
+        "requiresMutualConfirm": true,
+        "planVersion": 1
+      },
+      "occurrence": {
+        "reports": {
+          "p00100_00020": true,
+          "p00100_00024": true
+        },
+        "occurred": true,
+        "consistent": true
+      },
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 60.62993965503178,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 61.62993965503178,
+        "fairnessUsedAsSelectionObjective": false,
+        "matchSlotOccupied": true,
+        "invitationCapacityReleasedOnMutualAccept": true
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "empty3__b05-03__extra_05",
+      "matchingDecisionId": null,
+      "pairId": "extra_05__NONE__EMPTY",
+      "ownerId": "extra_05",
+      "candidateId": "NONE",
+      "purpose": "EMPTY",
+      "delivery_state": "EMPTY_MATCH",
+      "invite_a": "NOT_EXPOSED",
+      "invite_b": "NOT_EXPOSED",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 0,
+      "reservation_id": null,
+      "explanation": null,
+      "date_plan": null,
+      "occurrence": null,
+      "closed": true,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "emptyReason": "NO_ELIGIBLE_CANDIDATE"
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00021__p00100_00068__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00021__p00100_00068__ROMANTIC_MATCH",
+      "pairId": "p00100_00021__p00100_00068__ROMANTIC_MATCH",
+      "ownerId": "p00100_00021",
+      "candidateId": "p00100_00068",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "MUTUAL_ACCEPTED",
+      "invite_a": "ACCEPTED",
+      "invite_b": "ACCEPTED",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 6,
+      "reservation_id": null,
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00021__p00100_00068__ROMANTIC_MATCH",
+        "pairId": "p00100_00021__p00100_00068__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": false,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 63.94964876019197,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 68.94964876019196,
+        "fairnessUsedAsSelectionObjective": false,
+        "matchSlotOccupied": true,
+        "invitationCapacityReleasedOnMutualAccept": true
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00023__p00100_00027__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00023__p00100_00027__ROMANTIC_MATCH",
+      "pairId": "p00100_00023__p00100_00027__ROMANTIC_MATCH",
+      "ownerId": "p00100_00023",
+      "candidateId": "p00100_00027",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "INVITATION_OPEN",
+      "invite_a": "PENDING",
+      "invite_b": "PENDING",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 2,
+      "reservation_id": "rsv__match3__p00100_00023__p00100_00027__ROMANTIC_MATCH",
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00023__p00100_00027__ROMANTIC_MATCH",
+        "pairId": "p00100_00023__p00100_00027__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 67.0474651875161,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 69.0474651875161,
+        "fairnessUsedAsSelectionObjective": false
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00028__p00100_00070__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00028__p00100_00070__ROMANTIC_MATCH",
+      "pairId": "p00100_00028__p00100_00070__ROMANTIC_MATCH",
+      "ownerId": "p00100_00028",
+      "candidateId": "p00100_00070",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "INVITATION_OPEN",
+      "invite_a": "ACCEPTED",
+      "invite_b": "PENDING",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 3,
+      "reservation_id": "rsv__match3__p00100_00028__p00100_00070__ROMANTIC_MATCH",
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00028__p00100_00070__ROMANTIC_MATCH",
+        "pairId": "p00100_00028__p00100_00070__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 77.09394633458543,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 82.09394633458543,
+        "fairnessUsedAsSelectionObjective": false
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    },
+    {
+      "matchId": "match3__p00100_00030__p00100_00059__ROMANTIC_MATCH",
+      "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00030__p00100_00059__ROMANTIC_MATCH",
+      "pairId": "p00100_00030__p00100_00059__ROMANTIC_MATCH",
+      "ownerId": "p00100_00030",
+      "candidateId": "p00100_00059",
+      "purpose": "ROMANTIC_MATCH",
+      "delivery_state": "INVITATION_OPEN",
+      "invite_a": "PENDING",
+      "invite_b": "PENDING",
+      "date_state": "NOT_PROPOSED",
+      "date_plan_version": 0,
+      "date_confirm_a": false,
+      "date_confirm_b": false,
+      "version": 2,
+      "reservation_id": "rsv__match3__p00100_00030__p00100_00059__ROMANTIC_MATCH",
+      "explanation": {
+        "matchingDecisionId": "md__b05-02-20261202T060000Z__N100__Funnel-Base__UNION__p00100_00030__p00100_00059__ROMANTIC_MATCH",
+        "pairId": "p00100_00030__p00100_00059__ROMANTIC_MATCH",
+        "confirmedSharedInterests": [
+          {
+            "component": "SHARED_INTEREST",
+            "label": "outdoor_hiking",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "confirmedPreferenceFits": [
+          {
+            "component": "PREFERENCE_SATISFACTION",
+            "label": "weekend_availability_signal",
+            "status": "AUTHORIZED_EVIDENCE"
+          }
+        ],
+        "complementaryExperiences": [],
+        "sharedPossibilities": [
+          {
+            "label": "outdoor_meetup_candidate",
+            "hypothetical": true
+          }
+        ],
+        "currentUnknowns": [
+          "budget_band",
+          "exact_mutual_schedule"
+        ],
+        "conditionsToConfirm": [
+          "mutual_willingness_to_meet",
+          "time_window"
+        ],
+        "prohibited": [
+          "no_private_decline_reasons",
+          "no_unauthorized_counterpart_knowledge",
+          "no_utility_as_personality_rank",
+          "no_hypothesis_as_fact"
+        ],
+        "utilityScoreShownToUsers": false,
+        "authorizedEvidenceRefs": [
+          "synth-ev-1"
+        ],
+        "synthetic": true,
+        "generatedBy": "DETERMINISTIC_TEMPLATE",
+        "publishesMatch": false,
+        "finalRecommendation": false
+      },
+      "date_plan": null,
+      "occurrence": null,
+      "closed": false,
+      "learning_consent": {
+        "match": true,
+        "personal": true,
+        "global": false
+      },
+      "meta": {
+        "actualObjectiveWeight": 64.00699155465222,
+        "objectivePolicy": "G2_RAW_PAIR_UTILITY",
+        "diagnosticFairnessWeight": 69.00699155465222,
+        "fairnessUsedAsSelectionObjective": false
+      },
+      "synthetic": true,
+      "usableAsTrainingData": false,
+      "publishesMatch": false,
+      "finalRecommendation": false
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}

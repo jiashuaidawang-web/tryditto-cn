@@ -1,0 +1,22 @@
+{
+  "idempotentHits": 2,
+  "rejected": 1,
+  "illegalTransitions": [
+    {
+      "matchId": "match3__p00100_00023__p00100_00027__ROMANTIC_MATCH",
+      "action": "ACCEPT",
+      "actorType": "AI_MODEL",
+      "userId": "p00100_00023",
+      "reason": "FORBIDDEN_ACTOR"
+    },
+    {
+      "matchId": "match3__p00100_00023__p00100_00027__ROMANTIC_MATCH",
+      "action": "ACCEPT",
+      "actorType": "SYSTEM_JOB",
+      "userId": "p00100_00027",
+      "reason": "FORBIDDEN_ACTOR"
+    }
+  ],
+  "publishesMatch": false,
+  "finalRecommendation": false
+}
