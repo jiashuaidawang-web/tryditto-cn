@@ -17,28 +17,61 @@ mkdir -p "$META"
 : "${TEST_DB_USER:?TEST_DB_USER is required}"
 : "${TEST_DB_PASSWORD:?TEST_DB_PASSWORD is required}"
 
+dump_meta() {
+  echo "---- flyway meta (redacted) ----" >&2
+  for f in "$META"/*; do
+    [ -f "$f" ] || continue
+    case "$f" in
+      *password*|*secret*) continue ;;
+    esac
+    echo "===== $(basename "$f") =====" >&2
+    # strip obvious secrets
+    sed -E 's/(password|PASSWORD|Bearer)[=:].*/\1=***/g' "$f" | tail -n 80 >&2 || true
+  done
+}
+trap 'ec=$?; if [ "$ec" -ne 0 ]; then dump_meta; fi; exit "$ec"' EXIT
+
 python3 "$GUARD" require-ci | tee "$META/flyway-guard-ci.txt"
-eval "$(python3 "$GUARD" parse-url "$TEST_DB_URL" | sed -n 's/^host=/JDBC_HOST=/p;s/^psql_host=/PGHOST=/p;s/^port=/PGPORT=/p;s/^database=/PGDATABASE=/p')"
-: "${PGHOST:?}"
-: "${PGPORT:?}"
-: "${PGDATABASE:?}"
-export TEST_DB_URL PGHOST PGPORT PGDATABASE
+
+# Write a sourced env file so host/port/db stay consistent for psql + Flyway.
+python3 "$GUARD" parse-url "$TEST_DB_URL" > "$META/flyway-parse-url.txt"
+python3 - <<PY > "$META/flyway-parsed-target.env"
+from pathlib import Path
+vals = {}
+for line in Path(r"""$META/flyway-parse-url.txt""").read_text().splitlines():
+    line = line.strip()
+    if not line or "=" not in line:
+        continue
+    k, v = line.split("=", 1)
+    vals[k] = v
+required = ("host", "psql_host", "port", "database")
+missing = [k for k in required if k not in vals]
+if missing:
+    raise SystemExit(f"parse-url missing fields: {missing}")
+print(f"export JDBC_HOST={vals['host']}")
+print(f"export PGHOST={vals['psql_host']}")
+print(f"export PGPORT={vals['port']}")
+print(f"export PGDATABASE={vals['database']}")
+PY
+cat "$META/flyway-parsed-target.env"
+# shellcheck disable=SC1091
+source "$META/flyway-parsed-target.env"
+export PGUSER="$TEST_DB_USER"
+export PGPASSWORD="$TEST_DB_PASSWORD"
+export TEST_DB_URL
 
 python3 - <<PY
 import importlib.util, os, pathlib
 guard_path = pathlib.Path(r"""$GUARD""").resolve()
 spec = importlib.util.spec_from_file_location("flyway_guard", guard_path)
 mod = importlib.util.module_from_spec(spec)
+import sys
+sys.modules[spec.name] = mod
 spec.loader.exec_module(mod)
 target = mod.parse_jdbc_url(os.environ["TEST_DB_URL"])
 mod.assert_psql_matches_jdbc(target, os.environ["PGHOST"], int(os.environ["PGPORT"]), os.environ["PGDATABASE"])
 print(f"connection_context_ok jdbc_host={target.host} psql_host={os.environ['PGHOST']} port={target.port} db={target.database}")
 PY
-
-export PGUSER="$TEST_DB_USER"
-export PGPASSWORD="$TEST_DB_PASSWORD"
-# Force every psql invocation onto the guarded context (ignore caller PG* overrides after this).
-export PGHOST PGPORT PGDATABASE
 
 {
   echo "jdbc_url_redacted=jdbc:postgresql://${JDBC_HOST}:${PGPORT}/${PGDATABASE}"
@@ -48,12 +81,11 @@ export PGHOST PGPORT PGDATABASE
   echo "psql_user=${PGUSER}"
 } | tee "$META/flyway-connection-context.txt"
 
-psql -v ON_ERROR_STOP=1 -c "SELECT current_database() AS db, inet_server_addr() AS addr, inet_server_port() AS port, version();" \
+psql -v ON_ERROR_STOP=1 -c "SELECT current_database() AS db, COALESCE(host(inet_server_addr())::text, 'null') AS addr, inet_server_port() AS port, version();" \
   | tee "$META/flyway-postgres-version.txt"
 
-# Confirm live session identity matches guard before any DROP.
-psql -v ON_ERROR_STOP=1 -Atc "SELECT current_database();" | tee "$META/flyway-live-db.txt"
-LIVE_DB="$(tr -d '[:space:]' < "$META/flyway-live-db.txt")"
+LIVE_DB="$(psql -v ON_ERROR_STOP=1 -Atc "SELECT current_database();" | tr -d '[:space:]')"
+echo "$LIVE_DB" | tee "$META/flyway-live-db.txt"
 if [ "$LIVE_DB" != "aiditto_s01_test" ]; then
   echo "Refusing DROP SCHEMA: live database is '$LIVE_DB'" >&2
   exit 1
@@ -63,14 +95,23 @@ fi
 psql -v ON_ERROR_STOP=1 <<'SQL'
 DROP SCHEMA IF EXISTS public CASCADE;
 DROP SCHEMA IF EXISTS sim CASCADE;
-CREATE SCHEMA public;
-CREATE SCHEMA sim;
+CREATE SCHEMA public AUTHORIZATION CURRENT_USER;
+CREATE SCHEMA sim AUTHORIZATION CURRENT_USER;
 GRANT ALL ON SCHEMA public TO PUBLIC;
+GRANT ALL ON SCHEMA sim TO PUBLIC;
 SQL
+
+# Prove the session still reaches the disposable DB after reset.
+psql -v ON_ERROR_STOP=1 -Atc "SELECT current_database();" | tee "$META/flyway-live-db-after-reset.txt"
+AFTER="$(tr -d '[:space:]' < "$META/flyway-live-db-after-reset.txt")"
+if [ "$AFTER" != "aiditto_s01_test" ]; then
+  echo "Refusing migrate: database after reset is '$AFTER'" >&2
+  exit 1
+fi
 
 flyway_cmd() {
   local goal="$1"
-  (cd "$TOOL_DIR" && mvn -B -q "org.flywaydb:flyway-maven-plugin:12.4.0:${goal}" \
+  (cd "$TOOL_DIR" && mvn -B "org.flywaydb:flyway-maven-plugin:12.4.0:${goal}" \
     -Dflyway.url="$TEST_DB_URL" \
     -Dflyway.user="$TEST_DB_USER" \
     -Dflyway.password="$TEST_DB_PASSWORD" \
@@ -88,7 +129,7 @@ MIG_EXIT=$?
 set -e
 echo "flyway_migrate_exit=$MIG_EXIT" | tee "$META/flyway-migrate-status.txt"
 if [ "$MIG_EXIT" != 0 ]; then
-  tail -n 80 "$META/flyway-migrate.log"
+  tail -n 120 "$META/flyway-migrate.log" >&2
   exit "$MIG_EXIT"
 fi
 
@@ -153,7 +194,7 @@ VAL_EXIT=$?
 set -e
 echo "flyway_validate_exit=$VAL_EXIT" | tee "$META/flyway-validate-status.txt"
 if [ "$VAL_EXIT" != 0 ]; then
-  tail -n 80 "$META/flyway-validate.log"
+  tail -n 120 "$META/flyway-validate.log" >&2
   exit "$VAL_EXIT"
 fi
 
@@ -166,4 +207,5 @@ echo "flyway_migrate_idempotent_exit=$MIG2" | tee -a "$META/flyway-migrate-statu
 test "$MIG2" = 0
 
 unset PGPASSWORD
+trap - EXIT
 echo "FLYWAY_BLANK_MIGRATE_VALIDATE_OK"
