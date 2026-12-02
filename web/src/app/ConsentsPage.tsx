@@ -74,7 +74,11 @@ function subFor(purpose: string, lang: 'en' | 'zh') {
 type Writable = Exclude<PurposeName, 'MATCH'>;
 
 function newOpKey(purpose: Writable, status: 'GRANTED' | 'REVOKED') {
-  return `consents-${purpose}-${status}-${crypto.randomUUID()}`;
+  const id =
+    typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function'
+      ? crypto.randomUUID()
+      : `${Date.now()}-${Math.random().toString(16).slice(2)}`;
+  return `consents-${purpose}-${status}-${id}`;
 }
 
 /** `/consents` — purpose-specific consent center (R10-M1-FINAL). */
