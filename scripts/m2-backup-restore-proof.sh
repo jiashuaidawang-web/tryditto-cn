@@ -197,10 +197,17 @@ if [[ "$HEAD_VER" != "30" ]]; then
 fi
 
 DUMP="$TMP/m2-knowledge.sql"
-# Plain SQL restore is more deterministic on a blank target than custom-format pg_restore
-# (which often exits non-zero on extension comments / ownership noise).
+# Plain SQL restore into a blank DB. Reset public schema first — a fresh Postgres
+# database already has public, and CREATE SCHEMA public from the dump would fail.
 pg_dump -Fp --no-owner --no-acl -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$SOURCE_DB" -f "$DUMP"
 echo "Dump ok: $DUMP ($(wc -c < "$DUMP") bytes)"
+
+psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$RESTORE_DB" -v ON_ERROR_STOP=1 <<'SQL'
+DROP SCHEMA IF EXISTS public CASCADE;
+CREATE SCHEMA public;
+GRANT ALL ON SCHEMA public TO public;
+GRANT ALL ON SCHEMA public TO CURRENT_USER;
+SQL
 
 RESTORE_LOG="$TMP/pg-restore.log"
 if ! psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$RESTORE_DB" -v ON_ERROR_STOP=1 \
