@@ -170,7 +170,10 @@ class TrustedUserKnowledgeIT extends ApiIT {
         assertThat(noMatchSnap.status()).isEqualTo(403);
         assertThat(noMatchSnap.code()).isEqualTo("CONSENT_REQUIRED");
 
-        // Grant MATCH and create snapshot
+        // Grant MATCH and create snapshot (eligibility uses birthday answer / profile)
+        assertThat(jdbc.queryForObject(
+                "SELECT COUNT(*) FROM onboarding_answer WHERE user_id = ? AND question_id = 'birthday'",
+                Integer.class, userA)).isEqualTo(1);
         assertThat(call("POST", "/api/me/matching-consent", null, tokenA).status()).isEqualTo(200);
         Resp snap = call("POST", "/api/v5/me/knowledge/snapshots/match", null, tokenA);
         assertThat(snap.status()).as("%s", snap.body()).isEqualTo(200);

@@ -647,8 +647,22 @@ public class PurposeConsentService {
         List<java.sql.Date> rows = jdbc.query("""
                 SELECT birthday FROM profile WHERE user_id = ?
                 """, (rs, n) -> rs.getDate(1), userId);
-        if (rows.isEmpty() || rows.get(0) == null) return Optional.empty();
-        return Optional.of(rows.get(0).toLocalDate());
+        if (!rows.isEmpty() && rows.get(0) != null) {
+            return Optional.of(rows.get(0).toLocalDate());
+        }
+        // In-progress onboarding may have answered birthday before profile projection.
+        List<String> answers = jdbc.query("""
+                SELECT TRIM(BOTH '"' FROM value_json::text) FROM onboarding_answer
+                WHERE user_id = ? AND question_id = 'birthday'
+                """, (rs, n) -> rs.getString(1), userId);
+        if (answers.isEmpty() || answers.get(0) == null || answers.get(0).isBlank()) {
+            return Optional.empty();
+        }
+        try {
+            return Optional.of(LocalDate.parse(answers.get(0).trim()));
+        } catch (Exception ignored) {
+            return Optional.empty();
+        }
     }
 
     private static boolean isDeletingOrDeactivated(String status) {
