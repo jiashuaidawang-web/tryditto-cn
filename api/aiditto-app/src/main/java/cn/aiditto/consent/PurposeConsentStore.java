@@ -59,7 +59,7 @@ public class PurposeConsentStore {
                     (user_id, purpose, status, consent_version, policy_version, statement_digest,
                      allowed_scopes, current_receipt_id, receipt_digest, granted_at, revoked_at,
                      expires_at, updated_at)
-                VALUES (?,?,?,?,?,?,?::jsonb,?,?,?,?,?,?)
+                VALUES (?,?,?,?,?,?,CAST(? AS JSONB),?,?,?,?,?,?)
                 ON CONFLICT (user_id, purpose) DO UPDATE SET
                     status = EXCLUDED.status,
                     consent_version = EXCLUDED.consent_version,
@@ -83,9 +83,9 @@ public class PurposeConsentStore {
         jdbc.update("""
                 INSERT INTO v5_consent_receipt
                     (receipt_id, user_id, purpose, status, consent_version, policy_version,
-                     statement_digest, allowed_scopes, source, issued_at, effective_at, expires_at,
+                     statement_digest, allowed_scopes, "source", issued_at, effective_at, expires_at,
                      revoked_at, recorded_at, receipt_digest, idempotency_key)
-                VALUES (?,?,?,?,?,?,?,?::jsonb,?,?,?,?,?,?,?,?)
+                VALUES (?,?,?,?,?,?,?,CAST(? AS JSONB),?,?,?,?,?,?,?,?)
                 """, receipt.receiptId(), receipt.userId(), receipt.purpose().name(),
                 receipt.status().name(), receipt.consentVersion(), receipt.policyVersion(),
                 receipt.statementDigest(), Json.write(receipt.allowedDataScopes()),
@@ -97,7 +97,7 @@ public class PurposeConsentStore {
     public Optional<ConsentReceipt> findReceipt(String receiptId) {
         List<ConsentReceipt> rows = jdbc.query("""
                 SELECT receipt_id, user_id, purpose, status, consent_version, policy_version,
-                       statement_digest, allowed_scopes, source, issued_at, effective_at, expires_at,
+                       statement_digest, allowed_scopes, "source", issued_at, effective_at, expires_at,
                        revoked_at, recorded_at, receipt_digest, idempotency_key
                 FROM v5_consent_receipt WHERE receipt_id = ?
                 """, (rs, n) -> mapReceipt(rs), receiptId);
@@ -107,7 +107,7 @@ public class PurposeConsentStore {
     public List<ConsentReceipt> history(long userId, ConsentPurpose purpose) {
         return jdbc.query("""
                 SELECT receipt_id, user_id, purpose, status, consent_version, policy_version,
-                       statement_digest, allowed_scopes, source, issued_at, effective_at, expires_at,
+                       statement_digest, allowed_scopes, "source", issued_at, effective_at, expires_at,
                        revoked_at, recorded_at, receipt_digest, idempotency_key
                 FROM v5_consent_receipt
                 WHERE user_id = ? AND purpose = ?

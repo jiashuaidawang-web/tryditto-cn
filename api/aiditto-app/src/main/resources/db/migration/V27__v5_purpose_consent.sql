@@ -24,7 +24,7 @@ CREATE TABLE v5_purpose_consent (
   consent_version    INTEGER      NOT NULL,
   policy_version     VARCHAR(64)  NULL,
   statement_digest   CHAR(64)     NULL,
-  allowed_scopes     JSONB        NOT NULL DEFAULT '[]'::jsonb,
+  allowed_scopes     JSONB        NOT NULL DEFAULT CAST('[]' AS JSONB),
   current_receipt_id VARCHAR(64)  NULL,
   receipt_digest     CHAR(64)     NULL,
   granted_at         TIMESTAMP(3) NULL,
@@ -51,7 +51,7 @@ CREATE TABLE v5_consent_receipt (
   policy_version     VARCHAR(64)  NOT NULL,
   statement_digest   CHAR(64)     NOT NULL,
   allowed_scopes     JSONB        NOT NULL,
-  source             VARCHAR(32)  NOT NULL,
+  "source"           VARCHAR(32)  NOT NULL,
   issued_at          TIMESTAMP(3) NOT NULL,
   effective_at       TIMESTAMP(3) NOT NULL,
   expires_at         TIMESTAMP(3) NULL,
@@ -64,7 +64,7 @@ CREATE TABLE v5_consent_receipt (
     'PERSONAL_LEARNING', 'GLOBAL_MODEL_TRAINING', 'MODEL_PROCESSING')),
   CONSTRAINT ck_v5_consent_receipt_status CHECK (status IN ('GRANTED', 'REVOKED', 'EXPIRED')),
   CONSTRAINT ck_v5_consent_receipt_version CHECK (consent_version >= 1),
-  CONSTRAINT ck_v5_consent_receipt_source CHECK (source IN (
+  CONSTRAINT ck_v5_consent_receipt_source CHECK ("source" IN (
     'USER', 'ACCOUNT_ERASURE', 'SYSTEM'))
 );
 
@@ -98,7 +98,7 @@ VALUES
   'v5-personal-learning-dev-v1',
   'DEV/TEST ONLY. I allow Ditto to use my own profile features, my own feedback, and my own learning events to improve recommendations for me personally. This is not global model training and is not matching permission. Marked for engineering isolation; not a formal legal compliance certification.',
   '099329c8e3467e7fb2192567aa3207438c154c9b4755b38145194b7b83ad4a9c',
-  '["own_profile_features","own_feedback","own_learning_events"]'::jsonb,
+  CAST('["own_profile_features","own_feedback","own_learning_events"]' AS JSONB),
   TRUE, TRUE, TIMESTAMP '2026-03-02 00:00:00'
 ),
 (
@@ -106,7 +106,7 @@ VALUES
   'v5-global-model-training-dev-v1',
   'DEV/TEST ONLY. I allow my own decision features, own exposure records, and own feedback to be considered for future global model training datasets under separate rebuild rules. Matching permission and personal learning are separate. Marked for engineering isolation; not a formal legal compliance certification. Formal training remains disabled.',
   '0f0fa40e0e42b57e987874e3c5a1c4342b231be50d64c85f01863e6f7cc9aba6',
-  '["own_decision_features","own_exposure","own_feedback"]'::jsonb,
+  CAST('["own_decision_features","own_exposure","own_feedback"]' AS JSONB),
   TRUE, TRUE, TIMESTAMP '2026-03-02 00:00:00'
 ),
 (
@@ -114,6 +114,6 @@ VALUES
   'v5-model-processing-dev-v1',
   'DEV/TEST ONLY. I allow processing of my own profile text and questionnaire answers by model pipelines for product features. This does not grant matching, personal learning, global training, or external model-export of prompts. Marked for engineering isolation; not a formal legal compliance certification.',
   '20fc9f6c59bf0432e72ae34722bf2a2150328d1202db4836535dae4415900907',
-  '["own_profile_text","own_questionnaire"]'::jsonb,
+  CAST('["own_profile_text","own_questionnaire"]' AS JSONB),
   TRUE, TRUE, TIMESTAMP '2026-03-02 00:00:00'
 );

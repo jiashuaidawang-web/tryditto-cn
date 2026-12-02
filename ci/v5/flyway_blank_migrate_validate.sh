@@ -28,6 +28,19 @@ dump_meta() {
     # strip obvious secrets
     sed -E 's/(password|PASSWORD|Bearer)[=:].*/\1=***/g' "$f" | tail -n 80 >&2 || true
   done
+  if [ -f "$META/flyway-migrate.log" ]; then
+    # Surface into GitHub Actions annotations (readable without admin log download).
+    tail -n 40 "$META/flyway-migrate.log" | while IFS= read -r line; do
+      cleaned=$(printf '%s' "$line" | tr '\r' ' ' | cut -c1-200)
+      case "$cleaned" in
+        *password*|*PASSWORD*|*Bearer*|*jdbc:postgresql:*) continue ;;
+      esac
+      [ -n "$cleaned" ] && echo "::error title=flyway-migrate::$cleaned"
+    done
+  fi
+  if [ -f "$META/flyway-v26-table-names.txt" ]; then
+    echo "::error title=flyway-tables::$(tr '\n' ',' <"$META/flyway-v26-table-names.txt" | cut -c1-200)"
+  fi
 }
 trap 'ec=$?; if [ "$ec" -ne 0 ]; then dump_meta; fi; exit "$ec"' EXIT
 
@@ -154,21 +167,26 @@ print(f"history_rows={len(rows)} versions={versions}")
 if "26" not in versions:
     raise SystemExit("V26 missing from flyway_schema_history")
 if "27" not in versions:
+    print(f"::error title=flyway-history::V27 missing; versions={versions}")
     raise SystemExit("V27 missing from flyway_schema_history")
 v26 = [r for r in rows if r[0] == "26"]
 v27 = [r for r in rows if r[0] == "27"]
 if len(v26) != 1:
+    print(f"::error title=flyway-history::expected one V26 row, got {v26}")
     raise SystemExit(f"expected one V26 row, got {v26}")
 if len(v27) != 1:
+    print(f"::error title=flyway-history::expected one V27 row, got {v27}")
     raise SystemExit(f"expected one V27 row, got {v27}")
 if "v5_knowledge_foundation" not in v26[0][2]:
     raise SystemExit(f"V26 script is not knowledge foundation: {v26[0][2]}")
 if "v5_purpose_consent" not in v27[0][2]:
+    print(f"::error title=flyway-history::V27 script unexpected: {v27[0]}")
     raise SystemExit(f"V27 script is not purpose consent: {v27[0][2]}")
 if any("shadow_match" in s for s in scripts):
     raise SystemExit("research shadow V26 must not be present on engineering chain")
 if not all(r[4] in {"t", "true", "True"} for r in rows):
     bad = [r for r in rows if r[4] not in {"t", "true", "True"}]
+    print(f"::error title=flyway-history::unsuccessful migrations: {bad}")
     raise SystemExit(f"unsuccessful migrations: {bad}")
 print("v26_script_ok", v26[0][2], "checksum", v26[0][3])
 print("v27_script_ok", v27[0][2], "checksum", v27[0][3])
@@ -192,8 +210,10 @@ forbid = {"shadow_run", "shadow_pair"}
 missing = sorted(need - set(names))
 extra = sorted(set(names) & forbid)
 if missing:
+    print(f"::error title=flyway-tables::missing={missing}; present={names}")
     raise SystemExit(f"missing V26/V27 v5 tables: {missing}")
 if extra:
+    print(f"::error title=flyway-tables::research shadow tables present: {extra}")
     raise SystemExit(f"research shadow tables present: {extra}")
 print("v26_v27_tables_ok", ",".join(sorted(need)))
 (meta / "flyway-v27-table-names.txt").write_text("\n".join(sorted(n for n in names if n.startswith("v5_consent") or n == "v5_purpose_consent")) + "\n")
