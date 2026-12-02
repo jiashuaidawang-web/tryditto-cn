@@ -695,19 +695,42 @@ class TrustedUserKnowledgeIT extends ApiIT {
                     hobbyConfirmationId);
         }
 
-        // C — confirmation bound to the wrong proposal.
-        long genderProposalId = jdbc.queryForObject(
-                "SELECT proposal_id FROM v5_claim WHERE user_id = ? AND canonical_predicate = 'persona.gender' AND lifecycle_state = 'ACTIVE'",
+        // C — confirmation bound to the wrong claim, then to a different proposal.
+        // The gender proposal already has its own CONFIRM row, so retargeting this
+        // confirmation onto it would violate uq_v5_confirm_proposal_action before the app runs.
+        long genderClaimId = jdbc.queryForObject(
+                "SELECT claim_id FROM v5_claim WHERE user_id = ? AND canonical_predicate = 'persona.gender' AND lifecycle_state = 'ACTIVE'",
                 Long.class, userId);
         long hobbyProposalId = jdbc.queryForObject(
                 "SELECT proposal_id FROM v5_knowledge_confirmation WHERE confirmation_id = ?",
                 Long.class, hobbyConfirmationId);
+        long otherProposalId = jdbc.queryForObject("""
+                SELECT p.proposal_id
+                FROM v5_knowledge_proposal p
+                WHERE p.user_id = ? AND p.proposal_id <> ?
+                  AND NOT EXISTS (
+                    SELECT 1 FROM v5_knowledge_confirmation c
+                    WHERE c.proposal_id = p.proposal_id AND c.action = 'CONFIRM'
+                  )
+                ORDER BY p.proposal_id
+                LIMIT 1
+                """, Long.class, userId, hobbyProposalId);
+        try {
+            jdbc.update("UPDATE v5_knowledge_confirmation SET claim_id = ? WHERE confirmation_id = ?",
+                    genderClaimId, hobbyConfirmationId);
+            Resp wrongClaim = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+            assertThat(wrongClaim.status()).isEqualTo(409);
+            assertThat(wrongClaim.code()).isEqualTo("STALE_KNOWLEDGE");
+        } finally {
+            jdbc.update("UPDATE v5_knowledge_confirmation SET claim_id = ? WHERE confirmation_id = ?",
+                    originalClaimId, hobbyConfirmationId);
+        }
         try {
             jdbc.update("UPDATE v5_knowledge_confirmation SET proposal_id = ? WHERE confirmation_id = ?",
-                    genderProposalId, hobbyConfirmationId);
-            Resp rejected = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
-            assertThat(rejected.status()).isEqualTo(409);
-            assertThat(rejected.code()).isIn("STALE_KNOWLEDGE", "PROPOSAL_DIGEST_MISMATCH");
+                    otherProposalId, hobbyConfirmationId);
+            Resp wrongProposal = call("POST", "/api/v5/me/knowledge/snapshots/match", null, token);
+            assertThat(wrongProposal.status()).isEqualTo(409);
+            assertThat(wrongProposal.code()).isEqualTo("STALE_KNOWLEDGE");
         } finally {
             jdbc.update("UPDATE v5_knowledge_confirmation SET proposal_id = ? WHERE confirmation_id = ?",
                     hobbyProposalId, hobbyConfirmationId);
