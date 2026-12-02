@@ -63,7 +63,7 @@ test.describe('consents center business flow', () => {
       route.fulfill({ status: 500, contentType: 'application/json', body: '{"code":"INTERNAL"}' }),
     );
     await page.reload();
-    await expect(page.getByText(/政策加载失败|Policy load failed/)).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByText(/政策加载失败|Policy load failed/).first()).toBeVisible({ timeout: 15_000 });
     page.once('dialog', (d) => d.accept());
     const learningAfter = page.locator('.app-card').filter({ hasText: '个人学习授权' });
     await Promise.all([
