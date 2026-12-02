@@ -547,12 +547,15 @@ class TrustedUserKnowledgeIT extends ApiIT {
         }
 
         // J — wrong owner on an EvidenceRef fails closed.
+        // Postgres jsonb::text may insert spaces after ':' — match both shapes.
         String budgetRefs = jdbc.queryForObject(
                 "SELECT evidence_refs_json::text FROM v5_knowledge_proposal WHERE proposal_id = ?",
                 String.class, budgetPending.get("proposalId").asLong());
         try {
-            String forged = budgetRefs.replace("\"ownerId\":" + userId, "\"ownerId\":999999");
-            assertThat(forged).isNotEqualTo(budgetRefs);
+            String forged = budgetRefs
+                    .replace("\"ownerId\": " + userId, "\"ownerId\": 999999")
+                    .replace("\"ownerId\":" + userId, "\"ownerId\":999999");
+            assertThat(forged).as("forged ownerId in %s", budgetRefs).isNotEqualTo(budgetRefs);
             jdbc.update("""
                     UPDATE v5_knowledge_proposal SET evidence_refs_json = CAST(? AS JSONB) WHERE proposal_id = ?
                     """, forged, budgetPending.get("proposalId").asLong());
