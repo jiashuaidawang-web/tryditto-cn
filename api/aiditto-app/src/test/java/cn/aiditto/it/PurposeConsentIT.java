@@ -105,12 +105,14 @@ class PurposeConsentIT extends ApiIT {
         String trainDigest = grantTrain.body().get("receiptDigest").asString();
         assertThat(purposes.allows(userA, ConsentPurpose.GLOBAL_MODEL_TRAINING, AS_OF)).isTrue();
 
-        // M — same idempotency key + body replays without extra receipt
+        // M — same idempotency key + body returns operation receipt (not a new write)
         int receiptsBefore = receiptCount(userA, "GLOBAL_MODEL_TRAINING");
         Resp replay = putConsent(tokenA, "GLOBAL_MODEL_TRAINING", "GRANTED",
                 training.policyVersion(), training.statementDigest(), "train-1");
         assertThat(replay.status()).isEqualTo(200);
-        assertThat(replay.body().get("receiptId").asString()).isEqualTo(trainReceipt);
+        assertThat(replay.body().get("replayed").asBoolean()).isTrue();
+        assertThat(replay.body().get("operationReceipt").get("receiptId").asString()).isEqualTo(trainReceipt);
+        assertThat(replay.body().get("currentConsent").get("receiptId").asString()).isEqualTo(trainReceipt);
         assertThat(receiptCount(userA, "GLOBAL_MODEL_TRAINING")).isEqualTo(receiptsBefore);
 
         // N — same key different body → 409
@@ -126,9 +128,9 @@ class PurposeConsentIT extends ApiIT {
         assertThat(statusOf(call("GET", "/api/v5/me/consents", null, tokenB).body(), "GLOBAL_MODEL_TRAINING"))
                 .isEqualTo("GRANTED");
 
-        // E — revoke training; MATCH unchanged
+        // E — revoke training; MATCH unchanged (revoke may omit policy fields)
         Resp revokeTrain = putConsent(tokenA, "GLOBAL_MODEL_TRAINING", "REVOKED",
-                training.policyVersion(), training.statementDigest(), "train-revoke-1");
+                null, null, "train-revoke-1");
         assertThat(revokeTrain.status()).isEqualTo(200);
         assertThat(revokeTrain.body().get("status").asString()).isEqualTo("REVOKED");
         assertThat(statusOf(call("GET", "/api/v5/me/consents", null, tokenA).body(), "MATCH")).isEqualTo("GRANTED");
@@ -143,6 +145,15 @@ class PurposeConsentIT extends ApiIT {
         assertThat(oldDenied).isPresent();
         assertThat(purposes.checkConsumable(userA, ConsentPurpose.GLOBAL_MODEL_TRAINING, AS_OF))
                 .contains(ConsentDenyReason.REVOKED);
+
+        // M1-FINAL — grant-revoke-replay of train-1 keeps V1 operation receipt; current stays REVOKED
+        Resp replayAfterRevoke = putConsent(tokenA, "GLOBAL_MODEL_TRAINING", "GRANTED",
+                training.policyVersion(), training.statementDigest(), "train-1");
+        assertThat(replayAfterRevoke.status()).isEqualTo(200);
+        assertThat(replayAfterRevoke.body().get("replayed").asBoolean()).isTrue();
+        assertThat(replayAfterRevoke.body().get("operationReceipt").get("status").asString()).isEqualTo("GRANTED");
+        assertThat(replayAfterRevoke.body().get("currentConsent").get("status").asString()).isEqualTo("REVOKED");
+        assertThat(receiptCount(userA, "GLOBAL_MODEL_TRAINING")).isEqualTo(receiptsBefore + 1);
 
         // F — revoke personal learning; others unchanged
         assertThat(putConsent(tokenA, "PERSONAL_LEARNING", "REVOKED",
@@ -290,8 +301,8 @@ class PurposeConsentIT extends ApiIT {
         try {
             Map<String, Object> body = new LinkedHashMap<>();
             body.put("status", status);
-            body.put("policyVersion", policyVersion);
-            body.put("statementDigest", statementDigest);
+            if (policyVersion != null) body.put("policyVersion", policyVersion);
+            if (statementDigest != null) body.put("statementDigest", statementDigest);
             byte[] payload = JSON.writeValueAsString(body).getBytes();
             HttpRequest.Builder b = HttpRequest.newBuilder(
                             URI.create("http://127.0.0.1:" + port + "/api/v5/me/consents/" + purpose))

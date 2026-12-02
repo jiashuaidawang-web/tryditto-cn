@@ -28,12 +28,34 @@ public final class PurposeConsentPolicy {
                     : ConsentDenyReason.UNKNOWN);
             case REVOKED -> Optional.of(ConsentDenyReason.REVOKED);
             case GRANTED -> {
+                Instant effective = consent.effectiveOrGrantedAt();
+                if (effective == null || effective.isAfter(asOf)) {
+                    yield Optional.of(ConsentDenyReason.NOT_YET_EFFECTIVE);
+                }
                 if (consent.expiresAt() != null && !consent.expiresAt().isAfter(asOf)) {
                     yield Optional.of(ConsentDenyReason.EXPIRED);
+                }
+                if (consent.currentReceiptId() == null || consent.currentReceiptId().isBlank()) {
+                    yield Optional.of(ConsentDenyReason.MISSING_RECEIPT);
                 }
                 yield Optional.empty();
             }
         };
+    }
+
+    public static Optional<ConsentDenyReason> denyScopes(
+            List<String> required, List<String> allowed) {
+        if (required == null || required.isEmpty()) {
+            return Optional.of(ConsentDenyReason.EMPTY_SCOPE);
+        }
+        try {
+            if (!ConsentDataScope.isSubset(required, allowed == null ? List.of() : allowed)) {
+                return Optional.of(ConsentDenyReason.SCOPE_NOT_ALLOWED);
+            }
+        } catch (IllegalArgumentException ex) {
+            return Optional.of(ConsentDenyReason.UNKNOWN_SCOPE);
+        }
+        return Optional.empty();
     }
 
     public static Optional<ConsentDenyReason> denyReasonForReceipt(
@@ -66,20 +88,10 @@ public final class PurposeConsentPolicy {
         if (receipt.expiresAt() != null && !receipt.expiresAt().isAfter(asOf)) {
             return Optional.of(ConsentDenyReason.EXPIRED);
         }
-        if (receipt.effectiveAt().isAfter(asOf)) {
-            return Optional.of(ConsentDenyReason.UNKNOWN);
+        if (receipt.effectiveAt() == null || receipt.effectiveAt().isAfter(asOf)) {
+            return Optional.of(ConsentDenyReason.NOT_YET_EFFECTIVE);
         }
         return Optional.empty();
-    }
-
-    /** Old grant receipts never override a later revoke on the current projection. */
-    public static boolean oldReceiptCannotBypassCurrentRevoke(
-            PurposeConsent current, ConsentReceipt oldReceipt, Instant asOf) {
-        if (current.status() == ConsentStatus.REVOKED || current.status() == ConsentStatus.UNKNOWN) {
-            return denyReasonForReceipt(oldReceipt, current.purpose(), asOf, oldReceipt.receiptDigest()).isEmpty()
-                    && !allows(current, asOf);
-        }
-        return false;
     }
 
     public static PurposeConsent applyGrant(
@@ -102,6 +114,7 @@ public final class PurposeConsentPolicy {
                 scopes,
                 receiptId,
                 receiptDigest,
+                now,
                 now,
                 null,
                 null,
@@ -129,8 +142,34 @@ public final class PurposeConsentPolicy {
                 receiptId,
                 receiptDigest,
                 current.grantedAt(),
+                current.effectiveOrGrantedAt(),
                 now,
                 current.expiresAt(),
                 now);
+    }
+
+    /**
+     * Historical GRANTED receipt cannot authorize new consumption after a later revoke
+     * (or after a different current version).
+     */
+    public static boolean oldReceiptCannotBypassCurrentRevoke(
+            PurposeConsent current, ConsentReceipt old, Instant asOf) {
+        Objects.requireNonNull(current, "current");
+        Objects.requireNonNull(old, "old");
+        Objects.requireNonNull(asOf, "asOf");
+        if (old.userId() != current.userId() || old.purpose() != current.purpose()) {
+            return true;
+        }
+        if (current.status() == ConsentStatus.REVOKED) {
+            return true;
+        }
+        if (current.consentVersion() > old.consentVersion()) {
+            return true;
+        }
+        if (current.currentReceiptId() != null
+                && !current.currentReceiptId().equals(old.receiptId())) {
+            return true;
+        }
+        return denyReason(current, asOf).isPresent();
     }
 }

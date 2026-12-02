@@ -169,19 +169,29 @@ if "26" not in versions:
 if "27" not in versions:
     print(f"::error title=flyway-history::V27 missing; versions={versions}")
     raise SystemExit("V27 missing from flyway_schema_history")
+if "28" not in versions:
+    print(f"::error title=flyway-history::V28 missing; versions={versions}")
+    raise SystemExit("V28 missing from flyway_schema_history")
 v26 = [r for r in rows if r[0] == "26"]
 v27 = [r for r in rows if r[0] == "27"]
+v28 = [r for r in rows if r[0] == "28"]
 if len(v26) != 1:
     print(f"::error title=flyway-history::expected one V26 row, got {v26}")
     raise SystemExit(f"expected one V26 row, got {v26}")
 if len(v27) != 1:
     print(f"::error title=flyway-history::expected one V27 row, got {v27}")
     raise SystemExit(f"expected one V27 row, got {v27}")
+if len(v28) != 1:
+    print(f"::error title=flyway-history::expected one V28 row, got {v28}")
+    raise SystemExit(f"expected one V28 row, got {v28}")
 if "v5_knowledge_foundation" not in v26[0][2]:
     raise SystemExit(f"V26 script is not knowledge foundation: {v26[0][2]}")
 if "v5_purpose_consent" not in v27[0][2]:
     print(f"::error title=flyway-history::V27 script unexpected: {v27[0]}")
     raise SystemExit(f"V27 script is not purpose consent: {v27[0][2]}")
+if "v5_purpose_consent_hardening" not in v28[0][2]:
+    print(f"::error title=flyway-history::V28 script unexpected: {v28[0]}")
+    raise SystemExit(f"V28 script is not purpose consent hardening: {v28[0][2]}")
 if any("shadow_match" in s for s in scripts):
     raise SystemExit("research shadow V26 must not be present on engineering chain")
 if not all(r[4] in {"t", "true", "True"} for r in rows):
@@ -190,6 +200,7 @@ if not all(r[4] in {"t", "true", "True"} for r in rows):
     raise SystemExit(f"unsuccessful migrations: {bad}")
 print("v26_script_ok", v26[0][2], "checksum", v26[0][3])
 print("v27_script_ok", v27[0][2], "checksum", v27[0][3])
+print("v28_script_ok", v28[0][2], "checksum", v28[0][3])
 PY
 
 psql -v ON_ERROR_STOP=1 -c "\dt public.v5_*" | tee "$META/flyway-v26-tables.txt"
@@ -219,6 +230,13 @@ print("v26_v27_tables_ok", ",".join(sorted(need)))
 (meta / "flyway-v27-table-names.txt").write_text("\n".join(sorted(n for n in names if n.startswith("v5_consent") or n == "v5_purpose_consent")) + "\n")
 PY
 
+# V28 hardening column must exist on current projection.
+psql -v ON_ERROR_STOP=1 -Atc \
+  "SELECT column_name FROM information_schema.columns
+   WHERE table_schema='public' AND table_name='v5_purpose_consent' AND column_name='effective_at';" \
+  | tee "$META/flyway-v28-effective-at.txt"
+test "$(tr -d '[:space:]' <"$META/flyway-v28-effective-at.txt")" = "effective_at"
+
 echo "=== flyway validate ===" | tee "$META/flyway-validate.log"
 set +e
 flyway_cmd validate >>"$META/flyway-validate.log" 2>&1
@@ -237,6 +255,49 @@ MIG2=$?
 set -e
 echo "flyway_migrate_idempotent_exit=$MIG2" | tee -a "$META/flyway-migrate-status.txt"
 test "$MIG2" = 0
+
+# V27 → V28 upgrade path on a fresh disposable schema reset.
+echo "=== flyway V27-then-V28 upgrade ===" | tee "$META/flyway-v27-to-v28.log"
+psql -v ON_ERROR_STOP=1 <<'SQL'
+DROP SCHEMA IF EXISTS public CASCADE;
+DROP SCHEMA IF EXISTS sim CASCADE;
+CREATE SCHEMA public AUTHORIZATION CURRENT_USER;
+CREATE SCHEMA sim AUTHORIZATION CURRENT_USER;
+GRANT ALL ON SCHEMA public TO PUBLIC;
+GRANT ALL ON SCHEMA sim TO PUBLIC;
+SQL
+set +e
+(cd "$TOOL_DIR" && mvn -B "org.flywaydb:flyway-maven-plugin:12.4.0:migrate" \
+  -Dflyway.url="$TEST_DB_URL" \
+  -Dflyway.user="$TEST_DB_USER" \
+  -Dflyway.password="$TEST_DB_PASSWORD" \
+  -Dflyway.locations="filesystem:$MIG_DIR" \
+  -Dflyway.schemas=public,sim \
+  -Dflyway.createSchemas=true \
+  -Dflyway.validateOnMigrate=true \
+  -Dflyway.target=27) >>"$META/flyway-v27-to-v28.log" 2>&1
+T27=$?
+set -e
+echo "flyway_target27_exit=$T27" | tee -a "$META/flyway-v27-to-v28-status.txt"
+test "$T27" = 0
+psql -v ON_ERROR_STOP=1 -Atc \
+  "SELECT version FROM flyway_schema_history WHERE success AND version IS NOT NULL ORDER BY installed_rank DESC LIMIT 1;" \
+  | tee "$META/flyway-after-target27.txt"
+test "$(tr -d '[:space:]' <"$META/flyway-after-target27.txt")" = "27"
+set +e
+flyway_cmd migrate >>"$META/flyway-v27-to-v28.log" 2>&1
+T28=$?
+set -e
+echo "flyway_upgrade_to_v28_exit=$T28" | tee -a "$META/flyway-v27-to-v28-status.txt"
+test "$T28" = 0
+psql -v ON_ERROR_STOP=1 -Atc \
+  "SELECT version FROM flyway_schema_history WHERE success AND version IS NOT NULL ORDER BY installed_rank DESC LIMIT 1;" \
+  | tee "$META/flyway-after-upgrade28.txt"
+test "$(tr -d '[:space:]' <"$META/flyway-after-upgrade28.txt")" = "28"
+psql -v ON_ERROR_STOP=1 -Atc \
+  "SELECT column_name FROM information_schema.columns
+   WHERE table_schema='public' AND table_name='v5_purpose_consent' AND column_name='effective_at';" \
+  | tee -a "$META/flyway-v28-effective-at.txt"
 
 unset PGPASSWORD
 trap - EXIT

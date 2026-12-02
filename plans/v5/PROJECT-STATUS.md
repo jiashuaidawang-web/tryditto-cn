@@ -9,7 +9,7 @@ Volatile facts only. Long-lived constraints: root `AGENTS.md`, `.cursor/rules/`,
 | Architecture | **Ditto V5 Production Architecture V1.0** (`ARCHITECTURE_V1.0_LOCKED`) |
 | Architecture SHA | `98dea7abe36c993a94f17c40b77567fad0da7b5e` / tag `ditto-v5-architecture-v1.0` |
 | Current milestone | **R10-M1** Identity, Eligibility & Purpose-specific Consent |
-| Current task | **R10-M1_EXECUTION_COMPLETE_PENDING_AUDIT** (CI `46850251112` @ `b72dbeb`; await ChatGPT audit) |
+| Current task | **R10-M1_EXECUTION_COMPLETE_PENDING_FINAL_AUDIT** (FINAL hardening after `R10-M1_CHANGES_REQUIRED`; await ChatGPT final audit) |
 | Last accepted | **R10-M0_ACCEPTED_WITH_RECORDED_LIMITATIONS** (CI `46845819494` @ `26f3a2f`) |
 | Next after M1 audit | **R10-M2** Onboarding → Trusted User Knowledge (do not start in this branch) |
 | Do not | Blind continue old **M02**; auto-merge eng; self-ACCEPT M1; prod match |
@@ -26,7 +26,7 @@ Volatile facts only. Long-lived constraints: root `AGENTS.md`, `.cursor/rules/`,
 
 - M00/M01: scaffold only.
 - M0: control plane + V5 CI rebaseline accepted with recorded limitations (Qdrant IT NOT_RUN).
-- M1: purpose consent authority + H5 `/consents` + V27. Not V5 matching, not training, not M2 knowledge loop.
+- M1: purpose consent authority + H5 `/consents` + V27/V28 + scoped consumption / receipt binding (FINAL). Not V5 matching, not training, not M2 knowledge loop.
 
 ## Blockers
 

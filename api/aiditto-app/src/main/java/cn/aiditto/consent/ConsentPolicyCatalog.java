@@ -2,32 +2,56 @@ package cn.aiditto.consent;
 
 import cn.aiditto.domain.consent.ConsentPurpose;
 import cn.aiditto.domain.consent.ConsentReceiptDigest;
+import cn.aiditto.domain.integration.ProductIntegrationGate;
 import cn.aiditto.infra.json.Json;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.core.env.Environment;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Component;
 
-import java.sql.Timestamp;
-import java.time.Instant;
 import java.util.List;
 import java.util.Optional;
 
-/** Server-maintained purpose-consent policies. Client digests must match these rows. */
+/** Server-maintained purpose-consent policies. Client digests must match stored authority. */
 @Component
 public class ConsentPolicyCatalog {
     private final JdbcTemplate jdbc;
+    private final Environment environment;
+    private final String integrationEnvironment;
 
-    public ConsentPolicyCatalog(JdbcTemplate jdbc) {
+    public ConsentPolicyCatalog(
+            JdbcTemplate jdbc,
+            Environment environment,
+            @Value("${aiditto.integration.environment:}") String integrationEnvironment) {
         this.jdbc = jdbc;
+        this.environment = environment;
+        this.integrationEnvironment = integrationEnvironment == null ? "" : integrationEnvironment;
     }
 
+    /**
+     * @param storedStatementDigest digest as stored in DB (authority for integrity)
+     * @param computedStatementDigest SHA-256 of statementText (must match stored for grants)
+     */
     public record Policy(
             ConsentPurpose purpose,
             String policyVersion,
             String statementText,
-            String statementDigest,
+            String storedStatementDigest,
+            String computedStatementDigest,
             List<String> allowedDataScopes,
             boolean markedDev,
-            boolean active) {}
+            boolean active) {
+
+        /** Digest clients should confirm — equals stored when integrity holds. */
+        public String statementDigest() {
+            return storedStatementDigest;
+        }
+
+        public boolean digestIntegrityOk() {
+            return storedStatementDigest != null
+                    && storedStatementDigest.equalsIgnoreCase(computedStatementDigest);
+        }
+    }
 
     public Optional<Policy> active(ConsentPurpose purpose) {
         List<Policy> rows = jdbc.query("""
@@ -66,7 +90,12 @@ public class ConsentPolicyCatalog {
                 rs.getObject("allowed_scopes"), rs.getBoolean("marked_dev"), rs.getBoolean("active")));
     }
 
-    /** Rejects client digests that do not match the stored statement text. */
+    public boolean productionRuntime() {
+        return ProductIntegrationGate.production(
+                String.join(",", environment.getActiveProfiles()), integrationEnvironment);
+    }
+
+    /** Rejects client digests that do not match stored statement authority. Fail-closed. */
     public Policy requireMatchingGrantPolicy(ConsentPurpose purpose, String policyVersion, String statementDigest) {
         Policy policy = find(purpose, policyVersion)
                 .orElseThrow(() -> new cn.aiditto.domain.common.DomainException(
@@ -76,10 +105,18 @@ public class ConsentPolicyCatalog {
             throw new cn.aiditto.domain.common.DomainException(
                     cn.aiditto.domain.common.ErrorCode.CONSENT_POLICY_MISMATCH, "政策版本已过期");
         }
-        String expected = ConsentReceiptDigest.statementDigest(policy.statementText());
-        if (!expected.equals(policy.statementDigest()) || !expected.equalsIgnoreCase(statementDigest)) {
+        if (!policy.digestIntegrityOk()) {
+            throw new cn.aiditto.domain.common.DomainException(
+                    cn.aiditto.domain.common.ErrorCode.CONSENT_POLICY_MISMATCH, "政策存储摘要与正文不一致");
+        }
+        if (statementDigest == null || !policy.storedStatementDigest().equalsIgnoreCase(statementDigest)) {
             throw new cn.aiditto.domain.common.DomainException(
                     cn.aiditto.domain.common.ErrorCode.CONSENT_POLICY_MISMATCH, "声明摘要不匹配");
+        }
+        if (policy.markedDev() && productionRuntime()) {
+            throw new cn.aiditto.domain.common.DomainException(
+                    cn.aiditto.domain.common.ErrorCode.CONSENT_POLICY_MISMATCH,
+                    "DEV/TEST 政策不得在生产环境授予");
         }
         return policy;
     }
@@ -87,11 +124,8 @@ public class ConsentPolicyCatalog {
     private static Policy map(String purpose, String version, String text, String digest,
                               Object scopes, boolean markedDev, boolean active) {
         List<String> list = scopes == null ? List.of() : Json.readStringList(scopes.toString());
-        String recomputed = ConsentReceiptDigest.statementDigest(text);
-        return new Policy(ConsentPurpose.parse(purpose), version, text, recomputed, list, markedDev, active);
-    }
-
-    static Timestamp ts(Instant instant) {
-        return instant == null ? null : Timestamp.from(instant);
+        String computed = ConsentReceiptDigest.statementDigest(text == null ? "" : text);
+        String stored = digest == null ? "" : digest.toLowerCase();
+        return new Policy(ConsentPurpose.parse(purpose), version, text, stored, computed, list, markedDev, active);
     }
 }

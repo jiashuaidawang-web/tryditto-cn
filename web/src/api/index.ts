@@ -272,15 +272,18 @@ export async function getConsentPolicy(purpose: Exclude<PurposeName, 'MATCH'>): 
 export async function putPurposeConsent(
   purpose: Exclude<PurposeName, 'MATCH'>,
   status: 'GRANTED' | 'REVOKED',
-  policyVersion: string,
-  statementDigest: string,
+  policyVersion: string | null | undefined,
+  statementDigest: string | null | undefined,
   idempotencyKey: string,
 ): Promise<PurposeConsentView> {
   if (!MOCK_API) {
+    const body: Record<string, string> = { status };
+    if (policyVersion) body.policyVersion = policyVersion;
+    if (statementDigest) body.statementDigest = statementDigest;
     return http<PurposeConsentView>(
       'PUT',
       `/api/v5/me/consents/${purpose}`,
-      { status, policyVersion, statementDigest },
+      body,
       undefined,
       { 'Idempotency-Key': idempotencyKey },
     );

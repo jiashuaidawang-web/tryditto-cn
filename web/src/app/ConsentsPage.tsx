@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import {
   ApiError,
   getConsentPolicy,
@@ -44,6 +44,9 @@ const C = {
   fail: t('Could not update consent', '授权更新失败'),
   conflict: t('Idempotency or policy conflict', '幂等或政策冲突'),
   reload: t('Reloaded server state', '已重新读取服务器状态'),
+  policyLoadFail: t('Policy load failed — revoke still available', '政策加载失败 — 仍可撤回已有授权'),
+  loading: t('Loading…', '加载中…'),
+  retry: t('Retry', '重试'),
 };
 
 function labelFor(status: string, lang: 'en' | 'zh') {
@@ -70,49 +73,87 @@ function subFor(purpose: string, lang: 'en' | 'zh') {
 
 type Writable = Exclude<PurposeName, 'MATCH'>;
 
-/** `/consents` — purpose-specific consent center (R10-M1). */
+function newOpKey(purpose: Writable, status: 'GRANTED' | 'REVOKED') {
+  return `consents-${purpose}-${status}-${crypto.randomUUID()}`;
+}
+
+/** `/consents` — purpose-specific consent center (R10-M1-FINAL). */
 export function ConsentsPage() {
   const lang = useLang();
   const go = useGo();
   const [toast, showToast] = useToast();
   const [items, setItems] = useState<PurposeConsentView[]>([]);
   const [policies, setPolicies] = useState<Partial<Record<Writable, ConsentPolicyView>>>({});
+  const [policyErrors, setPolicyErrors] = useState(false);
   const [busy, setBusy] = useState<string | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState(false);
+  const opKeys = useRef<Partial<Record<string, string>>>({});
 
   const reload = useCallback(async () => {
-    const page = await listPurposeConsents();
-    setItems(page.items);
-    const next: Partial<Record<Writable, ConsentPolicyView>> = {};
-    for (const purpose of ['PERSONAL_LEARNING', 'GLOBAL_MODEL_TRAINING', 'MODEL_PROCESSING'] as Writable[]) {
-      next[purpose] = await getConsentPolicy(purpose);
+    setLoading(true);
+    setLoadError(false);
+    try {
+      const page = await listPurposeConsents();
+      setItems(page.items);
+      const next: Partial<Record<Writable, ConsentPolicyView>> = {};
+      let anyPolicyFail = false;
+      for (const purpose of ['PERSONAL_LEARNING', 'GLOBAL_MODEL_TRAINING', 'MODEL_PROCESSING'] as Writable[]) {
+        try {
+          next[purpose] = await getConsentPolicy(purpose);
+        } catch {
+          anyPolicyFail = true;
+        }
+      }
+      setPolicies(next);
+      setPolicyErrors(anyPolicyFail);
+      if (anyPolicyFail) showToast(pick(C.policyLoadFail, lang));
+    } catch {
+      setLoadError(true);
+      showToast(pick(C.fail, lang));
+      throw new Error('reload failed');
+    } finally {
+      setLoading(false);
     }
-    setPolicies(next);
-  }, []);
+  }, [lang, showToast]);
 
   useEffect(() => {
-    void reload().catch(() => showToast(pick(C.fail, lang)));
-  }, [reload, lang, showToast]);
+    void reload().catch(() => undefined);
+  }, [reload]);
 
   const runWritable = async (purpose: Writable, status: 'GRANTED' | 'REVOKED') => {
     if (busy) return;
     if (status === 'REVOKED' && !window.confirm(pick(C.confirmRevoke, lang))) return;
+
     const policy = policies[purpose];
-    if (!policy) {
+    if (status === 'GRANTED' && !policy) {
       showToast(pick(C.fail, lang));
       return;
     }
+
+    const attemptKey = `${purpose}:${status}`;
+    if (!opKeys.current[attemptKey]) {
+      opKeys.current[attemptKey] = newOpKey(purpose, status);
+    }
+    const key = opKeys.current[attemptKey]!;
+
     setBusy(purpose);
     try {
-      const key = `consents-${purpose}-${status}-${Date.now()}`;
-      await putPurposeConsent(purpose, status, policy.policyVersion, policy.statementDigest, key);
+      if (status === 'GRANTED') {
+        await putPurposeConsent(purpose, status, policy!.policyVersion, policy!.statementDigest, key);
+      } else {
+        // Revoke does not require latest policy text — omit client policy fields.
+        await putPurposeConsent(purpose, status, undefined, undefined, key);
+      }
+      delete opKeys.current[attemptKey];
       await reload();
       showToast(pick(C.saved, lang));
     } catch (e) {
+      // Keep same op key for network retry of this attempt; clear only on success.
       try {
         await reload();
-        showToast(pick(C.reload, lang));
       } catch {
-        /* keep prior UI; still show failure */
+        /* keep prior UI */
       }
       if (e instanceof ApiError && (e.code === 'IDEMPOTENCY_CONFLICT' || e.code === 'CONSENT_POLICY_MISMATCH')) {
         showToast(pick(C.conflict, lang));
@@ -130,6 +171,15 @@ export function ConsentsPage() {
       <div className="ob-scroll absolute inset-x-0 bottom-0 top-[80px] px-4 pb-10">
         <p className="text-[15px] leading-[22px] text-white/85">{pick(C.lead, lang)}</p>
         <p className="mt-2 text-[13px] leading-[18px] text-white/65">{pick(C.note, lang)}</p>
+        {loading && <p className="mt-4 text-[13px] text-white/70">{pick(C.loading, lang)}</p>}
+        {loadError && (
+          <PrimaryButton className="mt-4" onClick={() => void reload().catch(() => undefined)}>
+            {pick(C.retry, lang)}
+          </PrimaryButton>
+        )}
+        {policyErrors && (
+          <p className="mt-3 text-[13px] text-amber-200/90">{pick(C.policyLoadFail, lang)}</p>
+        )}
         <div className="mt-5 flex flex-col gap-4">
           {items.map((item) => {
             const status = item.status ?? 'UNKNOWN';
@@ -164,7 +214,7 @@ export function ConsentsPage() {
                   <PrimaryButton
                     tone="pink"
                     className="mt-4"
-                    disabled={busy === purpose}
+                    disabled={busy === purpose || !policy}
                     onClick={() => void runWritable(purpose as Writable, 'GRANTED')}
                   >
                     {pick(C.grant, lang)}

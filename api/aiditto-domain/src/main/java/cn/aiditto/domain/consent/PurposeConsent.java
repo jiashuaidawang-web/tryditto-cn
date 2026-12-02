@@ -18,6 +18,7 @@ public record PurposeConsent(
         String currentReceiptId,
         String receiptDigest,
         Instant grantedAt,
+        Instant effectiveAt,
         Instant revokedAt,
         Instant expiresAt,
         Instant updatedAt) {
@@ -31,6 +32,12 @@ public record PurposeConsent(
 
     public static PurposeConsent unknown(long userId, ConsentPurpose purpose) {
         return new PurposeConsent(userId, purpose, ConsentStatus.UNKNOWN, 0,
-                null, null, List.of(), null, null, null, null, null, null);
+                null, null, List.of(), null, null, null, null, null, null, null);
+    }
+
+    /** Effective start for GRANTED rows; falls back to grantedAt when effectiveAt is unset (pre-V28). */
+    public Instant effectiveOrGrantedAt() {
+        if (effectiveAt != null) return effectiveAt;
+        return grantedAt;
     }
 }

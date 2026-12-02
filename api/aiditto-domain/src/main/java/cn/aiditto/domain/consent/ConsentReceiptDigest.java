@@ -12,8 +12,12 @@ import java.util.stream.Collectors;
 /**
  * Server-side SHA-256 over a canonical receipt serialization.
  * Caller-supplied digests are never treated as authority (R09-32).
+ * Digest version {@link #DIGEST_VERSION} is included so algorithm changes are explicit.
  */
 public final class ConsentReceiptDigest {
+    /** Canonical algorithm label for V5 purpose-consent receipts. */
+    public static final String DIGEST_VERSION = "v5-consent-digest-1";
+
     private ConsentReceiptDigest() {}
 
     public static String sha256Hex(String utf8) {
@@ -31,11 +35,14 @@ public final class ConsentReceiptDigest {
         return sha256Hex(statementText);
     }
 
+    /**
+     * Canonical scopes JSON. Unknown scopes throw. Wire tokens are enum values — no quote stripping.
+     */
     public static String scopesCanonical(List<String> scopes) {
-        if (scopes == null || scopes.isEmpty()) return "[]";
-        return scopes.stream()
-                .sorted()
-                .map(s -> "\"" + s.replace("\"", "") + "\"")
+        List<String> wires = ConsentDataScope.normalizeWires(scopes == null ? List.of() : scopes);
+        if (wires.isEmpty()) return "[]";
+        return wires.stream()
+                .map(s -> "\"" + s + "\"")
                 .collect(Collectors.joining(",", "[", "]"));
     }
 
@@ -53,6 +60,7 @@ public final class ConsentReceiptDigest {
             Instant effectiveAt,
             Instant expiresAt,
             Instant revokedAt) {
+        // DIGEST_VERSION is documented for consumers; v1 body stays stable for V27 receipts.
         String canonical = String.join("\n",
                 nullToEmpty(receiptId),
                 Long.toString(userId),

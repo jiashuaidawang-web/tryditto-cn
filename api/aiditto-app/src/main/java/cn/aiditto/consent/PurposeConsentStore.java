@@ -25,8 +25,8 @@ public class PurposeConsentStore {
     public PurposeConsent current(long userId, ConsentPurpose purpose) {
         List<PurposeConsent> rows = jdbc.query("""
                 SELECT user_id, purpose, status, consent_version, policy_version, statement_digest,
-                       allowed_scopes, current_receipt_id, receipt_digest, granted_at, revoked_at,
-                       expires_at, updated_at
+                       allowed_scopes, current_receipt_id, receipt_digest, granted_at, effective_at,
+                       revoked_at, expires_at, updated_at
                 FROM v5_purpose_consent
                 WHERE user_id = ? AND purpose = ?
                 """, (rs, n) -> new PurposeConsent(
@@ -40,6 +40,7 @@ public class PurposeConsentStore {
                 rs.getString("current_receipt_id"),
                 rs.getString("receipt_digest"),
                 instant(rs.getTimestamp("granted_at")),
+                instant(rs.getTimestamp("effective_at")),
                 instant(rs.getTimestamp("revoked_at")),
                 instant(rs.getTimestamp("expires_at")),
                 instant(rs.getTimestamp("updated_at"))), userId, purpose.name());
@@ -57,9 +58,9 @@ public class PurposeConsentStore {
         jdbc.update("""
                 INSERT INTO v5_purpose_consent
                     (user_id, purpose, status, consent_version, policy_version, statement_digest,
-                     allowed_scopes, current_receipt_id, receipt_digest, granted_at, revoked_at,
-                     expires_at, updated_at)
-                VALUES (?,?,?,?,?,?,CAST(? AS JSONB),?,?,?,?,?,?)
+                     allowed_scopes, current_receipt_id, receipt_digest, granted_at, effective_at,
+                     revoked_at, expires_at, updated_at)
+                VALUES (?,?,?,?,?,?,CAST(? AS JSONB),?,?,?,?,?,?,?,?)
                 ON CONFLICT (user_id, purpose) DO UPDATE SET
                     status = EXCLUDED.status,
                     consent_version = EXCLUDED.consent_version,
@@ -69,14 +70,15 @@ public class PurposeConsentStore {
                     current_receipt_id = EXCLUDED.current_receipt_id,
                     receipt_digest = EXCLUDED.receipt_digest,
                     granted_at = EXCLUDED.granted_at,
+                    effective_at = EXCLUDED.effective_at,
                     revoked_at = EXCLUDED.revoked_at,
                     expires_at = EXCLUDED.expires_at,
                     updated_at = EXCLUDED.updated_at
                 """, consent.userId(), consent.purpose().name(), consent.status().name(),
                 consent.consentVersion(), consent.policyVersion(), consent.statementDigest(),
                 Json.write(consent.allowedDataScopes()), consent.currentReceiptId(),
-                consent.receiptDigest(), ts(consent.grantedAt()), ts(consent.revokedAt()),
-                ts(consent.expiresAt()), ts(consent.updatedAt()));
+                consent.receiptDigest(), ts(consent.grantedAt()), ts(consent.effectiveAt()),
+                ts(consent.revokedAt()), ts(consent.expiresAt()), ts(consent.updatedAt()));
     }
 
     public void insertReceipt(ConsentReceipt receipt) {

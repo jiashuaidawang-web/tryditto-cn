@@ -146,6 +146,12 @@ required = {
         "scenarioMatrixAtoV",
         "databaseEvidenceAndPolicyDigestsMatchServer",
     ],
+    "PurposeConsentHardeningIT": [
+        "negativeGatesAndIdempotentReplay",
+        "transactionRollsBackOrphanReceipt",
+        "concurrentGrantsKeepSingleLatestPointer",
+        "eraseRevokesWritableUnderCallerTransaction",
+    ],
 }
 surefire_required = {
     "ProfileExtractionParserTest": [
