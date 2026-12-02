@@ -121,8 +121,14 @@ ALTER TABLE v5_knowledge_snapshot ALTER COLUMN available_at SET NOT NULL;
 ALTER TABLE v5_knowledge_snapshot ALTER COLUMN knowledge_revision SET NOT NULL;
 
 DROP INDEX IF EXISTS uq_v5_snapshot_user_revision;
-CREATE UNIQUE INDEX IF NOT EXISTS uq_v5_snapshot_user_purpose_kr
-  ON v5_knowledge_snapshot (user_id, purpose, knowledge_revision);
+DROP INDEX IF EXISTS uq_v5_snapshot_user_purpose_kr;
+-- Include consent_version so MATCH revoke/re-grant can mint a new snapshot at the same knowledge_revision.
+CREATE UNIQUE INDEX IF NOT EXISTS uq_v5_snapshot_user_purpose_kr_consent
+  ON v5_knowledge_snapshot (user_id, purpose, knowledge_revision, consent_version);
+
+CREATE UNIQUE INDEX IF NOT EXISTS uq_v5_snapshot_user_purpose_live
+  ON v5_knowledge_snapshot (user_id, purpose)
+  WHERE superseded_at IS NULL;
 
 CREATE INDEX IF NOT EXISTS idx_v5_snapshot_user_purpose_live
   ON v5_knowledge_snapshot (user_id, purpose, created_at DESC)
