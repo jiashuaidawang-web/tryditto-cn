@@ -153,38 +153,50 @@ scripts = [r[2] for r in rows]
 print(f"history_rows={len(rows)} versions={versions}")
 if "26" not in versions:
     raise SystemExit("V26 missing from flyway_schema_history")
+if "27" not in versions:
+    raise SystemExit("V27 missing from flyway_schema_history")
 v26 = [r for r in rows if r[0] == "26"]
+v27 = [r for r in rows if r[0] == "27"]
 if len(v26) != 1:
     raise SystemExit(f"expected one V26 row, got {v26}")
+if len(v27) != 1:
+    raise SystemExit(f"expected one V27 row, got {v27}")
 if "v5_knowledge_foundation" not in v26[0][2]:
     raise SystemExit(f"V26 script is not knowledge foundation: {v26[0][2]}")
+if "v5_purpose_consent" not in v27[0][2]:
+    raise SystemExit(f"V27 script is not purpose consent: {v27[0][2]}")
 if any("shadow_match" in s for s in scripts):
     raise SystemExit("research shadow V26 must not be present on engineering chain")
 if not all(r[4] in {"t", "true", "True"} for r in rows):
     bad = [r for r in rows if r[4] not in {"t", "true", "True"}]
     raise SystemExit(f"unsuccessful migrations: {bad}")
 print("v26_script_ok", v26[0][2], "checksum", v26[0][3])
+print("v27_script_ok", v27[0][2], "checksum", v27[0][3])
 PY
 
 psql -v ON_ERROR_STOP=1 -c "\dt public.v5_*" | tee "$META/flyway-v26-tables.txt"
 psql -v ON_ERROR_STOP=1 -Atc \
   "SELECT tablename FROM pg_tables WHERE schemaname='public' AND tablename IN
-   ('v5_evidence','v5_claim','v5_knowledge_snapshot','shadow_run','shadow_pair')
+   ('v5_evidence','v5_claim','v5_knowledge_snapshot','v5_purpose_consent','v5_consent_receipt','v5_consent_policy','v5_consent_idempotency','shadow_run','shadow_pair')
    ORDER BY 1;" | tee "$META/flyway-v26-table-names.txt"
 
 python3 - <<'PY' "$META"
 import pathlib, sys
 meta = pathlib.Path(sys.argv[1])
 names = [l.strip() for l in (meta / "flyway-v26-table-names.txt").read_text().splitlines() if l.strip()]
-need = {"v5_evidence", "v5_claim", "v5_knowledge_snapshot"}
+need = {
+    "v5_evidence", "v5_claim", "v5_knowledge_snapshot",
+    "v5_purpose_consent", "v5_consent_receipt", "v5_consent_policy", "v5_consent_idempotency",
+}
 forbid = {"shadow_run", "shadow_pair"}
 missing = sorted(need - set(names))
 extra = sorted(set(names) & forbid)
 if missing:
-    raise SystemExit(f"missing V26 knowledge tables: {missing}")
+    raise SystemExit(f"missing V26/V27 v5 tables: {missing}")
 if extra:
     raise SystemExit(f"research shadow tables present: {extra}")
-print("v26_tables_ok", ",".join(sorted(need)))
+print("v26_v27_tables_ok", ",".join(sorted(need)))
+(meta / "flyway-v27-table-names.txt").write_text("\n".join(sorted(n for n in names if n.startswith("v5_consent") or n == "v5_purpose_consent")) + "\n")
 PY
 
 echo "=== flyway validate ===" | tee "$META/flyway-validate.log"

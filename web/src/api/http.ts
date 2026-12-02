@@ -22,9 +22,15 @@ export function setUnauthorizedHandler(fn: () => void) {
 
 type Body = BodyInit | object | undefined;
 
-export async function http<T = void>(method: string, path: string, body?: Body, contentType?: string): Promise<T> {
+export async function http<T = void>(
+  method: string,
+  path: string,
+  body?: Body,
+  contentType?: string,
+  extraHeaders?: Record<string, string>,
+): Promise<T> {
   const token = useAuth.getState().token;
-  const headers: Record<string, string> = { Accept: 'application/json' };
+  const headers: Record<string, string> = { Accept: 'application/json', ...(extraHeaders ?? {}) };
   if (token) headers.Authorization = `Bearer ${token}`;
   let payload: BodyInit | undefined;
   if (body instanceof Blob || body instanceof ArrayBuffer) {

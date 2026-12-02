@@ -13,7 +13,7 @@ Never conflate these gates. Architecture V1.0 lock does **not** close engineerin
 
 | Gate | Status |
 | --- | --- |
-| Engineering (M00/M01 scaffold + R10-M0) | **R10-M0_ACCEPTED_WITH_RECORDED_LIMITATIONS** (CI 46845079048 @ `38a6b7e`) |
+| Engineering (M00/M01 scaffold + R10-M0 + R10-M1 exec) | M0 **ACCEPTED_WITH_RECORDED_LIMITATIONS** (CI 46845819494 @ `26f3a2f`); M1 **EXECUTION_COMPLETE_PENDING_AUDIT** after green CI |
 | Model Intelligence | PARTIAL — development evidence only |
 | Product Effectiveness | NOT_RUN |
 | Production Release | NO-GO |
@@ -60,8 +60,8 @@ Engineering status column below is **OPEN / NOT_RUN** unless a later milestone c
 | R09-11 | Delivery bind | expectedBind enforced | Invite | M7 | Wrong bind fails | IT | OPEN | Invite |
 | R09-12 | Events after commit | CAS then event | Invite | M7 | Fail inject no success event | IT | OPEN | Events |
 | R09-13 | Transactions | Consent/knowledge/invite/outbox boundary | Cross | M7 | Rollback no half-state | IT | OPEN | Writes |
-| R09-14 | Idempotency | Same key same body; else 409 | API | M1+ | Concurrent single write | IT | OPEN | Writes |
-| R09-15 | Purpose consent | MATCH / PERSONAL_LEARNING / GLOBAL_MODEL_TRAINING separate | Consent | M1 | One-sided ≠ both | IT | OPEN | Learning/Train |
+| R09-14 | Idempotency | Same key same body; else 409 | API | M1+ | Concurrent single write | IT | PARTIAL (M1 writers) | Writes |
+| R09-15 | Purpose consent | MATCH / PERSONAL_LEARNING / GLOBAL_MODEL_TRAINING separate | Consent | M1 | One-sided ≠ both | IT | PARTIAL (write/read; M10 bilateral consume open) | Learning/Train |
 | R09-16 | Stale confirm | baseRevision required | Knowledge | M2 | STALE_KNOWLEDGE | IT | OPEN | Confirm |
 | R09-17 | Proposal bind | proposalDigest; model cannot confirm | Knowledge | M2 | One-char change 409 | IT | OPEN | Confirm |
 | R09-18 | Per-candidate features | Decision-time both-side snapshots | Assess | M4/M5 | Distinct features | Unit | OPEN | Assess |
@@ -78,7 +78,7 @@ Engineering status column below is **OPEN / NOT_RUN** unless a later milestone c
 | R09-29 | B06-02 D | Unexposed ≠ negative | Train | M10 | Policy tests | Docs+tests | OPEN | Train |
 | R09-30 | B06-02 E | Direction + user order preserved | Train | M10 | Order tests | Unit | OPEN | Train |
 | R09-31 | B06-02 F | Snapshot digest re-verified | Knowledge/Train | M2/M10 | Digest mismatch fail | Unit | OPEN | Integrity |
-| R09-32 | B06-02 G | Receipt digest not self-computed only | Consent | M1/M10 | Server receipt | IT | OPEN | Consent |
+| R09-32 | B06-02 G | Receipt digest not self-computed only | Consent | M1/M10 | Server receipt | IT | PARTIAL (M1 write); M10 consume open | Consent |
 | R09-33 | B06-02 H | Source refs not too narrow | Knowledge | M2/M10 | Provenance tests | Unit | OPEN | Evidence |
 | R09-34 | B06-02 I | Direction strategy versions not flattened | Decision/Learn | M5/M9 | Version fields | Schema | OPEN | Strategy |
 | R09-35 | B06-02 J | Bidirectional task features complete | Assess | M4/M5 | Both directions | Unit | OPEN | Assess |

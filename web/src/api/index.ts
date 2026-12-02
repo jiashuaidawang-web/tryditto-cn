@@ -200,6 +200,107 @@ export async function revokeMatchingConsent(): Promise<MatchingConsentView> {
   return { ...mockMatchingConsent };
 }
 
+export type PurposeName = 'MATCH' | 'PERSONAL_LEARNING' | 'GLOBAL_MODEL_TRAINING' | 'MODEL_PROCESSING';
+
+export interface PurposeConsentView {
+  purpose: PurposeName | string;
+  status: 'UNKNOWN' | 'GRANTED' | 'REVOKED' | string;
+  consentVersion: number;
+  policyVersion?: string | null;
+  statementDigest?: string | null;
+  allowedDataScopes?: string[];
+  receiptId?: string | null;
+  receiptDigest?: string;
+  grantedAt?: string | null;
+  revokedAt?: string | null;
+  expiresAt?: string | null;
+  updatedAt?: string | null;
+  writer?: string;
+  writePath?: string;
+}
+
+export interface ConsentPolicyView {
+  purpose: string;
+  policyVersion: string;
+  statementDigest: string;
+  statementText: string;
+  allowedDataScopes: string[];
+  markedDev: boolean;
+  legalComplianceCertified: boolean;
+}
+
+const mockPurpose: Record<Exclude<PurposeName, 'MATCH'>, PurposeConsentView> = {
+  PERSONAL_LEARNING: { purpose: 'PERSONAL_LEARNING', status: 'UNKNOWN', consentVersion: 0, receiptDigest: '' },
+  GLOBAL_MODEL_TRAINING: { purpose: 'GLOBAL_MODEL_TRAINING', status: 'UNKNOWN', consentVersion: 0, receiptDigest: '' },
+  MODEL_PROCESSING: { purpose: 'MODEL_PROCESSING', status: 'UNKNOWN', consentVersion: 0, receiptDigest: '' },
+};
+
+export async function listPurposeConsents(): Promise<{ items: PurposeConsentView[] }> {
+  if (!MOCK_API) return http<{ items: PurposeConsentView[] }>('GET', '/api/v5/me/consents');
+  const match = await getMatchingConsent();
+  return {
+    items: [
+      {
+        purpose: 'MATCH',
+        status: match.consentStatus,
+        consentVersion: match.consentVersion,
+        policyVersion: match.policyVersion,
+        receiptDigest: '',
+        writer: 'LEGACY_MATCHING_CONSENT',
+        writePath: '/api/me/matching-consent',
+      },
+      { ...mockPurpose.PERSONAL_LEARNING },
+      { ...mockPurpose.GLOBAL_MODEL_TRAINING },
+      { ...mockPurpose.MODEL_PROCESSING },
+    ],
+  };
+}
+
+export async function getConsentPolicy(purpose: Exclude<PurposeName, 'MATCH'>): Promise<ConsentPolicyView> {
+  if (!MOCK_API) return http<ConsentPolicyView>('GET', `/api/v5/me/consent-policies/${purpose}`);
+  return {
+    purpose,
+    policyVersion: `v5-${purpose.toLowerCase()}-dev-v1`,
+    statementDigest: '0'.repeat(64),
+    statementText: 'DEV/TEST ONLY mock policy. Not legal compliance.',
+    allowedDataScopes: [],
+    markedDev: true,
+    legalComplianceCertified: false,
+  };
+}
+
+export async function putPurposeConsent(
+  purpose: Exclude<PurposeName, 'MATCH'>,
+  status: 'GRANTED' | 'REVOKED',
+  policyVersion: string,
+  statementDigest: string,
+  idempotencyKey: string,
+): Promise<PurposeConsentView> {
+  if (!MOCK_API) {
+    return http<PurposeConsentView>(
+      'PUT',
+      `/api/v5/me/consents/${purpose}`,
+      { status, policyVersion, statementDigest },
+      undefined,
+      { 'Idempotency-Key': idempotencyKey },
+    );
+  }
+  const now = new Date().toISOString();
+  const prev = mockPurpose[purpose];
+  mockPurpose[purpose] = {
+    ...prev,
+    status,
+    consentVersion: Math.max(1, (prev?.consentVersion ?? 0) + 1),
+    policyVersion,
+    statementDigest,
+    receiptDigest: 'm'.repeat(64),
+    grantedAt: status === 'GRANTED' ? now : prev?.grantedAt ?? null,
+    revokedAt: status === 'REVOKED' ? now : null,
+    updatedAt: now,
+  };
+  return { ...mockPurpose[purpose] };
+}
+
 // ───────────────────────── Email code ─────────────────────────
 
 export async function sendEmailCode(email: string): Promise<{ sentTo: string }> {

@@ -13,6 +13,8 @@ const C = {
   voiceSub: t('A few scenes, in your own words, so your double sounds like you.', '用你自己的话答几道情景题，分身照着学。'),
   consent: t('Matching permission', '匹配授权'),
   consentSub: t('Grant or revoke whether Ditto may consider you for matches.', '授权或撤回见一面是否可以把你放进匹配池。'),
+  consents: t('Consent center', '授权中心'),
+  consentsSub: t('Matching, personal learning, and global training — managed separately.', '匹配、个人学习与全局训练，分别管理。'),
 };
 
 /** `/you` (03-you.png, 09 §10.1): three cards — Profile (photo thumbs), Deep Info, Blocklist. */
@@ -42,6 +44,9 @@ export function YouPage() {
         </NavCard>
         <NavCard title={pick(C.consent, lang)} onClick={() => go('/matching-consent')}>
           <span className="mt-[6px] block truncate text-[14px] leading-5 text-white/90">{pick(C.consentSub, lang)}</span>
+        </NavCard>
+        <NavCard title={pick(C.consents, lang)} onClick={() => go('/consents')}>
+          <span className="mt-[6px] block truncate text-[14px] leading-5 text-white/90">{pick(C.consentsSub, lang)}</span>
         </NavCard>
       </div>
     </AppScreen>

@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react';
 import { MOCK_API, deactivateAccount, deleteAccount, getMe, logout } from '../api';
-import { ChevronRight, LogOut, Mail, PauseCircle, Smartphone, Trash } from '../components/icons';
+import { ChevronRight, Lock, LogOut, Mail, PauseCircle, Smartphone, Trash } from '../components/icons';
 import { pick, t, useLang, type T } from '../i18n/lang';
 import { SectionTitle } from './EditProfilePage';
 import { AppScreen, Sheet, TopBar, useGo, useLive, useToast } from './ui';
@@ -9,6 +9,8 @@ const C = {
   title: t('Account Settings', '账号设置'),
   email: t('Change Email', '更换邮箱'),
   phone: t('Change Phone Number', '更换手机号'),
+  consents: t('Consent center', '授权中心'),
+  consentsSub: t('Matching, learning, and training permissions', '匹配、学习与训练授权'),
   logout: t('Log Out', '退出登录'),
   leaving: t('Leaving Ditto', '离开见一面'),
   deactivate: t('Deactivate Account', '停用账号'),
@@ -59,6 +61,14 @@ export function AccountPage() {
           <Row icon={<Mail size={18} strokeWidth={1.7} />} label={pick(C.email, lang)} onClick={() => soon(me?.email || undefined)} />
           <Divider />
           <Row icon={<Smartphone size={18} strokeWidth={1.7} />} label={pick(C.phone, lang)} onClick={() => soon(me?.phone || undefined)} />
+          <Divider />
+          <Row
+            icon={<Lock size={18} strokeWidth={1.7} />}
+            label={pick(C.consents, lang)}
+            sub={pick(C.consentsSub, lang)}
+            tall
+            onClick={() => go('/consents')}
+          />
           <Divider />
           <Row
             icon={<LogOut size={18} strokeWidth={1.7} />}

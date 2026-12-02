@@ -142,6 +142,10 @@ required = {
         "legacyDeleteDoesNotOpenV4Erasure",
         "v3LearningRemainsEnabled",
     ],
+    "PurposeConsentIT": [
+        "scenarioMatrixAtoV",
+        "databaseEvidenceAndPolicyDigestsMatchServer",
+    ],
 }
 surefire_required = {
     "ProfileExtractionParserTest": [

@@ -227,9 +227,15 @@ jobs:
               echo '```'
             fi
             if [ -f ci-meta/flyway-v26-table-names.txt ]; then
-              echo "### V26 tables"
+              echo "### V26/V27 tables"
               echo '```'
               cat ci-meta/flyway-v26-table-names.txt
+              echo '```'
+            fi
+            if [ -f ci-meta/flyway-v27-table-names.txt ]; then
+              echo "### V27 purpose-consent tables"
+              echo '```'
+              cat ci-meta/flyway-v27-table-names.txt
               echo '```'
             fi
             if [ -f ci-meta/flyway-migrate-status.txt ]; then
@@ -247,7 +253,7 @@ jobs:
           if ! mvn -B -pl aiditto-app -am verify \
             -Dtest=TestDatabaseGuardTest,ProfileExtractionParserTest,ProfileAblationRunnerTest,V4VectorSyncTest,MatchLabFilterTest,ProductIntegrationSettingsTest \
             -Dsurefire.failIfNoSpecifiedTests=false \
-            -Dit.test=PublishSafetyIT,ConsentLegacyIT,MatchIT,RelationshipProfileIT,ProfileExtractionIT,FeedbackEventIT,ProfileLearningIT,StrategyEvaluationIT,MatchLabIT,ProductProfileIntegrationIT,AccountLifecycleIT,LegacyProductModeIT \
+            -Dit.test=PublishSafetyIT,ConsentLegacyIT,MatchIT,RelationshipProfileIT,ProfileExtractionIT,FeedbackEventIT,ProfileLearningIT,StrategyEvaluationIT,MatchLabIT,ProductProfileIntegrationIT,AccountLifecycleIT,LegacyProductModeIT,PurposeConsentIT \
             -Dfailsafe.failIfNoSpecifiedTests=true \
             -DforkCount=1 \
             -DreuseForks=false \

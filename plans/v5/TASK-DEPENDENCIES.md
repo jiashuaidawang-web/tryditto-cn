@@ -7,7 +7,7 @@ Statuses: TODO | READY | DOING | REVIEW | DONE | BLOCKED | DEFERRED
 | taskId | title | status | dependencies |
 | --- | --- | --- | --- |
 | V5-R10-M0 | Architecture sync & safety rebaseline | DONE | Architecture V1.0 lock; accepted with recorded limitations |
-| V5-R10-M1 | Identity / eligibility / purpose consent | BLOCKED | Separate formal start prompt required |
+| V5-R10-M1 | Identity / eligibility / purpose consent | IN_PROGRESS / PENDING_AUDIT | Branch `feature/v5-r10-m1-identity-consent`; not auto-merged |
 
 ## M00
 

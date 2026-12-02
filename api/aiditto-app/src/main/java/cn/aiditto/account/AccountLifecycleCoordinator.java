@@ -1,6 +1,7 @@
 package cn.aiditto.account;
 
 import cn.aiditto.consent.MatchingConsentService;
+import cn.aiditto.consent.PurposeConsentService;
 import cn.aiditto.feedback.RelationshipFeedbackStore;
 import cn.aiditto.infra.web.Times;
 import cn.aiditto.relationship.ExtractionTaskStore;
@@ -27,16 +28,19 @@ public class AccountLifecycleCoordinator {
     private final RelationshipProfileService profiles;
     private final ExtractionTaskStore tasks;
     private final MatchingConsentService consents;
+    private final PurposeConsentService purposeConsents;
     private final Clock clock;
 
     public AccountLifecycleCoordinator(JdbcTemplate jdbc, RelationshipFeedbackStore feedback,
                                        RelationshipProfileService profiles, ExtractionTaskStore tasks,
-                                       MatchingConsentService consents, Clock clock) {
+                                       MatchingConsentService consents, PurposeConsentService purposeConsents,
+                                       Clock clock) {
         this.jdbc = jdbc;
         this.feedback = feedback;
         this.profiles = profiles;
         this.tasks = tasks;
         this.consents = consents;
+        this.purposeConsents = purposeConsents;
         this.clock = clock;
     }
 
@@ -54,6 +58,7 @@ public class AccountLifecycleCoordinator {
                 WHERE user_id = ? AND status = 'pending' AND op = 'upsert'
                 """, userId);
         consents.revoke(userId);
+        purposeConsents.revokeAllWritableForErasure(userId);
         Long generation = jdbc.query("""
                 SELECT generation_epoch FROM relationship_profile_lifecycle WHERE user_id = ?
                 """, (rs, n) -> rs.getLong(1), userId).stream().findFirst().orElse(0L);

@@ -34,8 +34,8 @@ Architecture V1.0 lock does **not** mark these CLOSED. Unique R09 mapping also l
 | R09-11 | Delivery bind | High | M7 | OPEN |
 | R09-12 | Events after commit | High | M7 | OPEN |
 | R09-13 | Transaction boundaries | High | M7 | OPEN |
-| R09-14 | Idempotency | High | M1+ | OPEN |
-| R09-15 | Purpose-specific consent | Critical | M1 | OPEN |
+| R09-14 | Idempotency | High | M1+ | PARTIAL (M1 consent writers; later NEW APIs open) |
+| R09-15 | Purpose-specific consent | Critical | M1 | PARTIAL (authority write/read; M10 bilateral consume open) |
 | R09-16 | Stale confirmation | High | M2 | OPEN |
 | R09-17 | Proposal binding | High | M2 | OPEN |
 | R09-18 | Per-candidate features | High | M4/M5 | OPEN |
