@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CI-only Flyway wrapper. Not a production module. Not part of the app reactor. -->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://schema.maven.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>cn.aiditto.ci</groupId>
+  <artifactId>v5-flyway-tool</artifactId>
+  <version>0.0.1</version>
+  <packaging>pom</packaging>
+  <name>v5-flyway-tool</name>
+  <properties>
+    <flyway.version>12.4.0</flyway.version>
+  </properties>
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-maven-plugin</artifactId>
+        <version>${flyway.version}</version>
+        <dependencies>
+          <dependency>
+            <groupId>org.flywaydb</groupId>
+            <artifactId>flyway-database-postgresql</artifactId>
+            <version>${flyway.version}</version>
+          </dependency>
+          <dependency>
+            <groupId>org.postgresql</groupId>
+            <artifactId>postgresql</artifactId>
+            <version>42.7.13</version>
+          </dependency>
+        </dependencies>
+      </plugin>
+    </plugins>
+  </build>
+</project>

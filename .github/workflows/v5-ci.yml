@@ -1,0 +1,424 @@
+# V5 engineering gates. Ephemeral PostgreSQL only. No production credentials or deploy.
+name: V5 CI
+
+on:
+  push:
+    branches:
+      - feature/v5-engineering
+      - "feature/v5-*"
+  pull_request:
+    branches:
+      - feature/v5-engineering
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: v5-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  domain-compile-tests:
+    name: domain-compile-tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: maven
+      - name: Record Java and Maven
+        run: |
+          set -eu
+          mkdir -p ci-meta
+          {
+            echo "commit=${GITHUB_SHA}"
+            echo "ref=${GITHUB_REF}"
+            java -version 2>&1
+            mvn -version
+          } | tee ci-meta/java-maven.txt
+      - name: Compile the reactor
+        working-directory: api
+        run: mvn -B -DskipTests compile -pl aiditto-app -am
+      - name: Domain regression
+        working-directory: api
+        run: mvn -B -pl aiditto-domain test
+      - name: Safety unit subset
+        working-directory: api
+        run: |
+          set -euo pipefail
+          mvn -B -pl aiditto-domain,aiditto-app -am test \
+            -Dtest=ProductIntegrationModeTest,KnowledgeTrustTest,ModelGatewayTest,ProductIntegrationSettingsTest,MatchLabFilterTest,TestDatabaseGuardTest \
+            -Dsurefire.failIfNoSpecifiedTests=false
+      - name: Reject empty or skipped safety reports
+        if: always()
+        working-directory: api
+        run: |
+          python3 - <<'PY'
+          import pathlib, sys, xml.etree.ElementTree as ET
+          required = {
+              "aiditto-domain/target/surefire-reports": [
+                  "ProductIntegrationModeTest",
+                  "KnowledgeTrustTest",
+              ],
+              "aiditto-app/target/surefire-reports": [
+                  "ModelGatewayTest",
+                  "ProductIntegrationSettingsTest",
+                  "MatchLabFilterTest",
+                  "TestDatabaseGuardTest",
+              ],
+          }
+          blocked = []
+          for folder, names in required.items():
+              base = pathlib.Path(folder)
+              for name in names:
+                  files = sorted(base.glob(f"TEST-*{name}.xml"))
+                  if not files:
+                      blocked.append(f"{name} report missing")
+                      continue
+                  root = ET.parse(files[0]).getroot()
+                  tests = int(root.attrib.get("tests", "0"))
+                  skipped = int(root.attrib.get("skipped", "0"))
+                  bad = int(root.attrib.get("failures", "0")) + int(root.attrib.get("errors", "0"))
+                  print(f"{name} tests={tests} failures={bad} skipped={skipped}")
+                  if tests <= 0 or skipped or bad:
+                      blocked.append(name)
+          if blocked:
+              print("ACCEPTANCE_BLOCKED " + ", ".join(blocked))
+              sys.exit(1)
+          PY
+      - name: Domain summary
+        if: always()
+        working-directory: api
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, xml.etree.ElementTree as ET
+          reports = list(pathlib.Path("aiditto-domain/target/surefire-reports").glob("TEST-*.xml"))
+          tests = failures = errors = skipped = 0
+          for path in reports:
+              root = ET.parse(path).getroot()
+              tests += int(root.attrib.get("tests", "0"))
+              failures += int(root.attrib.get("failures", "0"))
+              errors += int(root.attrib.get("errors", "0"))
+              skipped += int(root.attrib.get("skipped", "0"))
+          text = "\n".join([
+              "## V5 CI domain",
+              "",
+              f"- commit: `{os.environ.get('GITHUB_SHA', '')}`",
+              f"- run: {os.environ.get('GITHUB_SERVER_URL', '')}/{os.environ.get('GITHUB_REPOSITORY', '')}/actions/runs/{os.environ.get('GITHUB_RUN_ID', '')}",
+              f"- domain tests={tests} failures={failures} errors={errors} skipped={skipped}",
+              "",
+          ])
+          print(text)
+          summary = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary:
+              open(summary, "a", encoding="utf-8").write(text)
+          PY
+      - name: Upload domain reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v5-domain-surefire
+          if-no-files-found: warn
+          path: |
+            api/aiditto-domain/target/surefire-reports/**
+            api/aiditto-app/target/surefire-reports/**
+            ci-meta/**
+
+  postgres-flyway-it:
+    name: postgres-flyway-it
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    permissions:
+      contents: read
+      actions: write
+    env:
+      TEST_DB_URL: jdbc:postgresql://127.0.0.1:5432/aiditto_s01_test?stringtype=unspecified
+      TEST_DB_USER: aiditto_ci
+      TEST_DB_PASSWORD: ${{ github.run_id }}-${{ github.run_attempt }}
+      CI_META_DIR: ${{ github.workspace }}/ci-meta
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: aiditto_ci
+          POSTGRES_PASSWORD: ${{ github.run_id }}-${{ github.run_attempt }}
+          POSTGRES_DB: aiditto_s01_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U aiditto_ci -d aiditto_s01_test"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: maven
+      - name: Mask the ephemeral database password
+        run: echo "::add-mask::${{ github.run_id }}-${{ github.run_attempt }}"
+      - name: Record runner and database health
+        run: |
+          set -eu
+          mkdir -p ci-meta
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq postgresql-client >/dev/null
+          export PGPASSWORD="$TEST_DB_PASSWORD"
+          psql -h 127.0.0.1 -U aiditto_ci -d aiditto_s01_test -tAc 'SELECT version()' | tee ci-meta/postgres-version.txt
+          unset PGPASSWORD
+          {
+            echo "commit=${GITHUB_SHA}"
+            echo "ref=${GITHUB_REF}"
+            echo "run=${GITHUB_RUN_ID}"
+            echo "attempt=${GITHUB_RUN_ATTEMPT}"
+            echo "runner=${RUNNER_NAME}"
+            echo "os=${RUNNER_OS} ${RUNNER_ARCH}"
+            echo "database=aiditto_s01_test"
+            echo "host=127.0.0.1"
+            echo "user=aiditto_ci"
+            echo "isolation=github-actions-service-container"
+            java -version 2>&1 | head -n 1
+            mvn -version | head -n 1
+          } > ci-meta/environment.txt
+          test -s ci-meta/postgres-version.txt
+      - name: Flyway blank migrate and validate
+        run: |
+          set -euo pipefail
+          chmod +x ci/v5/flyway_blank_migrate_validate.sh
+          ci/v5/flyway_blank_migrate_validate.sh
+      - name: Application integration tests
+        working-directory: api
+        run: |
+          set -euo pipefail
+          if ! mvn -B -pl aiditto-app -am verify \
+            -Dtest=TestDatabaseGuardTest,ProfileExtractionParserTest,ProfileAblationRunnerTest,V4VectorSyncTest,MatchLabFilterTest,ProductIntegrationSettingsTest \
+            -Dsurefire.failIfNoSpecifiedTests=false \
+            -Dit.test=PublishSafetyIT,ConsentLegacyIT,MatchIT,RelationshipProfileIT,ProfileExtractionIT,FeedbackEventIT,ProfileLearningIT,StrategyEvaluationIT,MatchLabIT,ProductProfileIntegrationIT,AccountLifecycleIT,LegacyProductModeIT \
+            -Dfailsafe.failIfNoSpecifiedTests=true \
+            -DforkCount=1 \
+            -DreuseForks=false \
+            2>&1 | tee ../ci-meta/maven-it.log; then
+            python3 - <<'PY'
+          import pathlib
+          path = pathlib.Path("../ci-meta/maven-it.log")
+          text = path.read_text(encoding="utf-8", errors="replace") if path.exists() else ""
+          kept = []
+          for line in text.splitlines():
+              lowered = line.lower()
+              if any(word in lowered for word in ("password", "jdbc:", "api-key", "api_key", "bearer ")):
+                  continue
+              if any(word in line for word in ("ERROR", "FAILURE", "Failed", "COMPILATION", "Killed", "OutOfMemory", "There are test failures")):
+                  kept.append(" ".join(line.split())[:240])
+          for line in (kept[-12:] or ["maven exited without an error line"]):
+              print(f"::error title=v5-integration::{line}")
+          PY
+            exit 1
+          fi
+      - name: Reject missing or skipped IT scenarios
+        if: always()
+        working-directory: api
+        run: python3 ../ci/v5/reject_missing_it.py
+      - name: Upload integration and Flyway evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v5-integration-flyway
+          if-no-files-found: warn
+          path: |
+            api/aiditto-app/target/failsafe-reports/**
+            api/aiditto-app/target/surefire-reports/**
+            ci-meta/**
+
+  qdrant-isolation:
+    name: qdrant-isolation
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      actions: write
+    services:
+      qdrant:
+        image: qdrant/qdrant:v1.12.5
+        ports:
+          - 6333:6333
+    env:
+      AIDITTO_QDRANT_IT: "1"
+      QDRANT_URL: http://127.0.0.1:6333
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: maven
+      - name: Wait for isolated Qdrant
+        run: |
+          set -eu
+          for _ in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do
+            if curl -sf http://127.0.0.1:6333/readyz >/dev/null; then
+              echo "qdrant ready"
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "isolated qdrant did not become ready"
+          exit 1
+      - name: Run isolated V4 Qdrant safety IT
+        working-directory: api
+        run: |
+          set -eu
+          mvn -B -pl aiditto-app -am verify \
+            -Dtest=V4VectorSyncTest \
+            -Dsurefire.failIfNoSpecifiedTests=false \
+            -Dit.test=V4QdrantIsolationIT \
+            -Dfailsafe.failIfNoSpecifiedTests=true
+      - name: Reject skipped Qdrant IT
+        if: always()
+        working-directory: api
+        run: |
+          python3 - <<'PY'
+          import pathlib, sys, xml.etree.ElementTree as ET
+          files = list(pathlib.Path("aiditto-app/target/failsafe-reports").glob("TEST-*V4QdrantIsolationIT.xml"))
+          if not files:
+              print("V4QdrantIsolationIT NOT_RUN")
+              sys.exit(1)
+          root = ET.parse(files[0]).getroot()
+          tests = int(root.attrib.get("tests", "0"))
+          skipped = int(root.attrib.get("skipped", "0"))
+          failed = int(root.attrib.get("failures", "0")) + int(root.attrib.get("errors", "0"))
+          print(f"V4QdrantIsolationIT tests={tests} failures={failed} skipped={skipped}")
+          if tests <= 0 or skipped or failed:
+              sys.exit(1)
+          PY
+      - name: Upload Qdrant reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v5-qdrant-isolation
+          if-no-files-found: warn
+          path: |
+            api/aiditto-app/target/failsafe-reports/**
+            api/aiditto-app/target/surefire-reports/**
+
+  frontend-build:
+    name: frontend-build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: npm ci and production build
+        working-directory: web
+        run: |
+          set -eu
+          mkdir -p ../ci-meta
+          node -v | tee ../ci-meta/node-version.txt
+          npm -v | tee ../ci-meta/npm-version.txt
+          npm ci
+          npm run build
+          test -f dist/index.html
+      - name: Upload frontend evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v5-frontend-build
+          if-no-files-found: warn
+          path: |
+            ci-meta/node-version.txt
+            ci-meta/npm-version.txt
+            web/dist/index.html
+
+  safety-gates-report:
+    name: safety-gates-report
+    needs: [domain-compile-tests, postgres-flyway-it, qdrant-isolation, frontend-build]
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: collected-reports
+      - name: Reconcile job results and safety claims
+        run: |
+          set -eu
+          mkdir -p collected-reports
+          {
+            echo "commit=${GITHUB_SHA}"
+            echo "ref=${GITHUB_REF}"
+            echo "run=${GITHUB_RUN_ID}"
+            echo "attempt=${GITHUB_RUN_ATTEMPT}"
+            echo "url=${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+            echo "domain-compile-tests=${{ needs.domain-compile-tests.result }}"
+            echo "postgres-flyway-it=${{ needs.postgres-flyway-it.result }}"
+            echo "qdrant-isolation=${{ needs.qdrant-isolation.result }}"
+            echo "frontend-build=${{ needs.frontend-build.result }}"
+            echo "match-lab-e2e=NOT_RUN (intentionally omitted from V5 M0; V4 workflow retains it)"
+            echo "paid_model_calls=0"
+            echo "formal_training=0"
+            echo "real_embedding_calls=0"
+            echo "production_match_publish=0"
+            echo "integration_default=LEGACY_ONLY"
+            echo "v5_pilot=fail-closed"
+          } | tee collected-reports/v5-run.txt
+          python3 - <<'PY'
+          import pathlib, sys
+          text = pathlib.Path("collected-reports/v5-run.txt").read_text()
+          print(text)
+          required = [
+              "domain-compile-tests=success",
+              "postgres-flyway-it=success",
+              "qdrant-isolation=success",
+              "frontend-build=success",
+          ]
+          missing = [item for item in required if item not in text]
+          if missing:
+              print("ACCEPTANCE_BLOCKED " + ", ".join(missing))
+              sys.exit(1)
+          # Flyway evidence must have been uploaded from the IT job
+          hist = list(pathlib.Path("collected-reports").rglob("flyway-schema-history.txt"))
+          tables = list(pathlib.Path("collected-reports").rglob("flyway-v26-table-names.txt"))
+          if not hist or not tables:
+              print("ACCEPTANCE_BLOCKED missing flyway evidence artifacts")
+              sys.exit(1)
+          names = tables[0].read_text().split()
+          for need in ("v5_evidence", "v5_claim", "v5_knowledge_snapshot"):
+              if need not in names:
+                  print(f"ACCEPTANCE_BLOCKED missing {need}")
+                  sys.exit(1)
+          for forbid in ("shadow_run", "shadow_pair"):
+              if forbid in names:
+                  print(f"ACCEPTANCE_BLOCKED unexpected {forbid}")
+                  sys.exit(1)
+          print("V5_CI_SAFETY_GATES_OK")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v5-ci-reports
+          if-no-files-found: warn
+          path: collected-reports/**
