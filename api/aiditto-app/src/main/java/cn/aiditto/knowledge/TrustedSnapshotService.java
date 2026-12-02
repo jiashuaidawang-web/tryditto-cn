@@ -151,7 +151,8 @@ public class TrustedSnapshotService {
      * Internal consumption read for future M4. Re-checks CURRENT MATCH authorization.
      * Historical snapshot rows do not authorize new consumption after revoke.
      */
-    @Transactional(readOnly = true)
+    /** Not readOnly: UserLock takes a write lock to serialize against MATCH revoke. */
+    @Transactional
     public Map<String, Object> consumeMatchSnapshot(long userId, long snapshotId) {
         if (userLock.lock(userId) == null) {
             throw new DomainException(ErrorCode.NOT_FOUND, "用户不存在");
