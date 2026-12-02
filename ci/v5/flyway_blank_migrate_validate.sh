@@ -183,9 +183,13 @@ if "27" not in versions:
 if "28" not in versions:
     print(f"::error title=flyway-history::V28 missing; versions={versions}")
     raise SystemExit("V28 missing from flyway_schema_history")
+if "29" not in versions:
+    print(f"::error title=flyway-history::V29 missing; versions={versions}")
+    raise SystemExit("V29 missing from flyway_schema_history")
 v26 = [r for r in rows if r[0] == "26"]
 v27 = [r for r in rows if r[0] == "27"]
 v28 = [r for r in rows if r[0] == "28"]
+v29 = [r for r in rows if r[0] == "29"]
 if len(v26) != 1:
     print(f"::error title=flyway-history::expected one V26 row, got {v26}")
     raise SystemExit(f"expected one V26 row, got {v26}")
@@ -195,6 +199,9 @@ if len(v27) != 1:
 if len(v28) != 1:
     print(f"::error title=flyway-history::expected one V28 row, got {v28}")
     raise SystemExit(f"expected one V28 row, got {v28}")
+if len(v29) != 1:
+    print(f"::error title=flyway-history::expected one V29 row, got {v29}")
+    raise SystemExit(f"expected one V29 row, got {v29}")
 if "v5_knowledge_foundation" not in v26[0][2]:
     raise SystemExit(f"V26 script is not knowledge foundation: {v26[0][2]}")
 if "v5_purpose_consent" not in v27[0][2]:
@@ -203,6 +210,9 @@ if "v5_purpose_consent" not in v27[0][2]:
 if "v5_purpose_consent_hardening" not in v28[0][2]:
     print(f"::error title=flyway-history::V28 script unexpected: {v28[0]}")
     raise SystemExit(f"V28 script is not purpose consent hardening: {v28[0][2]}")
+if "v5_trusted_user_knowledge" not in v29[0][2]:
+    print(f"::error title=flyway-history::V29 script unexpected: {v29[0]}")
+    raise SystemExit(f"V29 script is not trusted user knowledge: {v29[0][2]}")
 if any("shadow_match" in s for s in scripts):
     raise SystemExit("research shadow V26 must not be present on engineering chain")
 if not all(r[4] in {"t", "true", "True"} for r in rows):
@@ -212,12 +222,13 @@ if not all(r[4] in {"t", "true", "True"} for r in rows):
 print("v26_script_ok", v26[0][2], "checksum", v26[0][3])
 print("v27_script_ok", v27[0][2], "checksum", v27[0][3])
 print("v28_script_ok", v28[0][2], "checksum", v28[0][3])
+print("v29_script_ok", v29[0][2], "checksum", v29[0][3])
 PY
 
 psql -v ON_ERROR_STOP=1 -c "\dt public.v5_*" | tee "$META/flyway-v26-tables.txt"
 psql -v ON_ERROR_STOP=1 -Atc \
   "SELECT tablename FROM pg_tables WHERE schemaname='public' AND tablename IN
-   ('v5_evidence','v5_claim','v5_knowledge_snapshot','v5_purpose_consent','v5_consent_receipt','v5_consent_policy','v5_consent_idempotency','shadow_run','shadow_pair')
+   ('v5_evidence','v5_claim','v5_knowledge_snapshot','v5_purpose_consent','v5_consent_receipt','v5_consent_policy','v5_consent_idempotency','v5_knowledge_proposal','v5_knowledge_confirmation','v5_knowledge_revision_head','v5_knowledge_idempotency','shadow_run','shadow_pair')
    ORDER BY 1;" | tee "$META/flyway-v26-table-names.txt"
 
 python3 - <<'PY' "$META"
@@ -227,17 +238,19 @@ names = [l.strip() for l in (meta / "flyway-v26-table-names.txt").read_text().sp
 need = {
     "v5_evidence", "v5_claim", "v5_knowledge_snapshot",
     "v5_purpose_consent", "v5_consent_receipt", "v5_consent_policy", "v5_consent_idempotency",
+    "v5_knowledge_proposal", "v5_knowledge_confirmation", "v5_knowledge_revision_head",
+    "v5_knowledge_idempotency",
 }
 forbid = {"shadow_run", "shadow_pair"}
 missing = sorted(need - set(names))
 extra = sorted(set(names) & forbid)
 if missing:
     print(f"::error title=flyway-tables::missing={missing}; present={names}")
-    raise SystemExit(f"missing V26/V27 v5 tables: {missing}")
+    raise SystemExit(f"missing V26/V27/V29 v5 tables: {missing}")
 if extra:
     print(f"::error title=flyway-tables::research shadow tables present: {extra}")
     raise SystemExit(f"research shadow tables present: {extra}")
-print("v26_v27_tables_ok", ",".join(sorted(need)))
+print("v26_v27_v29_tables_ok", ",".join(sorted(need)))
 (meta / "flyway-v27-table-names.txt").write_text("\n".join(sorted(n for n in names if n.startswith("v5_consent") or n == "v5_purpose_consent")) + "\n")
 PY
 
@@ -267,8 +280,8 @@ set -e
 echo "flyway_migrate_idempotent_exit=$MIG2" | tee -a "$META/flyway-migrate-status.txt"
 test "$MIG2" = 0
 
-# V27 → V28 upgrade path on a fresh disposable schema reset.
-echo "=== flyway V27-then-V28 upgrade ===" | tee "$META/flyway-v27-to-v28.log"
+# V27 → V28 → V29 upgrade path on a fresh disposable schema reset.
+echo "=== flyway V27-then-V28-then-V29 upgrade ===" | tee "$META/flyway-v27-to-v28.log"
 psql -v ON_ERROR_STOP=1 <<'SQL'
 DROP SCHEMA IF EXISTS public CASCADE;
 DROP SCHEMA IF EXISTS sim CASCADE;
@@ -296,7 +309,15 @@ psql -v ON_ERROR_STOP=1 -Atc \
   | tee "$META/flyway-after-target27.txt"
 test "$(tr -d '[:space:]' <"$META/flyway-after-target27.txt")" = "27"
 set +e
-flyway_cmd migrate >>"$META/flyway-v27-to-v28.log" 2>&1
+(cd "$TOOL_DIR" && mvn -B "org.flywaydb:flyway-maven-plugin:12.4.0:migrate" \
+  -Dflyway.url="$TEST_DB_URL" \
+  -Dflyway.user="$TEST_DB_USER" \
+  -Dflyway.password="$TEST_DB_PASSWORD" \
+  -Dflyway.locations="filesystem:$MIG_DIR" \
+  -Dflyway.schemas=public,sim \
+  -Dflyway.createSchemas=true \
+  -Dflyway.validateOnMigrate=true \
+  -Dflyway.target=28) >>"$META/flyway-v27-to-v28.log" 2>&1
 T28=$?
 set -e
 echo "flyway_upgrade_to_v28_exit=$T28" | tee -a "$META/flyway-v27-to-v28-status.txt"
@@ -309,6 +330,20 @@ psql -v ON_ERROR_STOP=1 -Atc \
   "SELECT column_name FROM information_schema.columns
    WHERE table_schema='public' AND table_name='v5_purpose_consent' AND column_name='effective_at';" \
   | tee -a "$META/flyway-v28-effective-at.txt"
+set +e
+flyway_cmd migrate >>"$META/flyway-v27-to-v28.log" 2>&1
+T29=$?
+set -e
+echo "flyway_upgrade_to_v29_exit=$T29" | tee -a "$META/flyway-v27-to-v28-status.txt"
+test "$T29" = 0
+psql -v ON_ERROR_STOP=1 -Atc \
+  "SELECT version FROM flyway_schema_history WHERE success AND version IS NOT NULL ORDER BY installed_rank DESC LIMIT 1;" \
+  | tee "$META/flyway-after-upgrade29.txt"
+test "$(tr -d '[:space:]' <"$META/flyway-after-upgrade29.txt")" = "29"
+psql -v ON_ERROR_STOP=1 -Atc \
+  "SELECT tablename FROM pg_tables WHERE schemaname='public' AND tablename='v5_knowledge_proposal';" \
+  | tee "$META/flyway-v29-proposal-table.txt"
+test "$(tr -d '[:space:]' <"$META/flyway-v29-proposal-table.txt")" = "v5_knowledge_proposal"
 
 unset PGPASSWORD
 trap - EXIT
