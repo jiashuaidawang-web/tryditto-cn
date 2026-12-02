@@ -192,7 +192,7 @@ public class ConfirmProposalFlow {
         List<String> evidenceDigests = Json.readStringList(proposal.evidenceDigestsJson());
         // candidate_json is immutable TEXT written at create-time (exact digest input).
         return KnowledgeDigests.proposalDigest(
-                proposal.proposalId(), proposal.userId(), proposal.baseRevision(),
+                proposal.proposalId(), proposal.userId(),
                 proposal.targetClaimKey(), proposal.dimension(), proposal.canonicalPredicate(),
                 proposal.candidateJson(), evidenceIds, evidenceDigests, proposal.mappingVersion());
     }

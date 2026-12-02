@@ -29,12 +29,24 @@ class KnowledgeDigestsTest {
     @Test
     void proposalDigestBindsBodyNotOnlyId() {
         String a = KnowledgeDigests.proposalDigest(
-                1L, 9L, 0, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
+                1L, 9L, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
                 "{\"v\":\"cooking\"}", List.of(11L), List.of("aa"), "onboarding-map-1");
         String b = KnowledgeDigests.proposalDigest(
-                1L, 9L, 0, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
+                1L, 9L, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
                 "{\"v\":\"music\"}", List.of(11L), List.of("aa"), "onboarding-map-1");
         assertThat(a).isNotEqualTo(b);
+    }
+
+    @Test
+    void proposalDigestIgnoresKnowledgeHeadForStableReingest() {
+        // Confirm CAS uses request baseRevision; digest must survive knowledge head bumps.
+        String a = KnowledgeDigests.proposalDigest(
+                1L, 9L, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
+                "{\"v\":\"cooking\"}", List.of(11L), List.of("aa"), "onboarding-map-1");
+        String b = KnowledgeDigests.proposalDigest(
+                1L, 9L, "TASTE|taste.self_hobbies", "TASTE", "taste.self_hobbies",
+                "{\"v\":\"cooking\"}", List.of(11L), List.of("aa"), "onboarding-map-1");
+        assertThat(a).isEqualTo(b);
     }
 
     @Test

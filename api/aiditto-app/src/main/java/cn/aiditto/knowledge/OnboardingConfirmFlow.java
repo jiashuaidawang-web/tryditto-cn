@@ -155,7 +155,7 @@ public class OnboardingConfirmFlow {
         List<Long> evidenceIds = List.of(evidenceId);
         List<String> evidenceDigests = List.of(digest.toLowerCase());
         String proposalDigest = KnowledgeDigests.proposalDigest(
-                proposalId, userId, baseRevision, claimKey, mapped.dimension().name(),
+                proposalId, userId, claimKey, mapped.dimension().name(),
                 mapped.canonicalPredicate(), candidateCanonical, evidenceIds, evidenceDigests,
                 OnboardingClaimMapping.MAPPING_VERSION);
 

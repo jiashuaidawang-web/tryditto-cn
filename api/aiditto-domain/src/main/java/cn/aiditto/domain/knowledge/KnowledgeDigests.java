@@ -14,7 +14,8 @@ import java.util.stream.Collectors;
  */
 public final class KnowledgeDigests {
     public static final String EVIDENCE_DIGEST_VERSION = "v5-evidence-digest-1";
-    public static final String PROPOSAL_DIGEST_VERSION = "v5-proposal-digest-1";
+    /** v2: body+evidence only — knowledge head CAS uses confirm baseRevision separately. */
+    public static final String PROPOSAL_DIGEST_VERSION = "v5-proposal-digest-2";
     public static final String SNAPSHOT_DIGEST_VERSION = "v5-snapshot-digest-1";
     public static final String CLAIM_DIGEST_VERSION = "v5-claim-digest-1";
 
@@ -52,7 +53,6 @@ public final class KnowledgeDigests {
     public static String proposalDigest(
             long proposalId,
             long subjectUserId,
-            int baseRevision,
             String targetClaimKey,
             String dimension,
             String canonicalPredicate,
@@ -64,7 +64,6 @@ public final class KnowledgeDigests {
                 PROPOSAL_DIGEST_VERSION,
                 Long.toString(proposalId),
                 Long.toString(subjectUserId),
-                Integer.toString(baseRevision),
                 nullToEmpty(targetClaimKey),
                 nullToEmpty(dimension),
                 nullToEmpty(canonicalPredicate),
