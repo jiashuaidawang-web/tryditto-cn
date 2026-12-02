@@ -327,7 +327,7 @@ V5 `NEW`：
 
 | 方法 | 路径 | 请求 | 响应 |
 | --- | --- | --- | --- |
-| POST | `/api/v5/me/feedback` | `{ "subjectUserId":"自已","targetRef","direction","label","reasonCode","source" }` + 幂等键 | `{ "feedbackId","confirmed": true }` 仅表示服务端已接受本人提交 |
+| POST | `/api/v5/me/feedback` | `{ "targetRef","direction","label","reasonCode","source" }` + 幂等键。主体只取会话，不接受请求体里的用户 id | `{ "feedbackId","serverAccepted": true }` 仅表示服务端已接受本人提交 |
 | GET | `/api/v5/me/feedback/{id}` | — | 本人记录 |
 
 `direction` ∈ `A_TO_B | B_TO_A`，且必须与会话用户的顺序一致（R09-30）。客户端传入的 `confirmed`、`usableAsTrainingData`、`consentAllowed` 一律忽略。对方的评价不写入本人画像。

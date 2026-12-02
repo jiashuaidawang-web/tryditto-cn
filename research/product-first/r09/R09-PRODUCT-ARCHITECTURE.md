@@ -1,95 +1,245 @@
 # R09 Product Architecture
 
 版本：`r09-product-architecture-0.1`  
-证据：R01（原版可观察）、plans/v5 PRODUCT-SCOPE、学习飞轮档案（V5 设计）、R08-B 合同。
+日期：`2026-12-02`  
+状态：`DESIGN_FOR_REVIEW`  
+研究基线：`71f0c3dbd7594b7de6a06882655c6a66bb9d7030`  
+工程基线：`feature/v5-engineering` @ `5e2f0e23a01995908a1ee68d0f6decdfde72410b`
 
-## 1. 产品功能地图
+Ditto V5 的产品定义是 AI 关系智能引擎：持续理解用户，发现双向关系价值，在约束下做全局分配，促成真实互动，并用授权后的真实反馈学习。它不是滑动排序器，也不是多 Agent 演示。这个定位是负责人确认过的研究路线（`V5_AUTONOMOUS_DESIGN`），不是已证实的原版内部实现。
+
+生产门禁不变：Semantic Accuracy `UNRESOLVED`，Product Effectiveness `NOT_RUN`，Production Release `NO-GO`，`publishesMatch=false`，`finalRecommendation=false`。本文描述应建成的产品闭环，并标明哪些表面已经在仓库里。
+
+领域所有权见 [R09-DOMAIN-ARCHITECTURE.md](R09-DOMAIN-ARCHITECTURE.md)。本文不把引擎名字当成页面名字。
+
+---
+
+## 1. 用户得到什么
+
+| 用户可感知的结果 | 系统必须已具备的事实 | 证据类 |
+| --- | --- | --- |
+| 知道自己哪些资料被用于匹配 | 匹配用途授权是本人授予的，撤回立即生效 | 仓库事实（现有同意 API）+ `V5_AUTONOMOUS_DESIGN`（分用途） |
+| 看到的是双方都站得住的机会，而不是单向相似名单 | 方向判断独立；硬边界不能被分数救回；允许空匹配 | `V5_AUTONOMOUS_DESIGN`；机制在合成实验中跑通（`RUN_EXPERIMENT`） |
+| 邀请和约会由自己接受 | 模型与系统不能代点接受；方案变化要重新确认 | B05-03 合成不变量（`RUN_EXPERIMENT`）+ 生产设计 |
+| 反馈会变成可确认的更新，而不是悄悄改人格 | 提案、摘要绑定、CAS 新快照 | `V5_AUTONOMOUS_DESIGN`；B06 合成，生产未做 |
+| 没有匹配时得到说明，而不是空白故障 | 空匹配是一种决策结果 | `V5_AUTONOMOUS_DESIGN` |
+
+原版产品里能作为 `ORIGINAL_PRODUCT_EVIDENCE` 引用的，限于 `research/product-first/R01-original-product-evidence.md` 已经写下的可观察项：分步引导（身份、偏好、兴趣、照片、关系目标、节奏、预算、雷区、学历、政治、宗教、教练等字段名）、部分互斥选项、兴趣上限、等待与邀请出现在截图索引中。R01 写明截图索引尚未逐文件复核，真实反馈与内部算法未确认。因此：
+
+- 引导很深、存在邀请表面：可以作为产品范围的观察线索。
+- 周更文化、双向效用、全局最优、学习飞轮：是 V5 自主设计或机制假设，不能写成“原版已经如此实现”。
+
+敏感字段是否进入国内 V5 的必采清单是 `OPEN_DECISION` OD-06。R01 记录原版问过族裔、政治、宗教，不自动成为国内产品的采集义务。
+
+---
+
+## 2. 主旅程
 
 ```mermaid
-mindmap
-  root((Ditto V5))
-    账户与资格
-      注册登录
-      年龄资格
-      账号限制
-    隐私授权
-      MATCH
-      PERSONAL_LEARNING
-      GLOBAL_MODEL_TRAINING
-      撤回与删除
-    认识用户
-      Onboarding
-      知识查看纠正
-      Message Ditto
-    匹配
-      目的与意愿
-      周期参与
-      发现与推理
-      结果与空匹配
-    关系推进
-      邀请
-      双方确认
-      约会建议安排重确认
-      取消撤回
-    学习
-      互动反馈
-      个人学习
-      全局数据沉淀
-    治理
-      历史记录
-      举报拉黑
-      运营审计
-      模型与成本
-      研究评价
+flowchart TD
+  startNode[进入产品] --> account[身份与账号]
+  account --> onboard[引导采集]
+  onboard --> confirm[知识确认]
+  confirm --> grant[匹配授权]
+  grant --> pool[进入周期池]
+  pool --> discover[候选发现]
+  discover --> relate[双向关系评估]
+  relate --> decide[全局分配]
+  decide --> empty{有可交付的配对?}
+  empty -->|没有| explain[空匹配说明与等待]
+  explain --> pool
+  empty -->|有| deliver[交付回执]
+  deliver --> invite[邀请]
+  invite --> accept{双方各自接受?}
+  accept -->|否| stopPath[拒绝 过期或无回复]
+  stopPath --> feedback
+  accept -->|是| plan[约会方案与再确认]
+  plan --> meet[互动结果]
+  meet --> feedback[分别留下反馈]
+  feedback --> proposal[个人学习提案]
+  proposal --> confirm2[本人确认后新快照]
+  confirm2 --> pool
+  feedback --> dataset[全局数据沉淀]
 ```
 
-## 2. 范围分层
+图中的回路是用户生命周期，不是领域包的循环依赖。全局数据沉淀不指向下一轮匹配：训练后的策略安装不在这条自动箭头上，见学习上下文。
 
-| 层 | 必须含完整闭环？ | 内容 |
+每一步的产品对象与今天的表面：
+
+| 步骤 | 用户看到的 | 已有表面 | 未有表面 |
+| --- | --- | --- | --- |
+| 身份与账号 | 登录、账号状态 | `AuthController`、`AccountController` | 生产短信（OA-03）；擦除完成（`NOT_READY`） |
+| 引导采集 | 分步问题、照片、地点 | `OnboardingController`、`PhotoController`、`PlaceController` | 回答到 Evidence 的产品闭环 |
+| 知识确认 | 逐条接受或拒绝候选 | 无。V26 草案无消费者 | 确认 API 与快照 |
+| 匹配授权 | 授予与撤回 | `MatchingConsentPage`，`GET/POST /api/me/matching-consent` | 个人学习与全局训练两项授权 |
+| 周期池 | 本轮是否参与 | 遗留周匹配在 `LEGACY_ONLY` 下存在 | V5 池成员资格与空匹配说明 |
+| 发现与关系 | 用户默认不看全量候选 | 无 V5 产品页。关系画像加工在生产关闭 | 评估作业与审计 |
+| 分配与交付 | 一条机会或明确的空结果 | `MatchController` 服务遗留匹配，不是 V5 回执 | DeliveryReceipt |
+| 邀请 | 接受、拒绝、等待 | 无 V5 API。R01 索引有邀请截图编号 | 双方独立响应 |
+| 约会 | 方案、改期、再确认 | 无 | DatePlan |
+| 反馈 | 各自填写 | 无 V5 产品。旧反馈表属于隔离的学习链 | FeedbackEvent |
+| 个人确认 | 看到提案再同意 | 无 | KnowledgeProposal |
+| 数据沉淀 | 用户不一定看到训练 | 无生产数据集 | 仅沉淀，不训练 |
+
+Message Ditto 插在引导之后和每一轮等待期间：用户可以澄清边界与意图。它产生提案草稿，不产生匹配。仓库没有对应 Controller。`ModelTask.DITTO_CHAT` 不能被介绍成功能已上线。
+
+---
+
+## 3. 异常路径也是产品
+
+这些路径必须有明确文案和终态，不能只留在求解器的空列表里。
+
+| 情况 | 用户理解 | 系统事实 |
 | --- | --- | --- |
-| **MVP** | 是 | 身份资格、三用途授权（至少 MATCH+PERSONAL；GLOBAL 可先采集同意）、Onboarding 可信知识、Message Ditto 有界、漏斗+双向推理+效用+全局匹配、邀请双确认、约会建议/确认、反馈、个人学习确认、**学习数据沉淀**、举报拉黑、最小运营与成本可视、门禁保持 NO-GO 直至验收 |
-| **后续** | — | C2 策略、Admin SPA、真短信、Redis、POI 可行性、Shadow 评价、擦除外部 DONE |
-| **未来训练** | — | DMM S3/S4、正式 Holdout 后的模型晋升、受控 bandit |
+| 没有合法边 | 这一轮没有合适的介绍 | `MatchDecision` 为空匹配，保留候选去留 |
+| 只有一方接受 | 还没有互相确认 | 一个 `DirectionalResponse` 为接受，另一个不是 |
+| 无回复或过期 | 邀请结束，不推断人格 | 邀请终态；可选地产生一条“无回复”反馈事件 |
+| 取消或改方案 | 旧确认作废 | `PlanConfirmation` 失效 |
+| 撤回授权 | 之后不再进入对应用途 | `PurposeGrant` 变为 `REVOKED`；进行中的作业在发布前重读回执 |
+| 纠正知识 | 旧快照被新修订取代 | 旧确认不能覆盖新修订 |
+| 账号限制或拉黑 | 相关的人不再被介绍 | `Block` / `Restriction` 是硬过滤 |
+| 删除请求 | 进入擦除流程 | 在执行器验收前不显示“已全部删除” |
+| 模型或求解超时 | 这一轮没有发布 | 失败保持失败；不用默认分补齐 |
 
-学习数据沉淀 **不可推迟到训练阶段才建表**。
+证据类：状态区分是 `V5_AUTONOMOUS_DESIGN`，其中若干条在 B05/B06 合成夹具里 fail-closed（`RUN_EXPERIMENT`）。H5 尚未实现这些页。
 
-## 3. 完整用户旅程 × 系统映射
+---
 
-| 步骤 | 页面 | API（逻辑） | 领域服务 | 事件 | DB 域 | 智能 | 状态 | 安全门 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 注册 | 登录 | Auth | Identity | UserRegistered | Identity | — | ACTIVE? | 年龄 |
-| Onboarding | 问卷流 | Onboarding | Onboarding→Evidence | EvidenceCaptured | Knowledge | 映射 | IN_PROGRESS | 最小化 |
-| 知识确认 | 知识页 | Knowledge | ConfirmClaim | SnapshotCommitted | Knowledge | User | CONFIRMED | 未确认不用 |
-| 授权 | Consent | Consent | ConsentGrant | ConsentGranted/Revoked | Consent | — | GRANTED | fail-closed |
-| 周期 | 首页/状态 | Matching | Enroll | CycleJoined | Matching | — | IN_POOL | 资格重查 |
-| 发现 | 进度 | Matching async | L0–L3 | CandidateDecisions | Rel/Match | Rel | DISCOVERING | 边界/拉黑 |
-| 双向推理 | 进度 | async | L4 E0/E1 | FeatureSnapshot | Rel | Rel | REASONING | EvidenceValidator |
-| 效用/策略 | — | — | Utility | UtilityComputed | Match | Decision | — | UNKNOWN 保护 |
-| 全局匹配 | — | — | Optimizer | MatchingDecisionCommitted | Match | Decision | MATCHED/EMPTY | 合法边 |
-| 交付 | 结果卡 | Matching | DeliveryGate | Exposed | Match | Decision | DELIVERED | 重验 |
-| 邀请 | 邀请页 | Invitation | InviteSM | Invitation* | Interaction | — | PENDING… | 人接受 |
-| 双接受 | 双方页 | Invitation | Accept | MutualAccepted | Interaction | — | MUTUAL | 禁模型代接受 |
-| 约会 | 约会页 | Date | DateSM | Date* | Interaction | Date Intel 可选 | CONFIRMED | 重确认 |
-| 互动后反馈 | 反馈页 | Feedback | Record | FeedbackCommitted | Interaction | 理解工作流 | COMMITTED | 主体绑定 |
-| 个人学习 | 提案页 | Personal Learning | Hypothesis | KnowledgeProposed | Personal | Learning | AWAITING | digest |
-| 下一轮 | 首页 | — | — | — | — | — | — | 新快照 |
+## 4. 三条产品战略如何落在同一闭环
 
-## 4. 异常旅程（必须）
+研究收口把三条战略放在一起（`V5_AUTONOMOUS_DESIGN`）：
 
-| 场景 | 产品行为 | 系统要点 |
+1. 核心智能闭环：上图从引导到新快照。
+2. 多阶段漏斗：用户不操作 L0–L6 的名字。产品只暴露结果与必要的澄清。漏斗是匹配与关系引擎的内部结构，候选配额未锁定（OD-04 邻近，配额本身是研究配置）。
+3. 专属匹配模型的数据飞轮：从有真实事件的第一天起按合同留下决策时的知识版本、特征、策略版本、候选集、选与不选、曝光、接受、约会结果、反馈和窗口。正式训练后置。`usableAsTrainingData=false` 直到全局授权、成熟度和撤回重建验收。
+
+飞轮不是第四个用户入口。用户入口仍是引导、对话、授权、邀请、约会和反馈。
+
+---
+
+## 5. 漏斗在产品中的可见性
+
+内部层次沿用 B04/B05 合同的研究候选（`RUN_EXPERIMENT` 的机制 + `V5_AUTONOMOUS_DESIGN` 的产品隐藏）：
+
+| 层 | 内部名称 | 用户是否看见 | LLM |
+| --- | --- | --- | --- |
+| L0 | 活跃池 | 只看见自己是否参与本轮 | 否 |
+| L1 | 资格、授权、硬边界 | 看见因授权或拉黑而不能参加 | 否 |
+| L2 | C1 与 C3 发现；C2 默认关 | 否 | 仅当 OD-03 打开向量通道 |
+| L3 | 低成本排序 | 否 | 否 |
+| L4 | E0 加可选的 E1 风格评估 | 必要时看见澄清问题，不看见原始模型 JSON | 部分，且未锁定模型 |
+| L5 | 全局分配，允许空匹配 | 看见结果或空说明 | 否 |
+| L6 | 交付 | 看见一份已绑定回执的介绍 | 文案可选，且不是证据 |
+
+默认不串行 E0→E1→E2→E3→E4。E3/E4 若保留，更接近约会阶段的可选建议与诊断，并且不写入真实记忆、不批准匹配。这是 B04-CLOSE 的研究候选，开发样本上的严格增益为 0，所以不能写成已证明的产品增益。
+
+用户可见的介绍文案来自模板或可选模型，但文案生成失败不得阻塞“有一条合法交付”或“本轮为空”的事实。遗留配置里的 AI 文案开关默认关闭（仓库事实）。V5 不把该开关复用为发布开关。
+
+---
+
+## 6. 范围
+
+### 6.1 闭环所需要的产品能力
+
+下列各项是一条完整 MVP 闭环的组成部分（`V5_AUTONOMOUS_DESIGN`，对齐 `plans/v5/PRODUCT-SCOPE.md` 的 P0 清单，并按 R08-B 收紧）。它们是范围，不是已交付清单。
+
+1. 身份与账号基础。演示验证码只覆盖演示。
+2. 引导 → 确定性映射 → 用户确认 → 知识快照。
+3. 有界 Message Ditto，只出提案。
+4. 匹配授权的授予与撤回。个人学习与全局训练授权属于同一闭环的数据底线，即使训练不做，授权对象也要先存在，否则反馈无法合法沉淀。
+5. 发现与双向评估按第 5 节的默认链。
+6. 策略门、全局分配、空匹配。
+7. 邀请与双方人工确认。
+8. 约会方案的提出与确认。
+9. 真实反馈 → 提案 → 确认 → 快照 CAS。
+10. 运营能审计匹配与知识修订、看见模型调用账本、处理拉黑与举报。不能用 Match Lab 代替这项，Match Lab 默认关闭且是 `RESEARCH_ONLY`。
+
+学习数据沉淀与第 4、9 项同时设计。推迟沉淀等于以后无法重放。训练可以推迟，表合同不能推迟到“有模型之后再想”。
+
+### 6.2 不在 MVP 产品承诺里
+
+- 生产 V4 匹配、生产 Qdrant 上的真实用户发布、真实反馈驱动的在线策略改写。
+- 未确认自由文本直接晋升为事实。
+- 多 Agent 网格、常驻个人 LLM。
+- Sidequests、Doubles、推荐返现。这些出现在暂行产品范围的排除列表里，R09 维持排除（`V5_AUTONOMOUS_DESIGN`）。
+- 微信小程序作为闭环的前置。H5 是现行客户端（ADR-R09-011）。
+- 把 E3/E4、C2、HARMONIC、某一家国内模型写成默认体验。
+
+### 6.3 遗留产品如何并存
+
+在 OD-07 决定退役时间之前，演示与现有周匹配继续走 `LEGACY_ONLY` 和冻结求解链。用户界面必须能区分“本周遗留介绍”和“V5 决策交付”，避免两套结果看起来像同一次发布。V5 草稿即使在隔离环境算出边，也不进入遗留 `match` 发布、不发通知。
+
+生产配置已固定 `integration.mode: LEGACY_ONLY`。不存在一个给运营人员的开关可以在本架构下打开 V5 试点。试点属于以后的发布验收，不是本文件的范围。
+
+---
+
+## 7. 页面与信息架构（H5）
+
+现行应用是 Vite React。下面是目标信息架构，不是已实现路由表。已实现且与本架构有关的只有授权页及既有引导/资料壳。
+
+| 区域 | 目的 | 关键状态 |
 | --- | --- | --- |
-| 无匹配 | 解释+等待/下周期 | emptyReason 持久化；非失败 |
-| 单侧拒绝 | 容量释放；对端态更新 | 方向事件；不写对端偏好 |
-| 无回复 | 超时策略 | 幂等超时任务 |
-| 取消/撤回 | 预留释放；下游作废 | CAS；Rejected Attempt 分离 |
-| 知识纠正 | 新 revision | 旧确认不覆盖新知 |
-| 账号限制 | 移出池 | L0/L1 |
-| 授权过期/撤回 | 立即停止新消费 | 决策前重查 |
-| 删除请求 | 擦除流程 | 训练集重建标记 |
+| 进入与账号 | 建立 `userId` | 未登录、受限、擦除中 |
+| 引导 | 采集答案 | 进行中、可稍后、完成但未确认知识 |
+| 知识 | 确认或拒绝候选，查看已确认快照的可读摘要 | 未确认、冲突、已撤回 |
+| 对话 | Message Ditto | 有界回合、提案待确认 |
+| 授权 | 三项用途分开 | `UNKNOWN` / `GRANTED` / `REVOKED` |
+| 本轮 | 空匹配说明或一份交付 | 无回执则不展示人选 |
+| 邀请 | 本人的接受或拒绝 | 等待对方、过期 |
+| 约会 | 方案与再确认 | 草案、已确认、因变更失效 |
+| 反馈 | 只写自己的事件 | 已提交、更正 |
+| 提案 | 学习结果请本人确认 | 摘要不符则按钮无效 |
 
-## 5. 证据边界
+管理与评价不放在用户 H5 的主导航。Match Lab 保持隐藏且默认拒绝直接调用（现行 yml 注释，仓库事实）。
 
-- Onboarding 步骤深度等：`ORIGINAL_PRODUCT_EVIDENCE`（R01）。  
-- 闭环与四引擎：`V5_AUTONOMOUS_DESIGN`。  
-- 漏斗数量示例：`UNVERIFIED_SUGGESTION` / 研究配置。  
-- B05/B06 状态机可运行：`RUN_EXPERIMENT`（合成）。
+浏览器验证不在本轮：本任务只写研究文档，没有改 `web/`，也没有启动站点。
+
+---
+
+## 8. 产品指标与不可声称的数字
+
+可以进入以后评价设计的方向（`V5_AUTONOMOUS_DESIGN`，尚未 `NOT_RUN` 以外的结果）：
+
+- 授权是否在发布前重读，撤回后的发布次数应为工程不变量而不是事后统计修补
+- 空匹配是否被如实展示
+- 双方接受才进入约会方案
+- 用户确认后的快照修订是否被下一轮引用
+- 未知效用没有被填成常数
+
+不可以声称：
+
+- E0/E1/E2 的 27、30、32、31 与分母 48 是关系理解准确率或产品效果
+- 合成夹具 或影子测试通过等于端到端产品验收
+- `publishesMatch=false` 的研究运行产生了用户可见匹配
+- B05 的 N=10000 截断求解证明了城市规模产品容量
+- B06 合成队列已经是可训练数据
+
+Product Effectiveness 保持 `NOT_RUN`，直到有单独批准的真实用户方案。该方案不在 R09 文档写作中执行。
+
+---
+
+## 9. 与旧里程碑文案的关系
+
+`plans/v5` 把产品实现写成 M02 知识、M03 关系、M04 决策、M05 约会、M06 学习、M07 集成。方向与本旅程大致同序。R09 取消的是“M01 脚手架完成，因此下一步就是旧 M02”。原因：
+
+- 知识表没有消费者
+- 授权仍只有匹配一项，飞轮要求三项
+- R09-01…25 在 M01 之后才写成工程要求
+- 研究分支与工程分支的 V26 文件冲突，先要再基线（OD-08）
+
+产品顺序仍然应按用户旅程纵向切片，而不是按技术层横切成几十个无法演示的小段。第一刀是架构同步与安全再基线，然后才是“引导到已确认快照”这一段用户可见增量。该排期由 R10 路线承接；本文只固定产品顺序与完成定义。
+
+一段增量的完成定义是：用户能在 H5 上走完该段，服务端留下正确的聚合与回执，失败路径可见，且没有把遗留周匹配或研究脚本当成这段的实现。仅有枚举、空表或路由键，不算这段完成。
+
+---
+
+## 10. OPEN_DECISION（产品）
+
+| ID | 对产品的影响 |
+| --- | --- |
+| OD-03 | C2 关闭时，发现完全依赖结构化与共同/互补经验通道。产品不承诺“语义搜人” |
+| OD-04 | 不向用户展示内部效用分当作匹配质量 |
+| OD-05 | 未选定供应商前，对话与评估使用 mock 或保持关闭，产品文案不写具体模型品牌 |
+| OD-06 | 引导题目清单在国内合规决定前不冻结敏感项 |
+| OD-07 | 遗留周介绍与 V5 介绍并存的时间。并存期间界面必须标明来源 |
+| OD-08 | 不改变用户可见行为，但阻塞工程分支与研究库历史的合并方式 |
