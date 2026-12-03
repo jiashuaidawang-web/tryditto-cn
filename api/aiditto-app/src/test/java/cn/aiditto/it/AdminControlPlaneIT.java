@@ -81,11 +81,16 @@ class AdminControlPlaneIT extends ApiIT {
                 draftBody, readToken, "ro-draft");
         assertThat(draft.status()).isEqualTo(403);
 
-        adminCall("PATCH", "/api/v5/admin/administrators/" + adminId,
+        Resp disabled = adminCall("PATCH", "/api/v5/admin/administrators/" + adminId,
                 Map.of("status", "DISABLED"), superToken, "iam-disable-1");
+        assertThat(disabled.status()).as("%s", disabled.body()).isEqualTo(200);
+        assertThat(disabled.body().get("status").asString()).isEqualTo("DISABLED");
+        String stored = jdbc.queryForObject(
+                "SELECT status FROM v5_admin_principal WHERE admin_id = ?", String.class, adminId);
+        assertThat(stored).isEqualTo("DISABLED");
         Resp loginDisabled = adminCall("POST", "/api/v5/admin/auth/login",
                 Map.of("username", readUser, "password", readPass), null, null);
-        assertThat(loginDisabled.status()).isIn(401, 403);
+        assertThat(loginDisabled.status()).as("%s", loginDisabled.body()).isIn(401, 403);
     }
 
     @Test

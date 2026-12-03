@@ -106,7 +106,7 @@ public class AdminIamService {
         req.put("adminId", adminId);
         req.put("status", status);
         req.put("roles", roles);
-        return idempotency.run(actor.adminId(), "iam.patch", idempotencyKey, req, () -> {
+        return idempotency.run(actor.adminId(), "iam.patch." + adminId, idempotencyKey, req, () -> {
             Integer exists = jdbc.queryForObject(
                     "SELECT COUNT(*) FROM v5_admin_principal WHERE admin_id = ?", Integer.class, adminId);
             if (exists == null || exists == 0) throw new DomainException(ErrorCode.NOT_FOUND, "找不到管理员");
@@ -114,12 +114,14 @@ public class AdminIamService {
                 if (!"ACTIVE".equals(status) && !"DISABLED".equals(status)) {
                     throw DomainException.invalid("status", "状态只能是 ACTIVE 或 DISABLED");
                 }
+                Timestamp disabledAt = "DISABLED".equals(status) ? Timestamp.from(now) : null;
                 jdbc.update("""
-                        UPDATE v5_admin_principal SET status = ?, updated_at = ?,
-                               disabled_at = CASE WHEN ? = 'DISABLED' THEN ? ELSE NULL END
+                        UPDATE v5_admin_principal SET status = ?, updated_at = ?, disabled_at = ?
                          WHERE admin_id = ?
-                        """, status, Timestamp.from(now), status, Timestamp.from(now), adminId);
+                        """, status, Timestamp.from(now), disabledAt, adminId);
                 if ("DISABLED".equals(status)) sessions.revokeAllForAdmin(adminId, now);
+            } else if (roles == null) {
+                throw DomainException.invalid("status", "至少提供 status 或 roles");
             }
             if (roles != null) {
                 List<String> roleList = normalizeRoles(roles);

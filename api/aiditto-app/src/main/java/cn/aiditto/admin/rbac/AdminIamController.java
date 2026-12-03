@@ -24,8 +24,6 @@ public class AdminIamController {
 
     public record CreateAdminRequest(String username, String displayName, String password, List<String> roles) {}
 
-    public record PatchAdminRequest(String status, List<String> roles) {}
-
     @GetMapping("/administrators")
     List<Map<String, Object>> list() {
         AdminAccess.require("iam.admins.read");
@@ -40,10 +38,14 @@ public class AdminIamController {
     }
 
     @PatchMapping("/administrators/{adminId}")
-    Map<String, Object> patch(@PathVariable long adminId, @RequestBody PatchAdminRequest body,
+    Map<String, Object> patch(@PathVariable long adminId, @RequestBody Map<String, Object> body,
                               @RequestHeader(value = "Idempotency-Key", required = false) String idem) {
         AdminPrincipal actor = AdminAccess.require("iam.admins.write");
-        return iam.patchAdministrator(actor, adminId, body.status(), body.roles(), idem);
+        String status = body == null || body.get("status") == null ? null : String.valueOf(body.get("status"));
+        @SuppressWarnings("unchecked")
+        List<String> roles = body != null && body.get("roles") instanceof List<?> list
+                ? (List<String>) list : null;
+        return iam.patchAdministrator(actor, adminId, status, roles, idem);
     }
 
     @GetMapping("/roles")
