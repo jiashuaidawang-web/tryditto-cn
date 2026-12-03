@@ -4,7 +4,7 @@ Status after this delivery (pending independent final audit): **`ADMIN-01_EXECUT
 
 Not `ACCEPTED`. Not `ACCEPTED_WITH_RECORDED_LIMITATIONS`. Not Production Release GO. Semantic Accuracy stays `UNRESOLVED`. Not merged to `feature/v5-engineering`. M4 / LIVE-01 / ADMIN-02 not started.
 
-FINAL CI for this delta: **`PENDING_PUSH`**. runId `TBD`. testedCommit `TBD`. Do not reuse prior run `47055267355` as proof of this delta.
+FINAL CI for this delta: run **`47072160925`** @ `5a63618` — **in progress / not yet green at handoff**. Do not reuse prior run `47055267355` as proof of this delta. Prior failed attempts on this delta: `47069581929` @ `31fa562`, `47071104113` @ `99c1dc7` (mode rebind + consent IT fixes landed afterward).
 
 ## Baseline
 
@@ -16,7 +16,9 @@ FINAL CI for this delta: **`PENDING_PUSH`**. runId `TBD`. testedCommit `TBD`. Do
 | Prior tested software | `8c32ca1b555efd92e9e900d21ae73f4069660b78` |
 | Prior tip / worktree start | `ae7bced5e4662967ba960ebf8034a29d99748579` |
 | Prior CI | run `47055267355` success @ `8c32ca1` — does **not** cover V36, P0/P1, or `AdminControlPlaneFinalIT` |
-| FINAL commit | **TBD** after commit |
+| FINAL tip SHA | `5a63618a6aac949558903457e98de4ba7282e57e` |
+| Main feature commit | `31fa562d753db660e41f67185716344d994646ba` |
+| Follow-up fixes | `99c1dc7` (mode rebind), `5a63618` (data-scope consent IT) |
 
 ## Finding → fix map
 
@@ -41,7 +43,7 @@ Real LongCat / external model / embedding / training / pilot / production migrat
 
 | ID | Checklist item | This delivery |
 | --- | --- | --- |
-| A | 实际起始及最终完整 SHA | Start of FINAL worktree `ae7bced`. Prior tested software `8c32ca1`. Engineering mainline `783c919` (not merged). FINAL SHA **TBD** after commit. |
+| A | 实际起始及最终完整 SHA | Start `ae7bced`. Prior tested software `8c32ca1`. Engineering mainline `783c919` (not merged). FINAL tip `5a63618`. Feature body `31fa562`. |
 | B | 工作分支 | `feature/v5-admin-01-control-plane`. Not merged to `feature/v5-engineering`. |
 | C | Admin V1.0 完整设计文档 | `plans/v5/admin/` retained. Stale Prompt read-only and Flyway-head claims updated for writes + V36. ADR-006 unchanged as a product decision. |
 | D | 12 个一级菜单及二级菜单 | 12 L1 kept: 运营总览, 用户管理, 用户智能管理, 关系智能管理, 匹配决策管理, 约会运营管理, 学习智能管理, AI 模型中心, 模型预算中心, Agent 与任务中心, 系统配置中心, 安全与审计中心. |
