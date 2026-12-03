@@ -14,8 +14,8 @@ Volatile facts only. Long-lived constraints: root `AGENTS.md`, `.cursor/rules/`,
 | Next | Independent Admin audit after green CI; then controlled real-model path only if LongCat prereqs cleared. **Do not start M4.** |
 | ADMIN-01 branch | `feature/v5-admin-01-control-plane` |
 | ADMIN-01 starting SHA | `783c91928c0db6f2791f6b1681b90cc732d5c282` |
-| Engineering tip | `10da0271f28f829a3c89f5fc58f486a422c90503` (feature commit; docs pointer may tip ahead) |
-| ADMIN-01 CI | https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47047346225 @ `10da027` (follow branch tip for docs commits) |
+| Engineering tip | `8c32ca1b555efd92e9e900d21ae73f4069660b78` |
+| ADMIN-01 CI | https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47055267355 success @ `8c32ca1` |
 | M3 CI | https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47034605956 success @ `5cc4ac9` |
 | Do not | Force-push; move architecture tag; prod match; real model; self-ACCEPT Admin; claim Production GO |
 | Engineering parent (pre-FF) | `1ed34e91c0ed9d0f6f1a8e3d0631ebf783d50491` |

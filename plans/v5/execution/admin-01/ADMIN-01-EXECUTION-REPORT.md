@@ -1,7 +1,7 @@
 # ADMIN-01-EXECUTION-REPORT
 
 **Proposed status:** `ADMIN-01_EXECUTION_COMPLETE_PENDING_AUDIT`  
-**CI:** feature commit `10da0271f28f829a3c89f5fc58f486a422c90503`; Actions run https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47047346225 (await green before audit close).  
+**CI:** testedCommit `8c32ca1b555efd92e9e900d21ae73f4069660b78`; runId `47055267355` success — https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47055267355  
 **Must not claim:** `ACCEPTED`, Production Release GO, Semantic Accuracy resolved, real LongCat spend, M4.
 
 Independent audit fills acceptance. This report alone does **not** ACCEPT Admin V1.0.
@@ -14,7 +14,7 @@ Independent audit fills acceptance. This report alone does **not** ACCEPT Admin 
 | --- | --- |
 | Branch | `feature/v5-admin-01-control-plane` |
 | Starting SHA (branch cut / pre-ADMIN-01 tip) | [`783c91928c0db6f2791f6b1681b90cc732d5c282`](https://github.com/jiashuaidawang-web/tryditto-cn/commit/783c91928c0db6f2791f6b1681b90cc732d5c282) |
-| Engineering tip after ADMIN-01 commit | `10da0271f28f829a3c89f5fc58f486a422c90503` |
+| Engineering tip after ADMIN-01 commit | `8c32ca1b555efd92e9e900d21ae73f4069660b78` |
 | Architecture | Locked `ditto-v5-architecture-v1.0` @ `98dea7abe36c993a94f17c40b77567fad0da7b5e` — **not moved** |
 | Prior milestone | R10-M3 `ACCEPTED_WITH_RECORDED_LIMITATIONS` |
 | ADR | [ADR-006](https://github.com/jiashuaidawang-web/tryditto-cn/blob/feature/v5-admin-01-control-plane/plans/v5/adr/ADR-006-independent-admin-and-product-route.md) |
