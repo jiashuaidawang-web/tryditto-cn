@@ -677,6 +677,11 @@ jobs:
           npm ci
           npx playwright install --with-deps chromium
           npm run build
+      - name: Publish new_sessions_allowed for disposable DB
+        run: |
+          set -euo pipefail
+          chmod +x ci/v5/seed_ditto_new_sessions_allowed.sh
+          ci/v5/seed_ditto_new_sessions_allowed.sh
       - name: Start isolated API (demo login, no SMS)
         working-directory: api
         run: |

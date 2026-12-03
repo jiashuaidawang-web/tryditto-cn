@@ -4,7 +4,7 @@ Status after this delivery (pending independent final audit): **`ADMIN-01_EXECUT
 
 Not `ACCEPTED`. Not `ACCEPTED_WITH_RECORDED_LIMITATIONS`. Not Production Release GO. Semantic Accuracy stays `UNRESOLVED`. Not merged to `feature/v5-engineering`. M4 / LIVE-01 / ADMIN-02 not started.
 
-FINAL CI for this delta: run **`47072160925`** @ `5a63618` — **in progress / not yet green at handoff**. Do not reuse prior run `47055267355` as proof of this delta. Prior failed attempts on this delta: `47069581929` @ `31fa562`, `47071104113` @ `99c1dc7` (mode rebind + consent IT fixes landed afterward).
+FINAL CI for this delta: awaiting green on tip after the ditto e2e seed fix. Do not reuse prior run `47055267355` as proof of this delta. Failed attempts on this delta: `47069581929` @ `31fa562`, `47071104113` @ `99c1dc7`, `47072160925` @ `5a63618` (`ditto-browser-e2e` — `new_sessions_allowed` NEVER_CONFIGURED denied open; CI now seeds the disposable DB like `MessageDittoIT`).
 
 ## Baseline
 
@@ -16,9 +16,9 @@ FINAL CI for this delta: run **`47072160925`** @ `5a63618` — **in progress / n
 | Prior tested software | `8c32ca1b555efd92e9e900d21ae73f4069660b78` |
 | Prior tip / worktree start | `ae7bced5e4662967ba960ebf8034a29d99748579` |
 | Prior CI | run `47055267355` success @ `8c32ca1` — does **not** cover V36, P0/P1, or `AdminControlPlaneFinalIT` |
-| FINAL tip SHA | `5a63618a6aac949558903457e98de4ba7282e57e` |
+| FINAL tip SHA | pending push after ditto e2e seed |
 | Main feature commit | `31fa562d753db660e41f67185716344d994646ba` |
-| Follow-up fixes | `99c1dc7` (mode rebind), `5a63618` (data-scope consent IT) |
+| Follow-up fixes | `99c1dc7` (mode rebind), `5a63618` (data-scope consent IT), CI seed for `new_sessions_allowed` |
 
 ## Finding → fix map
 
