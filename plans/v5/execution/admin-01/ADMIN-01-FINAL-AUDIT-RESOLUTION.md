@@ -4,7 +4,7 @@ Status after this delivery (pending independent final audit): **`ADMIN-01_EXECUT
 
 Not `ACCEPTED`. Not `ACCEPTED_WITH_RECORDED_LIMITATIONS`. Not Production Release GO. Semantic Accuracy stays `UNRESOLVED`. Not merged to `feature/v5-engineering`. M4 / LIVE-01 / ADMIN-02 not started.
 
-FINAL CI for this delta: awaiting green on tip after the ditto e2e seed fix. Do not reuse prior run `47055267355` as proof of this delta. Failed attempts on this delta: `47069581929` @ `31fa562`, `47071104113` @ `99c1dc7`, `47072160925` @ `5a63618` (`ditto-browser-e2e` — `new_sessions_allowed` NEVER_CONFIGURED denied open; CI now seeds the disposable DB like `MessageDittoIT`).
+FINAL CI for this delta: awaiting green on tip after the ditto e2e seed fix. Do not reuse prior run `47055267355` as proof of this delta. Failed attempts on this delta: `47069581929` @ `31fa562`, `47071104113` @ `99c1dc7`, `47072160925` @ `5a63618` (never-configured deny), `47074348904` @ `5aac3d6` (seed ran before app Flyway; blank-migrate leaves upgrade-path tip). CI now publishes via admin API after API start.
 
 ## Baseline
 

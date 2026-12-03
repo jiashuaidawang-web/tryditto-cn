@@ -677,11 +677,6 @@ jobs:
           npm ci
           npx playwright install --with-deps chromium
           npm run build
-      - name: Publish new_sessions_allowed for disposable DB
-        run: |
-          set -euo pipefail
-          chmod +x ci/v5/seed_ditto_new_sessions_allowed.sh
-          ci/v5/seed_ditto_new_sessions_allowed.sh
       - name: Start isolated API (demo login, no SMS)
         working-directory: api
         run: |
@@ -689,6 +684,9 @@ jobs:
           DEMO_MODE=true DEMO_LOGIN_CODE=888888 \
             SCHEDULER_ENABLED=false SYNTHETIC_AUTOLOAD=false \
             INTEGRATION_MODE=LEGACY_ONLY INTEGRATION_ENVIRONMENT=ci \
+            ADMIN_BOOTSTRAP_ENABLED=true \
+            ADMIN_BOOTSTRAP_USERNAME=admin01_ci \
+            ADMIN_BOOTSTRAP_PASSWORD='Admin01-Ci-Bootstrap!' \
             DB_URL="$TEST_DB_URL" DB_USERNAME="$TEST_DB_USER" DB_PASSWORD="$TEST_DB_PASSWORD" \
             java -jar aiditto-app/target/aiditto-api.jar > ../ci-meta/ditto-e2e-server.log 2>&1 &
           echo $! > ../ci-meta/ditto-e2e-server.pid
@@ -696,6 +694,12 @@ jobs:
             if curl -sf -X POST http://127.0.0.1:8080/api/auth/login \
               -H 'content-type: application/json' \
               -d '{"phone":"13900000001","code":"888888"}' >/dev/null; then
+              # App Flyway has advanced past the blank-migrate upgrade-path tip; publish safety switch.
+              chmod +x ../ci/v5/seed_ditto_new_sessions_allowed.sh
+              ADMIN_BOOTSTRAP_USERNAME=admin01_ci \
+                ADMIN_BOOTSTRAP_PASSWORD='Admin01-Ci-Bootstrap!' \
+                ../ci/v5/seed_ditto_new_sessions_allowed.sh http://127.0.0.1:8080 \
+                | tee ../ci-meta/ditto-e2e-seed-sessions.log
               exit 0
             fi
             sleep 5
