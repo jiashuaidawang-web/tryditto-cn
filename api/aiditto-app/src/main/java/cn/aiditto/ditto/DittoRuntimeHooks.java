@@ -46,9 +46,10 @@ public class DittoRuntimeHooks {
         release = new CountDownLatch(1);
     }
 
-    public void awaitEntered(long seconds) throws InterruptedException {
+    public boolean awaitEntered(long seconds) throws InterruptedException {
         CountDownLatch latch = entered;
-        if (latch != null) latch.await(seconds, TimeUnit.SECONDS);
+        if (latch == null) return false;
+        return latch.await(seconds, TimeUnit.SECONDS);
     }
 
     public void releaseHold() {

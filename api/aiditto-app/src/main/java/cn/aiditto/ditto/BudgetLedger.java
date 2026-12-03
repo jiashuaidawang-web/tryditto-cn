@@ -89,7 +89,7 @@ public class BudgetLedger {
                   state, reserved_tokens, cost_micros, currency, price_status, usage_evidence,
                   provider_id, model_version, prompt_version, route_key, overrun_tokens, recorded_at)
                 VALUES (?,?,?,?,?,?, 'RESERVED', ?, NULL, 'USD', 'UNAVAILABLE', 'SYNTHETIC_USAGE',
-                        ?,?,?,?,?,0,?)
+                        ?,?,?,?,0,?)
                 """,
                 reservationId, request.logicalTaskKey(), request.parentBudgetKey(), account.budgetVersion(),
                 request.runId(), attempt, request.reservedTokens(), request.providerId(), request.modelVersion(),

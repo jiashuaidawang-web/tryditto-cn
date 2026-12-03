@@ -1,6 +1,8 @@
 # R10-M3 acceptance result
 
-Status: recorded after the branch CI run. Not declared `ACCEPTED`.
+Status: `R10-M3_EXECUTION_COMPLETE_PENDING_AUDIT` only after the branch CI jobs for the tested commit are green. Not declared `ACCEPTED`.
+
+Local evidence before push: `MessageDittoIT` 11/11 on isolated PostgreSQL 16 (`jdbc:postgresql://127.0.0.1:55432/aiditto_s01_test`). Domain `DittoControlPlaneTest` + `KnowledgeDigestsTest` 13/13.
 
 Semantic accuracy remains `UNRESOLVED`. Product effectiveness remains `NOT_RUN`. Production release remains `NO-GO`.
 
@@ -20,7 +22,7 @@ External model calls: not executed. Embeddings: not executed. Training: not exec
 
 Browser: `web/e2e/ditto-message.spec.ts` on `/ditto`.
 
-CI run, tested commit, and URL are recorded after the GitHub Actions run for this branch.
+CI run, tested commit, and URL are filled after the GitHub Actions run for the tip of `feature/v5-r10-m3-message-ditto`. Prior failed run on `45cdc75`: https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47015406063 (quarantine digest and budget INSERT placeholder count).
 
 ## Risks left open
 

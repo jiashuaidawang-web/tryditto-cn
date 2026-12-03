@@ -367,14 +367,14 @@ class MessageDittoIT extends ApiIT {
             }
         });
         caller.start();
-        hooks.awaitEntered(20);
+        assertThat(hooks.awaitEntered(20)).as("late stub never reached the hold checkpoint").isTrue();
         Resp stopped = dittoCall("POST", "/api/v5/me/ditto/sessions/" + lateSession + "/stop", null, lateToken, "stop-late");
         assertThat(stopped.body().get("state").asString()).isEqualTo("STOPPED");
         hooks.releaseHold();
         caller.join(20_000);
         if (error.get() != null) throw new AssertionError(error.get());
         assertThat(caller.isAlive()).isFalse();
-        assertThat(status.get()).isEqualTo(200);
+        assertThat(status.get()).as("late response status").isEqualTo(200);
         assertThat(jdbc.queryForObject("SELECT state FROM v5_ditto_session WHERE session_id = ?",
                 String.class, lateSession)).isEqualTo("STOPPED");
         assertThat(confirmedCount(lateUser, "intent.relationship_looking")).isZero();
@@ -396,11 +396,11 @@ class MessageDittoIT extends ApiIT {
             status.set(late.status());
         });
         caller.start();
-        hooks.awaitEntered(20);
+        assertThat(hooks.awaitEntered(20)).as("revoke stub never reached the hold checkpoint").isTrue();
         grantPurpose(token, "MODEL_PROCESSING", "revoke-model");
         hooks.releaseHold();
         caller.join(20_000);
-        assertThat(status.get()).isEqualTo(403);
+        assertThat(status.get()).as("revoke late commit status").isEqualTo(403);
         assertThat(confirmedCount(userId, "intent.relationship_looking")).isZero();
         assertThat(jdbc.queryForObject("SELECT state FROM v5_ditto_session WHERE session_id = ?",
                 String.class, sessionId)).isEqualTo("OPEN");

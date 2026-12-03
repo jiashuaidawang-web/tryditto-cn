@@ -247,7 +247,9 @@ public class DittoConversationFlow {
         DittoSessionStore.MessageRow message = ticket.message();
         if (message.quarantined()) {
             hooks.markDeterministic();
-            return Execution.deterministic(fixedQuarantine(), PromptQuarantine.AUDIT_CODE, null, null, "[]", "quarantine");
+            BuiltContext empty = new BuiltContext("[]", KnowledgeDigests.sha256Hex("[]"));
+            return Execution.deterministic(
+                    fixedQuarantine(), PromptQuarantine.AUDIT_CODE, null, null, empty.json(), empty.digest());
         }
         String mode = gateway.mode();
         String reason = null;
