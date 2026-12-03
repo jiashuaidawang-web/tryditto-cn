@@ -13,7 +13,7 @@ Volatile facts only. Long-lived constraints: root `AGENTS.md`, `.cursor/rules/`,
 | Last accepted | **R10-M2_ACCEPTED_WITH_RECORDED_LIMITATIONS** |
 | Next | **R10-M3** Message Ditto — wait for ChatGPT prompt |
 | Do not | Start M3; force-push; move architecture tag; prod match |
-| Engineering parent | FF base `b31f01fd51b161852926e80b52524746b42e3588`; mainline CI recorded after this acceptance is fast-forwarded |
+| Engineering parent | Fast-forward `b31f01f` → `3c7b243`; mainline CI `47000278617` success on that SHA |
 | M1 branch | `feature/v5-r10-m1-identity-consent` @ same tip; product tested `ad08c93` |
 | Research contract | `research/r08-b-model-validation` @ locked SHA above |
 | Production matching | **NO-GO** / `LEGACY_ONLY` |
@@ -44,7 +44,7 @@ Production release blocked by acceptance gates. M2 lineage restore and CURRENT c
 
 ## Next actions
 
-1. Fast-forward this acceptance onto `feature/v5-engineering` and require a green mainline CI.
+1. Mainline fast-forward is `3c7b243` with green CI `47000278617`.
 2. Await ChatGPT R10-M3 prompt. Do not start M3.
 3. Do not resume domestic model family / paid calls without approval.
 

@@ -91,7 +91,16 @@ The isolated proof restores a synthetic revision head, a frozen snapshot body, a
 
 ## Engineering integration
 
-Fast-forward only onto `feature/v5-engineering` @ `b31f01fd51b161852926e80b52524746b42e3588`, re-verified immediately before merge. No force-push. No research merge. Architecture tag not moved. Mainline CI on the fast-forward SHA is required before this integration is complete; that run id is recorded after it succeeds.
+| Field | Value |
+| --- | --- |
+| Prior eng HEAD | `b31f01fd51b161852926e80b52524746b42e3588` |
+| Method | Fast-forward only (`b31f01f` → `3c7b243`); no force-push; no research merge |
+| Integrated SHA | `3c7b2436164657a9b7bef9f93c3620e3ebe1702c` |
+| Eng CI | `47000278617` **success** — https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47000278617 |
+| Jobs | domain-compile-tests, postgres-flyway-it, frontend-build, consents-browser-e2e, knowledge-browser-e2e, safety-gates-report |
+| Architecture tag | Untouched (`98dea7a` / `ditto-v5-architecture-v1.0`) |
+
+This follow-up only records that run. It does not change the tested software.
 
 ## Next
 
