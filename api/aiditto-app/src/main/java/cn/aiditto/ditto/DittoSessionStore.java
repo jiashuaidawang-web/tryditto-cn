@@ -149,8 +149,20 @@ public class DittoSessionStore {
                 row.reservationId(), row.toolCallsJson());
     }
 
-    public void bindReservation(long turnId, String reservationId) {
-        jdbc.update("UPDATE v5_ditto_turn SET reservation_id = ? WHERE turn_id = ?", reservationId, turnId);
+    public boolean bindReservationIfClaimed(long turnId, String runId, String reservationId) {
+        int updated = jdbc.update("""
+                UPDATE v5_ditto_turn
+                   SET reservation_id = ?
+                 WHERE turn_id = ? AND state = 'RUNNING' AND run_id = ?
+                """, reservationId, turnId, runId);
+        return updated == 1;
+    }
+
+    public int countRunningTurns(String sessionId) {
+        Integer n = jdbc.queryForObject(
+                "SELECT COUNT(*) FROM v5_ditto_turn WHERE session_id = ? AND state = 'RUNNING'",
+                Integer.class, sessionId);
+        return n == null ? 0 : n;
     }
 
     /**

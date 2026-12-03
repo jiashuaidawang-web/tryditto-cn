@@ -1,6 +1,7 @@
 package cn.aiditto.it;
 
 import cn.aiditto.ditto.BudgetLedger;
+import cn.aiditto.ditto.DittoConversationFlow;
 import cn.aiditto.ditto.DittoProperties;
 import cn.aiditto.ditto.DittoRuntimeHooks;
 import cn.aiditto.domain.common.DomainException;
@@ -37,6 +38,7 @@ class MessageDittoIT extends ApiIT {
     @Autowired DittoProperties ditto;
     @Autowired DittoRuntimeHooks hooks;
     @Autowired BudgetLedger ledger;
+    @Autowired DittoConversationFlow conversation;
     @Autowired ModelGatewayProperties gateway;
 
     @AfterEach
@@ -580,6 +582,108 @@ class MessageDittoIT extends ApiIT {
                 "SELECT consumed_tokens FROM v5_budget_account WHERE budget_key = ?",
                 Long.class, "user:" + userId + ":purpose:ONBOARDING_EXTEND:task:ditto.chat");
         assertThat(consumed).isPositive();
+    }
+
+    @Test
+    void executionAuthorityFailAndStaleRecovery() throws Exception {
+        String token = login(randomPhone());
+        long userId = meId(token);
+        String sessionId = open(token, "open-auth").body().get("sessionId").asString();
+        enableStub(token, userId);
+
+        hooks.armFailCommitOnce();
+        Resp failed = message(token, sessionId, "lifePartner", "c-auth-old", "i-auth-old");
+        assertThat(failed.status()).isEqualTo(500);
+        String oldState = jdbc.queryForObject(
+                "SELECT state FROM v5_ditto_turn WHERE session_id = ? AND user_message_id = ("
+                        + "SELECT message_id FROM v5_ditto_message WHERE session_id = ? AND client_message_id = 'c-auth-old')",
+                String.class, sessionId, sessionId);
+        assertThat(oldState).isEqualTo("FAILED_RECOVERABLE");
+        long oldTurnId = jdbc.queryForObject(
+                "SELECT turn_id FROM v5_ditto_turn WHERE session_id = ? ORDER BY started_at LIMIT 1",
+                Long.class, sessionId);
+        String oldRunId = jdbc.queryForObject(
+                "SELECT run_id FROM v5_ditto_turn WHERE turn_id = ?", String.class, oldTurnId);
+        int oldSessionVersion = jdbc.queryForObject(
+                "SELECT session_version FROM v5_ditto_turn WHERE turn_id = ?", Integer.class, oldTurnId);
+        String oldLogical = jdbc.queryForObject(
+                "SELECT TRIM(logical_task_key) FROM v5_ditto_turn WHERE turn_id = ?", String.class, oldTurnId);
+        String oldReservation = jdbc.queryForObject(
+                "SELECT reservation_id FROM v5_budget_reservation WHERE parent_budget_key = ? ORDER BY recorded_at DESC LIMIT 1",
+                String.class, "user:" + userId + ":purpose:ONBOARDING_EXTEND:task:ditto.chat");
+        String oldBudgetState = jdbc.queryForObject(
+                "SELECT state FROM v5_budget_reservation WHERE reservation_id = ?", String.class, oldReservation);
+
+        hooks.armHold();
+        AtomicReference<Resp> live = new AtomicReference<>();
+        Thread caller = new Thread(() -> live.set(message(token, sessionId, "faster", "c-auth-live", "i-auth-live")));
+        caller.start();
+        assertThat(hooks.awaitEntered(20)).as("live turn never reached hold").isTrue();
+        assertThat(jdbc.queryForObject(
+                "SELECT COUNT(*) FROM v5_ditto_turn WHERE session_id = ? AND state = 'RUNNING'",
+                Integer.class, sessionId)).isEqualTo(1);
+        String liveRunId = jdbc.queryForObject(
+                "SELECT run_id FROM v5_ditto_turn WHERE session_id = ? AND state = 'RUNNING'",
+                String.class, sessionId);
+        String liveReservation = jdbc.queryForObject(
+                "SELECT reservation_id FROM v5_ditto_turn WHERE session_id = ? AND state = 'RUNNING'",
+                String.class, sessionId);
+        int liveSessionVersion = jdbc.queryForObject(
+                "SELECT session_version FROM v5_ditto_session WHERE session_id = ?", Integer.class, sessionId);
+
+        Resp staleReclaim = message(token, sessionId, "lifePartner", "c-auth-old", "i-auth-old-retry");
+        assertThat(staleReclaim.status()).as("%s", staleReclaim.body()).isEqualTo(409);
+        assertThat(staleReclaim.code()).isEqualTo("RUN_IN_PROGRESS");
+        assertThat(jdbc.queryForObject(
+                "SELECT state FROM v5_ditto_turn WHERE turn_id = ?", String.class, oldTurnId))
+                .isEqualTo("FAILED_RECOVERABLE");
+
+        boolean applied = conversation.failClaim(userId, oldTurnId, oldRunId, oldSessionVersion, "STALE_FAIL");
+        assertThat(applied).isFalse();
+        assertThat(jdbc.queryForObject(
+                "SELECT state FROM v5_ditto_session WHERE session_id = ?", String.class, sessionId))
+                .isEqualTo("PROCESSING");
+        assertThat(jdbc.queryForObject(
+                "SELECT session_version FROM v5_ditto_session WHERE session_id = ?", Integer.class, sessionId))
+                .isEqualTo(liveSessionVersion);
+        assertThat(jdbc.queryForObject(
+                "SELECT state FROM v5_budget_reservation WHERE reservation_id = ?", String.class, liveReservation))
+                .isEqualTo("DISPATCHED");
+        assertThat(jdbc.queryForObject(
+                "SELECT state FROM v5_budget_reservation WHERE reservation_id = ?", String.class, oldReservation))
+                .isEqualTo(oldBudgetState);
+
+        hooks.releaseHold();
+        caller.join(20_000);
+        assertThat(live.get().status()).as("%s", live.get().body()).isEqualTo(200);
+        assertThat(jdbc.queryForObject(
+                "SELECT run_id FROM v5_ditto_turn WHERE session_id = ? AND state = 'COMMITTED' ORDER BY completed_at DESC LIMIT 1",
+                String.class, sessionId)).isEqualTo(liveRunId);
+
+        hooks.armFailCommitOnce();
+        String sessionRetry = open(token, "open-auth-retry").body().get("sessionId").asString();
+        Resp againFail = message(token, sessionRetry, "not-an-option", "c-auth-stable", "i-auth-stable");
+        assertThat(againFail.status()).isEqualTo(500);
+        String stableLogical = jdbc.queryForObject(
+                "SELECT TRIM(logical_task_key) FROM v5_ditto_turn WHERE session_id = ?", String.class, sessionRetry);
+        Resp stableRetry = message(token, sessionRetry, "not-an-option", "c-auth-stable", "i-auth-stable");
+        assertThat(stableRetry.status()).as("%s", stableRetry.body()).isEqualTo(200);
+        assertThat(jdbc.queryForObject(
+                "SELECT TRIM(logical_task_key) FROM v5_ditto_turn WHERE session_id = ?", String.class, sessionRetry))
+                .isEqualTo(stableLogical);
+
+        hooks.armFailCommitOnce();
+        String sessionStale = open(token, "open-auth-stale").body().get("sessionId").asString();
+        Resp contextFail = message(token, sessionStale, "not-an-option", "c-auth-ctx", "i-auth-ctx");
+        assertThat(contextFail.status()).isEqualTo(500);
+        jdbc.update("UPDATE v5_ditto_session SET current_target = 'firstDateBudget' WHERE session_id = ?", sessionStale);
+        Resp contextRetry = message(token, sessionStale, "not-an-option", "c-auth-ctx", "i-auth-ctx");
+        assertThat(contextRetry.status()).as("%s", contextRetry.body()).isEqualTo(409);
+        assertThat(contextRetry.code()).isEqualTo("STALE_KNOWLEDGE");
+        assertThat(jdbc.queryForObject(
+                "SELECT state FROM v5_ditto_turn WHERE session_id = ?", String.class, sessionStale))
+                .isEqualTo("FAILED_RECOVERABLE");
+        assertThat(oldLogical).isNotBlank();
     }
 
     @Test

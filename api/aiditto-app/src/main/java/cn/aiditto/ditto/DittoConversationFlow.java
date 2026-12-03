@@ -172,10 +172,18 @@ public class DittoConversationFlow {
             }
             return committed;
         } catch (DomainException e) {
-            tx.execute(status -> fail(ticket, e.code().name()));
+            tx.execute(status -> {
+                failClaimInTx(ticket.session().ownerUserId(), ticket.turn().turnId(), ticket.turn().runId(),
+                        ticket.turn().sessionVersion(), e.code().name());
+                return null;
+            });
             throw e;
         } catch (RuntimeException e) {
-            tx.execute(status -> fail(ticket, "FAILED_RECOVERABLE"));
+            tx.execute(status -> {
+                failClaimInTx(ticket.session().ownerUserId(), ticket.turn().turnId(), ticket.turn().runId(),
+                        ticket.turn().sessionVersion(), "FAILED_RECOVERABLE");
+                return null;
+            });
             throw e;
         }
     }
@@ -262,18 +270,30 @@ public class DittoConversationFlow {
         if ("BUDGET_EXHAUSTED".equals(session.state())) {
             throw new DomainException(ErrorCode.BUDGET_EXCEEDED, "预算已用尽");
         }
-        int version = "PROCESSING".equals(session.state())
-                ? session.sessionVersion()
-                : session.sessionVersion() + 1;
+        // One session may have only one RUNNING turn. PROCESSING means another executor owns the session.
+        if ("PROCESSING".equals(session.state()) || sessions.countRunningTurns(session.sessionId()) > 0) {
+            throw new DomainException(ErrorCode.RUN_IN_PROGRESS, "会话上还有执行中的回合");
+        }
+        if (!"OPEN".equals(session.state())) {
+            throw closed(session.state());
+        }
+        ClarificationCatalog.Target target = ClarificationCatalog.find(session.currentTarget()).orElse(null);
+        BuiltContext current = message.quarantined()
+                ? new BuiltContext("[]", KnowledgeDigests.sha256Hex("[]"))
+                : buildContext(session, message, turn.turnId(), target);
+        String currentLogical = logicalTaskKey(
+                session.ownerUserId(), message.contentDigest(), current, session, target);
+        // Same logical task retry reuses the frozen context. Context change is not silent retry.
+        if (!turn.logicalTaskKey().equalsIgnoreCase(currentLogical)
+                || !turn.contextDigest().equalsIgnoreCase(current.digest())) {
+            throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "上下文已变化，请发送新消息");
+        }
+        int version = session.sessionVersion() + 1;
         sessions.updateSession(session.sessionId(), "PROCESSING", version, now, null,
                 session.turnCount(), session.currentTarget());
         String runId = newRunId();
-        ClarificationCatalog.Target target = ClarificationCatalog.find(session.currentTarget()).orElse(null);
-        BuiltContext context = message.quarantined()
-                ? new BuiltContext("[]", KnowledgeDigests.sha256Hex("[]"))
-                : buildContext(session, message, turn.turnId(), target);
-        String logical = logicalTaskKey(session.ownerUserId(), message.contentDigest(), context, session, target);
-        if (!sessions.reclaimFailedTurn(turn.turnId(), version, runId, logical, context.digest(), context.json(), now)) {
+        if (!sessions.reclaimFailedTurn(turn.turnId(), version, runId, turn.logicalTaskKey(),
+                turn.contextDigest(), turn.contextJson(), now)) {
             DittoSessionStore.TurnRow latest = sessions.findTurn(turn.turnId()).orElseThrow();
             if ("COMMITTED".equals(latest.state()) || "REJECTED_STALE".equals(latest.state())) {
                 return Ticket.replay(responseFromTurn(sessions.findSession(session.sessionId()).orElse(session),
@@ -305,7 +325,10 @@ public class DittoConversationFlow {
             gateway.requireModelConsumption(ticket.session().ownerUserId());
             long epoch = gateway.exportEpoch(ticket.session().ownerUserId());
             BudgetLedger.Reservation reservation = reserveBudget(ticket, context);
-            sessions.bindReservation(ticket.turn().turnId(), reservation.reservationId());
+            if (!sessions.bindReservationIfClaimed(
+                    ticket.turn().turnId(), ticket.turn().runId(), reservation.reservationId())) {
+                throw new DomainException(ErrorCode.RUN_IN_PROGRESS, "回合声明已失效，不能绑定预算");
+            }
             if (!reservation.reused() || "RESERVED".equals(reservation.state())) {
                 budget.markDispatched(reservation.reservationId(), now());
             }
@@ -556,31 +579,48 @@ public class DittoConversationFlow {
         return budget.get(reservationId).state();
     }
 
-    private Object fail(Ticket ticket, String code) {
-        if (ticket.replay() != null || ticket.turn() == null) return null;
-        DittoSessionStore.SessionRow session = sessions.findSession(ticket.session().sessionId()).orElse(null);
-        if (session == null) return null;
-        Instant now = now();
-        DittoSessionStore.TurnRow turn = sessions.findTurnForUpdate(ticket.turn().turnId()).orElse(null);
-        if (turn != null && "RUNNING".equals(turn.state()) && ticket.turn().runId().equals(turn.runId())) {
-            DittoSessionStore.TurnRow failed = copyTurn(turn, "FAILED_RECOVERABLE", now, code, null, List.of(),
-                    Execution.deterministic("", null, null, null, turn.contextJson(), turn.contextDigest()), "[]");
-            sessions.finishTurnIfClaimed(failed, ticket.turn().runId());
+    /**
+     * Authority-gated fail for IT probes. Losing the RUNNING+runId claim means no side effects.
+     */
+    public boolean failClaim(long userId, long turnId, String runId, int expectedSessionVersion, String code) {
+        Boolean applied = tx.execute(status ->
+                failClaimInTx(userId, turnId, runId, expectedSessionVersion, code));
+        return Boolean.TRUE.equals(applied);
+    }
+
+    private boolean failClaimInTx(long userId, long turnId, String runId, int expectedSessionVersion, String code) {
+        lock(userId);
+        DittoSessionStore.TurnRow turn = sessions.findTurnForUpdate(turnId).orElse(null);
+        if (turn == null) return false;
+        if (!"RUNNING".equals(turn.state()) || runId == null || !runId.equals(turn.runId())) {
+            return false;
         }
-        if ("PROCESSING".equals(session.state())) {
+        DittoSessionStore.SessionRow session = sessions.findSession(turn.sessionId()).orElse(null);
+        if (session == null) return false;
+        Instant now = now();
+        String reservationId = turn.reservationId();
+        DittoSessionStore.TurnRow failed = copyTurn(turn, "FAILED_RECOVERABLE", now, code, null, List.of(),
+                Execution.deterministic("", null, null, null, turn.contextJson(), turn.contextDigest()), "[]");
+        if (!sessions.finishTurnIfClaimed(failed, runId)) {
+            return false;
+        }
+        // Only the claim that owned this session version may reopen or exhaust the session.
+        if ("PROCESSING".equals(session.state())
+                && session.sessionVersion() == turn.sessionVersion()
+                && session.sessionVersion() == expectedSessionVersion) {
             String next = "BUDGET_EXCEEDED".equals(code) ? "BUDGET_EXHAUSTED" : "OPEN";
             sessions.updateSession(session.sessionId(), next, session.sessionVersion(), now, session.stoppedAt(),
                     session.turnCount(), session.currentTarget());
         }
-        if (turn != null) {
-            DittoSessionStore.TurnRow latest = sessions.findTurn(ticket.turn().turnId()).orElse(turn);
-            if (latest.reservationId() != null) {
-                BudgetLedger.Reservation reservation = budget.get(latest.reservationId());
-                if ("RESERVED".equals(reservation.state())) budget.cancelBeforeSend(latest.reservationId(), now);
-                else if ("DISPATCHED".equals(reservation.state())) budget.markUnknownCharge(latest.reservationId(), now);
+        if (reservationId != null) {
+            BudgetLedger.Reservation reservation = budget.get(reservationId);
+            if (!runId.equals(reservation.runId())) {
+                return true;
             }
+            if ("RESERVED".equals(reservation.state())) budget.cancelBeforeSend(reservationId, now);
+            else if ("DISPATCHED".equals(reservation.state())) budget.markUnknownCharge(reservationId, now);
         }
-        return null;
+        return true;
     }
 
     private BudgetLedger.Reservation reserveBudget(Ticket ticket, BuiltContext context) {

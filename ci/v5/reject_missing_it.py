@@ -179,6 +179,7 @@ required = {
         "concurrentSameMessageHasSingleExecutor",
         "stopDuringHeldTurnRejectsLateCommitOnce",
         "logicalTaskKeyBindsContextAndReusesRetryBudget",
+        "executionAuthorityFailAndStaleRecovery",
         "flywayV32TablesExist",
     ],
 }
