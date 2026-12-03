@@ -44,6 +44,14 @@ public class AdminModelController {
         return models.patchModel(actor, modelId, body, idem);
     }
 
+    @PostMapping("/models/{modelId}/publish")
+    Map<String, Object> publishModel(@PathVariable String modelId,
+                                     @RequestBody(required = false) Map<String, Object> body,
+                                     @RequestHeader(value = "Idempotency-Key", required = false) String idem) {
+        AdminPrincipal actor = AdminAccess.require("model.models.write");
+        return models.publishModel(actor, modelId, body == null ? Map.of() : body, idem);
+    }
+
     @GetMapping("/model-routes")
     List<Map<String, Object>> listRoutes() {
         AdminAccess.require("model.routes.read");
@@ -55,5 +63,13 @@ public class AdminModelController {
                                  @RequestHeader(value = "Idempotency-Key", required = false) String idem) {
         AdminPrincipal actor = AdminAccess.require("model.routes.write");
         return models.putRoute(actor, routeKey, body, idem);
+    }
+
+    @PostMapping("/model-routes/{routeKey}/rollback")
+    Map<String, Object> rollbackRoute(@PathVariable String routeKey,
+                                      @RequestBody(required = false) Map<String, Object> body,
+                                      @RequestHeader(value = "Idempotency-Key", required = false) String idem) {
+        AdminPrincipal actor = AdminAccess.require("model.routes.write");
+        return models.rollbackRoute(actor, routeKey, body == null ? Map.of() : body, idem);
     }
 }

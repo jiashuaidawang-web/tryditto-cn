@@ -202,6 +202,9 @@ class AdminControlPlaneIT extends ApiIT {
         String token = adminLogin(BOOTSTRAP_USER, BOOTSTRAP_PASS);
         publishInt(token, "ditto.message.max_turns", 2, "turns-2");
         String user = login(randomPhone());
+        Resp deniedByDefault = dittoOpen(user, "admin-open-0");
+        assertThat(deniedByDefault.status()).as("%s", deniedByDefault.body()).isEqualTo(403);
+        publishBool(token, "ditto.message.new_sessions_allowed", true, "sess-on");
         Resp open = dittoOpen(user, "admin-open-1");
         assertThat(open.status()).as("%s", open.body()).isEqualTo(201);
         assertThat(open.body().get("maxTurns").asInt()).isEqualTo(2);
@@ -312,6 +315,168 @@ class AdminControlPlaneIT extends ApiIT {
             }
         }
         assertThat(found).isTrue();
+    }
+
+    @Test
+    void usersReadDoesNotImplyGlobalDataScope() {
+        String superToken = adminLogin(BOOTSTRAP_USER, BOOTSTRAP_PASS);
+        String storedScope = jdbc.queryForObject("""
+                SELECT s.scope_type FROM v5_admin_data_scope s
+                  JOIN v5_admin_principal p ON p.admin_id = s.admin_id
+                 WHERE p.username = ?
+                """, String.class, BOOTSTRAP_USER);
+        assertThat(storedScope).isEqualTo("GLOBAL_READ");
+
+        Long before = jdbc.queryForObject("SELECT COALESCE(MAX(id), 0) FROM \"user\"", Long.class);
+        login(randomPhone());
+        login(randomPhone());
+        List<Long> createdUsers = jdbc.queryForList(
+                "SELECT id FROM \"user\" WHERE id > ? ORDER BY id", Long.class, before);
+        assertThat(createdUsers).hasSize(2);
+        long userA = createdUsers.get(0);
+        long userB = createdUsers.get(1);
+        String keyA = "user:" + userA + ":purpose:ONBOARDING_EXTEND:task:ditto.chat";
+        String keyB = "user:" + userB + ":purpose:ONBOARDING_EXTEND:task:ditto.chat";
+        java.sql.Timestamp now = java.sql.Timestamp.from(Instant.now());
+        java.sql.Timestamp later = java.sql.Timestamp.from(Instant.now().plusSeconds(3600));
+        long messageId = java.util.concurrent.ThreadLocalRandom.current().nextLong(1_000_000_000_000L, 2_000_000_000_000L);
+        long auditA = java.util.concurrent.ThreadLocalRandom.current().nextLong(2_000_000_000_000L, 3_000_000_000_000L);
+        long auditB = java.util.concurrent.ThreadLocalRandom.current().nextLong(3_000_000_000_000L, 4_000_000_000_000L);
+        jdbc.update("""
+                INSERT INTO v5_purpose_consent (user_id, purpose, status, consent_version, allowed_scopes, updated_at)
+                VALUES (?, 'MODEL_PROCESSING', 'GRANTED', 1, CAST('[]' AS JSONB), ?)
+                """, userA, now);
+        String sessionA = "ds_scope_a_" + userA;
+        String sessionB = "ds_scope_b_" + userB;
+        jdbc.update("""
+                INSERT INTO v5_ditto_session (
+                  session_id, owner_user_id, purpose, state, session_version, created_at, updated_at,
+                  expires_at, turn_count, max_turns, logical_budget_key, budget_version)
+                VALUES (?, ?, 'ONBOARDING_EXTEND', 'OPEN', 1, ?, ?, ?, 0, 4, ?, 1)
+                """, sessionA, userA, now, now, later, keyA);
+        jdbc.update("""
+                INSERT INTO v5_ditto_session (
+                  session_id, owner_user_id, purpose, state, session_version, created_at, updated_at,
+                  expires_at, turn_count, max_turns, logical_budget_key, budget_version)
+                VALUES (?, ?, 'ONBOARDING_EXTEND', 'OPEN', 1, ?, ?, ?, 0, 4, ?, 1)
+                """, sessionB, userB, now, now, later, keyB);
+        jdbc.update("""
+                INSERT INTO v5_ditto_message (
+                  message_id, session_id, owner_user_id, role, sequence, content, content_digest, source_type,
+                  occurred_at, recorded_at, available_at, provenance, quarantined)
+                VALUES (?, ?, ?, 'USER', 1, 'PRIVATE_MESSAGE_BODY_SENTINEL', ?, 'USER', ?, ?, ?, CAST('{}' AS JSONB), FALSE)
+                """, messageId, sessionA, userA, "ab".repeat(32), now, now, now);
+        jdbc.update("""
+                INSERT INTO v5_ditto_tool_audit (audit_id, turn_id, owner_user_id, tool_name, outcome, reason_code, recorded_at)
+                VALUES (?, 1, ?, 'scope_probe', 'REJECTED', 'SCOPE_TEST', ?)
+                """, auditA, userA, now);
+        jdbc.update("""
+                INSERT INTO v5_ditto_tool_audit (audit_id, turn_id, owner_user_id, tool_name, outcome, reason_code, recorded_at)
+                VALUES (?, 1, ?, 'scope_probe', 'REJECTED', 'SCOPE_TEST', ?)
+                """, auditB, userB, now);
+        ledger.openDevBudget(keyA, 1, 100, "DEV_TEST_ADMIN_IT", Instant.now());
+        ledger.openDevBudget(keyB, 1, 100, "DEV_TEST_ADMIN_IT", Instant.now());
+        ledger.openDevBudget("bk_scope_plain_" + userA, 1, 100, "DEV_TEST_ADMIN_IT", Instant.now());
+
+        String noneUser = "none_" + UUID.randomUUID().toString().substring(0, 8);
+        Resp noneCreated = adminCall("POST", "/api/v5/admin/administrators",
+                Map.of("username", noneUser, "displayName", "None", "password", "NonePass-1234!",
+                        "roles", List.of("READ_ONLY")),
+                superToken, "iam-none-scope");
+        assertThat(noneCreated.status()).as("%s", noneCreated.body()).isEqualTo(200);
+        assertThat(noneCreated.body().get("scopeType").asString()).isEqualTo("NONE");
+        long noneAdminId = noneCreated.body().get("adminId").asLong();
+        String noneToken = adminLogin(noneUser, "NonePass-1234!");
+
+        Resp noneUsers = adminCall("GET", "/api/v5/admin/users", null, noneToken, null);
+        assertThat(noneUsers.status()).isEqualTo(200);
+        assertThat(noneUsers.body()).isEmpty();
+        assertThat(adminCall("GET", "/api/v5/admin/users/" + userA, null, noneToken, null).status()).isEqualTo(403);
+        Resp noneBudgets = adminCall("GET", "/api/v5/admin/budget-accounts", null, noneToken, null);
+        assertThat(noneBudgets.status()).isEqualTo(200);
+        assertThat(noneBudgets.body()).isEmpty();
+        Resp noneAudit = adminCall("GET", "/api/v5/admin/audit-events?limit=50", null, noneToken, null);
+        assertThat(noneAudit.status()).isEqualTo(200);
+        assertThat(noneAudit.body().size()).isGreaterThan(0);
+        for (JsonNode event : noneAudit.body()) {
+            assertThat(event.get("admin_id").asLong()).isEqualTo(noneAdminId);
+        }
+        assertThat(adminCall("PUT", "/api/v5/admin/administrators/" + noneAdminId + "/data-scope",
+                Map.of("scopeType", "GLOBAL_READ"), noneToken, "scope-denied").status()).isEqualTo(403);
+
+        String scopedUser = "subj_" + UUID.randomUUID().toString().substring(0, 8);
+        Resp scopedCreated = adminCall("POST", "/api/v5/admin/administrators",
+                Map.of("username", scopedUser, "displayName", "Subj", "password", "SubjPass-1234!",
+                        "roles", List.of("READ_ONLY")),
+                superToken, "iam-subj-scope");
+        assertThat(scopedCreated.status()).as("%s", scopedCreated.body()).isEqualTo(200);
+        long scopedAdminId = scopedCreated.body().get("adminId").asLong();
+        Resp assigned = adminCall("PUT", "/api/v5/admin/administrators/" + scopedAdminId + "/data-scope",
+                Map.of("scopeType", "SUBJECT_SET", "subjectUserIds", List.of(userA)),
+                superToken, "scope-set-a");
+        assertThat(assigned.status()).as("%s", assigned.body()).isEqualTo(200);
+        assertThat(assigned.body().get("scopeType").asString()).isEqualTo("SUBJECT_SET");
+        String scopedToken = adminLogin(scopedUser, "SubjPass-1234!");
+
+        Resp users = adminCall("GET", "/api/v5/admin/users", null, scopedToken, null);
+        assertThat(users.status()).isEqualTo(200);
+        assertThat(texts(users.body(), "userId")).contains(Long.toString(userA)).doesNotContain(Long.toString(userB));
+        Resp detail = adminCall("GET", "/api/v5/admin/users/" + userA, null, scopedToken, null);
+        assertThat(detail.status()).as("%s", detail.body()).isEqualTo(200);
+        assertThat(detail.body().get("maskedIdIsAnonymization").asBoolean()).isFalse();
+        assertThat(detail.body().get("purposeConsentStatus").get("MODEL_PROCESSING").asString()).isEqualTo("GRANTED");
+        assertThat(detail.body().get("purposeConsentStatus").get("PERSONAL_LEARNING").asString()).isEqualTo("UNKNOWN");
+        assertThat(detail.body().get("purposeConsentStatusNote").asString()).contains("Not a current consumption grant");
+        assertThat(detail.body().get("fullMessages").asString()).isEqualTo("OMITTED");
+        assertThat(detail.body().toString()).doesNotContain("PRIVATE_MESSAGE_BODY_SENTINEL");
+        assertThat(adminCall("GET", "/api/v5/admin/users/" + userB, null, scopedToken, null).status()).isEqualTo(403);
+
+        Resp sessions = adminCall("GET", "/api/v5/admin/tasks/ditto/sessions", null, scopedToken, null);
+        assertThat(sessions.status()).isEqualTo(200);
+        assertThat(texts(sessions.body(), "session_id")).contains(sessionA).doesNotContain(sessionB);
+        Resp sessionABody = adminCall("GET", "/api/v5/admin/tasks/ditto/sessions/" + sessionA, null, scopedToken, null);
+        assertThat(sessionABody.status()).isEqualTo(200);
+        assertThat(sessionABody.body().toString()).doesNotContain("PRIVATE_MESSAGE_BODY_SENTINEL");
+        assertThat(adminCall("GET", "/api/v5/admin/tasks/ditto/sessions/" + sessionB, null, scopedToken, null).status())
+                .isEqualTo(403);
+        assertThat(adminCall("GET", "/api/v5/admin/tasks/ditto/sessions/" + sessionA + "/turns", null, scopedToken, null)
+                .status()).isEqualTo(200);
+        assertThat(adminCall("GET", "/api/v5/admin/tasks/ditto/sessions/" + sessionB + "/turns", null, scopedToken, null)
+                .status()).isEqualTo(403);
+        Resp tools = adminCall("GET", "/api/v5/admin/tasks/ditto/tool-audit", null, scopedToken, null);
+        assertThat(tools.status()).isEqualTo(200);
+        assertThat(texts(tools.body(), "owner_user_id")).contains(Long.toString(userA)).doesNotContain(Long.toString(userB));
+
+        Resp budgets = adminCall("GET", "/api/v5/admin/budget-accounts", null, scopedToken, null);
+        assertThat(budgets.status()).isEqualTo(200);
+        assertThat(texts(budgets.body(), "budget_key")).contains(keyA).doesNotContain(keyB)
+                .doesNotContain("bk_scope_plain_" + userA);
+        assertThat(adminCall("GET", "/api/v5/admin/budget-accounts/" + keyA, null, scopedToken, null).status())
+                .isEqualTo(200);
+        assertThat(adminCall("GET", "/api/v5/admin/budget-accounts/" + keyB, null, scopedToken, null).status())
+                .isEqualTo(403);
+
+        Resp revise = adminCall("POST", "/api/v5/admin/budget-accounts/" + keyA + "/revise-limit",
+                Map.of("expectedBudgetVersion", 1, "newLimit", 80, "reason", "ADMIN_SCOPE"),
+                superToken, "scope-bud-a");
+        assertThat(revise.status()).as("%s", revise.body()).isEqualTo(200);
+        Resp scopedAudit = adminCall("GET", "/api/v5/admin/audit-events?action=BUDGET_REVISE_LIMIT&limit=50",
+                null, scopedToken, null);
+        assertThat(scopedAudit.status()).isEqualTo(200);
+        assertThat(texts(scopedAudit.body(), "resource_id")).contains(keyA).doesNotContain(keyB);
+        Resp superUsers = adminCall("GET", "/api/v5/admin/users", null, superToken, null);
+        assertThat(texts(superUsers.body(), "userId")).contains(Long.toString(userA), Long.toString(userB));
+    }
+
+    private static List<String> texts(JsonNode array, String field) {
+        List<String> out = new java.util.ArrayList<>();
+        if (array != null && array.isArray()) {
+            for (JsonNode row : array) {
+                JsonNode value = row.get(field);
+                if (value != null && !value.isNull()) out.add(value.asText());
+            }
+        }
+        return out;
     }
 
     private void createAdmin(String superToken, String username, String password, List<String> roles, String idem) {

@@ -31,8 +31,8 @@ public class AdminTaskController {
         return jdbc.queryForList("""
                 SELECT session_id, owner_user_id AS user_id, purpose, state, turn_count, max_turns,
                        logical_budget_key AS budget_key, created_at, updated_at, stopped_at, expires_at
-                  FROM v5_ditto_session ORDER BY created_at DESC LIMIT 100
-                """);
+                  FROM v5_ditto_session WHERE 1=1
+                """ + AdminAccess.subjectFilterSql("owner_user_id") + " ORDER BY created_at DESC LIMIT 100");
     }
 
     @GetMapping("/ditto/sessions/{sessionId}")
@@ -45,6 +45,7 @@ public class AdminTaskController {
                   FROM v5_ditto_session WHERE session_id = ?
                 """, sessionId);
         if (rows.isEmpty()) throw new DomainException(ErrorCode.NOT_FOUND, "找不到会话");
+        AdminAccess.requireGlobalOrSubject(asLong(rows.get(0).get("user_id")));
         Map<String, Object> body = new LinkedHashMap<>(rows.get(0));
         body.put("messageBodiesOmitted", true);
         body.put("commands", Map.of(
@@ -58,11 +59,12 @@ public class AdminTaskController {
     @GetMapping("/ditto/sessions/{sessionId}/turns")
     List<Map<String, Object>> turns(@PathVariable String sessionId) {
         AdminAccess.require("tasks.ditto.read");
+        requireVisibleSession(sessionId);
         return jdbc.queryForList("""
                 SELECT turn_id, session_id, state, execution_mode, failure_code, started_at, completed_at,
                        logical_task_key, run_id, model_version
-                  FROM v5_ditto_turn WHERE session_id = ? ORDER BY started_at
-                """, sessionId);
+                  FROM v5_ditto_turn WHERE session_id = ?
+                """ + AdminAccess.subjectFilterSql("owner_user_id") + " ORDER BY started_at", sessionId);
     }
 
     @GetMapping("/ditto/tool-audit")
@@ -70,8 +72,8 @@ public class AdminTaskController {
         AdminAccess.require("tasks.ditto.read");
         return jdbc.queryForList("""
                 SELECT audit_id, turn_id, owner_user_id, tool_name, outcome, reason_code, recorded_at
-                  FROM v5_ditto_tool_audit ORDER BY recorded_at DESC LIMIT 100
-                """);
+                  FROM v5_ditto_tool_audit WHERE 1=1
+                """ + AdminAccess.subjectFilterSql("owner_user_id") + " ORDER BY recorded_at DESC LIMIT 100");
     }
 
     @RequestMapping(value = "/workflows/**", method = {
@@ -92,5 +94,18 @@ public class AdminTaskController {
     Map<String, Object> hardBanMutations() {
         AdminAccess.hardBan("禁止恢复/重试/双声明/标记成功/重置预算");
         return Map.of();
+    }
+
+    private void requireVisibleSession(String sessionId) {
+        List<Long> owners = jdbc.query(
+                "SELECT owner_user_id FROM v5_ditto_session WHERE session_id = ?",
+                (rs, n) -> rs.getLong(1), sessionId);
+        if (owners.isEmpty()) throw new DomainException(ErrorCode.NOT_FOUND, "找不到会话");
+        AdminAccess.requireGlobalOrSubject(owners.get(0));
+    }
+
+    private static long asLong(Object value) {
+        if (value instanceof Number number) return number.longValue();
+        throw new DomainException(ErrorCode.INTERNAL, "用户标识无效");
     }
 }

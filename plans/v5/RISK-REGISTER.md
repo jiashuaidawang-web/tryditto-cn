@@ -60,9 +60,10 @@ Architecture V1.0 lock does **not** mark these CLOSED. Unique R09 mapping also l
 | R09-47 | demo-mode / SMS | High | M1/prod | OPEN |
 | R09-48 | Flywheel S vs DMM S | Medium | docs+impl | OPEN |
 | R09-49 | Learning data through M2–M9 | High | M2–M10 | OPEN (requirement synced) |
-| R09-50 | Blind continue old M02 | High | M0 | Mitigated in plans (current=ADMIN-01 pending audit; next≠old M02; M4 not started) |
-| ADMIN-01-CI | Admin CI not yet green on work branch | High | ADMIN-01 | Open — `PENDING_PUSH`; jobs `admin-frontend-build` / `admin-browser-e2e` / `AdminControlPlaneIT` added but unproven |
-| ADMIN-01-AUTH | Admin auth without MFA/SSO | Medium | ADMIN-01+ | Open — password + lockout only; demo code ≠ Admin login |
-| ADMIN-01-LIVE | Treating Admin registry / offline connect-test as LongCat GO | Critical | ADMIN-01 / 联调 | Open — LongCat ~10 live prereqs remain; paid kill switch closed; Semantic Accuracy UNRESOLVED |
+| R09-50 | Blind continue old M02 | High | M0 | Mitigated in plans (current=ADMIN-01 pending final audit; next≠old M02; M4 not started) |
+| ADMIN-01-CI | FINAL control-plane delta not green in CI | High | ADMIN-01 | Open — prior success `47055267355` @ `8c32ca1` does not cover V36, P0/P1, or `AdminControlPlaneFinalIT`. This delta `PENDING_PUSH`; runId `TBD`; testedCommit `TBD` |
+| ADMIN-01-AUTH | Admin auth without MFA/SSO | Medium | ADMIN-01+ | Open — password + `REQUIRES_NEW` lockout only; lockout tests exist and are not CI-proven; demo code ≠ Admin login |
+| ADMIN-01-LIVE | Treating Admin registry / offline connect-test / prompt publish as LongCat GO | Critical | ADMIN-01 / 联调 | Open — LongCat ~10 live prereqs remain; paid kill switch closed; `LIVE` banned; Semantic Accuracy UNRESOLVED; Production NO-GO |
+| ADMIN-01-SCOPE | Function permission treated as global data access | High | ADMIN-01 | Open until CI — code has `GLOBAL_READ` / `SUBJECT_SET` / `NONE`; `users.read` does not imply all rows. Not accepted |
 
 Full design prose: research matrix @ `98dea7a`.

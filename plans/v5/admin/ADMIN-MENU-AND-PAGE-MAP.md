@@ -898,12 +898,12 @@ Honest future-nav for knowledge engines. ADMIN-01 does **not** implement this L1
 | menuId | `MENU_AI_MODEL` |
 | pageId | `PAGE_MODEL_PROMPTS` |
 | route | `/admin/models/prompts` |
-| business responsibility | Prompt registry **versions** metadata (ids + digests); full body default deny |
+| business responsibility | Prompt draft / validate / approve / publish / rollback. Published body is an overlay. `PromptRegistry` stays the floor. Semantic Accuracy stays UNRESOLVED |
 | data authority | `v5_admin_prompt_version` + `PromptRegistry` |
-| permission code | `model.prompts.read` |
-| actions | List versions; compare digests |
+| permission code | `model.prompts.read` / `model.prompts.write` |
+| actions | List versions; draft; validate; publish; rollback. Drafts do not change runtime |
 | phase | `ADMIN-01` |
-| acceptance criteria | Default deny full prompt body; audit if elevated read ever added |
+| acceptance criteria | Writes exist. Overlay cannot bypass the tool allowlist. Schema page stays `READ_ONLY` |
 | status | `IMPLEMENTED` |
 
 ### PAGE_MODEL_OUTPUT_SCHEMAS
@@ -1522,7 +1522,7 @@ Must reach honest `IMPLEMENTED` or intentional `READ_ONLY` in ADMIN-01:
 | Auth | Login (`/admin/login`) |
 | 运营总览 | `PAGE_OPS_PLATFORM`, `PAGE_OPS_AI_COST`, `PAGE_OPS_SYSTEM_HEALTH` — **not** growth / active / match-effect fakes |
 | 用户管理 | `PAGE_USERS_LIST`, `PAGE_USERS_PURPOSE_AUTH` → `READ_ONLY` |
-| AI 模型中心 | providers, registry, capability matrix, protocol, routes, prompts (versions), connect-test offline; output schemas `READ_ONLY`; eval `NOT_IMPLEMENTED` |
+| AI 模型中心 | providers, registry, capability matrix, protocol, routes, prompts **IMPLEMENTED** (draft/publish writes), connect-test offline; output schemas `READ_ONLY`; eval `NOT_IMPLEMENTED` |
 | 模型预算中心 | policies, user quotas/accounts, task budgets, token usage, model cost, reserves/settle query; anomaly/vendor reconcile `NOT_IMPLEMENTED` |
 | Agent 与任务中心 | Message Ditto task/session/turn query + tool audit → `READ_ONLY`; other Agent pages `NOT_IMPLEMENTED` |
 | 系统配置中心 | feature flags / params / policy / versions / safety-switches / release history; env `READ_ONLY`; gray `NOT_IMPLEMENTED` |

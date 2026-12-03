@@ -277,7 +277,8 @@ if "v5_message_ditto" not in v32[0][2]:
     print(f"::error title=flyway-history::V32 script unexpected: {v32[0]}")
     raise SystemExit(f"V32 script is not message ditto: {v32[0][2]}")
 print("v32_script_ok", v32[0][2], "checksum", v32[0][3])
-for ver, needle in (("33", "v5_admin_foundation"), ("34", "v5_admin_model_center"), ("35", "v5_admin_config_budget_policy")):
+for ver, needle in (("33", "v5_admin_foundation"), ("34", "v5_admin_model_center"),
+                    ("35", "v5_admin_config_budget_policy"), ("36", "v5_admin_control_plane_hardening")):
     if ver not in versions:
         print(f"::error title=flyway-history::V{ver} missing; versions={versions}")
         raise SystemExit(f"V{ver} missing from flyway_schema_history")
@@ -344,7 +345,9 @@ psql -v ON_ERROR_STOP=1 -Atc \
   "SELECT tablename FROM pg_tables WHERE schemaname='public' AND tablename IN
    ('v5_admin_principal','v5_admin_credential','v5_admin_session','v5_admin_role','v5_admin_permission',
     'v5_admin_provider','v5_admin_model','v5_admin_model_route','v5_admin_prompt_version','v5_admin_output_schema',
-    'v5_admin_config_item','v5_admin_config_version','v5_admin_config_release','v5_admin_budget_policy','v5_admin_audit_event')
+    'v5_admin_config_item','v5_admin_config_version','v5_admin_config_release','v5_admin_budget_policy','v5_admin_audit_event',
+    'v5_admin_data_scope','v5_admin_data_scope_subject','v5_admin_provider_revision','v5_admin_model_revision',
+    'v5_admin_route_task_lock')
    ORDER BY 1;" | tee "$META/flyway-v33-table-names.txt"
 python3 - <<'PY' "$META"
 import pathlib, sys
@@ -355,6 +358,8 @@ need = {
     "v5_admin_provider", "v5_admin_model", "v5_admin_model_route", "v5_admin_prompt_version", "v5_admin_output_schema",
     "v5_admin_config_item", "v5_admin_config_version", "v5_admin_config_release", "v5_admin_budget_policy",
     "v5_admin_audit_event",
+    "v5_admin_data_scope", "v5_admin_data_scope_subject", "v5_admin_provider_revision", "v5_admin_model_revision",
+    "v5_admin_route_task_lock",
 }
 missing = sorted(need - set(names))
 if missing:

@@ -1,6 +1,9 @@
 # ADMIN-01-REUSE-MAPPING
 
-Post-implementation inventory on `feature/v5-admin-01-control-plane` (starting tip [`783c919`](https://github.com/jiashuaidawang-web/tryditto-cn/commit/783c91928c0db6f2791f6b1681b90cc732d5c282); ADMIN-01 tip **TBD** after commit).  
+Post-implementation inventory on `feature/v5-admin-01-control-plane`.
+
+Engineering mainline `783c919` is **not** merged. Prior tested software `8c32ca1`. Worktree start `ae7bced`. FINAL SHA **TBD** after commit. CI for this delta `PENDING_PUSH` (runId `TBD`, testedCommit `TBD`).
+
 Do not silently reclassify Match Lab as product Admin.
 
 ---
@@ -10,11 +13,11 @@ Do not silently reclassify Match Lab as product Admin.
 | Question | Reality |
 | --- | --- |
 | `/api/admin/*` production-grade Admin V1? | **No.** Still legacy week-ops + demo helpers. Pattern only. |
-| `/api/v5/admin/*` Admin V1 foundation? | **Yes (ADMIN-01 slice)** — pending audit / CI green. |
+| `/api/v5/admin/*` Admin V1 foundation? | **Yes (ADMIN-01 slice + FINAL P0/P1 in tree)** — status `ADMIN-01_EXECUTION_COMPLETE_PENDING_FINAL_AUDIT`. Not ACCEPTED. This delta's CI is not green. |
 | Match Lab = Admin? | **No.** `RESEARCH_ONLY`. |
 | Admin auth | Separate admin principal + RBAC sessions. `ADMIN_PHONES` / user bearer **not** Admin V1 IAM. |
 | Admin SPA | **Exists** at top-level [`admin/`](https://github.com/jiashuaidawang-web/tryditto-cn/tree/feature/v5-admin-01-control-plane/admin) |
-| Latest Flyway | **V35** (Admin). V1–V32 untouched. Budget money authority still **V32**. |
+| Latest Flyway | **V36** appended. V1–V35 files not rewritten. Budget money authority still **V32**. |
 
 ---
 
@@ -26,13 +29,13 @@ Do not silently reclassify Match Lab as product Admin.
 | Bearer filter pattern | [`BearerTokenFilter.java`](https://github.com/jiashuaidawang-web/tryditto-cn/blob/feature/v5-admin-01-control-plane/api/aiditto-app/src/main/java/cn/aiditto/auth/BearerTokenFilter.java) | Skips admin paths; parallel [`AdminBearerFilter`](https://github.com/jiashuaidawang-web/tryditto-cn/blob/feature/v5-admin-01-control-plane/api/aiditto-app/src/main/java/cn/aiditto/admin/auth/AdminBearerFilter.java) |
 | ProductIntegrationGate / Settings | domain + app integration | Overview / safety-gates read |
 | ModelGateway + kill switch | `gateway/*` | Paid calls remain fail-closed; Admin cannot flip via ordinary publish |
-| PromptRegistry / DittoOutputContract | `ditto` / domain | Mirrored as Admin prompt/schema metadata |
+| PromptRegistry / DittoOutputContract | `ditto` / domain | Prompt overlay may publish; `PromptRegistry` and the tool allowlist stay the floor. Schema stays a read-only mirror |
 | **BudgetLedger + V32 tables** | [`BudgetLedger.java`](https://github.com/jiashuaidawang-web/tryditto-cn/blob/feature/v5-admin-01-control-plane/api/aiditto-app/src/main/java/cn/aiditto/ditto/BudgetLedger.java) | **Only** ledger; `reviseLimit` / `setBlocked` added for Admin |
-| DittoConversationFlow | [`DittoConversationFlow.java`](https://github.com/jiashuaidawang-web/tryditto-cn/blob/feature/v5-admin-01-control-plane/api/aiditto-app/src/main/java/cn/aiditto/ditto/DittoConversationFlow.java) | Consumes [`RuntimeConfigResolver`](https://github.com/jiashuaidawang-web/tryditto-cn/blob/feature/v5-admin-01-control-plane/api/aiditto-app/src/main/java/cn/aiditto/admin/config/RuntimeConfigResolver.java) |
+| DittoConversationFlow | `DittoConversationFlow.java` | Consumes `RuntimeConfigResolver` (safety fail-closed) and freezes `ResolvedExecutionConfig` on the turn |
 | PurposeConsent / KnowledgeAuthority | consent / knowledge | Unchanged; Admin hard-bans proxy grant/confirm/consume |
-| ApiIT scaffolding | `it/ApiIT.java` | Base for `AdminControlPlaneIT` |
+| ApiIT scaffolding | `it/ApiIT.java` | Base for `AdminControlPlaneIT` and `AdminControlPlaneFinalIT` |
 | Playwright / V5 CI shapes | `web/e2e/*`, `v5-ci.yml` | Mirrored as `admin-frontend-build`, `admin-browser-e2e` |
-| Flyway V1–V32 | `db/migration/*` | **Not edited** |
+| Flyway V1–V35 | `db/migration/V1`–`V35` | **Not rewritten.** V36 is a new file |
 
 ---
 
@@ -42,8 +45,8 @@ Do not silently reclassify Match Lab as product Admin.
 | --- | --- |
 | Legacy `/api/admin/*` | Left legacy; product Admin is `/api/v5/admin/*` |
 | `ADMIN_PHONES` / H5 `isAdmin` | Not Admin SPA IAM; optional bootstrap only conceptually — ADMIN-01 uses `auth/bootstrap` + principals |
-| `DittoProperties` maxTurns/maxToolCalls | Effective values from Runtime Resolver after publish |
-| CI | `AdminControlPlaneIT` on failsafe list; admin FE + browser jobs; flyway asserts V33–V35 |
+| `DittoProperties` maxTurns/maxToolCalls | Effective numeric values from Runtime Resolver after publish. Safety switch does not default open |
+| CI | Both Admin IT classes on the failsafe list; admin FE + browser jobs; flyway script expects V33–V36. **This delta not run** |
 
 ---
 
@@ -52,10 +55,11 @@ Do not silently reclassify Match Lab as product Admin.
 | Asset | Notes |
 | --- | --- |
 | `admin/` SPA | React+TS+Vite+Ant Design + Playwright |
-| `cn.aiditto.admin.*` | Controllers/services/RBAC/audit/idempotency |
-| Tables V33–V35 | IAM, model center, config releases, budget **policy** |
-| Offline connect-test | Default live network off |
-| Evidence docs | This folder |
+| `cn.aiditto.admin.*` | Controllers/services/RBAC/audit/idempotency, plus `AdminLoginFailureService`, `AdminDataScopeStore`, `ExecutionConfigResolver`, `ResolvedExecutionConfig` |
+| Tables V33–V36 | IAM, model center, config releases, budget **policy**, data scope, provider/model revisions |
+| Prompt writes | Draft/validate/approve/publish/rollback. Page `IMPLEMENTED`. Schema `READ_ONLY` |
+| Offline connect-test | Default live network off. Response is config validation, not a live test |
+| Evidence docs | This folder, including `ADMIN-01-FINAL-AUDIT-RESOLUTION.md` |
 
 ---
 

@@ -61,7 +61,9 @@ aiditto:
     max-login-failures: ${ADMIN_MAX_LOGIN_FAILURES:5}
     lockout-minutes: ${ADMIN_LOCKOUT_MINUTES:15}
     allowed-credential-refs: ${ADMIN_ALLOWED_CREDENTIAL_REFS:DITTO_LONGCAT_API_KEY}
+    allowed-credential-bindings: ${ADMIN_ALLOWED_CREDENTIAL_BINDINGS:DITTO_LONGCAT_API_KEY=api.longcat.chat}
     allowed-provider-hosts: ${ADMIN_ALLOWED_PROVIDER_HOSTS:api.longcat.chat}
+    allowed-provider-ports: ${ADMIN_ALLOWED_PROVIDER_PORTS:}
     bootstrap-username: ${ADMIN_BOOTSTRAP_USERNAME:}
     bootstrap-password: ${ADMIN_BOOTSTRAP_PASSWORD:}
     environment: ${ADMIN_ENVIRONMENT:${INTEGRATION_ENVIRONMENT:}}

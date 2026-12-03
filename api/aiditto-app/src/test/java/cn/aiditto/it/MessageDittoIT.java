@@ -1,5 +1,7 @@
 package cn.aiditto.it;
 
+import cn.aiditto.admin.config.RuntimeConfigResolver;
+import cn.aiditto.admin.support.AdminDigests;
 import cn.aiditto.ditto.BudgetLedger;
 import cn.aiditto.ditto.DittoConversationFlow;
 import cn.aiditto.ditto.DittoProperties;
@@ -7,7 +9,9 @@ import cn.aiditto.ditto.DittoRuntimeHooks;
 import cn.aiditto.domain.common.DomainException;
 import cn.aiditto.domain.common.ErrorCode;
 import cn.aiditto.gateway.ModelGatewayProperties;
+import cn.aiditto.infra.json.Json;
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import tools.jackson.databind.JsonNode;
@@ -40,6 +44,26 @@ class MessageDittoIT extends ApiIT {
     @Autowired BudgetLedger ledger;
     @Autowired DittoConversationFlow conversation;
     @Autowired ModelGatewayProperties gateway;
+
+    @BeforeEach
+    void publishNewSessionsAllowed() {
+        Integer current = jdbc.query("""
+                SELECT current_version FROM v5_admin_config_item WHERE config_key = ?
+                """, rs -> rs.next() ? (Integer) rs.getObject(1) : null, RuntimeConfigResolver.KEY_NEW_SESSIONS);
+        if (current != null) return;
+        Map<String, Object> payload = Map.of("value", true);
+        String digest = AdminDigests.sha256Hex(Json.canonicalWrite(payload));
+        jdbc.update("""
+                INSERT INTO v5_admin_config_version
+                  (config_key, version, payload, status, digest, change_reason, created_by, created_at)
+                VALUES (?, 1, ?::jsonb, 'PUBLISHED', ?, 'it explicit allow', NULL, now())
+                ON CONFLICT (config_key, version) DO NOTHING
+                """, RuntimeConfigResolver.KEY_NEW_SESSIONS, Json.write(payload), digest);
+        jdbc.update("""
+                UPDATE v5_admin_config_item SET current_version = 1
+                 WHERE config_key = ? AND current_version IS NULL
+                """, RuntimeConfigResolver.KEY_NEW_SESSIONS);
+    }
 
     @AfterEach
     void resetDittoKnobs() {

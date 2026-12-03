@@ -1,6 +1,6 @@
 # ADMIN-ACCEPTANCE
 
-Admin milestones **cannot self-ACCEPT**. Implementation may reach `ADMIN-01_EXECUTION_COMPLETE_PENDING_AUDIT` only after evidence; independent audit decides ACCEPTED / ACCEPTED_WITH_RECORDED_LIMITATIONS / reject.
+Admin milestones **cannot self-ACCEPT**. Implementation may reach `ADMIN-01_EXECUTION_COMPLETE_PENDING_AUDIT` or, after the hardening delta, `ADMIN-01_EXECUTION_COMPLETE_PENDING_FINAL_AUDIT`. Independent audit decides ACCEPTED / ACCEPTED_WITH_RECORDED_LIMITATIONS / reject.
 
 Production Release remains **NO-GO**.
 
@@ -10,7 +10,8 @@ Production Release remains **NO-GO**.
 
 | Status | Meaning |
 | --- | --- |
-| `ADMIN-01_EXECUTION_COMPLETE_PENDING_AUDIT` | Code+tests+docs evidence complete; awaiting independent audit |
+| `ADMIN-01_EXECUTION_COMPLETE_PENDING_AUDIT` | First evidence package; awaiting independent audit |
+| `ADMIN-01_EXECUTION_COMPLETE_PENDING_FINAL_AUDIT` | P0/P1 hardening evidence drafted; awaiting independent final audit. Not a CI pass by itself |
 | `PARTIAL` | Some packages done; blockers or missing counterexamples |
 | `BLOCKED` | Cannot proceed (deps, safety, infra) |
 | `ACCEPTED*` | **Only** independent auditor may set — never the implementing agent |
@@ -33,7 +34,7 @@ Forbidden: marking Production Release GO; Semantic Accuracy resolved; self-ACCEP
 10. Safety-gates read-only; overview shows NO-GO + UNRESOLVED.  
 11. Audit events for IAM/budget/config/provider writes.  
 12. Unimplemented menus badge `NOT_IMPLEMENTED` / `DESIGN_ONLY`.  
-13. Flyway only V33+; V1–V32 untouched.  
+13. Flyway only new versions after V32; V1–V32 untouched. As-built head is V36 (append-only; V33–V35 files not rewritten).  
 14. Counterexamples **A–AG** mapped to automated tests (or documented NOT_RUN with blocker).  
 15. No claim ACCEPTED / Production GO in execution report.
 

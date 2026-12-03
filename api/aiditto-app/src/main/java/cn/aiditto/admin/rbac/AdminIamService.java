@@ -1,8 +1,10 @@
 package cn.aiditto.admin.rbac;
 
 import cn.aiditto.admin.audit.AdminAuditService;
+import cn.aiditto.admin.auth.AdminDataScopeStore;
 import cn.aiditto.admin.auth.AdminPrincipal;
 import cn.aiditto.admin.auth.AdminSessionService;
+import cn.aiditto.admin.auth.DataScopeType;
 import cn.aiditto.admin.idempotency.AdminIdempotencyService;
 import cn.aiditto.domain.common.DomainException;
 import cn.aiditto.domain.common.ErrorCode;
@@ -17,6 +19,7 @@ import java.time.Clock;
 import java.time.Instant;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -31,15 +34,18 @@ public class AdminIamService {
     private final AdminIdempotencyService idempotency;
     private final AdminAuditService audit;
     private final AdminSessionService sessions;
+    private final AdminDataScopeStore scopes;
     private final Clock clock;
 
     public AdminIamService(JdbcTemplate jdbc, PasswordEncoder passwords, AdminIdempotencyService idempotency,
-                           AdminAuditService audit, AdminSessionService sessions, Clock clock) {
+                           AdminAuditService audit, AdminSessionService sessions, AdminDataScopeStore scopes,
+                           Clock clock) {
         this.jdbc = jdbc;
         this.passwords = passwords;
         this.idempotency = idempotency;
         this.audit = audit;
         this.sessions = sessions;
+        this.scopes = scopes;
         this.clock = clock;
     }
 
@@ -53,6 +59,9 @@ public class AdminIamService {
             row.put("roles", jdbc.queryForList(
                     "SELECT role_code FROM v5_admin_principal_role WHERE admin_id = ? ORDER BY role_code",
                     String.class, id));
+            AdminDataScopeStore.Scope scope = scopes.load(id);
+            row.put("scopeType", scope.type().name());
+            row.put("subjectUserIds", scope.subjectUserIds().stream().sorted().toList());
         }
         return rows;
     }
@@ -85,15 +94,20 @@ public class AdminIamService {
             for (String role : roleList) {
                 jdbc.update("INSERT INTO v5_admin_principal_role (admin_id, role_code) VALUES (?,?)", adminId, role);
             }
+            DataScopeType scopeType = roleList.contains("SUPER_ADMIN")
+                    ? DataScopeType.GLOBAL_READ : DataScopeType.NONE;
+            scopes.assign(adminId, scopeType);
             audit.record(actor.adminId(), "IAM_CREATE", "admin_principal", String.valueOf(adminId),
                     null, idempotencyKey, null, null, null, "SUCCESS",
-                    Map.of("username", username.trim(), "roles", roleList), now);
+                    Map.of("username", username.trim(), "roles", roleList, "scopeType", scopeType.name()), now);
             Map<String, Object> body = new LinkedHashMap<>();
             body.put("adminId", adminId);
             body.put("username", username.trim());
             body.put("displayName", displayName == null || displayName.isBlank() ? username.trim() : displayName.trim());
             body.put("status", "ACTIVE");
             body.put("roles", roleList);
+            body.put("scopeType", scopeType.name());
+            body.put("subjectUserIds", List.of());
             return body;
         }, now);
     }
@@ -125,17 +139,58 @@ public class AdminIamService {
             }
             if (roles != null) {
                 List<String> roleList = normalizeRoles(roles);
+                List<String> previous = jdbc.queryForList(
+                        "SELECT role_code FROM v5_admin_principal_role WHERE admin_id = ?", String.class, adminId);
+                boolean wasSuper = previous.contains("SUPER_ADMIN");
                 jdbc.update("DELETE FROM v5_admin_principal_role WHERE admin_id = ?", adminId);
                 for (String role : roleList) {
                     jdbc.update("INSERT INTO v5_admin_principal_role (admin_id, role_code) VALUES (?,?)", adminId, role);
                 }
+                if (roleList.contains("SUPER_ADMIN")) {
+                    scopes.assign(adminId, DataScopeType.GLOBAL_READ);
+                } else if (wasSuper) {
+                    scopes.assign(adminId, DataScopeType.NONE);
+                }
             }
             audit.record(actor.adminId(), "IAM_PATCH", "admin_principal", String.valueOf(adminId),
                     null, idempotencyKey, null, null, null, "SUCCESS", req, now);
+            AdminDataScopeStore.Scope scope = scopes.load(adminId);
             Map<String, Object> body = new LinkedHashMap<>();
             body.put("adminId", adminId);
             body.put("status", status);
             body.put("roles", roles);
+            body.put("scopeType", scope.type().name());
+            body.put("subjectUserIds", scope.subjectUserIds().stream().sorted().toList());
+            return body;
+        }, now);
+    }
+
+    @Transactional
+    public Map<String, Object> setDataScope(AdminPrincipal actor, long adminId, String scopeType,
+                                            Object subjectUserIds, String idempotencyKey) {
+        if (!actor.roles().contains("SUPER_ADMIN") || !actor.hasPermission("users.scope.manage")) {
+            throw new DomainException(ErrorCode.FORBIDDEN, "仅超级管理员可分配数据范围");
+        }
+        Instant now = Times.millis(clock.instant());
+        DataScopeType type = DataScopeType.parse(scopeType);
+        List<Long> subjects = type == DataScopeType.SUBJECT_SET
+                ? normalizeSubjectIds(subjectUserIds) : List.of();
+        Map<String, Object> req = new LinkedHashMap<>();
+        req.put("adminId", adminId);
+        req.put("scopeType", type.name());
+        req.put("subjectUserIds", subjects);
+        return idempotency.run(actor.adminId(), "iam.data-scope." + adminId, idempotencyKey, req, () -> {
+            Integer exists = jdbc.queryForObject(
+                    "SELECT COUNT(*) FROM v5_admin_principal WHERE admin_id = ?", Integer.class, adminId);
+            if (exists == null || exists == 0) throw new DomainException(ErrorCode.NOT_FOUND, "找不到管理员");
+            if (type == DataScopeType.SUBJECT_SET) scopes.replaceSubjects(adminId, subjects);
+            else scopes.assign(adminId, type);
+            audit.record(actor.adminId(), "DATA_SCOPE_SET", "admin_data_scope", String.valueOf(adminId),
+                    null, idempotencyKey, null, null, null, "SUCCESS", req, now);
+            Map<String, Object> body = new LinkedHashMap<>();
+            body.put("adminId", adminId);
+            body.put("scopeType", type.name());
+            body.put("subjectUserIds", subjects);
             return body;
         }, now);
     }
@@ -165,5 +220,31 @@ public class AdminIamService {
         }
         if (out.isEmpty()) throw DomainException.invalid("roles", "至少指定一个角色");
         return out;
+    }
+
+    private static List<Long> normalizeSubjectIds(Object raw) {
+        if (!(raw instanceof List<?> list)) {
+            throw DomainException.invalid("subjectUserIds", "需要用户 ID 列表");
+        }
+        LinkedHashSet<Long> ids = new LinkedHashSet<>();
+        for (Object item : list) {
+            long id = subjectId(item);
+            if (id <= 0) throw DomainException.invalid("subjectUserIds", "用户 ID 无效");
+            ids.add(id);
+            if (ids.size() > 200) throw DomainException.invalid("subjectUserIds", "主体过多");
+        }
+        return ids.stream().sorted().toList();
+    }
+
+    private static long subjectId(Object item) {
+        if (item instanceof Number number) return number.longValue();
+        if (item instanceof String text) {
+            try {
+                return Long.parseLong(text.trim());
+            } catch (NumberFormatException ex) {
+                throw DomainException.invalid("subjectUserIds", "用户 ID 无效");
+            }
+        }
+        throw DomainException.invalid("subjectUserIds", "用户 ID 无效");
     }
 }

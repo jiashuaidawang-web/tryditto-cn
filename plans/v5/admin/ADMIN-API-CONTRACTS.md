@@ -103,12 +103,18 @@ Seed LongCat: baseUrl `https://api.longcat.chat/openai/v1`, credentialRef `DITTO
 
 ## 9. Prompts
 
+As-built ADMIN-01: prompt writes are **IMPLEMENTED**. Output schema stays read-only. A published body is an overlay. `PromptRegistry` and the tool allowlist stay the floor. Publish is not Semantic Accuracy acceptance.
+
 | Method | Path | Perm | Notes |
 | --- | --- | --- | --- |
-| GET | `/api/v5/admin/prompts` | `model.prompts.read` | Metadata + digest only by default |
+| GET | `/api/v5/admin/prompts` | `model.prompts.read` | Version list |
 | GET | `/api/v5/admin/prompts/{promptKey}/versions` | `model.prompts.read` | Version list |
-
-No default GET of full prompt body.
+| GET | `/api/v5/admin/prompts/{promptKey}/versions/{version}` | `model.prompts.read` | Includes body for an authorized reader |
+| POST | `/api/v5/admin/prompts/{promptKey}/drafts` | `model.prompts.write` | Draft does not change runtime |
+| POST | `/api/v5/admin/prompts/{promptKey}/versions/{version}/validate` | `model.prompts.write` | Allowed template variables only |
+| POST | `/api/v5/admin/prompts/{promptKey}/versions/{version}/approve` | `model.prompts.write` | local/ci/isolated may use `DEV_CONFIG_PUBLISH` |
+| POST | `/api/v5/admin/prompts/{promptKey}/publish` | `model.prompts.write` | CAS + Idempotency-Key. Supersede previous PUBLISHED |
+| POST | `/api/v5/admin/prompts/{promptKey}/rollback` | `model.prompts.write` | New published version from historical body |
 
 ---
 

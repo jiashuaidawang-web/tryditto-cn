@@ -19,16 +19,34 @@ public class AdminUrlValidator {
         this.properties = properties;
     }
 
-    public void validateProviderBaseUrl(String raw) {
+    /**
+     * Static base-URL gate. Does not open a socket and does not read environment variables.
+     *
+     * @return normalized host
+     */
+    public String validateProviderBaseUrl(String raw) {
         if (raw == null || raw.isBlank()) throw DomainException.invalid("baseUrl", "缺少 baseUrl");
+        String trimmed = raw.trim();
         URI uri;
         try {
-            uri = URI.create(raw.trim());
+            uri = URI.create(trimmed);
         } catch (Exception e) {
             throw new DomainException(ErrorCode.SSRF_DENIED, "地址无效");
         }
         if (!"https".equalsIgnoreCase(uri.getScheme())) {
             throw new DomainException(ErrorCode.SSRF_DENIED, "仅允许 https");
+        }
+        if (uri.getUserInfo() != null || trimmed.contains("@")) {
+            throw new DomainException(ErrorCode.SSRF_DENIED, "禁止在地址中携带用户信息");
+        }
+        if (uri.getRawQuery() != null || uri.getQuery() != null || trimmed.indexOf('?') >= 0) {
+            throw new DomainException(ErrorCode.SSRF_DENIED, "baseUrl 不允许查询串");
+        }
+        if (uri.getFragment() != null || trimmed.indexOf('#') >= 0) {
+            throw new DomainException(ErrorCode.SSRF_DENIED, "baseUrl 不允许片段");
+        }
+        if (!properties.allowedProviderPorts().contains(uri.getPort())) {
+            throw new DomainException(ErrorCode.SSRF_DENIED, "端口不在允许列表");
         }
         String host = uri.getHost();
         if (host == null || host.isBlank()) {
@@ -41,7 +59,7 @@ public class AdminUrlValidator {
         }
         Set<String> allow = properties.allowedProviderHosts();
         if (allow.contains(normalized)) {
-            return;
+            return normalized;
         }
         // Non-allowlisted hosts: reject after private-IP / metadata checks.
         if (looksLikeIp(normalized)) {
@@ -75,12 +93,21 @@ public class AdminUrlValidator {
         }
     }
 
-    public void validateCredentialRef(String ref) {
+    /**
+     * Credential ref must be on the static allowlist and bound to {@code baseUrlHost}.
+     * Does not read environment variables and does not echo secret values.
+     */
+    public void validateCredentialRef(String ref, String baseUrlHost) {
         if (ref == null || ref.isBlank() || !ref.startsWith("DITTO_")) {
             throw DomainException.invalid("credentialRef", "credential_ref 必须以 DITTO_ 开头");
         }
         if (!properties.allowedCredentialRefs().contains(ref)) {
             throw DomainException.invalid("credentialRef", "credential_ref 不在允许列表");
+        }
+        String host = baseUrlHost == null ? "" : baseUrlHost.trim().toLowerCase(Locale.ROOT);
+        String bound = properties.credentialBindings().get(ref);
+        if (bound == null || bound.isBlank() || !bound.equals(host)) {
+            throw DomainException.invalid("credentialRef", "credential_ref 未绑定到该目标主机");
         }
     }
 }

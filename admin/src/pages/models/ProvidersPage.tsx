@@ -98,7 +98,9 @@ export function ProvidersPage() {
                     onClick={async () => {
                       try {
                         const res = await providersApi.connectTest(id);
-                        message.success(`连接测试: ${String(res.resultCode ?? "OK")} (offline stub)`);
+                        message.success(
+                          String(res.message ?? "offline/config-validation; not a live network test"),
+                        );
                       } catch (err) {
                         message.error(err instanceof ApiError ? err.message : "测试失败");
                       }

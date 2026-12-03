@@ -141,8 +141,9 @@ Exact DDL ships in implementation migration; this design locks names/intent.
 1. `V33__v5_admin_foundation.sql` — IAM + audit + idempotency  
 2. `V34__v5_admin_model_center.sql` — provider/model/route/prompt/schema  
 3. `V35__v5_admin_config_budget_policy.sql` — config + budget policy  
+4. `V36__v5_admin_control_plane_hardening.sql` — **as-built append** (FINAL): idempotency `IN_PROGRESS|COMPLETED|FAILED`, data scope, `model.prompts.write`, provider/model revisions, route task lock, frozen `execution_config_json` / `config_digest` on ditto turn and session, `v5_budget_account.policy_ref`. Does not rewrite V1–V35.
 
-(Exact split adjustable in impl; versions must be >32 and never rewrite history.)
+Versions must be >32 and never rewrite history. V36 is the current head in the ADMIN-01 worktree. That head is not CI-proven for the FINAL delta.
 
 ---
 

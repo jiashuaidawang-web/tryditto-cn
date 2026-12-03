@@ -54,6 +54,13 @@ export function SafetySwitchesPage() {
           .map((r) => String(pickField(r, "configKey", "config_key")))
           .join(", ") || "（空）"}。请在「配置项」页创建草稿并发布。`}
       />
+      <Alert
+        type="warning"
+        showIcon
+        style={{ marginTop: 16 }}
+        message="newSessionsAllowed 关闭范围"
+        description="关闭 ditto.message.new_sessions_allowed 只拒绝新会话打开。已有会话的停止、历史查看与必要安全操作仍可用；它不能关闭所有已有会话的模型调用。"
+      />
     </div>
   );
 }

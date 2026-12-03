@@ -21,7 +21,7 @@ Users stay on H5. Operators use an independent Admin SPA. Both talk to the same 
 | Layer | Delivers | Claimable status |
 | --- | --- | --- |
 | **Admin V1.0 Design** (this folder) | All 12 L1 menus, RBAC, DB/API contracts, roadmap, acceptance counterexamples | DESIGN complete when docs land; pages may be `DESIGN_ONLY` / `NOT_IMPLEMENTED` |
-| **ADMIN-01 Implementation** | Independent `admin/` SPA shell + `/api/v5/admin/*` foundation: auth/me, minimal RBAC, overview, model registry (LongCat candidate), budget read + limit revise, config draft/publish for Message Ditto knobs, task/session summaries, safety-gates read, audit write path | At most `ADMIN-01_EXECUTION_COMPLETE_PENDING_AUDIT` — **never** self-ACCEPT |
+| **ADMIN-01 Implementation** | Independent `admin/` SPA + `/api/v5/admin/*`: auth/me, RBAC, data scope, overview, model registry, prompt draft/publish, budget revise, config publish, frozen execution config, task summaries, safety-gates read, audit. Prompt page `IMPLEMENTED`. Task center `READ_ONLY`. Flyway through V36 | At most `ADMIN-01_EXECUTION_COMPLETE_PENDING_FINAL_AUDIT` — **never** self-ACCEPT. FINAL CI not green yet |
 | **ADMIN-02…04 / M11+** | 用户智能 / 关系智能 / 匹配决策 / 约会运营 / 学习智能 depth | Later; menus stay visible as `NOT_IMPLEMENTED` or `READ_ONLY` shells |
 
 **Rule:** Unimplemented menus must render an honest badge (`NOT_IMPLEMENTED` / `DESIGN_ONLY` / `READ_ONLY`). Never fake green “live” data or ¥0 costs.

@@ -59,6 +59,47 @@ export const promptsApi = {
   list: () => apiRequest<Row[]>("/api/v5/admin/prompts"),
   versions: (promptKey: string) =>
     apiRequest<Row[]>(`/api/v5/admin/prompts/${encodeURIComponent(promptKey)}/versions`),
+  version: (promptKey: string, version: string) =>
+    apiRequest<Row>(
+      `/api/v5/admin/prompts/${encodeURIComponent(promptKey)}/versions/${encodeURIComponent(version)}`,
+    ),
+  createDraft: (
+    promptKey: string,
+    body: { version?: string; bodyText: string; taskType: string; schemaId: string },
+  ) =>
+    apiRequest<Row>(`/api/v5/admin/prompts/${encodeURIComponent(promptKey)}/drafts`, {
+      method: "POST",
+      body,
+      idempotencyKey: withIdempotency(),
+    }),
+  validate: (promptKey: string, version: string) =>
+    apiRequest<Row>(
+      `/api/v5/admin/prompts/${encodeURIComponent(promptKey)}/versions/${encodeURIComponent(version)}/validate`,
+      { method: "POST" },
+    ),
+  approve: (promptKey: string, version: string) =>
+    apiRequest<Row>(
+      `/api/v5/admin/prompts/${encodeURIComponent(promptKey)}/versions/${encodeURIComponent(version)}/approve`,
+      { method: "POST", idempotencyKey: withIdempotency() },
+    ),
+  publish: (
+    promptKey: string,
+    body: { expectedCurrent: string; draftVersion: string; changeReason: string },
+  ) =>
+    apiRequest<Row>(`/api/v5/admin/prompts/${encodeURIComponent(promptKey)}/publish`, {
+      method: "POST",
+      body,
+      idempotencyKey: withIdempotency(),
+    }),
+  rollback: (
+    promptKey: string,
+    body: { sourceVersion: string; expectedCurrent: string; changeReason: string },
+  ) =>
+    apiRequest<Row>(`/api/v5/admin/prompts/${encodeURIComponent(promptKey)}/rollback`, {
+      method: "POST",
+      body,
+      idempotencyKey: withIdempotency(),
+    }),
   schemas: () => apiRequest<Row[]>("/api/v5/admin/output-schemas"),
 };
 

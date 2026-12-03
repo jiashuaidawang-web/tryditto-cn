@@ -1,6 +1,8 @@
 package cn.aiditto.ditto;
 
 import cn.aiditto.account.UserLock;
+import cn.aiditto.admin.config.ExecutionConfigResolver;
+import cn.aiditto.admin.config.ResolvedExecutionConfig;
 import cn.aiditto.admin.config.RuntimeConfigResolver;
 import cn.aiditto.domain.common.DomainException;
 import cn.aiditto.domain.common.ErrorCode;
@@ -49,6 +51,7 @@ public class DittoConversationFlow {
     private final DittoChatGateway gateway;
     private final DittoProperties properties;
     private final RuntimeConfigResolver runtimeConfig;
+    private final ExecutionConfigResolver executionConfig;
     private final DittoRuntimeHooks hooks;
     private final UserLock userLock;
     private final TransactionTemplate tx;
@@ -57,7 +60,8 @@ public class DittoConversationFlow {
     public DittoConversationFlow(DittoSessionStore sessions, KnowledgeStore knowledge,
                                  MessageProposalService proposals, KnowledgeRevisionService revisions,
                                  BudgetLedger budget, DittoChatGateway gateway, DittoProperties properties,
-                                 RuntimeConfigResolver runtimeConfig, DittoRuntimeHooks hooks, UserLock userLock,
+                                 RuntimeConfigResolver runtimeConfig, ExecutionConfigResolver executionConfig,
+                                 DittoRuntimeHooks hooks, UserLock userLock,
                                  PlatformTransactionManager manager, Clock clock) {
         this.sessions = sessions;
         this.knowledge = knowledge;
@@ -67,6 +71,7 @@ public class DittoConversationFlow {
         this.gateway = gateway;
         this.properties = properties;
         this.runtimeConfig = runtimeConfig;
+        this.executionConfig = executionConfig;
         this.hooks = hooks;
         this.userLock = userLock;
         this.tx = new TransactionTemplate(manager);
@@ -102,6 +107,8 @@ public class DittoConversationFlow {
                     sessionId, userId, PURPOSE, "OPEN", 1, now, now, null,
                     now.plus(properties.sessionTtlHours(), ChronoUnit.HOURS),
                     0, maxTurns, budgetKey, 0, target.map(ClarificationCatalog.Target::questionId).orElse(null)));
+            ResolvedExecutionConfig opened = executionConfig.resolveForNewTask(LogicalTaskIdentity.TASK_TYPE);
+            sessions.freezeSessionConfig(sessionId, opened.json(), opened.configDigest());
             long messageId = KnowledgeDigests.stableId(sessionId, "opening");
             sessions.insertMessage(assistant(messageId, sessionId, userId, 1, reply, "DETERMINISTIC", now));
             Map<String, Object> body = sessionBody(sessions.findSession(sessionId).orElseThrow(), false);
@@ -251,11 +258,21 @@ public class DittoConversationFlow {
         BuiltContext context = quarantined
                 ? new BuiltContext("[]", KnowledgeDigests.sha256Hex("[]"))
                 : buildContext(session, message, turnId, target);
-        String logical = logicalTaskKey(userId, message.contentDigest(), context, session, target);
+        // Running sessions keep the config frozen at open. New sessions resolve the current route.
+        ResolvedExecutionConfig cfg = sessions.findSessionFrozenConfig(sessionId)
+                .map(frozen -> executionConfig.resolveFrozen(frozen.configDigest(), frozen.executionConfigJson()))
+                .orElseGet(() -> {
+                    ResolvedExecutionConfig resolved = executionConfig.resolveForNewTask(LogicalTaskIdentity.TASK_TYPE);
+                    sessions.freezeSessionConfig(sessionId, resolved.json(), resolved.configDigest());
+                    return resolved;
+                });
+        String logical = logicalTaskKey(userId, message.contentDigest(), context, session, target, cfg);
+        String modelVersion = "OFFLINE_STUB".equals(cfg.executionMode()) ? cfg.modelVersion() : null;
         DittoSessionStore.TurnRow turn = new DittoSessionStore.TurnRow(
-                turnId, sessionId, userId, messageId, version, logical, runId, "DETERMINISTIC",
-                context.digest(), context.json(), PromptRegistry.VERSION, null,
-                "RUNNING", now, null, null, null, "[]", null, null, "[]");
+                turnId, sessionId, userId, messageId, version, logical, runId, cfg.executionMode(),
+                context.digest(), context.json(), cfg.promptVersion(), modelVersion,
+                "RUNNING", now, null, null, null, "[]", null, null, "[]",
+                cfg.json(), cfg.configDigest());
         sessions.insertTurn(turn);
         return new Ticket(null, sessions.findSession(sessionId).orElseThrow(), message, turn, digest);
     }
@@ -288,8 +305,10 @@ public class DittoConversationFlow {
         BuiltContext current = message.quarantined()
                 ? new BuiltContext("[]", KnowledgeDigests.sha256Hex("[]"))
                 : buildContext(session, message, turn.turnId(), target);
+        // Retry keeps the turn's frozen config. Do not resolve the current route again.
+        ResolvedExecutionConfig frozen = executionConfig.resolveFrozen(turn.configDigest(), turn.executionConfigJson());
         String currentLogical = logicalTaskKey(
-                session.ownerUserId(), message.contentDigest(), current, session, target);
+                session.ownerUserId(), message.contentDigest(), current, session, target, frozen);
         // Same logical task retry reuses the frozen context. Context change is not silent retry.
         if (!turn.logicalTaskKey().equalsIgnoreCase(currentLogical)
                 || !turn.contextDigest().equalsIgnoreCase(current.digest())) {
@@ -322,16 +341,21 @@ public class DittoConversationFlow {
             return Execution.deterministic(
                     fixedQuarantine(), PromptQuarantine.AUDIT_CODE, null, null, context.json(), context.digest());
         }
-        String mode = gateway.mode();
+        // Frozen config is the route snapshot. PromptRegistry.SYSTEM and DittoToolPolicy stay the hard floor.
+        ResolvedExecutionConfig frozen = executionConfig.resolveFrozen(
+                ticket.turn().configDigest(), ticket.turn().executionConfigJson());
+        String mode = frozen.executionMode();
         String reason = null;
-        if ("LIVE".equals(mode)) {
+        if ("LIVE".equals(gateway.mode())) {
             reason = gateway.paidCallsEnabled() ? "DECLARED_NOT_EXECUTED" : "KILL_SWITCH";
+            mode = "DETERMINISTIC";
+        } else if ("LIVE".equals(mode)) {
             mode = "DETERMINISTIC";
         }
         if ("OFFLINE_STUB".equals(mode)) {
             gateway.requireModelConsumption(ticket.session().ownerUserId());
             long epoch = gateway.exportEpoch(ticket.session().ownerUserId());
-            BudgetLedger.Reservation reservation = reserveBudget(ticket, context);
+            BudgetLedger.Reservation reservation = reserveBudget(ticket, context, frozen);
             if (!sessions.bindReservationIfClaimed(
                     ticket.turn().turnId(), ticket.turn().runId(), reservation.reservationId())) {
                 throw new DomainException(ErrorCode.RUN_IN_PROGRESS, "回合声明已失效，不能绑定预算");
@@ -630,12 +654,18 @@ public class DittoConversationFlow {
         return true;
     }
 
-    private BudgetLedger.Reservation reserveBudget(Ticket ticket, BuiltContext context) {
+    private BudgetLedger.Reservation reserveBudget(Ticket ticket, BuiltContext context, ResolvedExecutionConfig frozen) {
         return budget.reserve(new BudgetLedger.Reserve(
                 "br_" + ticket.turn().runId(), ticket.turn().logicalTaskKey(), ticket.session().logicalBudgetKey(),
                 ticket.turn().runId(), properties.reserveTokens(), LogicalTaskIdentity.TASK_TYPE,
-                ticket.session().ownerUserId(), PURPOSE, ticket.message().contentDigest(), PromptRegistry.VERSION,
-                PromptRegistry.ROUTING, "offline-stub", PromptRegistry.STUB_MODEL_VERSION, PromptRegistry.KEY), now());
+                ticket.session().ownerUserId(), PURPOSE, ticket.message().contentDigest(), frozen.promptVersion(),
+                frozen.routeVersion(), frozen.providerId(), frozen.modelVersion(), routeKey(frozen)), now());
+    }
+
+    private static String routeKey(ResolvedExecutionConfig frozen) {
+        String key = frozen.promptKey();
+        if (key == null || key.isBlank() || key.length() > 64) return PromptRegistry.KEY;
+        return key;
     }
 
     private BuiltContext storedOrBuildContext(Ticket ticket, ClarificationCatalog.Target target) {
@@ -799,12 +829,15 @@ public class DittoConversationFlow {
     private DittoSessionStore.TurnRow copyTurn(DittoSessionStore.TurnRow turn, String state, Instant completed,
                                                String failure, Long replyId, List<Long> proposalIds, Execution execution,
                                                String toolsJson) {
+        ResolvedExecutionConfig frozen = executionConfig.resolveFrozen(turn.configDigest(), turn.executionConfigJson());
+        String modelVersion = "OFFLINE_STUB".equals(execution.mode())
+                ? frozen.modelVersion() : PromptRegistry.MODEL_VERSION_NONE;
         return new DittoSessionStore.TurnRow(
                 turn.turnId(), turn.sessionId(), turn.ownerUserId(), turn.userMessageId(), turn.sessionVersion(),
                 turn.logicalTaskKey(), turn.runId(), execution.mode(), execution.contextDigest(), execution.contextJson(),
-                turn.promptVersion(), execution.mode().equals("OFFLINE_STUB") ? PromptRegistry.STUB_MODEL_VERSION : PromptRegistry.MODEL_VERSION_NONE,
+                frozen.promptVersion().isBlank() ? turn.promptVersion() : frozen.promptVersion(), modelVersion,
                 state, turn.startedAt(), completed, failure, replyId, proposalJson(proposalIds), execution.auditCode(),
-                execution.reservationId(), toolsJson);
+                execution.reservationId(), toolsJson, turn.executionConfigJson(), turn.configDigest());
     }
 
     private static String opening(ClarificationCatalog.Target target) {
@@ -840,12 +873,17 @@ public class DittoConversationFlow {
     }
 
     private String logicalTaskKey(long userId, String inputDigest, BuiltContext context,
-                                  DittoSessionStore.SessionRow session, ClarificationCatalog.Target target) {
+                                  DittoSessionStore.SessionRow session, ClarificationCatalog.Target target,
+                                  ResolvedExecutionConfig config) {
+        String promptVersion = config.promptVersion() == null || config.promptVersion().isBlank()
+                ? PromptRegistry.VERSION : config.promptVersion();
+        String routing = config.routeVersion() == null || config.routeVersion().isBlank()
+                ? PromptRegistry.ROUTING : config.routeVersion();
         return LogicalTaskIdentity.key(
                 userId,
                 inputDigest,
-                PromptRegistry.VERSION,
-                PromptRegistry.ROUTING,
+                promptVersion,
+                routing,
                 context.digest(),
                 knowledge.currentRevision(userId),
                 target == null ? null : target.questionId(),

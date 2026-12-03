@@ -3,8 +3,10 @@ package cn.aiditto.admin;
 import org.springframework.boot.context.properties.ConfigurationProperties;
 
 import java.util.Arrays;
+import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.Locale;
+import java.util.Map;
 import java.util.Set;
 import java.util.stream.Collectors;
 
@@ -15,7 +17,11 @@ public class AdminProperties {
     private int maxLoginFailures = 5;
     private int lockoutMinutes = 15;
     private String allowedCredentialRefs = "DITTO_LONGCAT_API_KEY";
+    /** ref=host pairs. A credential ref may be used only with its bound destination host. */
+    private String allowedCredentialBindings = "DITTO_LONGCAT_API_KEY=api.longcat.chat";
     private String allowedProviderHosts = "api.longcat.chat";
+    /** Extra HTTPS ports. 443 and the default port (-1) are always allowed. */
+    private String allowedProviderPorts = "";
     private String bootstrapUsername = "";
     private String bootstrapPassword = "";
     private String environment = "";
@@ -80,6 +86,30 @@ public class AdminProperties {
         return split(allowedCredentialRefs);
     }
 
+    public String getAllowedCredentialBindings() {
+        return allowedCredentialBindings;
+    }
+
+    public void setAllowedCredentialBindings(String allowedCredentialBindings) {
+        this.allowedCredentialBindings = allowedCredentialBindings;
+    }
+
+    /**
+     * Static ref-to-host map. Values are destination hosts only.
+     * This method does not read environment variables and never returns secret material.
+     */
+    public Map<String, String> credentialBindings() {
+        Map<String, String> bindings = new LinkedHashMap<>();
+        for (String part : split(allowedCredentialBindings)) {
+            int eq = part.indexOf('=');
+            if (eq <= 0 || eq >= part.length() - 1) continue;
+            String ref = part.substring(0, eq).trim();
+            String host = part.substring(eq + 1).trim().toLowerCase(Locale.ROOT);
+            if (!ref.isEmpty() && !host.isEmpty()) bindings.put(ref, host);
+        }
+        return bindings;
+    }
+
     public String getAllowedProviderHosts() {
         return allowedProviderHosts;
     }
@@ -92,6 +122,29 @@ public class AdminProperties {
         return split(allowedProviderHosts).stream()
                 .map(h -> h.toLowerCase(Locale.ROOT))
                 .collect(Collectors.toCollection(LinkedHashSet::new));
+    }
+
+    public String getAllowedProviderPorts() {
+        return allowedProviderPorts;
+    }
+
+    public void setAllowedProviderPorts(String allowedProviderPorts) {
+        this.allowedProviderPorts = allowedProviderPorts;
+    }
+
+    /** HTTPS ports accepted on a provider base URL. Always includes the default port and 443. */
+    public Set<Integer> allowedProviderPorts() {
+        Set<Integer> ports = new LinkedHashSet<>();
+        ports.add(-1);
+        ports.add(443);
+        for (String part : split(allowedProviderPorts)) {
+            try {
+                ports.add(Integer.parseInt(part));
+            } catch (NumberFormatException ignored) {
+                // Ignore malformed entries; they never widen the default allowlist by themselves.
+            }
+        }
+        return ports;
     }
 
     public String getBootstrapUsername() {

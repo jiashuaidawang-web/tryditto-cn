@@ -87,4 +87,6 @@ public class AdminBudgetController {
         AdminAccess.require("budget.cost.read");
         return budgets.listCostLedger();
     }
+
+    // UNKNOWN_CHARGE is not clearable from admin. There is no clear-unknown endpoint.
 }

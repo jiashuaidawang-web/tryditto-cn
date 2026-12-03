@@ -20,7 +20,7 @@ Legacy labels M02–M09 remain mapped inside R10-M2+ per `MASTER-PLAN.md`. Admin
 
 ## 2. ADMIN-01 work packages
 
-1. Flyway V33+ admin foundation  
+1. Flyway V33–V36 admin foundation (V36 append-only hardening; V1–V35 not rewritten)  
 2. Admin auth + RBAC seed  
 3. API skeleton + permission filter  
 4. `admin/` Vite+Ant Design shell + 12-menu IA (unimplemented badges)  
@@ -31,7 +31,7 @@ Legacy labels M02–M09 remain mapped inside R10-M2+ per `MASTER-PLAN.md`. Admin
 9. Safety gates + audit list  
 10. CI: `admin-frontend-build`, `admin-browser-e2e` + IT negatives  
 
-Exit: `ADMIN-01_EXECUTION_COMPLETE_PENDING_AUDIT` (not ACCEPTED).
+Exit recorded for the FINAL delta: `ADMIN-01_EXECUTION_COMPLETE_PENDING_FINAL_AUDIT` (not ACCEPTED). CI for that delta is `PENDING_PUSH`.
 
 ---
 

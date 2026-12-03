@@ -1,7 +1,7 @@
 # ADR-006 Independent Admin and Product Route
 
 **Status:** Accepted as product-owner decision record for engineering control plane (2026-03-26 / registered in PROJECT-STATUS; formalized here for ADMIN-01).  
-**Implementation:** ADMIN-01 code+evidence on `feature/v5-admin-01-control-plane` proposes `ADMIN-01_EXECUTION_COMPLETE_PENDING_AUDIT` only — **not** Admin ACCEPTED; CI `PENDING_PUSH`.  
+**Implementation:** ADMIN-01 code+evidence on `feature/v5-admin-01-control-plane` proposes `ADMIN-01_EXECUTION_COMPLETE_PENDING_FINAL_AUDIT` only — **not** Admin ACCEPTED. FINAL CI `PENDING_PUSH` (runId `TBD`, testedCommit `TBD`). Prior run `47055267355` @ `8c32ca1` does not cover V36.  
 **Does not:** move architecture tag `ditto-v5-architecture-v1.0`, rewrite frozen `research/` docs, or set Production Release = GO.
 
 ---
@@ -50,7 +50,7 @@ Existing `/api/admin/*` is legacy week-ops + demo helpers behind `ADMIN_PHONES` 
 ## References
 
 - `plans/v5/admin/ADMIN-MASTER-BLUEPRINT.md`  
-- `plans/v5/PROJECT-STATUS.md` (product route registered; ADMIN-01 pending audit)  
+- `plans/v5/PROJECT-STATUS.md` (product route registered; ADMIN-01 `PENDING_FINAL_AUDIT`, CI `PENDING_PUSH`)  
 - `plans/v5/execution/admin-01/` (as-built evidence; no self-ACCEPT)  
 - `plans/v5/adr/ADR-001-modular-monolith.md`, `ADR-005-h5-first-client.md`  
 - Frozen R09 frontend/ops notes remain historical; not edited

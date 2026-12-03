@@ -43,6 +43,14 @@ public class AdminProviderController {
         return providers.patch(actor, providerId, body, idem);
     }
 
+    @PostMapping("/{providerId}/publish")
+    Map<String, Object> publish(@PathVariable String providerId,
+                                @RequestBody(required = false) Map<String, Object> body,
+                                @RequestHeader(value = "Idempotency-Key", required = false) String idem) {
+        AdminPrincipal actor = AdminAccess.require("model.providers.write");
+        return providers.publish(actor, providerId, body == null ? Map.of() : body, idem);
+    }
+
     @PostMapping("/{providerId}/connect-tests")
     Map<String, Object> connect(@PathVariable String providerId,
                                 @RequestHeader(value = "Idempotency-Key", required = false) String idem) {

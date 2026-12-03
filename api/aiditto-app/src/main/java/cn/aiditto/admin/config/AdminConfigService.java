@@ -166,7 +166,7 @@ public class AdminConfigService {
                     VALUES (?,?,?,?,?,?,?,?,?,'SUCCESS',NULL)
                     """, releaseId, configKey, draftVersion, current, expected, idempotencyKey,
                     actor.adminId(), Timestamp.from(now), changeReason);
-            resolver.invalidate(configKey);
+            resolver.invalidateAfterCommit(configKey);
             audit.record(actor.adminId(), "CONFIG_PUBLISH", "config", configKey, null, idempotencyKey,
                     current, draftVersion, changeReason, "SUCCESS", Map.of("releaseId", releaseId), now);
             Map<String, Object> body = new LinkedHashMap<>();
@@ -225,7 +225,7 @@ public class AdminConfigService {
                     VALUES (?,?,?,?,?,?,?,?,?,'SUCCESS',?)
                     """, newReleaseId, configKey, newVersion, current, current, idempotencyKey,
                     actor.adminId(), Timestamp.from(now), reason, targetVersion);
-            resolver.invalidate(configKey);
+            resolver.invalidateAfterCommit(configKey);
             audit.record(actor.adminId(), "CONFIG_ROLLBACK", "config", configKey, null, idempotencyKey,
                     current, newVersion, reason, "SUCCESS",
                     Map.of("releaseId", newReleaseId, "rollbackOf", targetVersion), now);

@@ -71,7 +71,8 @@ Format: `domain.action`.
 | `model.providers.read` / `.write` | Provider registry |
 | `model.models.read` / `.write` | Model registry |
 | `model.routes.read` / `.write` | Task routes |
-| `model.prompts.read` | Prompt metadata (body default deny) |
+| `model.prompts.read` | Prompt versions; authorized read includes body text |
+| `model.prompts.write` | Draft, validate, approve, publish, rollback. V36 grants SUPER_ADMIN and AI_CONFIG_ADMIN. Overlay cannot replace `PromptRegistry` |
 | `model.schemas.read` | Output schemas |
 
 ### Budget
@@ -125,7 +126,7 @@ Future roles fill remaining columns without expanding hard bans.
 | Axis | Meaning | Example |
 | --- | --- | --- |
 | **Function permission** | Can call API / see menu | `budget.accounts.revise_limit` |
-| **Data scope** | Which rows | ADMIN-01: global scope for seeded admins; future: city/pool scope for MATCH_OPERATOR |
+| **Data scope** | Which rows | ADMIN-01: `GLOBAL_READ` / `SUBJECT_SET` / `NONE` on `v5_admin_data_scope`. `users.read` does not grant every subject. Bootstrap SUPER_ADMIN is `GLOBAL_READ`. New non-super admins default `NONE` |
 
 Data scope **never** grants hard-banned actions. A scoped USER_OPERATOR still cannot confirm proposals.
 

@@ -1,4 +1,4 @@
-import { Alert, Button, Form, Input, InputNumber, Modal, Table, Tag, message } from "antd";
+import { Alert, Button, Form, Input, InputNumber, Modal, Select, Table, Tag, message } from "antd";
 import { useCallback, useEffect, useState } from "react";
 import { budgetApi, type Row } from "@/api/adminApi";
 import { ApiError, pickField } from "@/api/http";
@@ -84,7 +84,13 @@ export function BudgetPoliciesPage() {
             await budgetApi.createPolicy({
               policyId: values.policyId,
               changeReason: values.changeReason,
-              payload: { limitTokens: values.limitTokens, note: values.note },
+              payload: {
+                limitTokens: values.limitTokens,
+                unit: "TOKENS",
+                scopeType: values.scopeType,
+                currency: "SYNTHETIC",
+                metadata: { taskType: values.taskType },
+              },
             });
             message.success("草稿已创建");
             setCreateOpen(false);
@@ -95,16 +101,39 @@ export function BudgetPoliciesPage() {
           }
         }}
       >
-        <Form form={form} layout="vertical" initialValues={{ policyId: "default", limitTokens: 100000 }}>
+        <Form
+          form={form}
+          layout="vertical"
+          initialValues={{
+            policyId: "ditto.chat",
+            limitTokens: 100000,
+            scopeType: "USER_PURPOSE",
+            taskType: "ditto.chat",
+          }}
+        >
           <Form.Item name="policyId" label="policyId" rules={[{ required: true }]}>
             <Input />
           </Form.Item>
-          <Form.Item name="limitTokens" label="payload.limitTokens" rules={[{ required: true }]}>
-            <InputNumber style={{ width: "100%" }} min={1} />
+          <Form.Item name="limitTokens" label="limitTokens" rules={[{ required: true }]}>
+            <InputNumber style={{ width: "100%" }} min={1} precision={0} />
           </Form.Item>
-          <Form.Item name="note" label="payload.note">
+          <Form.Item name="scopeType" label="scopeType" rules={[{ required: true }]}>
+            <Select
+              options={[
+                { value: "USER_PURPOSE", label: "USER_PURPOSE" },
+                { value: "GLOBAL_TASK", label: "GLOBAL_TASK" },
+              ]}
+            />
+          </Form.Item>
+          <Form.Item name="taskType" label="metadata.taskType" rules={[{ required: true }]}>
             <Input />
           </Form.Item>
+          <Alert
+            type="info"
+            showIcon
+            style={{ marginBottom: 12 }}
+            message="unit 固定为 TOKENS，currency 为 SYNTHETIC。这不是真实金额。"
+          />
           <Form.Item name="changeReason" label="changeReason" rules={[{ required: true, min: 8 }]}>
             <Input.TextArea rows={2} />
           </Form.Item>

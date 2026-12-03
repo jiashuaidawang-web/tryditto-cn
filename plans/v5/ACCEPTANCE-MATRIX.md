@@ -14,7 +14,7 @@ Never conflate these gates. Architecture V1.0 lock does **not** close engineerin
 | Gate | Status |
 | --- | --- |
 | Engineering (M00/M01 scaffold + R10-M0…M3) | M0–M2 **ACCEPTED_WITH_RECORDED_LIMITATIONS**; M3 **ACCEPTED_WITH_RECORDED_LIMITATIONS** (CI `47034605956` @ `5cc4ac9`; offline Message Ditto only) |
-| Engineering (Admin V1.0 / ADMIN-01) | **`ADMIN-01_EXECUTION_COMPLETE_PENDING_AUDIT`** — evidence drafted; CI **`PENDING_PUSH`**; **not** ACCEPTED; no Production GO |
+| Engineering (Admin V1.0 / ADMIN-01) | **`ADMIN-01_EXECUTION_COMPLETE_PENDING_FINAL_AUDIT`** — P0/P1 + V36 in the worktree; FINAL CI **`PENDING_PUSH`** (runId `TBD`, testedCommit `TBD`); prior run `47055267355` @ `8c32ca1` does not cover this delta; **not** ACCEPTED; no Production GO |
 | Model Intelligence | PARTIAL — development evidence only |
 | Product Effectiveness | NOT_RUN |
 | Production Release | NO-GO |
@@ -97,8 +97,8 @@ Engineering status column below is **OPEN / NOT_RUN** unless a later milestone c
 | R09-47 | demo-mode / SMS | Prod must close demo; carrier SMS | Auth | M1/prod | Prod config+carrier | Config review | OPEN | Prod auth |
 | R09-48 | S-ladder collision | Flywheel S ≠ DMM S | Learning docs | docs+impl | Separate fields | Review | OPEN | Learning claims |
 | R09-49 | Learning through M2–M9 | Accrual each milestone | Learning/DB | M2–M10 | Per-M acceptance | Milestone evidence | OPEN | Train claims |
-| R09-50 | No blind old M02 | Current=R10-M0; next=R10-M1 | Plans | M0 | Status docs | PROJECT-STATUS | OPEN→mitigated in plans (current=ADMIN-01 pending audit; next≠old M02) | Kickoff |
-| ADMIN-01 | Independent Admin SPA + `/api/v5/admin/*` | Control plane before M4 / live model | Admin | ADMIN-01 | Counterexamples A–AG + admin CI jobs | `plans/v5/execution/admin-01/` | PENDING_AUDIT / PENDING_PUSH | Ops control plane (not Semantic / Prod GO) |
+| R09-50 | No blind old M02 | Current=R10-M0; next=R10-M1 | Plans | M0 | Status docs | PROJECT-STATUS | OPEN→mitigated in plans (current=ADMIN-01 pending final audit; next≠old M02) | Kickoff |
+| ADMIN-01 | Independent Admin SPA + `/api/v5/admin/*` | Control plane before M4 / live model | Admin | ADMIN-01 | Design counterexamples A–AG + FINAL A–AE + admin CI jobs | `plans/v5/execution/admin-01/` | `PENDING_FINAL_AUDIT` / FINAL CI `PENDING_PUSH` (prior `47055267355` @ `8c32ca1` only) | Ops control plane (not Semantic / Prod GO) |
 
 R09-38…43: keep exact wording from research matrix; engineering treats them OPEN until implemented. Full prose remains at locked SHA to avoid dual sources.
 

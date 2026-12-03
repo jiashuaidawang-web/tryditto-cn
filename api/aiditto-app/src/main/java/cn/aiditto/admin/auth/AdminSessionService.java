@@ -20,11 +20,14 @@ public class AdminSessionService {
     private final JdbcTemplate jdbc;
     private final Crypto crypto;
     private final AdminProperties properties;
+    private final AdminDataScopeStore scopes;
 
-    public AdminSessionService(JdbcTemplate jdbc, Crypto crypto, AdminProperties properties) {
+    public AdminSessionService(JdbcTemplate jdbc, Crypto crypto, AdminProperties properties,
+                               AdminDataScopeStore scopes) {
         this.jdbc = jdbc;
         this.crypto = crypto;
         this.properties = properties;
+        this.scopes = scopes;
     }
 
     public record Issued(String token, Instant expiresAt, long sessionId) {}
@@ -73,9 +76,10 @@ public class AdminSessionService {
                     "SELECT DISTINCT perm_code FROM v5_admin_role_permission WHERE role_code IN (" + placeholders + ")",
                     String.class, args.toArray()));
         }
+        AdminDataScopeStore.Scope scope = scopes.load(s.adminId());
         return Optional.of(new AdminPrincipal(
                 s.adminId(), s.username(), s.displayName(), s.status(), s.sessionId(),
-                List.copyOf(roles), Set.copyOf(permissions)));
+                List.copyOf(roles), Set.copyOf(permissions), scope.type(), scope.subjectUserIds()));
     }
 
     public void revoke(long sessionId, Instant now) {

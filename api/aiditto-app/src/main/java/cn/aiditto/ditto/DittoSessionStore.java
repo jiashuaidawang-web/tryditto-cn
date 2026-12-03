@@ -54,6 +54,31 @@ public class DittoSessionStore {
                 row.turnCount(), row.maxTurns(), row.logicalBudgetKey(), row.budgetVersion(), row.currentTarget());
     }
 
+    /** Optional snapshot taken when the session opened. Turns keep their own frozen config. */
+    public void freezeSessionConfig(String sessionId, String executionConfigJson, String configDigest) {
+        jdbc.update("""
+                UPDATE v5_ditto_session
+                   SET execution_config_json = CAST(? AS JSONB), config_digest = ?
+                 WHERE session_id = ?
+                """, executionConfigJson, configDigest, sessionId);
+    }
+
+    /** Frozen config captured at session open. Absent for pre-V36 rows. */
+    public Optional<FrozenConfig> findSessionFrozenConfig(String sessionId) {
+        return jdbc.query("""
+                SELECT execution_config_json::text AS execution_config_json, config_digest
+                  FROM v5_ditto_session WHERE session_id = ?
+                """, rs -> {
+            if (!rs.next()) return Optional.empty();
+            String json = rs.getString("execution_config_json");
+            String digest = trimDigest(rs.getString("config_digest"));
+            if (json == null || json.isBlank() || digest == null || digest.isBlank()) {
+                return Optional.empty();
+            }
+            return Optional.of(new FrozenConfig(json, digest));
+        }, sessionId);
+    }
+
     public void updateSession(String sessionId, String state, int version, Instant updatedAt, Instant stoppedAt,
                               int turnCount, String currentTarget) {
         jdbc.update("""
@@ -139,14 +164,14 @@ public class DittoSessionStore {
                   turn_id, session_id, owner_user_id, user_message_id, session_version, logical_task_key,
                   run_id, execution_mode, context_digest, context_json, prompt_version, model_version,
                   state, started_at, completed_at, failure_code, reply_message_id, proposal_ids,
-                  audit_code, reservation_id, tool_calls)
-                VALUES (?,?,?,?,?,?,?,?,?,CAST(? AS JSONB),?,?,?,?,?,?,?,CAST(? AS JSONB),?,?,CAST(? AS JSONB))
+                  audit_code, reservation_id, tool_calls, execution_config_json, config_digest)
+                VALUES (?,?,?,?,?,?,?,?,?,CAST(? AS JSONB),?,?,?,?,?,?,?,CAST(? AS JSONB),?,?,CAST(? AS JSONB),CAST(? AS JSONB),?)
                 """,
                 row.turnId(), row.sessionId(), row.ownerUserId(), row.userMessageId(), row.sessionVersion(),
                 row.logicalTaskKey(), row.runId(), row.executionMode(), row.contextDigest(), row.contextJson(),
                 row.promptVersion(), row.modelVersion(), row.state(), ts(row.startedAt()), ts(row.completedAt()),
                 row.failureCode(), row.replyMessageId(), row.proposalIdsJson(), row.auditCode(),
-                row.reservationId(), row.toolCallsJson());
+                row.reservationId(), row.toolCallsJson(), row.executionConfigJson(), row.configDigest());
     }
 
     public boolean bindReservationIfClaimed(long turnId, String runId, String reservationId) {
@@ -167,6 +192,7 @@ public class DittoSessionStore {
 
     /**
      * Reclaim a failed turn for one executor. Concurrent reclaimers see 0 rows and must not execute.
+     * execution_config_json and config_digest stay on the row so the retry uses the frozen config.
      */
     public boolean reclaimFailedTurn(long turnId, int sessionVersion, String runId, String logicalTaskKey,
                                      String contextDigest, String contextJson, Instant startedAt) {
@@ -306,7 +332,7 @@ public class DittoSessionStore {
             SELECT turn_id, session_id, owner_user_id, user_message_id, session_version, logical_task_key,
                    run_id, execution_mode, context_digest, context_json, prompt_version, model_version,
                    state, started_at, completed_at, failure_code, reply_message_id, proposal_ids,
-                   audit_code, reservation_id, tool_calls
+                   audit_code, reservation_id, tool_calls, execution_config_json, config_digest
               FROM v5_ditto_turn
             """;
 
@@ -321,13 +347,19 @@ public class DittoSessionStore {
                 rs.getString("failure_code"),
                 rs.getObject("reply_message_id") == null ? null : rs.getLong("reply_message_id"),
                 rs.getString("proposal_ids"), rs.getString("audit_code"), rs.getString("reservation_id"),
-                rs.getString("tool_calls"));
+                rs.getString("tool_calls"), rs.getString("execution_config_json"), trimDigest(rs.getString("config_digest")));
+    }
+
+    private static String trimDigest(String digest) {
+        return digest == null ? null : digest.trim();
     }
 
     public record SessionRow(
             String sessionId, long ownerUserId, String purpose, String state, int sessionVersion,
             Instant createdAt, Instant updatedAt, Instant stoppedAt, Instant expiresAt,
             int turnCount, int maxTurns, String logicalBudgetKey, int budgetVersion, String currentTarget) {}
+
+    public record FrozenConfig(String executionConfigJson, String configDigest) {}
 
     public record MessageRow(
             long messageId, String sessionId, long ownerUserId, String role, String clientMessageId,
@@ -340,7 +372,7 @@ public class DittoSessionStore {
             String logicalTaskKey, String runId, String executionMode, String contextDigest, String contextJson,
             String promptVersion, String modelVersion, String state, Instant startedAt, Instant completedAt,
             String failureCode, Long replyMessageId, String proposalIdsJson, String auditCode,
-            String reservationId, String toolCallsJson) {}
+            String reservationId, String toolCallsJson, String executionConfigJson, String configDigest) {}
 
     public record IdemRow(long userId, String operation, String key, String requestDigest, String responseJson) {}
 }

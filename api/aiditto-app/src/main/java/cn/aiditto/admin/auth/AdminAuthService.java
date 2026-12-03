@@ -13,7 +13,6 @@ import org.springframework.transaction.annotation.Transactional;
 
 import java.sql.Timestamp;
 import java.time.Clock;
-import java.time.Duration;
 import java.time.Instant;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -27,20 +26,25 @@ public class AdminAuthService {
 
     private final JdbcTemplate jdbc;
     private final PasswordEncoder passwords;
+    private final AdminDataScopeStore scopes;
     private final AdminSessionService sessions;
     private final AdminProperties properties;
     private final AdminAuditService audit;
+    private final AdminLoginFailureService failures;
     private final Clock clock;
     private final String integrationEnvironment;
 
-    public AdminAuthService(JdbcTemplate jdbc, PasswordEncoder passwords, AdminSessionService sessions,
-                            AdminProperties properties, AdminAuditService audit, Clock clock,
+    public AdminAuthService(JdbcTemplate jdbc, PasswordEncoder passwords, AdminDataScopeStore scopes,
+                            AdminSessionService sessions, AdminProperties properties, AdminAuditService audit,
+                            AdminLoginFailureService failures, Clock clock,
                             @Value("${aiditto.integration.environment:}") String integrationEnvironment) {
         this.jdbc = jdbc;
         this.passwords = passwords;
+        this.scopes = scopes;
         this.sessions = sessions;
         this.properties = properties;
         this.audit = audit;
+        this.failures = failures;
         this.clock = clock;
         this.integrationEnvironment = integrationEnvironment == null ? "" : integrationEnvironment.trim();
     }
@@ -51,48 +55,55 @@ public class AdminAuthService {
         if (username == null || username.isBlank() || password == null || password.isBlank()) {
             throw DomainException.invalid("username", "用户名或密码不能为空");
         }
+        String normalized = username.trim();
         List<Map<String, Object>> rows = jdbc.queryForList("""
                 SELECT p.admin_id, p.username, p.display_name, p.status,
                        c.password_hash, c.failed_attempts, c.locked_until
                   FROM v5_admin_principal p
                   JOIN v5_admin_credential c ON c.admin_id = p.admin_id
                  WHERE p.username = ?
-                """, username.trim());
+                """, normalized);
         if (rows.isEmpty()) {
-            recordAttempt(username, false, "UNKNOWN_USER", ipHint, now);
+            failures.recordAttempt(normalized, false, "UNKNOWN_USER", ipHint, now);
             throw new DomainException(ErrorCode.UNAUTHENTICATED, "用户名或密码错误");
         }
         Map<String, Object> row = rows.get(0);
         long adminId = ((Number) row.get("admin_id")).longValue();
         if (!"ACTIVE".equals(String.valueOf(row.get("status")))) {
-            recordAttempt(username, false, "DISABLED", ipHint, now);
+            failures.recordAttempt(normalized, false, "DISABLED", ipHint, now);
             throw new DomainException(ErrorCode.FORBIDDEN, "管理员已停用");
         }
         Timestamp lockedUntil = (Timestamp) row.get("locked_until");
         if (lockedUntil != null && lockedUntil.toInstant().isAfter(now)) {
-            recordAttempt(username, false, "LOCKED", ipHint, now);
+            failures.recordAttempt(normalized, false, "LOCKED", ipHint, now);
             throw new DomainException(ErrorCode.ADMIN_LOCKED);
         }
         String hash = String.valueOf(row.get("password_hash"));
         if (!passwords.matches(password, hash)) {
-            int failures = ((Number) row.get("failed_attempts")).intValue() + 1;
-            Timestamp lock = null;
-            if (failures >= properties.maxLoginFailures()) {
-                lock = Timestamp.from(now.plus(Duration.ofMinutes(properties.lockoutMinutes())));
-                failures = 0;
-            }
-            jdbc.update("UPDATE v5_admin_credential SET failed_attempts = ?, locked_until = ? WHERE admin_id = ?",
-                    failures, lock, adminId);
-            recordAttempt(username, false, "BAD_PASSWORD", ipHint, now);
-            if (lock != null) throw new DomainException(ErrorCode.ADMIN_LOCKED);
+            boolean locked = failures.recordBadPassword(adminId, normalized, ipHint, now);
+            if (locked) throw new DomainException(ErrorCode.ADMIN_LOCKED);
             throw new DomainException(ErrorCode.UNAUTHENTICATED, "用户名或密码错误");
         }
+        Map<String, Object> fresh = lockCredential(adminId);
+        if (fresh == null) {
+            failures.recordAttempt(normalized, false, "UNKNOWN_USER", ipHint, now);
+            throw new DomainException(ErrorCode.UNAUTHENTICATED, "用户名或密码错误");
+        }
+        if (!"ACTIVE".equals(String.valueOf(fresh.get("status")))) {
+            failures.recordAttempt(normalized, false, "DISABLED", ipHint, now);
+            throw new DomainException(ErrorCode.FORBIDDEN, "管理员已停用");
+        }
+        Timestamp freshLock = (Timestamp) fresh.get("locked_until");
+        if (freshLock != null && freshLock.toInstant().isAfter(now)) {
+            failures.recordAttempt(normalized, false, "LOCKED", ipHint, now);
+            throw new DomainException(ErrorCode.ADMIN_LOCKED);
+        }
         jdbc.update("UPDATE v5_admin_credential SET failed_attempts = 0, locked_until = NULL WHERE admin_id = ?", adminId);
-        recordAttempt(username, true, "OK", ipHint, now);
+        recordAttempt(normalized, true, "OK", ipHint, now);
         AdminSessionService.Issued issued = sessions.issue(adminId, now);
         AdminPrincipal principal = sessions.resolve(issued.token()).orElseThrow();
         audit.record(adminId, "AUTH_LOGIN", "admin_session", String.valueOf(issued.sessionId()),
-                null, null, null, null, null, "SUCCESS", Map.of("username", username), now);
+                null, null, null, null, null, "SUCCESS", Map.of("username", normalized), now);
         Map<String, Object> body = new LinkedHashMap<>();
         body.put("token", issued.token());
         body.put("expiresAt", issued.expiresAt().toString());
@@ -156,6 +167,7 @@ public class AdminAuthService {
         }
         jdbc.update("DELETE FROM v5_admin_principal_role WHERE admin_id = ?", adminId);
         jdbc.update("INSERT INTO v5_admin_principal_role (admin_id, role_code) VALUES (?, 'SUPER_ADMIN')", adminId);
+        scopes.assign(adminId, DataScopeType.GLOBAL_READ);
         audit.record(adminId, "AUTH_BOOTSTRAP", "admin_principal", String.valueOf(adminId),
                 null, null, null, null, "bootstrap", "SUCCESS", Map.of("username", username, "force", force), now);
         recordAttempt(username, true, "BOOTSTRAP", ipHint, now);
@@ -163,6 +175,7 @@ public class AdminAuthService {
         body.put("adminId", adminId);
         body.put("username", username);
         body.put("roles", List.of("SUPER_ADMIN"));
+        body.put("scopeType", DataScopeType.GLOBAL_READ.name());
         return body;
     }
 
@@ -185,7 +198,25 @@ public class AdminAuthService {
         body.put("status", principal.status());
         body.put("roles", principal.roles());
         body.put("permissionCodes", List.copyOf(principal.permissions()));
+        body.put("scopeType", principal.scopeType().name());
+        body.put("subjectUserIds", principal.subjectUserIds().stream().sorted().toList());
         return body;
+    }
+
+    private Map<String, Object> lockCredential(long adminId) {
+        return jdbc.query("""
+                SELECT p.status, c.locked_until
+                  FROM v5_admin_principal p
+                  JOIN v5_admin_credential c ON c.admin_id = p.admin_id
+                 WHERE p.admin_id = ?
+                 FOR UPDATE OF c
+                """, rs -> {
+            if (!rs.next()) return null;
+            Map<String, Object> body = new LinkedHashMap<>();
+            body.put("status", rs.getString("status"));
+            body.put("locked_until", rs.getTimestamp("locked_until"));
+            return body;
+        }, adminId);
     }
 
     private void recordAttempt(String username, boolean success, String reason, String ipHint, Instant now) {

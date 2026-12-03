@@ -1,5 +1,6 @@
 package cn.aiditto.admin.audit;
 
+import cn.aiditto.admin.rbac.AdminAccess;
 import cn.aiditto.infra.json.Json;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Service;
@@ -52,6 +53,7 @@ public class AdminAuditService {
             sql.append(" AND resource_type = ?");
             args.add(resourceType);
         }
+        sql.append(AdminAccess.auditEventFilterSql());
         sql.append(" ORDER BY recorded_at DESC LIMIT ?");
         args.add(lim);
         return jdbc.queryForList(sql.toString(), args.toArray());

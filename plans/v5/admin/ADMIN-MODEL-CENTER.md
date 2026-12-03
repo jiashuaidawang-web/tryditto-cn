@@ -116,11 +116,14 @@ Publishing a route **does not** set `paid-calls-enabled`.
 
 ## 8. Prompt registry versioning
 
-- Existing code: `cn.aiditto.ditto.PromptRegistry` (version constants).  
-- Admin: `v5_admin_prompt_version` stores `promptKey`, `version`, `contentDigest`, `createdAt`, optional elevated blob ref.  
-- Default API returns **metadata only** (version + digest).  
-- User free text never stored in prompt registry.  
-- Write/publish of prompt body deferred or dual-controlled; ADMIN-01 can register digest mirroring current code version as read-only.
+- Existing code: `cn.aiditto.ditto.PromptRegistry` (version constants) remains the hard floor (`SYSTEM`, tool allowlist, M1–M3 gates).
+- Admin: `v5_admin_prompt_version` stores draft and published bodies. One `PUBLISHED` row per `prompt_key` (V36 unique index).
+- ADMIN-01 page status is **IMPLEMENTED**: draft, validate, approve, publish, rollback (`model.prompts.write`).
+- Drafts do not change `loadPublished` or `ExecutionConfigResolver`.
+- Published body is an overlay. It cannot remove `PromptRegistry` constraints.
+- Approve in local/ci/isolated may be `DEV_CONFIG_PUBLISH`. That is not `PRODUCTION_PROMPT_APPROVAL` and not Semantic Accuracy.
+- User free text is not a prompt-registry source.
+- Output schema stays **READ_ONLY**.
 
 ---
 
