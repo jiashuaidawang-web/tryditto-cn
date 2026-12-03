@@ -8,10 +8,11 @@ Volatile facts only. Long-lived constraints: root `AGENTS.md`, `.cursor/rules/`,
 | --- | --- |
 | Architecture | **Ditto V5 Production Architecture V1.0** (`ARCHITECTURE_V1.0_LOCKED`) |
 | Architecture SHA | `98dea7abe36c993a94f17c40b77567fad0da7b5e` / tag `ditto-v5-architecture-v1.0` |
-| Current milestone | **R10-M3** Message Ditto execution, pending independent audit |
-| Current task | **R10-M3** on `feature/v5-r10-m3-message-ditto` from `1ed34e91c0ed9d0f6f1a8e3d0631ebf783d50491` |
+| Current milestone | **R10-M3** `R10-M3_EXECUTION_COMPLETE_PENDING_AUDIT` |
+| Current task | **R10-M3** on `feature/v5-r10-m3-message-ditto` @ `668e57c9db878ff5faba2b8d3e9d72ec63bf2e27` from `1ed34e91c0ed9d0f6f1a8e3d0631ebf783d50491` |
 | Last accepted | **R10-M2_ACCEPTED_WITH_RECORDED_LIMITATIONS** |
-| Next | Independent audit of M3. Do not start R10-M4. |
+| Next | Independent ChatGPT audit of M3. Do not start R10-M4. Do not self-declare ACCEPTED. |
+| M3 CI | https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47023513309 success |
 | Do not | Merge to engineering mainline; force-push; move architecture tag; prod match; real model |
 | Engineering parent | Fast-forward `b31f01f` → `3c7b243`; mainline CI `47000278617` success on that SHA |
 | M1 branch | `feature/v5-r10-m1-identity-consent` @ same tip; product tested `ad08c93` |
@@ -46,7 +47,7 @@ Production release blocked by acceptance gates. M2 lineage restore and CURRENT c
 ## Next actions
 
 1. Mainline fast-forward is `3c7b243` with green CI `47000278617`.
-2. R10-M3 is in execution on `feature/v5-r10-m3-message-ditto`. Do not merge it automatically.
+2. R10-M3 tip `668e57c` has green CI `47023513309`. Wait for independent audit. Do not merge automatically.
 3. Do not resume domestic model family / paid calls without approval.
 
 ## Pointers
@@ -57,3 +58,5 @@ Production release blocked by acceptance gates. M2 lineage restore and CURRENT c
 - M1 evidence: [execution/r10-m1/](execution/r10-m1/)
 - M1 acceptance: [execution/r10-m1/R10-M1-INDEPENDENT-ACCEPTANCE.md](execution/r10-m1/R10-M1-INDEPENDENT-ACCEPTANCE.md)
 - M2 acceptance: [execution/r10-m2/R10-M2-INDEPENDENT-ACCEPTANCE.md](execution/r10-m2/R10-M2-INDEPENDENT-ACCEPTANCE.md)
+- M3 evidence: [execution/r10-m3/](execution/r10-m3/)
+- M3 acceptance result: [execution/r10-m3/R10-M3-ACCEPTANCE-RESULT.md](execution/r10-m3/R10-M3-ACCEPTANCE-RESULT.md)

@@ -1,8 +1,8 @@
 # R10-M3 execution
 
-Status: implementation is on `feature/v5-r10-m3-message-ditto`. Exit label waits on the GitHub Actions run for the tip commit. This file does not declare ACCEPTED.
+Status: **`R10-M3_EXECUTION_COMPLETE_PENDING_AUDIT`** on `feature/v5-r10-m3-message-ditto` @ `668e57c9db878ff5faba2b8d3e9d72ec63bf2e27`. CI https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47023513309. This file does not declare ACCEPTED.
 
-Fix after CI `47015406063`: quarantine turns write a 64-hex `context_digest`; budget reservation INSERT binds twelve placeholders (`overrun_tokens` is literal `0`); hold tests require the checkpoint to be entered.
+Fixes after earlier CI: quarantine `context_digest` is 64-hex; budget reservation INSERT binds twelve placeholders; hold tests require the checkpoint; Flyway plugin download retries; backup restore proof expects Flyway head V32.
 
 Scope decision for `OPEN_DECISION-DITTO-SCOPE`: **ONBOARDING_EXTEND**. The locked tag `ditto-v5-architecture-v1.0` (`98dea7abe36c993a94f17c40b77567fad0da7b5e`) was not moved. The first product slice clarifies and revises questionnaire knowledge already covered by onboarding. It does not open general chat, search for a partner, publish a match, accept an invite, arrange a date, or consume the other four engines.
 

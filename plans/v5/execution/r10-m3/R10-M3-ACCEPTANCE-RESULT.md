@@ -1,8 +1,16 @@
 # R10-M3 acceptance result
 
-Status: `R10-M3_EXECUTION_COMPLETE_PENDING_AUDIT` only after the branch CI jobs for the tested commit are green. Not declared `ACCEPTED`.
+Status: **`R10-M3_EXECUTION_COMPLETE_PENDING_AUDIT`**. Not declared `ACCEPTED`.
 
-Local evidence before push: `MessageDittoIT` 11/11 on isolated PostgreSQL 16 (`jdbc:postgresql://127.0.0.1:55432/aiditto_s01_test`). Domain `DittoControlPlaneTest` + `KnowledgeDigestsTest` 13/13.
+testedCommit: `668e57c9db878ff5faba2b8d3e9d72ec63bf2e27`
+
+CI runId: `47023513309`
+
+CI URL: https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47023513309
+
+Jobs green: `domain-compile-tests`, `postgres-flyway-it`, `frontend-build`, `consents-browser-e2e`, `knowledge-browser-e2e`, `ditto-browser-e2e`, `safety-gates-report`.
+
+Local evidence before the green tip: `MessageDittoIT` 11/11 on isolated PostgreSQL 16. Domain `DittoControlPlaneTest` + `KnowledgeDigestsTest` 13/13.
 
 Semantic accuracy remains `UNRESOLVED`. Product effectiveness remains `NOT_RUN`. Production release remains `NO-GO`.
 
@@ -24,10 +32,11 @@ Browser: `web/e2e/ditto-message.spec.ts` on `/ditto`.
 
 CI history for this branch:
 
-- `45cdc75` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47015406063 — quarantine digest / budget INSERT placeholder count (product bugs; fixed in `9deced0`).
-- `9deced0` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47020199212 — product ITs did not start; Flyway Maven plugin `12.4.0` failed to download from Maven Central (`PluginResolutionException`). Domain and frontend jobs were green.
-
-The tested tip, run id, and URL below are filled only after a green V5 CI run for this branch.
+- `45cdc75` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47015406063 — quarantine digest / budget INSERT placeholder count.
+- `9deced0` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47020199212 — Flyway plugin download flake.
+- `6954859` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47021191651 — backup proof still expected source head 31.
+- `54a5cad` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47022169781 — ITs green; restore head assertion still 31.
+- `668e57c` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47023513309 — full V5 CI green.
 
 ## Risks left open
 
