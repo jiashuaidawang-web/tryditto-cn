@@ -328,8 +328,8 @@ class AdminControlPlaneIT extends ApiIT {
         assertThat(storedScope).isEqualTo("GLOBAL_READ");
 
         Long before = jdbc.queryForObject("SELECT COALESCE(MAX(id), 0) FROM \"user\"", Long.class);
-        login(randomPhone());
-        login(randomPhone());
+        String userTokenA = login(randomPhone());
+        String userTokenB = login(randomPhone());
         List<Long> createdUsers = jdbc.queryForList(
                 "SELECT id FROM \"user\" WHERE id > ? ORDER BY id", Long.class, before);
         assertThat(createdUsers).hasSize(2);
@@ -342,10 +342,16 @@ class AdminControlPlaneIT extends ApiIT {
         long messageId = java.util.concurrent.ThreadLocalRandom.current().nextLong(1_000_000_000_000L, 2_000_000_000_000L);
         long auditA = java.util.concurrent.ThreadLocalRandom.current().nextLong(2_000_000_000_000L, 3_000_000_000_000L);
         long auditB = java.util.concurrent.ThreadLocalRandom.current().nextLong(3_000_000_000_000L, 4_000_000_000_000L);
-        jdbc.update("""
-                INSERT INTO v5_purpose_consent (user_id, purpose, status, consent_version, allowed_scopes, updated_at)
-                VALUES (?, 'MODEL_PROCESSING', 'GRANTED', 1, CAST('[]' AS JSONB), ?)
-                """, userA, now);
+        // Use the real M1 consent write path so GRANTED satisfies the receipt binding check.
+        Resp policy = adminCall("GET", "/api/v5/me/consent-policies/MODEL_PROCESSING", null, userTokenA, null);
+        assertThat(policy.status()).as("%s", policy.body()).isEqualTo(200);
+        Resp granted = adminCall("PUT", "/api/v5/me/consents/MODEL_PROCESSING",
+                Map.of("status", "GRANTED",
+                        "policyVersion", policy.body().get("policyVersion").asString(),
+                        "statementDigest", policy.body().get("statementDigest").asString()),
+                userTokenA, "scope-consent-a");
+        assertThat(granted.status()).as("%s", granted.body()).isEqualTo(200);
+        assertThat(userTokenB).isNotBlank();
         String sessionA = "ds_scope_a_" + userA;
         String sessionB = "ds_scope_b_" + userB;
         jdbc.update("""
