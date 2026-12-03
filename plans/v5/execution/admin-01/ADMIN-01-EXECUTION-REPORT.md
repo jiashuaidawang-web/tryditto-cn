@@ -1,7 +1,7 @@
 # ADMIN-01-EXECUTION-REPORT
 
 **Proposed status:** `ADMIN-01_EXECUTION_COMPLETE_PENDING_FINAL_AUDIT`  
-**CI:** this FINAL delta is `PENDING_PUSH`. runId `TBD`. testedCommit `TBD`.  
+**CI:** success run `47076896614` @ testedCommit `7b9842895c3341df3b8d8d1ea55eb24773fad562` — https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47076896614 (all 9 jobs green).  
 **Prior CI (not this delta):** run `47055267355` success @ `8c32ca1b555efd92e9e900d21ae73f4069660b78` — https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47055267355  
 **Must not claim:** `ACCEPTED`, Production Release GO, Semantic Accuracy resolved, real LongCat spend, M4.
 
@@ -19,7 +19,7 @@ Resolution: [ADMIN-01-FINAL-AUDIT-RESOLUTION.md](ADMIN-01-FINAL-AUDIT-RESOLUTION
 | Engineering mainline | `783c91928c0db6f2791f6b1681b90cc732d5c282` — **not merged** this round |
 | Prior tested software | `8c32ca1b555efd92e9e900d21ae73f4069660b78` |
 | Worktree tip at start of FINAL | `ae7bced5e4662967ba960ebf8034a29d99748579` |
-| FINAL commit | **TBD** after commit |
+| FINAL testedCommit | `7b9842895c3341df3b8d8d1ea55eb24773fad562` |
 | Architecture | Locked `ditto-v5-architecture-v1.0` @ `98dea7abe36c993a94f17c40b77567fad0da7b5e` — **not moved** |
 | Prior milestone | R10-M3 `ACCEPTED_WITH_RECORDED_LIMITATIONS` |
 | ADR | [ADR-006](../../adr/ADR-006-independent-admin-and-product-route.md) |
@@ -82,7 +82,7 @@ Foundation from the prior tip, plus this FINAL delta:
 | Workflow | `.github/workflows/v5-ci.yml` failsafe `-Dit.test` includes `AdminControlPlaneFinalIT` |
 | E2E | `admin/e2e/admin-control-plane.spec.ts` |
 
-**Actions for this delta:** not run. `PENDING_PUSH`. Local Failsafe is not recorded as green in this report.
+**Actions for this delta:** success run `47076896614` (9/9 jobs).
 
 Mapping: [ADMIN-01-ACCEPTANCE-RESULT.md](ADMIN-01-ACCEPTANCE-RESULT.md).
 
@@ -92,7 +92,7 @@ Mapping: [ADMIN-01-ACCEPTANCE-RESULT.md](ADMIN-01-ACCEPTANCE-RESULT.md).
 
 Jobs already on the branch: `admin-frontend-build`, `admin-browser-e2e`, `postgres-flyway-it` (now listing `AdminControlPlaneFinalIT`).
 
-**This delta:** no run URL. runId `TBD`. testedCommit `TBD`.
+**This delta:** https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47076896614 — runId `47076896614`, testedCommit `7b98428`.
 
 ---
 
@@ -112,7 +112,7 @@ Jobs already on the branch: `admin-frontend-build`, `admin-browser-e2e`, `postgr
 
 ## Limitations / NOT_RUN
 
-- Branch tip for FINAL is **uncommitted** at doc time; CI green is **not** proven (`PENDING_PUSH`).
+- testedCommit `7b98428` CI green on run `47076896614`. Docs tip may advance after this evidence update.
 - No MFA / SSO.
 - Connect-test is offline / config validation.
 - Semantic Accuracy **UNRESOLVED**; Product Effectiveness **NOT_RUN**; Production Release **NO-GO**.
@@ -132,7 +132,7 @@ Jobs already on the branch: `admin-frontend-build`, `admin-browser-e2e`, `postgr
 | V33–V35 | Unchanged files |
 | V36 | Appended |
 | RBAC + data scope + audit | Shipped in tree; CI not green |
-| CI jobs | Present; **this delta PENDING_PUSH** |
+| CI jobs | Present; **this delta green** on `47076896614` |
 
 ---
 
@@ -140,9 +140,9 @@ Jobs already on the branch: `admin-frontend-build`, `admin-browser-e2e`, `postgr
 
 ```
 status: ADMIN-01_EXECUTION_COMPLETE_PENDING_FINAL_AUDIT
-ci: PENDING_PUSH
-runId: TBD
-testedCommit: TBD
+ci: success
+runId: 47076896614
+testedCommit: 7b9842895c3341df3b8d8d1ea55eb24773fad562
 production_release: NO-GO
 semantic_accuracy: UNRESOLVED
 product_effectiveness: NOT_RUN

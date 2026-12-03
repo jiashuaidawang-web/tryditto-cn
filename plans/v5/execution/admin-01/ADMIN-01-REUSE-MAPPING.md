@@ -2,7 +2,7 @@
 
 Post-implementation inventory on `feature/v5-admin-01-control-plane`.
 
-Engineering mainline `783c919` is **not** merged. Prior tested software `8c32ca1`. Worktree start `ae7bced`. FINAL SHA **TBD** after commit. CI for this delta `PENDING_PUSH` (runId `TBD`, testedCommit `TBD`).
+Engineering mainline `783c919` is **not** merged. Prior tested software `8c32ca1`. Worktree start `ae7bced`. testedCommit `7b9842895c3341df3b8d8d1ea55eb24773fad562`. CI success runId `47076896614`.
 
 Do not silently reclassify Match Lab as product Admin.
 

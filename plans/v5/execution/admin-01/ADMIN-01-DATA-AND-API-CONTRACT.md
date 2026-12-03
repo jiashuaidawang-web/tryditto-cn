@@ -4,7 +4,7 @@
 Design sources remain [`ADMIN-API-CONTRACTS.md`](../../admin/ADMIN-API-CONTRACTS.md) / [`ADMIN-DATABASE-DESIGN.md`](../../admin/ADMIN-DATABASE-DESIGN.md).  
 Does **not** claim ACCEPTED. User H5 `/api/v5/me/ditto/*` is **not** an Admin API.
 
-**CI for this delta:** `PENDING_PUSH`. runId `TBD`. testedCommit `TBD`. Prior run `47055267355` @ `8c32ca1` does not cover V36.
+**CI for this delta:** success run `47076896614` @ testedCommit `7b9842895c3341df3b8d8d1ea55eb24773fad562`. Prior run `47055267355` @ `8c32ca1` does not cover V36.
 
 ---
 

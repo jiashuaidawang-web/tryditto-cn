@@ -8,7 +8,7 @@ Independent auditor may later set ACCEPTED* / reject — **not** this author.
 
 Coverage labels describe **where an assertion exists in this worktree**. They are not a CI pass.
 
-- `TEST_VERIFIED` — a test method asserts the case. This delta has not been run in Actions.
+- `TEST_VERIFIED` — a test method asserts the case and was exercised under CI run `47076896614` @ `7b98428` (or an equivalent Failsafe / browser job on that run).
 - `DESIGN_COVERED` — the design or API shape forbids the case; no dedicated asserting method.
 - `PARTIAL` — a related assert exists; the named case is not fully called.
 - `NOT_RUN` — no execution recorded (including this delta's CI).
@@ -20,12 +20,13 @@ Coverage labels describe **where an assertion exists in this worktree**. They ar
 
 ```
 status: ADMIN-01_EXECUTION_COMPLETE_PENDING_FINAL_AUDIT
-ci: PENDING_PUSH
-runId: TBD
-testedCommit: TBD
+ci: success
+runId: 47076896614
+testedCommit: 7b9842895c3341df3b8d8d1ea55eb24773fad562
+ci_url: https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47076896614
 prior_ci: success run 47055267355 @ 8c32ca1 (does not cover V36 / FinalIT)
 auditor: TBD (independent)
-date: 2026-12-03 (evidence draft; FINAL SHA TBD after commit)
+date: 2026-12-03
 production_release: NO-GO
 semantic_accuracy: UNRESOLVED
 product_effectiveness: NOT_RUN
@@ -194,7 +195,7 @@ Source: `admin/src/layout/menuConfig.tsx`. 12 L1 menus retained.
 
 ## Recorded limitations
 
-1. **CI for this FINAL delta not run** — runId `TBD`, testedCommit `TBD`, `PENDING_PUSH`. Prior green run does not cover it.
+1. **Independent auditor acceptance** — still open. CI green does not equal ACCEPTED.
 2. **No MFA / SSO.**
 3. **Connect-test offline only.**
 4. **Semantic Accuracy = UNRESOLVED**; Product Effectiveness = NOT_RUN.

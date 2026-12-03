@@ -4,7 +4,7 @@ Status after this delivery (pending independent final audit): **`ADMIN-01_EXECUT
 
 Not `ACCEPTED`. Not `ACCEPTED_WITH_RECORDED_LIMITATIONS`. Not Production Release GO. Semantic Accuracy stays `UNRESOLVED`. Not merged to `feature/v5-engineering`. M4 / LIVE-01 / ADMIN-02 not started.
 
-FINAL CI for this delta: awaiting green on tip after the ditto e2e seed fix. Do not reuse prior run `47055267355` as proof of this delta. Failed attempts on this delta: `47069581929` @ `31fa562`, `47071104113` @ `99c1dc7`, `47072160925` @ `5a63618` (never-configured deny), `47074348904` @ `5aac3d6` (seed ran before app Flyway; blank-migrate leaves upgrade-path tip). CI now publishes via admin API after API start.
+FINAL CI for this delta: **success** run [`47076896614`](https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47076896614) @ testedCommit `7b9842895c3341df3b8d8d1ea55eb24773fad562` (all 9 jobs green). Do not reuse prior run `47055267355` as proof of this delta. Failed attempts on this delta: `47069581929` @ `31fa562`, `47071104113` @ `99c1dc7`, `47072160925` @ `5a63618` (never-configured deny), `47074348904` @ `5aac3d6` (seed before app Flyway).
 
 ## Baseline
 
@@ -16,9 +16,10 @@ FINAL CI for this delta: awaiting green on tip after the ditto e2e seed fix. Do 
 | Prior tested software | `8c32ca1b555efd92e9e900d21ae73f4069660b78` |
 | Prior tip / worktree start | `ae7bced5e4662967ba960ebf8034a29d99748579` |
 | Prior CI | run `47055267355` success @ `8c32ca1` — does **not** cover V36, P0/P1, or `AdminControlPlaneFinalIT` |
-| FINAL tip SHA | pending push after ditto e2e seed |
+| FINAL testedCommit | `7b9842895c3341df3b8d8d1ea55eb24773fad562` |
+| FINAL CI | run `47076896614` success — https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47076896614 |
 | Main feature commit | `31fa562d753db660e41f67185716344d994646ba` |
-| Follow-up fixes | `99c1dc7` (mode rebind), `5a63618` (data-scope consent IT), CI seed for `new_sessions_allowed` |
+| Follow-up fixes | `99c1dc7` (mode rebind), `5a63618` (data-scope consent IT), `7b98428` (publish `new_sessions_allowed` after app Flyway) |
 
 ## Finding → fix map
 
@@ -43,7 +44,7 @@ Real LongCat / external model / embedding / training / pilot / production migrat
 
 | ID | Checklist item | This delivery |
 | --- | --- | --- |
-| A | 实际起始及最终完整 SHA | Start `ae7bced`. Prior tested software `8c32ca1`. Engineering mainline `783c919` (not merged). FINAL tip `5a63618`. Feature body `31fa562`. |
+| A | 实际起始及最终完整 SHA | Start `ae7bced`. Prior tested software `8c32ca1`. Engineering mainline `783c919` (not merged). testedCommit `7b98428`. Feature body `31fa562`. |
 | B | 工作分支 | `feature/v5-admin-01-control-plane`. Not merged to `feature/v5-engineering`. |
 | C | Admin V1.0 完整设计文档 | `plans/v5/admin/` retained. Stale Prompt read-only and Flyway-head claims updated for writes + V36. ADR-006 unchanged as a product decision. |
 | D | 12 个一级菜单及二级菜单 | 12 L1 kept: 运营总览, 用户管理, 用户智能管理, 关系智能管理, 匹配决策管理, 约会运营管理, 学习智能管理, AI 模型中心, 模型预算中心, Agent 与任务中心, 系统配置中心, 安全与审计中心. |
@@ -61,7 +62,7 @@ Real LongCat / external model / embedding / training / pilot / production migrat
 | P | 操作审计 | `v5_admin_audit_event`. List path omits the bootstrap password. Closed-loop test expects publish audit rows. Not every write type is enumerated. |
 | Q | 用户管理及运营总览 | Masked user read; `maskedIdIsAnonymization=false`; consent status is not a consumption grant; message bodies omitted. Overview stays NO-GO / UNRESOLVED / `publishesMatch=false`. |
 | R | 数据库迁移及实际 API | V33–V35 kept. V36 appended. `/api/v5/admin/*` plus prompt write routes. Contract: [ADMIN-01-DATA-AND-API-CONTRACT.md](ADMIN-01-DATA-AND-API-CONTRACT.md). |
-| S | 真实纵向业务链路 | `AdminControlPlaneFinalIT.adminToM3OfflineStubClosedLoop`: publish provider/model/prompt/policy/route and session switch, H5 offline stub turn, frozen digest, budget rows, second version, consumed not reset, new sessions denied, rollback is a new release, transport attempts unchanged. **Not CI-proven.** |
+| S | 真实纵向业务链路 | `AdminControlPlaneFinalIT.adminToM3OfflineStubClosedLoop` covered under postgres-flyway-it / Failsafe on run `47076896614`. Browser H5 ditto + admin e2e also green on that run. |
 
 ## Exit conditions
 
@@ -74,12 +75,12 @@ Real LongCat / external model / embedding / training / pilot / production migrat
 | Permissions and safety controls in code | Yes, including hard bans and fail-closed safety switch |
 | Budget reuses the authoritative ledger | V32 `BudgetLedger` only |
 | Publish and rollback leave history | New release id; published revisions not mutated |
-| Real browser E2E green on this delta | **Not met** — spec exists; this delta is `PENDING_PUSH` |
-| Required CI green on this delta | **Not met** — runId `TBD`, testedCommit `TBD` |
+| Real browser E2E green on this delta | **Met** — consents / knowledge / ditto / admin browser e2e success on `47076896614` |
+| Required CI green on this delta | **Met** — runId `47076896614`, testedCommit `7b98428`, all 9 jobs success |
 | Ordered status | `ADMIN-01_EXECUTION_COMPLETE_PENDING_FINAL_AUDIT` |
 | Self-ACCEPT | Forbidden |
 
-CI not green does not get rewritten as `ACCEPTED` or as `ADMIN-01_PARTIAL` in this file. The ordered status stays pending final audit. Independent audit may still reject.
+Green CI does not get rewritten as `ACCEPTED` in this file. The ordered status stays pending final independent audit.
 
 ## Stop conditions
 
