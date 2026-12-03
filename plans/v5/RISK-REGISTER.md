@@ -36,15 +36,15 @@ Architecture V1.0 lock does **not** mark these CLOSED. Unique R09 mapping also l
 | R09-13 | Transaction boundaries | High | M7 | OPEN |
 | R09-14 | Idempotency | High | M1+ | PARTIAL (M1 consent writers + replay contract; later NEW APIs open) |
 | R09-15 | Purpose-specific consent | Critical | M1 | PARTIAL (M1 CURRENT gate + three-way bind accepted; M10 bilateral consume open) |
-| R09-16 | Stale confirmation | High | M2 | OPEN |
-| R09-17 | Proposal binding | High | M2 | OPEN |
+| R09-16 | Stale confirmation | High | M2 | PARTIAL (M2 head CAS + target revision bind; publish still open) |
+| R09-17 | Proposal binding | High | M2 | PARTIAL (digest v4 binds source and target revisions) |
 | R09-18 | Per-candidate features | High | M4/M5 | OPEN |
 | R09-19 | Unknown labels | High | M5/M10 | OPEN |
 | R09-20 | True replay | High | M10 | OPEN |
 | R09-21 | Withdraw / delete | High | M1/M10 | OPEN |
 | R09-22 | Registry digest | Medium | M2/M10 | OPEN |
 | R09-23 | Learning event linkage | High | M9/M10 | OPEN |
-| R09-24 | Consume-time consent | High | M2+/M10 | PARTIAL (M1 formal CURRENT API ready; M2 must call it; M10 dataset rebuild open) |
+| R09-24 | Consume-time consent | High | M2+/M10 | PARTIAL (M2 consume re-checks MATCH receipt, policy, and version; M4 must authorize again; M10 open) |
 | R09-25 | Leak metrics computed | Medium | M10 | OPEN |
 | R09-26…37 | B06-02 A–L training governance | High | M10 | OPEN |
 | R09-38 | Reuse / freeze matchers | High | All | OPEN (M0 digests clean) |
@@ -52,7 +52,7 @@ Architecture V1.0 lock does **not** mark these CLOSED. Unique R09 mapping also l
 | R09-40 | Real/paid models | Critical | M0+ | OPEN (kill switch verified) |
 | R09-41 | Performance | Medium | M6 | OPEN |
 | R09-42 | Privacy | High | M1+ | OPEN |
-| R09-43 | Ops | Medium | M7+ | OPEN |
+| R09-43 | Ops | Medium | M7+ | PARTIAL (isolated dump/restore + env guard; lineage and CURRENT consume after restore NOT_RUN; prod retention open) |
 | R09-44 | Flyway V26 collision | Critical | M0 | OPEN — design + isolated blank migrate/validate PASS in CI; **production history NOT_VERIFIED** |
 | R09-45 | CI missing v5 branches | High | M0 | Mitigated — `v5-ci.yml` green on work branch; integrate to eng mainline this acceptance |
 | R09-QDRANT | V4QdrantIsolationIT not executed on V5 | High | ≤M4 | OPEN / NOT_RUN — prior 429 evidence retained; mandatory before first vector use |
@@ -60,6 +60,6 @@ Architecture V1.0 lock does **not** mark these CLOSED. Unique R09 mapping also l
 | R09-47 | demo-mode / SMS | High | M1/prod | OPEN |
 | R09-48 | Flywheel S vs DMM S | Medium | docs+impl | OPEN |
 | R09-49 | Learning data through M2–M9 | High | M2–M10 | OPEN (requirement synced) |
-| R09-50 | Blind continue old M02 | High | M0 | Mitigated in plans (current=R10-M0) |
+| R09-50 | Blind continue old M02 | High | M0 | Mitigated in plans (current=R10-M2 accepted; M3 not started) |
 
 Full design prose: research matrix @ `98dea7a`.

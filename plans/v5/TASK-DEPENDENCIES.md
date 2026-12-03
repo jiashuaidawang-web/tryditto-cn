@@ -8,7 +8,8 @@ Statuses: TODO | READY | DOING | REVIEW | DONE | BLOCKED | DEFERRED
 | --- | --- | --- | --- |
 | V5-R10-M0 | Architecture sync & safety rebaseline | DONE | Architecture V1.0 lock; accepted with recorded limitations |
 | V5-R10-M1 | Identity / eligibility / purpose consent | DONE (ACCEPTED_WITH_RECORDED_LIMITATIONS) | CI `46872083876` @ `ad08c93`; eng FF integrate |
-| V5-R10-M2 | Onboarding → Trusted User Knowledge | READY (await ChatGPT prompt) | Depends on M1 accept; do not start without prompt |
+| V5-R10-M2 | Onboarding → Trusted User Knowledge | DONE (ACCEPTED_WITH_RECORDED_LIMITATIONS) | CI `46998593274` @ `a9b7876`; lineage restore after backup still open |
+| V5-R10-M3 | Message Ditto — bounded agent runtime | TODO (await ChatGPT prompt) | Depends on M2 accept; do not start without prompt |
 
 ## M00
 
