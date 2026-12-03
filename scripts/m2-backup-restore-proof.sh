@@ -154,8 +154,17 @@ SQL
 HEAD_VER="$(psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$SOURCE_DB" -Atc \
   "SELECT version FROM flyway_schema_history WHERE success AND version IS NOT NULL ORDER BY installed_rank DESC LIMIT 1;" \
   | tr -d '[:space:]')"
-if [[ "$HEAD_VER" != "32" ]]; then
-  announce_blocked "source schema head is '${HEAD_VER}', expected 32. Run Flyway through V32 before this proof."
+# M2 knowledge tables arrive at V29–V31; Message Ditto at V32; Admin control plane at V33–V35.
+# Keep the proof on the current engineering head without freezing forever at V32.
+EXPECTED_HEAD="${M2_BACKUP_EXPECTED_HEAD:-35}"
+if [[ "$HEAD_VER" != "$EXPECTED_HEAD" ]]; then
+  announce_blocked "source schema head is '${HEAD_VER}', expected ${EXPECTED_HEAD}. Run Flyway through V${EXPECTED_HEAD} before this proof."
+  exit 2
+fi
+V32_OK="$(psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$SOURCE_DB" -Atc \
+  "SELECT COUNT(*) FROM flyway_schema_history WHERE success AND version = '32';" | tr -d '[:space:]')"
+if [[ "$V32_OK" != "1" ]]; then
+  announce_blocked "Flyway history must still include exactly one successful V32 (Message Ditto) row."
   exit 2
 fi
 
