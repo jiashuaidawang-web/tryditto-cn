@@ -73,6 +73,33 @@ public class ExecutionConfigResolver {
     }
 
     /**
+     * Keeps frozen provider/model/prompt/route identity, but rebinds executionMode to the
+     * current process preference within DETERMINISTIC|OFFLINE_STUB. LIVE stays impossible.
+     * Used for new turns on an already-frozen session so OFFLINE_STUB can still be armed
+     * after open. Retries must keep calling {@link #resolveFrozen} instead.
+     */
+    public ResolvedExecutionConfig rebindMode(ResolvedExecutionConfig base) {
+        if (base == null) return resolveForNewTask(TASK_DITTO_CHAT);
+        String mode = intersect(List.of("DETERMINISTIC", "OFFLINE_STUB"));
+        return ResolvedExecutionConfig.seal(
+                base.taskType(),
+                base.providerId(),
+                base.providerVersion(),
+                base.modelId(),
+                base.modelVersion(),
+                base.protocol(),
+                base.routeVersion(),
+                base.promptKey(),
+                base.promptVersion(),
+                base.promptDigest(),
+                base.outputSchemaVersion(),
+                base.budgetPolicyVersion(),
+                mode,
+                base.timeoutMs(),
+                base.retryPolicy());
+    }
+
+    /**
      * Draft or publish writes: a non-blank version string must name a real row.
      */
     public void assertKnownVersions(String providerVersion, String modelVersion, String promptVersion,

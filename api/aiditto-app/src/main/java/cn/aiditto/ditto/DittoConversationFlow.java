@@ -107,8 +107,8 @@ public class DittoConversationFlow {
                     sessionId, userId, PURPOSE, "OPEN", 1, now, now, null,
                     now.plus(properties.sessionTtlHours(), ChronoUnit.HOURS),
                     0, maxTurns, budgetKey, 0, target.map(ClarificationCatalog.Target::questionId).orElse(null)));
-            ResolvedExecutionConfig opened = executionConfig.resolveForNewTask(LogicalTaskIdentity.TASK_TYPE);
-            sessions.freezeSessionConfig(sessionId, opened.json(), opened.configDigest());
+            // Do not freeze execution config at open. The first model turn captures the route
+            // snapshot so tests and operators can still flip OFFLINE_STUB before the first message.
             long messageId = KnowledgeDigests.stableId(sessionId, "opening");
             sessions.insertMessage(assistant(messageId, sessionId, userId, 1, reply, "DETERMINISTIC", now));
             Map<String, Object> body = sessionBody(sessions.findSession(sessionId).orElseThrow(), false);
@@ -258,14 +258,17 @@ public class DittoConversationFlow {
         BuiltContext context = quarantined
                 ? new BuiltContext("[]", KnowledgeDigests.sha256Hex("[]"))
                 : buildContext(session, message, turnId, target);
-        // Running sessions keep the config frozen at open. New sessions resolve the current route.
-        ResolvedExecutionConfig cfg = sessions.findSessionFrozenConfig(sessionId)
+        // First turn freezes published route identity onto the session. Later turns reuse those
+        // versions but rebind executionMode to the current process preference (never LIVE).
+        // Retries reuse the turn row itself and never re-resolve the live route.
+        var prior = sessions.findSessionFrozenConfig(sessionId);
+        ResolvedExecutionConfig versions = prior
                 .map(frozen -> executionConfig.resolveFrozen(frozen.configDigest(), frozen.executionConfigJson()))
-                .orElseGet(() -> {
-                    ResolvedExecutionConfig resolved = executionConfig.resolveForNewTask(LogicalTaskIdentity.TASK_TYPE);
-                    sessions.freezeSessionConfig(sessionId, resolved.json(), resolved.configDigest());
-                    return resolved;
-                });
+                .orElseGet(() -> executionConfig.resolveForNewTask(LogicalTaskIdentity.TASK_TYPE));
+        ResolvedExecutionConfig cfg = executionConfig.rebindMode(versions);
+        if (prior.isEmpty()) {
+            sessions.freezeSessionConfig(sessionId, versions.json(), versions.configDigest());
+        }
         String logical = logicalTaskKey(userId, message.contentDigest(), context, session, target, cfg);
         String modelVersion = "OFFLINE_STUB".equals(cfg.executionMode()) ? cfg.modelVersion() : null;
         DittoSessionStore.TurnRow turn = new DittoSessionStore.TurnRow(
