@@ -176,6 +176,9 @@ required = {
         "verticalConfirmStopAndLateResult",
         "consentRevokeBlocksLateCommit",
         "recoverableWriteLimitsAndM1M2Gates",
+        "concurrentSameMessageHasSingleExecutor",
+        "stopDuringHeldTurnRejectsLateCommitOnce",
+        "logicalTaskKeyBindsContextAndReusesRetryBudget",
         "flywayV32TablesExist",
     ],
 }

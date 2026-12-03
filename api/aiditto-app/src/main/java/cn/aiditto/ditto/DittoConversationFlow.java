@@ -6,6 +6,7 @@ import cn.aiditto.domain.common.ErrorCode;
 import cn.aiditto.domain.ditto.ClarificationCatalog;
 import cn.aiditto.domain.ditto.DittoOutputContract;
 import cn.aiditto.domain.ditto.DittoToolPolicy;
+import cn.aiditto.domain.ditto.LogicalTaskIdentity;
 import cn.aiditto.domain.ditto.PromptQuarantine;
 import cn.aiditto.domain.knowledge.KnowledgeDigests;
 import cn.aiditto.domain.knowledge.OnboardingClaimMapping;
@@ -201,12 +202,9 @@ public class DittoConversationFlow {
             if (!byClient.get().contentDigest().equalsIgnoreCase(DittoSessionStore.contentDigest(text))) {
                 throw new DomainException(ErrorCode.EVIDENCE_CONTENT_CONFLICT, "同 clientMessageId 正文冲突");
             }
-            var turn = sessions.findTurnByMessage(sessionId, byClient.get().messageId());
-            if (turn.isPresent() && "COMMITTED".equals(turn.get().state())) {
-                return Ticket.replay(responseFromTurn(session, byClient.get(), turn.get()));
-            }
+            var turn = sessions.findTurnByMessageForUpdate(sessionId, byClient.get().messageId());
             if (turn.isPresent()) {
-                return Ticket.resume(session, byClient.get(), turn.get(), digest);
+                return resumeOrReject(session, byClient.get(), turn.get(), digest, now);
             }
         }
         if (!"OPEN".equals(session.state())) {
@@ -229,27 +227,73 @@ public class DittoConversationFlow {
                     DittoSessionStore.contentDigest(text), "USER_MESSAGE", now, now, now,
                     DittoSessionStore.provenance("AUTH_USER", null), quarantined, null, null));
         }
+        DittoSessionStore.MessageRow message = sessions.findMessage(messageId).orElseThrow();
         int version = session.sessionVersion() + 1;
         sessions.updateSession(sessionId, "PROCESSING", version, now, null, session.turnCount(), session.currentTarget());
         long turnId = KnowledgeDigests.stableId(sessionId, clientMessageId, "turn");
-        String logical = logicalTaskKey(userId, DittoSessionStore.contentDigest(text));
-        String runId = "run_" + UUID.randomUUID().toString().replace("-", "");
+        String runId = newRunId();
+        ClarificationCatalog.Target target = ClarificationCatalog.find(session.currentTarget()).orElse(null);
+        BuiltContext context = quarantined
+                ? new BuiltContext("[]", KnowledgeDigests.sha256Hex("[]"))
+                : buildContext(session, message, turnId, target);
+        String logical = logicalTaskKey(userId, message.contentDigest(), context, session, target);
         DittoSessionStore.TurnRow turn = new DittoSessionStore.TurnRow(
                 turnId, sessionId, userId, messageId, version, logical, runId, "DETERMINISTIC",
-                KnowledgeDigests.sha256Hex("pending"), "{}", PromptRegistry.VERSION, null,
+                context.digest(), context.json(), PromptRegistry.VERSION, null,
                 "RUNNING", now, null, null, null, "[]", null, null, "[]");
         sessions.insertTurn(turn);
-        return new Ticket(null, sessions.findSession(sessionId).orElseThrow(),
-                sessions.findMessage(messageId).orElseThrow(), turn, digest);
+        return new Ticket(null, sessions.findSession(sessionId).orElseThrow(), message, turn, digest);
+    }
+
+    private Ticket resumeOrReject(DittoSessionStore.SessionRow session, DittoSessionStore.MessageRow message,
+                                  DittoSessionStore.TurnRow turn, String digest, Instant now) {
+        if ("COMMITTED".equals(turn.state()) || "REJECTED_STALE".equals(turn.state())) {
+            return Ticket.replay(responseFromTurn(session, message, turn));
+        }
+        if ("RUNNING".equals(turn.state())) {
+            throw new DomainException(ErrorCode.RUN_IN_PROGRESS, "同一条消息正在处理");
+        }
+        if (!"FAILED_RECOVERABLE".equals(turn.state())) {
+            throw new DomainException(ErrorCode.RUN_IN_PROGRESS, "同一条消息不能重复执行");
+        }
+        if ("STOPPED".equals(session.state()) || "COMPLETED".equals(session.state())) {
+            throw closed(session.state());
+        }
+        if ("BUDGET_EXHAUSTED".equals(session.state())) {
+            throw new DomainException(ErrorCode.BUDGET_EXCEEDED, "预算已用尽");
+        }
+        int version = "PROCESSING".equals(session.state())
+                ? session.sessionVersion()
+                : session.sessionVersion() + 1;
+        sessions.updateSession(session.sessionId(), "PROCESSING", version, now, null,
+                session.turnCount(), session.currentTarget());
+        String runId = newRunId();
+        ClarificationCatalog.Target target = ClarificationCatalog.find(session.currentTarget()).orElse(null);
+        BuiltContext context = message.quarantined()
+                ? new BuiltContext("[]", KnowledgeDigests.sha256Hex("[]"))
+                : buildContext(session, message, turn.turnId(), target);
+        String logical = logicalTaskKey(session.ownerUserId(), message.contentDigest(), context, session, target);
+        if (!sessions.reclaimFailedTurn(turn.turnId(), version, runId, logical, context.digest(), context.json(), now)) {
+            DittoSessionStore.TurnRow latest = sessions.findTurn(turn.turnId()).orElseThrow();
+            if ("COMMITTED".equals(latest.state()) || "REJECTED_STALE".equals(latest.state())) {
+                return Ticket.replay(responseFromTurn(sessions.findSession(session.sessionId()).orElse(session),
+                        message, latest));
+            }
+            throw new DomainException(ErrorCode.RUN_IN_PROGRESS, "同一条消息正在处理");
+        }
+        DittoSessionStore.TurnRow claimed = sessions.findTurn(turn.turnId()).orElseThrow();
+        return new Ticket(null, sessions.findSession(session.sessionId()).orElseThrow(), message, claimed, digest);
     }
 
     private Execution execute(Ticket ticket, String text) {
         DittoSessionStore.MessageRow message = ticket.message();
+        ClarificationCatalog.Target target = ClarificationCatalog.find(
+                ticket.session().currentTarget()).orElse(null);
+        BuiltContext context = storedOrBuildContext(ticket, target);
         if (message.quarantined()) {
             hooks.markDeterministic();
-            BuiltContext empty = new BuiltContext("[]", KnowledgeDigests.sha256Hex("[]"));
             return Execution.deterministic(
-                    fixedQuarantine(), PromptQuarantine.AUDIT_CODE, null, null, empty.json(), empty.digest());
+                    fixedQuarantine(), PromptQuarantine.AUDIT_CODE, null, null, context.json(), context.digest());
         }
         String mode = gateway.mode();
         String reason = null;
@@ -257,9 +301,6 @@ public class DittoConversationFlow {
             reason = gateway.paidCallsEnabled() ? "DECLARED_NOT_EXECUTED" : "KILL_SWITCH";
             mode = "DETERMINISTIC";
         }
-        ClarificationCatalog.Target target = ClarificationCatalog.find(
-                ticket.session().currentTarget()).orElse(null);
-        BuiltContext context = context(ticket, target);
         if ("OFFLINE_STUB".equals(mode)) {
             gateway.requireModelConsumption(ticket.session().ownerUserId());
             long epoch = gateway.exportEpoch(ticket.session().ownerUserId());
@@ -402,9 +443,19 @@ public class DittoConversationFlow {
 
     private Map<String, Object> commit(Ticket ticket, Execution execution, String idempotencyKey, String digest) {
         lock(ticket.session().ownerUserId());
+        DittoSessionStore.TurnRow current = sessions.findTurnForUpdate(ticket.turn().turnId()).orElseThrow();
         DittoSessionStore.SessionRow session = sessions.findSession(ticket.session().sessionId()).orElseThrow();
         Instant now = now();
-        boolean stopped = "STOPPED".equals(session.state()) || session.sessionVersion() != ticket.turn().sessionVersion();
+        if ("COMMITTED".equals(current.state()) || "REJECTED_STALE".equals(current.state())) {
+            Map<String, Object> existing = sessions.findIdempotency(session.ownerUserId(), POST, idempotencyKey)
+                    .map(row -> Json.readMap(row.responseJson()))
+                    .orElseGet(() -> responseFromTurn(session, ticket.message(), current));
+            return existing;
+        }
+        if (!"RUNNING".equals(current.state()) || !ticket.turn().runId().equals(current.runId())) {
+            throw new DomainException(ErrorCode.RUN_IN_PROGRESS, "回合声明已失效，不能提交");
+        }
+        boolean stopped = "STOPPED".equals(session.state()) || session.sessionVersion() != current.sessionVersion();
         boolean unauthorized = false;
         if (execution.modelPath()) {
             var consent = gateway.currentProcessing(session.ownerUserId());
@@ -429,9 +480,11 @@ public class DittoConversationFlow {
             }
         }
         if (stopped || unauthorized) {
-            DittoSessionStore.TurnRow rejected = copyTurn(ticket.turn(), "REJECTED_STALE", now,
+            DittoSessionStore.TurnRow rejected = copyTurn(current, "REJECTED_STALE", now,
                     stopped ? "STOPPED" : "CONSENT_REVOKED", null, List.of(), execution, "[]");
-            sessions.updateTurn(rejected);
+            if (!sessions.finishTurnIfClaimed(rejected, ticket.turn().runId())) {
+                throw new DomainException(ErrorCode.RUN_IN_PROGRESS, "迟到结果未能提交");
+            }
             if (!stopped && "PROCESSING".equals(session.state())) {
                 sessions.updateSession(session.sessionId(), "OPEN", session.sessionVersion(), now, null,
                         session.turnCount(), session.currentTarget());
@@ -482,9 +535,11 @@ public class DittoConversationFlow {
                     ticket.turn().turnId(), session.ownerUserId(), String.valueOf(tool.get("name")),
                     String.valueOf(tool.get("outcome")), String.valueOf(tool.get("reason")), now);
         }
-        DittoSessionStore.TurnRow committed = copyTurn(ticket.turn(), "COMMITTED", now, execution.failureCode(),
+        DittoSessionStore.TurnRow committed = copyTurn(current, "COMMITTED", now, execution.failureCode(),
                 replyId, proposalIds, execution, Json.write(execution.toolCalls()));
-        sessions.updateTurn(committed);
+        if (!sessions.finishTurnIfClaimed(committed, ticket.turn().runId())) {
+            throw new DomainException(ErrorCode.RUN_IN_PROGRESS, "回合已被其他执行提交");
+        }
         int turns = session.turnCount() + 1;
         String state = turns >= session.maxTurns() || nextTarget == null && mapped != null ? "COMPLETED" : "OPEN";
         if (nextTarget == null && "SKIP".equals(mapped)) state = "COMPLETED";
@@ -506,46 +561,59 @@ public class DittoConversationFlow {
         DittoSessionStore.SessionRow session = sessions.findSession(ticket.session().sessionId()).orElse(null);
         if (session == null) return null;
         Instant now = now();
-        DittoSessionStore.TurnRow turn = sessions.findTurn(ticket.turn().turnId()).orElse(null);
-        if (turn != null && "RUNNING".equals(turn.state())) {
-            sessions.updateTurn(copyTurn(turn, "FAILED_RECOVERABLE", now, code, null, List.of(),
-                    Execution.deterministic("", null, null, null, turn.contextJson(), turn.contextDigest()), "[]"));
+        DittoSessionStore.TurnRow turn = sessions.findTurnForUpdate(ticket.turn().turnId()).orElse(null);
+        if (turn != null && "RUNNING".equals(turn.state()) && ticket.turn().runId().equals(turn.runId())) {
+            DittoSessionStore.TurnRow failed = copyTurn(turn, "FAILED_RECOVERABLE", now, code, null, List.of(),
+                    Execution.deterministic("", null, null, null, turn.contextJson(), turn.contextDigest()), "[]");
+            sessions.finishTurnIfClaimed(failed, ticket.turn().runId());
         }
         if ("PROCESSING".equals(session.state())) {
             String next = "BUDGET_EXCEEDED".equals(code) ? "BUDGET_EXHAUSTED" : "OPEN";
             sessions.updateSession(session.sessionId(), next, session.sessionVersion(), now, session.stoppedAt(),
                     session.turnCount(), session.currentTarget());
         }
-        if (turn != null && turn.reservationId() != null) {
-            BudgetLedger.Reservation reservation = budget.get(turn.reservationId());
-            if ("RESERVED".equals(reservation.state())) budget.cancelBeforeSend(turn.reservationId(), now);
-            else if ("DISPATCHED".equals(reservation.state())) budget.markUnknownCharge(turn.reservationId(), now);
+        if (turn != null) {
+            DittoSessionStore.TurnRow latest = sessions.findTurn(ticket.turn().turnId()).orElse(turn);
+            if (latest.reservationId() != null) {
+                BudgetLedger.Reservation reservation = budget.get(latest.reservationId());
+                if ("RESERVED".equals(reservation.state())) budget.cancelBeforeSend(latest.reservationId(), now);
+                else if ("DISPATCHED".equals(reservation.state())) budget.markUnknownCharge(latest.reservationId(), now);
+            }
         }
         return null;
     }
 
     private BudgetLedger.Reservation reserveBudget(Ticket ticket, BuiltContext context) {
-        try {
-            return budget.reserve(new BudgetLedger.Reserve(
-                    "br_" + ticket.turn().turnId(), ticket.turn().logicalTaskKey(), ticket.session().logicalBudgetKey(),
-                    ticket.turn().runId(), properties.reserveTokens(), "ditto.chat", ticket.session().ownerUserId(),
-                    PURPOSE, DittoSessionStore.contentDigest(ticket.message().content()), PromptRegistry.VERSION,
-                    PromptRegistry.ROUTING, "offline-stub", PromptRegistry.STUB_MODEL_VERSION, PromptRegistry.KEY), now());
-        } catch (DomainException e) {
-            throw e;
-        }
+        return budget.reserve(new BudgetLedger.Reserve(
+                "br_" + ticket.turn().runId(), ticket.turn().logicalTaskKey(), ticket.session().logicalBudgetKey(),
+                ticket.turn().runId(), properties.reserveTokens(), LogicalTaskIdentity.TASK_TYPE,
+                ticket.session().ownerUserId(), PURPOSE, ticket.message().contentDigest(), PromptRegistry.VERSION,
+                PromptRegistry.ROUTING, "offline-stub", PromptRegistry.STUB_MODEL_VERSION, PromptRegistry.KEY), now());
     }
 
-    private BuiltContext context(Ticket ticket, ClarificationCatalog.Target target) {
+    private BuiltContext storedOrBuildContext(Ticket ticket, ClarificationCatalog.Target target) {
+        DittoSessionStore.TurnRow turn = ticket.turn();
+        if (turn.contextDigest() != null && turn.contextJson() != null
+                && turn.contextDigest().matches("^[0-9a-f]{64}$")
+                && !KnowledgeDigests.sha256Hex("pending").equalsIgnoreCase(turn.contextDigest())) {
+            return new BuiltContext(turn.contextJson(), turn.contextDigest());
+        }
+        return ticket.message().quarantined()
+                ? new BuiltContext("[]", KnowledgeDigests.sha256Hex("[]"))
+                : buildContext(ticket.session(), ticket.message(), turn.turnId(), target);
+    }
+
+    private BuiltContext buildContext(DittoSessionStore.SessionRow session, DittoSessionStore.MessageRow currentMessage,
+                                      long turnId, ClarificationCatalog.Target target) {
         List<Long> refs = new ArrayList<>();
-        for (DittoSessionStore.MessageRow message : sessions.listMessages(ticket.session().sessionId())) {
+        for (DittoSessionStore.MessageRow message : sessions.listMessages(session.sessionId())) {
             if (message.quarantined()) continue;
-            if ("USER".equals(message.role()) && message.messageId() == ticket.message().messageId()) continue;
+            if ("USER".equals(message.role()) && message.messageId() == currentMessage.messageId()) continue;
             refs.add(message.messageId());
         }
         if (refs.size() > 6) refs = refs.subList(refs.size() - 6, refs.size());
         List<Map<String, Object>> confirmed = new ArrayList<>();
-        for (KnowledgeStore.ClaimRow claim : knowledge.listTrustedActive(ticket.session().ownerUserId())) {
+        for (KnowledgeStore.ClaimRow claim : knowledge.listTrustedActive(session.ownerUserId())) {
             if (sensitive(claim.canonicalPredicate())) continue;
             Map<String, Object> row = new LinkedHashMap<>();
             row.put("predicate", claim.canonicalPredicate());
@@ -557,10 +625,10 @@ public class DittoConversationFlow {
         Map<String, Object> body = new LinkedHashMap<>();
         body.put("schemaVersion", "ditto-context-1");
         body.put("policyVersion", PromptRegistry.CONTEXT_POLICY);
-        body.put("ownerUserId", ticket.session().ownerUserId());
-        body.put("sessionId", ticket.session().sessionId());
-        body.put("turnId", ticket.turn().turnId());
-        body.put("knowledgeRevision", knowledge.currentRevision(ticket.session().ownerUserId()));
+        body.put("ownerUserId", session.ownerUserId());
+        body.put("sessionId", session.sessionId());
+        body.put("turnId", turnId);
+        body.put("knowledgeRevision", knowledge.currentRevision(session.ownerUserId()));
         body.put("messageRefs", refs);
         body.put("dataScopes", List.of("own_profile_text", "own_questionnaire"));
         body.put("target", target == null ? null : target.questionId());
@@ -724,9 +792,21 @@ public class DittoConversationFlow {
         return "user:" + userId + ":purpose:ONBOARDING_EXTEND:task:ditto.chat";
     }
 
-    private static String logicalTaskKey(long userId, String inputDigest) {
-        return KnowledgeDigests.sha256Hex(String.join("\n",
-                "ditto.chat", Long.toString(userId), PURPOSE, inputDigest, PromptRegistry.VERSION, PromptRegistry.ROUTING));
+    private String logicalTaskKey(long userId, String inputDigest, BuiltContext context,
+                                  DittoSessionStore.SessionRow session, ClarificationCatalog.Target target) {
+        return LogicalTaskIdentity.key(
+                userId,
+                inputDigest,
+                PromptRegistry.VERSION,
+                PromptRegistry.ROUTING,
+                context.digest(),
+                knowledge.currentRevision(userId),
+                target == null ? null : target.questionId(),
+                session.sessionId());
+    }
+
+    private static String newRunId() {
+        return "run_" + UUID.randomUUID().toString().replace("-", "");
     }
 
     private DittoSessionStore.SessionRow requireOwn(long userId, String sessionId) {

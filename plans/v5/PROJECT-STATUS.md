@@ -8,11 +8,11 @@ Volatile facts only. Long-lived constraints: root `AGENTS.md`, `.cursor/rules/`,
 | --- | --- |
 | Architecture | **Ditto V5 Production Architecture V1.0** (`ARCHITECTURE_V1.0_LOCKED`) |
 | Architecture SHA | `98dea7abe36c993a94f17c40b77567fad0da7b5e` / tag `ditto-v5-architecture-v1.0` |
-| Current milestone | **R10-M3** `R10-M3_EXECUTION_COMPLETE_PENDING_AUDIT` |
-| Current task | **R10-M3** on `feature/v5-r10-m3-message-ditto` @ `668e57c9db878ff5faba2b8d3e9d72ec63bf2e27` from `1ed34e91c0ed9d0f6f1a8e3d0631ebf783d50491` |
+| Current milestone | **R10-M3** `R10-M3_EXECUTION_COMPLETE_PENDING_AUDIT` (audit P1 fixes pending green CI + re-audit) |
+| Current task | **R10-M3** audit fixes on `feature/v5-r10-m3-message-ditto` from `1ed34e91c0ed9d0f6f1a8e3d0631ebf783d50491` |
 | Last accepted | **R10-M2_ACCEPTED_WITH_RECORDED_LIMITATIONS** |
-| Next | Independent ChatGPT audit of M3. Do not start R10-M4. Do not self-declare ACCEPTED. |
-| M3 CI | https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47023513309 success |
+| Next | Green CI for audit fixes, then ChatGPT re-audit. Do not start R10-M4. Do not self-declare ACCEPTED. |
+| M3 CI (pre-audit-fix) | https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47023513309 success @ `668e57c` |
 | Do not | Merge to engineering mainline; force-push; move architecture tag; prod match; real model |
 | Engineering parent | Fast-forward `b31f01f` → `3c7b243`; mainline CI `47000278617` success on that SHA |
 | M1 branch | `feature/v5-r10-m1-identity-consent` @ same tip; product tested `ad08c93` |

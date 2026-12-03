@@ -1,8 +1,11 @@
 # R10-M3 execution
 
-Status: **`R10-M3_EXECUTION_COMPLETE_PENDING_AUDIT`** on `feature/v5-r10-m3-message-ditto` @ `668e57c9db878ff5faba2b8d3e9d72ec63bf2e27`. CI https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47023513309. This file does not declare ACCEPTED.
+Status: **`R10-M3_EXECUTION_COMPLETE_PENDING_AUDIT`** on `feature/v5-r10-m3-message-ditto`. Independent audit P1-01/P1-02 fixes are on this branch tip; green CI for the fix tip is required before re-audit. This file does not declare ACCEPTED.
 
-Fixes after earlier CI: quarantine `context_digest` is 64-hex; budget reservation INSERT binds twelve placeholders; hold tests require the checkpoint; Flyway plugin download retries; backup restore proof expects Flyway head V32.
+Audit fixes:
+
+- P1-01: one PostgreSQL-claimed executor per turn (`run_id`). Concurrent same `clientMessageId` while `RUNNING` returns `409 RUN_IN_PROGRESS`. Commit and fail require `state=RUNNING AND run_id=claim`. Late stop still rejects with `REJECTED_STALE`.
+- P1-02: `LogicalTaskIdentity` version `ditto-logical-task-2` binds context digest, knowledge revision, clarification target, and session. Retries with the same bound context reuse the budget row; different context gets a new logical key. Old v1 hashes are left untouched.
 
 Scope decision for `OPEN_DECISION-DITTO-SCOPE`: **ONBOARDING_EXTEND**. The locked tag `ditto-v5-architecture-v1.0` (`98dea7abe36c993a94f17c40b77567fad0da7b5e`) was not moved. The first product slice clarifies and revises questionnaire knowledge already covered by onboarding. It does not open general chat, search for a partner, publish a match, accept an invite, arrange a date, or consume the other four engines.
 

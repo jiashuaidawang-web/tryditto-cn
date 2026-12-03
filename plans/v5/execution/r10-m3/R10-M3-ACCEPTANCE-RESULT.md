@@ -2,15 +2,9 @@
 
 Status: **`R10-M3_EXECUTION_COMPLETE_PENDING_AUDIT`**. Not declared `ACCEPTED`.
 
-testedCommit: `668e57c9db878ff5faba2b8d3e9d72ec63bf2e27`
+Independent audit fix round (P1-01 / P1-02). Product-tested tip and CI run id are filled after the green Actions run for this fix commit.
 
-CI runId: `47023513309`
-
-CI URL: https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47023513309
-
-Jobs green: `domain-compile-tests`, `postgres-flyway-it`, `frontend-build`, `consents-browser-e2e`, `knowledge-browser-e2e`, `ditto-browser-e2e`, `safety-gates-report`.
-
-Local evidence before the green tip: `MessageDittoIT` 11/11 on isolated PostgreSQL 16. Domain `DittoControlPlaneTest` + `KnowledgeDigestsTest` 13/13.
+Local evidence for the audit fix: `MessageDittoIT` 14/14; domain suite 663/663; focused `LogicalTaskIdentityTest` 2/2.
 
 Semantic accuracy remains `UNRESOLVED`. Product effectiveness remains `NOT_RUN`. Production release remains `NO-GO`.
 
@@ -26,7 +20,13 @@ External model calls: not executed. Embeddings: not executed. Training: not exec
 
 ## Scenarios
 
-`MessageDittoIT` drives the HTTP API and PostgreSQL for session persistence, owner 404, idempotency, context contents, consent and export refusal, kill switch with no `llm_call_log` prompt version `ditto-chat-prompt-1`, missing budget, concurrent reservation, replayed run id, double settle, unknown charge, null price, quarantine, tool denial, assistant/foreign/wrong-session evidence, illegal output, unconfirmed draft, M2 confirm, stale revision, stop versus late result, consent revoke during a held stub, failed commit rollback, turn cap, R0 wording, service without global-training consent, and M1/M2 denial of match snapshot and foreign confirm.
+`MessageDittoIT` drives the HTTP API and PostgreSQL for session persistence, owner 404, idempotency, context contents, consent and export refusal, kill switch with no `llm_call_log` prompt version `ditto-chat-prompt-1`, missing budget, concurrent reservation, replayed run id, double settle, unknown charge, null price, quarantine, tool denial, assistant/foreign/wrong-session evidence, illegal output, unconfirmed draft, M2 confirm, stale revision, stop versus late result, consent revoke during a held stub, failed commit rollback, turn cap, R0 wording, service without global-training consent, M1/M2 denial of match snapshot and foreign confirm, single-executor concurrency for the same client message, late stop reject, and context-bound `ditto-logical-task-2` keys.
+
+### Audit fix counterexamples
+
+P1-01 before: a RUNNING turn could be resumed by a second request and executed twice. After: `FOR UPDATE` + `RUN_IN_PROGRESS` while RUNNING; only `FAILED_RECOVERABLE` may reclaim with a new `run_id`; commit/fail use `finishTurnIfClaimed(... run_id)`.
+
+P1-02 before: logical task key hashed input text without context. After: versioned `ditto-logical-task-2` binds context digest, knowledge revision, clarification target, and session id. Historical rows are not rewritten.
 
 Browser: `web/e2e/ditto-message.spec.ts` on `/ditto`.
 
@@ -36,7 +36,8 @@ CI history for this branch:
 - `9deced0` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47020199212 — Flyway plugin download flake.
 - `6954859` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47021191651 — backup proof still expected source head 31.
 - `54a5cad` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47022169781 — ITs green; restore head assertion still 31.
-- `668e57c` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47023513309 — full V5 CI green.
+- `668e57c` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47023513309 — full V5 CI green before audit fixes.
+- Audit fix tip and run: recorded after the next green V5 CI on this branch.
 
 ## Risks left open
 

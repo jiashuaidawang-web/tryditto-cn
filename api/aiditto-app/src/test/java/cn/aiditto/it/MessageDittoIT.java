@@ -435,6 +435,154 @@ class MessageDittoIT extends ApiIT {
     }
 
     @Test
+    void concurrentSameMessageHasSingleExecutor() throws Exception {
+        String token = login(randomPhone());
+        long userId = meId(token);
+        String sessionId = open(token, "open-race").body().get("sessionId").asString();
+        enableStub(token, userId);
+        hooks.armHold();
+        ExecutorService pool = Executors.newFixedThreadPool(3);
+        CountDownLatch ready = new CountDownLatch(2);
+        CountDownLatch go = new CountDownLatch(1);
+        Future<Resp> sameKeyA = pool.submit(() -> {
+            ready.countDown();
+            assertThat(go.await(15, TimeUnit.SECONDS)).isTrue();
+            return message(token, sessionId, "lifePartner", "c-race", "i-race");
+        });
+        Future<Resp> sameKeyB = pool.submit(() -> {
+            ready.countDown();
+            assertThat(go.await(15, TimeUnit.SECONDS)).isTrue();
+            return message(token, sessionId, "lifePartner", "c-race", "i-race");
+        });
+        assertThat(ready.await(15, TimeUnit.SECONDS)).isTrue();
+        go.countDown();
+        assertThat(hooks.awaitEntered(20)).isTrue();
+        Resp otherKey = message(token, sessionId, "lifePartner", "c-race", "i-race-other");
+        assertThat(otherKey.status()).as("%s", otherKey.body()).isEqualTo(409);
+        assertThat(otherKey.code()).isEqualTo("RUN_IN_PROGRESS");
+        Resp otherClient = message(token, sessionId, "faster", "c-race-2", "i-race-2");
+        assertThat(otherClient.status()).isEqualTo(409);
+        assertThat(otherClient.code()).isEqualTo("RUN_IN_PROGRESS");
+        hooks.releaseHold();
+        Resp first = sameKeyA.get(20, TimeUnit.SECONDS);
+        Resp second = sameKeyB.get(20, TimeUnit.SECONDS);
+        pool.shutdown();
+        assertThat(pool.awaitTermination(10, TimeUnit.SECONDS)).isTrue();
+        assertThat(List.of(first.status(), second.status())).contains(200);
+        assertThat(List.of(first.status(), second.status())).contains(409);
+        Resp winner = first.status() == 200 ? first : second;
+        Resp loser = first.status() == 200 ? second : first;
+        assertThat(loser.code()).isEqualTo("RUN_IN_PROGRESS");
+        assertThat(winner.body().get("lateRejected") == null
+                || !winner.body().get("lateRejected").asBoolean()).isTrue();
+        Integer turns = jdbc.queryForObject(
+                "SELECT COUNT(*) FROM v5_ditto_turn WHERE session_id = ?", Integer.class, sessionId);
+        assertThat(turns).isEqualTo(1);
+        Integer userMessages = jdbc.queryForObject(
+                "SELECT COUNT(*) FROM v5_ditto_message WHERE session_id = ? AND role = 'USER'",
+                Integer.class, sessionId);
+        assertThat(userMessages).isEqualTo(1);
+        assertThat(proposalCount(userId)).isLessThanOrEqualTo(1);
+        String turnState = jdbc.queryForObject(
+                "SELECT state FROM v5_ditto_turn WHERE session_id = ?", String.class, sessionId);
+        assertThat(turnState).isEqualTo("COMMITTED");
+        long stubAfter = hooks.stubExchanges();
+        int proposalsAfter = proposalCount(userId);
+        Resp replay = message(token, sessionId, "lifePartner", "c-race", "i-race");
+        assertThat(replay.status()).isEqualTo(200);
+        assertThat(replay.body().get("turnId").asString()).isEqualTo(winner.body().get("turnId").asString());
+        assertThat(hooks.stubExchanges()).isEqualTo(stubAfter);
+        assertThat(proposalCount(userId)).isEqualTo(proposalsAfter);
+
+        String otherToken = login(randomPhone());
+        long otherUser = meId(otherToken);
+        String otherSession = open(otherToken, "open-race-b").body().get("sessionId").asString();
+        enableStub(otherToken, otherUser);
+        Resp parallelA = message(token, open(token, "open-race-c").body().get("sessionId").asString(),
+                "lifePartner", "c-par-a", "i-par-a");
+        Resp parallelB = message(otherToken, otherSession, "lifePartner", "c-par-b", "i-par-b");
+        assertThat(parallelA.status()).as("%s", parallelA.body()).isEqualTo(200);
+        assertThat(parallelB.status()).as("%s", parallelB.body()).isEqualTo(200);
+    }
+
+    @Test
+    void stopDuringHeldTurnRejectsLateCommitOnce() throws Exception {
+        String token = login(randomPhone());
+        long userId = meId(token);
+        String sessionId = open(token, "open-stop-race").body().get("sessionId").asString();
+        enableStub(token, userId);
+        hooks.armHold();
+        AtomicReference<Resp> late = new AtomicReference<>();
+        Thread caller = new Thread(() -> late.set(message(token, sessionId, "lifePartner", "c-stop-race", "i-stop-race")));
+        caller.start();
+        assertThat(hooks.awaitEntered(20)).isTrue();
+        assertThat(dittoCall("POST", "/api/v5/me/ditto/sessions/" + sessionId + "/stop", null, token, "stop-race")
+                .body().get("state").asString()).isEqualTo("STOPPED");
+        hooks.releaseHold();
+        caller.join(20_000);
+        assertThat(late.get().status()).isEqualTo(200);
+        assertThat(late.get().body().get("lateRejected").asBoolean()).isTrue();
+        assertThat(proposalCount(userId)).isZero();
+        String state = jdbc.queryForObject("SELECT state FROM v5_ditto_turn WHERE session_id = ?", String.class, sessionId);
+        assertThat(state).isEqualTo("REJECTED_STALE");
+        Integer commits = jdbc.queryForObject(
+                "SELECT COUNT(*) FROM v5_ditto_turn WHERE session_id = ? AND state = 'COMMITTED'",
+                Integer.class, sessionId);
+        assertThat(commits).isZero();
+    }
+
+    @Test
+    void logicalTaskKeyBindsContextAndReusesRetryBudget() {
+        String token = login(randomPhone());
+        long userId = meId(token);
+        seedProfile(token);
+        assertThat(call("POST", "/api/v5/me/knowledge/ingest-onboarding", null, token).status()).isEqualTo(200);
+        confirmPredicate(token, "persona.gender", "logical-gender");
+        String sessionA = open(token, "open-logical-a").body().get("sessionId").asString();
+        enableStub(token, userId);
+        Resp first = message(token, sessionA, "not-an-option", "c-logical-1", "i-logical-1");
+        assertThat(first.status()).as("%s", first.body()).isEqualTo(200);
+        String keyA = jdbc.queryForObject(
+                "SELECT TRIM(logical_task_key) FROM v5_ditto_turn WHERE session_id = ?", String.class, sessionA);
+        String targetA = jdbc.queryForObject(
+                "SELECT current_target FROM v5_ditto_session WHERE session_id = ?", String.class, sessionA);
+        String digestA = jdbc.queryForObject(
+                "SELECT TRIM(context_digest) FROM v5_ditto_turn WHERE session_id = ?", String.class, sessionA);
+        assertThat(keyA).hasSize(64);
+        assertThat(digestA).hasSize(64);
+
+        confirmPredicate(token, "taste.self_hobbies", "logical-hobbies");
+        String sessionB = open(token, "open-logical-b").body().get("sessionId").asString();
+        Resp second = message(token, sessionB, "not-an-option", "c-logical-2", "i-logical-2");
+        assertThat(second.status()).as("%s", second.body()).isEqualTo(200);
+        String keyB = jdbc.queryForObject(
+                "SELECT TRIM(logical_task_key) FROM v5_ditto_turn WHERE session_id = ?", String.class, sessionB);
+        assertThat(keyB).isNotEqualTo(keyA);
+
+        String sessionC = open(token, "open-logical-c").body().get("sessionId").asString();
+        jdbc.update("UPDATE v5_ditto_session SET current_target = 'firstDateBudget' WHERE session_id = ?", sessionC);
+        Resp third = message(token, sessionC, "not-an-option", "c-logical-3", "i-logical-3");
+        assertThat(third.status()).as("%s", third.body()).isEqualTo(200);
+        String keyC = jdbc.queryForObject(
+                "SELECT TRIM(logical_task_key) FROM v5_ditto_turn WHERE session_id = ?", String.class, sessionC);
+        assertThat(keyC).isNotEqualTo(keyA);
+        assertThat(keyC).isNotEqualTo(keyB);
+        assertThat(targetA).isNotEqualTo("firstDateBudget");
+
+        Integer taskRows = jdbc.queryForObject(
+                "SELECT COUNT(*) FROM v5_logical_task_budget WHERE subject_user_id = ?", Integer.class, userId);
+        assertThat(taskRows).isGreaterThanOrEqualTo(3);
+        Integer reservations = jdbc.queryForObject(
+                "SELECT COUNT(*) FROM v5_budget_reservation WHERE parent_budget_key = ?",
+                Integer.class, "user:" + userId + ":purpose:ONBOARDING_EXTEND:task:ditto.chat");
+        assertThat(reservations).isGreaterThanOrEqualTo(3);
+        Long consumed = jdbc.queryForObject(
+                "SELECT consumed_tokens FROM v5_budget_account WHERE budget_key = ?",
+                Long.class, "user:" + userId + ":purpose:ONBOARDING_EXTEND:task:ditto.chat");
+        assertThat(consumed).isPositive();
+    }
+
+    @Test
     void flywayV32TablesExist() {
         Integer tables = jdbc.queryForObject("""
                 SELECT COUNT(*) FROM information_schema.tables

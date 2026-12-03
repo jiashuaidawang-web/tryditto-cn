@@ -110,9 +110,21 @@ public class DittoSessionStore {
         return rows.stream().findFirst();
     }
 
+    public Optional<TurnRow> findTurnForUpdate(long turnId) {
+        List<TurnRow> rows = jdbc.query(TURN_SELECT + " WHERE turn_id = ? FOR UPDATE", turnMapper(), turnId);
+        return rows.stream().findFirst();
+    }
+
     public Optional<TurnRow> findTurnByMessage(String sessionId, long userMessageId) {
         List<TurnRow> rows = jdbc.query(
                 TURN_SELECT + " WHERE session_id = ? AND user_message_id = ?",
+                turnMapper(), sessionId, userMessageId);
+        return rows.stream().findFirst();
+    }
+
+    public Optional<TurnRow> findTurnByMessageForUpdate(String sessionId, long userMessageId) {
+        List<TurnRow> rows = jdbc.query(
+                TURN_SELECT + " WHERE session_id = ? AND user_message_id = ? FOR UPDATE",
                 turnMapper(), sessionId, userMessageId);
         return rows.stream().findFirst();
     }
@@ -139,6 +151,43 @@ public class DittoSessionStore {
 
     public void bindReservation(long turnId, String reservationId) {
         jdbc.update("UPDATE v5_ditto_turn SET reservation_id = ? WHERE turn_id = ?", reservationId, turnId);
+    }
+
+    /**
+     * Reclaim a failed turn for one executor. Concurrent reclaimers see 0 rows and must not execute.
+     */
+    public boolean reclaimFailedTurn(long turnId, int sessionVersion, String runId, String logicalTaskKey,
+                                     String contextDigest, String contextJson, Instant startedAt) {
+        int updated = jdbc.update("""
+                UPDATE v5_ditto_turn
+                   SET state = 'RUNNING', session_version = ?, run_id = ?, logical_task_key = ?,
+                       context_digest = ?, context_json = CAST(? AS JSONB), started_at = ?,
+                       completed_at = NULL, failure_code = NULL, reply_message_id = NULL,
+                       proposal_ids = CAST('[]' AS JSONB), audit_code = NULL, reservation_id = NULL,
+                       tool_calls = CAST('[]' AS JSONB)
+                 WHERE turn_id = ? AND state = 'FAILED_RECOVERABLE'
+                """,
+                sessionVersion, runId, logicalTaskKey, contextDigest, contextJson, ts(startedAt), turnId);
+        return updated == 1;
+    }
+
+    /**
+     * Finish a turn only for the claimed run. Prevents double commit across instances.
+     */
+    public boolean finishTurnIfClaimed(TurnRow row, String expectedRunId) {
+        int updated = jdbc.update("""
+                UPDATE v5_ditto_turn
+                   SET state = ?, completed_at = ?, failure_code = ?, reply_message_id = ?,
+                       proposal_ids = CAST(? AS JSONB), audit_code = ?, reservation_id = ?,
+                       execution_mode = ?, context_digest = ?, context_json = CAST(? AS JSONB),
+                       model_version = ?, tool_calls = CAST(? AS JSONB), logical_task_key = ?
+                 WHERE turn_id = ? AND state = 'RUNNING' AND run_id = ?
+                """,
+                row.state(), ts(row.completedAt()), row.failureCode(), row.replyMessageId(),
+                row.proposalIdsJson(), row.auditCode(), row.reservationId(), row.executionMode(),
+                row.contextDigest(), row.contextJson(), row.modelVersion(), row.toolCallsJson(),
+                row.logicalTaskKey(), row.turnId(), expectedRunId);
+        return updated == 1;
     }
 
     public void updateTurn(TurnRow row) {
