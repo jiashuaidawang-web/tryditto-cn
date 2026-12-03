@@ -25,7 +25,7 @@ Architecture V1.0 lock does **not** mark these CLOSED. Unique R09 mapping also l
 | R09-02 | Evidence + consent snapshot | High | M2/M6 | OPEN |
 | R09-03 | Multi-scope features | High | M4 | OPEN |
 | R09-04 | E3/E4 default chain | High | M4 | OPEN |
-| R09-05 | Model budget ledger | High | M0 design / M3+ | OPEN (design synced) |
+| R09-05 | Model budget ledger | High | M0 design / M3+ | PARTIAL (M3 synthetic ledger + fail-recovery authority; real money / vendor invoice open) |
 | R09-06 | UNKNOWN utility | High | M5 | OPEN |
 | R09-07 | Large-graph completeness | High | M6 | OPEN |
 | R09-08 | Terminable solve | High | M6 | OPEN |
@@ -56,10 +56,10 @@ Architecture V1.0 lock does **not** mark these CLOSED. Unique R09 mapping also l
 | R09-44 | Flyway V26 collision | Critical | M0 | OPEN — design + isolated blank migrate/validate PASS in CI; **production history NOT_VERIFIED** |
 | R09-45 | CI missing v5 branches | High | M0 | Mitigated — `v5-ci.yml` green on work branch; integrate to eng mainline this acceptance |
 | R09-QDRANT | V4QdrantIsolationIT not executed on V5 | High | ≤M4 | OPEN / NOT_RUN — prior 429 evidence retained; mandatory before first vector use |
-| R09-46 | Message Ditto = alerts today | High | M3 | OPEN |
+| R09-46 | Message Ditto = alerts today | High | M3 | PARTIAL (offline `/ditto` accepted; live provider closed) |
 | R09-47 | demo-mode / SMS | High | M1/prod | OPEN |
 | R09-48 | Flywheel S vs DMM S | Medium | docs+impl | OPEN |
 | R09-49 | Learning data through M2–M9 | High | M2–M10 | OPEN (requirement synced) |
-| R09-50 | Blind continue old M02 | High | M0 | Mitigated in plans (current=R10-M2 accepted; M3 not started) |
+| R09-50 | Blind continue old M02 | High | M0 | Mitigated in plans (current=R10-M3 accepted with limits; next=Admin V1.0 / ADMIN-01, not old M02) |
 
 Full design prose: research matrix @ `98dea7a`.

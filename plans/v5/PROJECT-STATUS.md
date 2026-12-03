@@ -8,14 +8,14 @@ Volatile facts only. Long-lived constraints: root `AGENTS.md`, `.cursor/rules/`,
 | --- | --- |
 | Architecture | **Ditto V5 Production Architecture V1.0** (`ARCHITECTURE_V1.0_LOCKED`) |
 | Architecture SHA | `98dea7abe36c993a94f17c40b77567fad0da7b5e` / tag `ditto-v5-architecture-v1.0` |
-| Current milestone | **R10-M3** `R10-M3_EXECUTION_COMPLETE_PENDING_AUDIT` |
-| Current task | **R10-M3** audit P1 fixes on `feature/v5-r10-m3-message-ditto` @ `15325a6facdcbe6c3ac4409ff2eaf858d0e51f6d` |
-| Last accepted | **R10-M2_ACCEPTED_WITH_RECORDED_LIMITATIONS** |
-| Next | ChatGPT re-audit of P1-01/P1-02. Do not start R10-M4. Do not self-declare ACCEPTED. |
-| M3 CI | https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47031384001 success |
-| Do not | Merge to engineering mainline; force-push; move architecture tag; prod match; real model |
-| Engineering parent | Fast-forward `b31f01f` → `3c7b243`; mainline CI `47000278617` success on that SHA |
-| M1 branch | `feature/v5-r10-m1-identity-consent` @ same tip; product tested `ad08c93` |
+| Current milestone | **R10-M3** `R10-M3_ACCEPTED_WITH_RECORDED_LIMITATIONS` |
+| Current task | Conditional FF integrate to `feature/v5-engineering`; next = Admin V1.0 / ADMIN-01 (await prompt) |
+| Last accepted | **R10-M3_ACCEPTED_WITH_RECORDED_LIMITATIONS** |
+| Next | Ditto Admin V1.0 Architecture & ADMIN-01 — wait for ChatGPT design prompt. Do not start M4 or LongCat联调. |
+| M3 CI | https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47034605956 success @ `5cc4ac9` |
+| Do not | Force-push; move architecture tag; prod match; real model; ADMIN-01 code in this step |
+| Engineering parent (pre-FF) | `1ed34e91c0ed9d0f6f1a8e3d0631ebf783d50491` |
+| M3 work branch | `feature/v5-r10-m3-message-ditto` @ `5cc4ac9ab162dafa0beb4ee821105c73f7eab612` |
 | Research contract | `research/r08-b-model-validation` @ locked SHA above |
 | Production matching | **NO-GO** / `LEGACY_ONLY` |
 | Semantic Accuracy | `UNRESOLVED` |
@@ -23,17 +23,24 @@ Volatile facts only. Long-lived constraints: root `AGENTS.md`, `.cursor/rules/`,
 | `publishesMatch` / `finalRecommendation` / `usableAsTrainingData` | `false` |
 | Fake completion % | not used |
 
-## Honesty about M00/M01/M0/M1
+## Honesty about M00/M01/M0/M1/M2/M3
 
 - M00/M01: scaffold only.
 - M0: control plane + V5 CI rebaseline accepted with recorded limitations (Qdrant IT NOT_RUN).
 - M1: purpose-consent authority + H5 `/consents` + V27/V28 + unified CURRENT consumption gate + three-way policy bind. Not V5 matching, not training.
 - M2: trusted knowledge lineage, proposal revision binding, snapshot consume check, V31 superseded-snapshot key, isolated backup guard. Not M4 use, not production restore.
-- M3: Message Ditto session, R0 clarification, message evidence, shared M2 confirm, synthetic budget ledger. Not semantic accuracy, not real provider charges, not M4.
+- M3: Message Ditto offline closed loop, R0 clarification, message evidence, shared M2 confirm, synthetic budget ledger, exclusive turn execution authority (incl. fail-recovery). Not semantic accuracy, not real provider charges, not Admin, not M4.
+
+## Product route (registered, not implemented here)
+
+- Formal mainline: H5 + Java backend.
+- Next program after M3 integrate: Admin V1.0 design + ADMIN-01, then controlled real-model product联调.
+- WeChat mini-program / Taro / WeChat login: deferred. Account system unchanged.
+- Model vendors replaceable; LongCat-2.5 is first联调 candidate only (OpenAI Chat Completions / Responses — capability TBD).
 
 ## Blockers
 
-Production release blocked by acceptance gates. M2 lineage restore and CURRENT consumption after restore are not verified. Qdrant IT still NOT_RUN until vector capability / M4.
+Production release blocked by acceptance gates. M2 lineage restore and CURRENT consumption after restore are not verified. Qdrant IT still NOT_RUN until vector capability / M4. Real model path remains kill-switch closed.
 
 ## Pending owner decisions (unchanged OPEN items)
 
@@ -46,8 +53,8 @@ Production release blocked by acceptance gates. M2 lineage restore and CURRENT c
 
 ## Next actions
 
-1. Mainline fast-forward is `3c7b243` with green CI `47000278617`.
-2. R10-M3 tip `668e57c` has green CI `47023513309`. Wait for independent audit. Do not merge automatically.
+1. Fast-forward M3 into `feature/v5-engineering` after this acceptance; verify mainline V5 CI.
+2. Wait for Admin V1.0 / ADMIN-01 ChatGPT prompt. Do not start M4.
 3. Do not resume domestic model family / paid calls without approval.
 
 ## Pointers
@@ -55,8 +62,7 @@ Production release blocked by acceptance gates. M2 lineage restore and CURRENT c
 - Architecture baseline: [ARCHITECTURE-BASELINE.md](ARCHITECTURE-BASELINE.md)
 - Acceptance: [ACCEPTANCE-MATRIX.md](ACCEPTANCE-MATRIX.md)
 - Risks: [RISK-REGISTER.md](RISK-REGISTER.md)
-- M1 evidence: [execution/r10-m1/](execution/r10-m1/)
 - M1 acceptance: [execution/r10-m1/R10-M1-INDEPENDENT-ACCEPTANCE.md](execution/r10-m1/R10-M1-INDEPENDENT-ACCEPTANCE.md)
 - M2 acceptance: [execution/r10-m2/R10-M2-INDEPENDENT-ACCEPTANCE.md](execution/r10-m2/R10-M2-INDEPENDENT-ACCEPTANCE.md)
+- M3 independent acceptance: [execution/r10-m3/R10-M3-INDEPENDENT-ACCEPTANCE.md](execution/r10-m3/R10-M3-INDEPENDENT-ACCEPTANCE.md)
 - M3 evidence: [execution/r10-m3/](execution/r10-m3/)
-- M3 acceptance result: [execution/r10-m3/R10-M3-ACCEPTANCE-RESULT.md](execution/r10-m3/R10-M3-ACCEPTANCE-RESULT.md)

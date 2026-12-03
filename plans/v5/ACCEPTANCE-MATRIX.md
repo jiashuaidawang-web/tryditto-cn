@@ -13,7 +13,7 @@ Never conflate these gates. Architecture V1.0 lock does **not** close engineerin
 
 | Gate | Status |
 | --- | --- |
-| Engineering (M00/M01 scaffold + R10-M0 + R10-M1) | M0 **ACCEPTED_WITH_RECORDED_LIMITATIONS**; M1 **ACCEPTED_WITH_RECORDED_LIMITATIONS** (CI `46872083876` @ `ad08c93`; eng FF integrate) |
+| Engineering (M00/M01 scaffold + R10-M0…M3) | M0–M2 **ACCEPTED_WITH_RECORDED_LIMITATIONS**; M3 **ACCEPTED_WITH_RECORDED_LIMITATIONS** (CI `47034605956` @ `5cc4ac9`; offline Message Ditto only) |
 | Model Intelligence | PARTIAL — development evidence only |
 | Product Effectiveness | NOT_RUN |
 | Production Release | NO-GO |
@@ -51,7 +51,7 @@ Engineering status column below is **OPEN / NOT_RUN** unless a later milestone c
 | R09-02 | Decision binding | Snapshot digest + consent version | Knowledge/Decision | M2/M6 | Fail without digest/consent | Negative tests | PARTIAL (M2 consume; M6 publish open) | Publish |
 | R09-03 | Feature scope | Scoped features; wrong scope dropped | Relationship | M4 | Unit + audit | Scope tests | OPEN | Features |
 | R09-04 | E3/E4 | Off default chain | Gateway | M4 | Default calls=0 | Config + metrics | OPEN | Default path |
-| R09-05 | Budget | Logical-task ledger; no reset via runId | Gateway | M0 design / M3+ | No ledger ⇒ paid fail | Ledger design+tests | OPEN (design synced) | Paid calls |
+| R09-05 | Budget | Logical-task ledger; no reset via runId | Gateway | M0 design / M3+ | No ledger ⇒ paid fail | Ledger design+tests | PARTIAL (M3 synthetic ledger + authority; real money / vendor invoice open) | Paid calls |
 | R09-06 | UNKNOWN | known=false; no 0/50 default | Decision | M5 | Fail 0/50 assignment | Unit | OPEN | Ranking |
 | R09-07 | Large graph | Full graph or accepted approx; else INCOMPLETE | Decision | M6 | Scale report | Run receipt | OPEN | Publish |
 | R09-08 | Termination | Component split; timeout ≠ global opt | Decision | M6 | Timeout no publish | Receipt | OPEN | Publish |
@@ -92,7 +92,7 @@ Engineering status column below is **OPEN / NOT_RUN** unless a later milestone c
 | R09-43 | Ops | Observability without secret leakage | Ops | M7+ | Log policy | Review | PARTIAL (isolated backup proof; prod restore open) | Ops |
 | R09-44 | Flyway V26 collision | Eng knowledge V26 wins; research shadow needs new version after history check | DB | M0 | Reconciliation + isolated CI migrate/validate | CLOSE report + artifacts | OPEN (prod history NOT_VERIFIED; isolation A PASS) | Merge/migrate |
 | R09-45 | CI branch coverage | v5-ci.yml covers feature/v5-* | CI | M0 | Actual green run on work branch | run 46838563130 | Mitigated (eng mainline after merge) | Eng quality gate |
-| R09-46 | Message Ditto | Home alerts ≠ chat | FE | M3 | Real chat loop | Product claim | OPEN | Message Ditto claim |
+| R09-46 | Message Ditto | Home alerts ≠ chat | FE | M3 | Real chat loop | Product claim | PARTIAL (offline H5 `/ditto` loop accepted; live model path closed) | Message Ditto claim |
 | R09-47 | demo-mode / SMS | Prod must close demo; carrier SMS | Auth | M1/prod | Prod config+carrier | Config review | OPEN | Prod auth |
 | R09-48 | S-ladder collision | Flywheel S ≠ DMM S | Learning docs | docs+impl | Separate fields | Review | OPEN | Learning claims |
 | R09-49 | Learning through M2–M9 | Accrual each milestone | Learning/DB | M2–M10 | Per-M acceptance | Milestone evidence | OPEN | Train claims |
