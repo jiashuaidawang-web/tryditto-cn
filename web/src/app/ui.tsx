@@ -233,16 +233,19 @@ export function PrimaryButton({
   disabled,
   className = '',
   tone = 'ink',
+  testId,
 }: {
   children: ReactNode;
   onClick?: () => void;
   disabled?: boolean;
   className?: string;
   tone?: 'ink' | 'pink';
+  testId?: string;
 }) {
   return (
     <button
       type="button"
+      data-testid={testId}
       onClick={onClick}
       disabled={disabled}
       className={`flex h-12 w-full items-center justify-center gap-2 rounded-full text-[16px] font-bold tracking-[-0.32px] transition-colors disabled:cursor-not-allowed ${

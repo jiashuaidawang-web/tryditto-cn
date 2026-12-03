@@ -15,7 +15,7 @@
 | 深化包 | `b4382b00d3129aac865fbf898ff048e2fd58e9a8` |
 | R08-B 冻结 | `71f0c3dbd7594b7de6a06882655c6a66bb9d7030` |
 | 工程父提交 | `b31f01fd51b161852926e80b52524746b42e3588` (`feature/v5-engineering`) |
-| 本工作分支 | `feature/v5-r10-m2-trusted-user-knowledge` |
+| 本工作分支 | `feature/v5-r10-m3-message-ditto` |
 
 GitHub（锁定 commit）：  
 https://github.com/jiashuaidawang-web/tryditto-cn/tree/98dea7abe36c993a94f17c40b77567fad0da7b5e/research/product-first/r09

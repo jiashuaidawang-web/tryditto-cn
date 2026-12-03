@@ -79,6 +79,14 @@ aiditto:
     # Paid/live calls stay off unless explicitly enabled. Mock mode does not need this.
     paid-calls-enabled: ${MODEL_GATEWAY_PAID_CALLS_ENABLED:false}
     allowed-tasks: ${MODEL_GATEWAY_ALLOWED_TASKS:knowledge.extract,ditto.chat,relationship.assess,date.suggest,feedback.understand,evidence.review}
+  ditto:
+    # Product path is deterministic clarification. OFFLINE_STUB is an explicit engineering fixture.
+    # LIVE does not open a provider socket in R10-M3.
+    execution-mode: ${DITTO_EXECUTION_MODE:DETERMINISTIC}
+    max-turns: ${DITTO_MAX_TURNS:8}
+    max-tool-calls: ${DITTO_MAX_TOOL_CALLS:2}
+    session-ttl-hours: ${DITTO_SESSION_TTL_HOURS:168}
+    gateway-probe-enabled: ${DITTO_GATEWAY_PROBE:false}
   relationship-profile:
     # Off until an isolated test opts in. Production profiles stay off.
     processing-enabled: ${PROFILE_PROCESSING_ENABLED:false}

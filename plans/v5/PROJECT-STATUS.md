@@ -8,11 +8,11 @@ Volatile facts only. Long-lived constraints: root `AGENTS.md`, `.cursor/rules/`,
 | --- | --- |
 | Architecture | **Ditto V5 Production Architecture V1.0** (`ARCHITECTURE_V1.0_LOCKED`) |
 | Architecture SHA | `98dea7abe36c993a94f17c40b77567fad0da7b5e` / tag `ditto-v5-architecture-v1.0` |
-| Current milestone | **R10-M2** accepted with recorded limitations → next **R10-M3** (not started) |
-| Current task | **R10-M2_ACCEPTED_WITH_RECORDED_LIMITATIONS** (CI `46998593274` @ `a9b7876`) |
+| Current milestone | **R10-M3** Message Ditto execution, pending independent audit |
+| Current task | **R10-M3** on `feature/v5-r10-m3-message-ditto` from `1ed34e91c0ed9d0f6f1a8e3d0631ebf783d50491` |
 | Last accepted | **R10-M2_ACCEPTED_WITH_RECORDED_LIMITATIONS** |
-| Next | **R10-M3** Message Ditto — wait for ChatGPT prompt |
-| Do not | Start M3; force-push; move architecture tag; prod match |
+| Next | Independent audit of M3. Do not start R10-M4. |
+| Do not | Merge to engineering mainline; force-push; move architecture tag; prod match; real model |
 | Engineering parent | Fast-forward `b31f01f` → `3c7b243`; mainline CI `47000278617` success on that SHA |
 | M1 branch | `feature/v5-r10-m1-identity-consent` @ same tip; product tested `ad08c93` |
 | Research contract | `research/r08-b-model-validation` @ locked SHA above |
@@ -27,7 +27,8 @@ Volatile facts only. Long-lived constraints: root `AGENTS.md`, `.cursor/rules/`,
 - M00/M01: scaffold only.
 - M0: control plane + V5 CI rebaseline accepted with recorded limitations (Qdrant IT NOT_RUN).
 - M1: purpose-consent authority + H5 `/consents` + V27/V28 + unified CURRENT consumption gate + three-way policy bind. Not V5 matching, not training.
-- M2: trusted knowledge lineage, proposal revision binding, snapshot consume check, V31 superseded-snapshot key, isolated backup guard. Not M3, not M4 use, not production restore.
+- M2: trusted knowledge lineage, proposal revision binding, snapshot consume check, V31 superseded-snapshot key, isolated backup guard. Not M4 use, not production restore.
+- M3: Message Ditto session, R0 clarification, message evidence, shared M2 confirm, synthetic budget ledger. Not semantic accuracy, not real provider charges, not M4.
 
 ## Blockers
 
@@ -45,7 +46,7 @@ Production release blocked by acceptance gates. M2 lineage restore and CURRENT c
 ## Next actions
 
 1. Mainline fast-forward is `3c7b243` with green CI `47000278617`.
-2. Await ChatGPT R10-M3 prompt. Do not start M3.
+2. R10-M3 is in execution on `feature/v5-r10-m3-message-ditto`. Do not merge it automatically.
 3. Do not resume domestic model family / paid calls without approval.
 
 ## Pointers

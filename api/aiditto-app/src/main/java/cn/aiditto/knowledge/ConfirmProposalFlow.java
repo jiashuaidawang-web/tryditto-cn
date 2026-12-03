@@ -99,7 +99,9 @@ public class ConfirmProposalFlow {
         if (proposal.userId() != userId) {
             throw new DomainException(ErrorCode.NOT_FOUND, "找不到提案");
         }
-        if (!KnowledgeDigests.PROPOSAL_DIGEST_VERSION.equals(proposal.digestVersion())) {
+        boolean digestV4 = KnowledgeDigests.PROPOSAL_DIGEST_VERSION.equals(proposal.digestVersion());
+        boolean digestV5 = KnowledgeDigests.PROPOSAL_DIGEST_VERSION_V5.equals(proposal.digestVersion());
+        if (!digestV4 && !digestV5) {
             throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "提案摘要版本已过期");
         }
         if (proposal.proposalState() != ProposalState.PENDING) {
@@ -117,12 +119,18 @@ public class ConfirmProposalFlow {
         }
 
         List<EvidenceRef> refs = authority.verifyEvidence(userId, proposal, now);
-        String recomputed = KnowledgeAuthorityVerifier.proposalDigest(proposal, refs);
+        String recomputed = digestV5
+                ? KnowledgeDigests.proposalDigestPerEvidence(
+                proposal.proposalId(), proposal.userId(), proposal.targetClaimKey(), proposal.dimension(),
+                proposal.canonicalPredicate(), proposal.candidateJson(), refs, proposal.mappingVersion(),
+                proposal.targetClaimRevision())
+                : KnowledgeAuthorityVerifier.proposalDigest(proposal, refs);
         if (!recomputed.equalsIgnoreCase(proposalDigest)
                 || !recomputed.equalsIgnoreCase(proposal.proposalDigest())) {
             throw new DomainException(ErrorCode.PROPOSAL_DIGEST_MISMATCH);
         }
-        authority.assertDependenciesCurrent(userId, proposal, refs);
+        if (digestV5) authority.assertPerEvidenceDependencies(userId, proposal, refs);
+        else authority.assertDependenciesCurrent(userId, proposal, refs);
 
         long confirmationId = KnowledgeDigests.stableId(
                 Long.toString(userId), operation, Long.toString(proposalId), requestDigest);

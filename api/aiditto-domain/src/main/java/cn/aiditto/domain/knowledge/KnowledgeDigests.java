@@ -19,6 +19,11 @@ public final class KnowledgeDigests {
      * v3 proposals fail closed and cannot be confirmed or newly consumed.
      */
     public static final String PROPOSAL_DIGEST_VERSION = "v5-proposal-digest-4";
+    /**
+     * v5 binds each evidence ref's own source revision. It does not require every ref to share
+     * one {@code sourceEvidenceRevision}. v4 remains valid and is not recomputed into v5.
+     */
+    public static final String PROPOSAL_DIGEST_VERSION_V5 = "v5-proposal-digest-5";
     /** v2: includes frozen body + confirmation refs. */
     public static final String SNAPSHOT_DIGEST_VERSION = "v5-snapshot-digest-2";
     public static final String CLAIM_DIGEST_VERSION = "v5-claim-digest-1";
@@ -80,6 +85,39 @@ public final class KnowledgeDigests {
                 EvidenceRef.canonicalList(evidenceRefs),
                 nullToEmpty(mappingVersion),
                 Integer.toString(sourceEvidenceRevision),
+                Integer.toString(targetClaimRevision));
+        return sha256Hex(canonical);
+    }
+
+    /**
+     * Forward digest for proposals whose evidence refs may carry different source revisions.
+     * The canonical form uses {@code PER_REF} instead of a single shared source revision.
+     * v4 bytes are unchanged.
+     */
+    public static String proposalDigestPerEvidence(
+            long proposalId,
+            long subjectUserId,
+            String targetClaimKey,
+            String dimension,
+            String canonicalPredicate,
+            String candidateCanonical,
+            List<EvidenceRef> evidenceRefs,
+            String mappingVersion,
+            int targetClaimRevision) {
+        if (evidenceRefs == null || evidenceRefs.isEmpty()) {
+            throw new IllegalArgumentException("evidenceRefs required");
+        }
+        String canonical = String.join("\n",
+                PROPOSAL_DIGEST_VERSION_V5,
+                Long.toString(proposalId),
+                Long.toString(subjectUserId),
+                nullToEmpty(targetClaimKey),
+                nullToEmpty(dimension),
+                nullToEmpty(canonicalPredicate),
+                nullToEmpty(candidateCanonical),
+                EvidenceRef.canonicalList(evidenceRefs),
+                nullToEmpty(mappingVersion),
+                "PER_REF",
                 Integer.toString(targetClaimRevision));
         return sha256Hex(canonical);
     }

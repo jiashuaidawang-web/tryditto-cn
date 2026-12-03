@@ -23,6 +23,14 @@ export { useDb } from './db';
 export { getVoiceProfile, startVoice, answerVoice, stopVoice } from './voice';
 export type { VoiceAnswerResult, VoiceProfile, VoiceQuestion } from './voice';
 export { ApiError } from './http';
+export {
+  getDittoSession,
+  listDittoSessions,
+  openDittoSession,
+  sendDittoMessage,
+  stopDittoSession,
+} from './ditto';
+export type { DittoMessage, DittoProposalCard, DittoSession } from './ditto';
 export { MOCK_API, syncOnce } from './session';
 export { PARTNERS, DECLINE_REASONS, REPORT_CATEGORIES, partnerById } from './mock';
 export { placeById, nearbyCount, CURRENT_PLACE_ID, type Place } from './places';

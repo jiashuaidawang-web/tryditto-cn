@@ -34,10 +34,13 @@ public class KnowledgeAuthorityVerifier {
 
     private final KnowledgeStore store;
     private final AnswerStore answers;
+    private final List<EvidenceSourceVerifier> extraSources;
 
-    public KnowledgeAuthorityVerifier(KnowledgeStore store, AnswerStore answers) {
+    public KnowledgeAuthorityVerifier(KnowledgeStore store, AnswerStore answers,
+                                      List<EvidenceSourceVerifier> extraSources) {
         this.store = store;
         this.answers = answers;
+        this.extraSources = extraSources == null ? List.of() : List.copyOf(extraSources);
     }
 
     /**
@@ -153,9 +156,21 @@ public class KnowledgeAuthorityVerifier {
                     || ev.sourceRevision() != ref.sourceRevision()) {
                 throw new DomainException(ErrorCode.PROPOSAL_DIGEST_MISMATCH, "证据来源与引用不一致");
             }
-            if (!OnboardingConfirmFlow.SOURCE_TYPE.equals(ev.sourceType())) {
-                throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "证据来源不可核验");
+            if (OnboardingConfirmFlow.SOURCE_TYPE.equals(ev.sourceType())) {
+                verifyOnboardingBody(userId, ev, ref, authoritative);
+            } else {
+                EvidenceSourceVerifier source = extraSources.stream()
+                        .filter(s -> s.supports(ev.sourceType()))
+                        .findFirst()
+                        .orElseThrow(() -> new DomainException(ErrorCode.STALE_KNOWLEDGE, "证据来源不可核验"));
+                source.verify(userId, ev, ref, now);
             }
+        }
+        return refs;
+    }
+
+    private void verifyOnboardingBody(long userId, KnowledgeStore.EvidenceRow ev, EvidenceRef ref,
+                                      Map<String, Object> authoritative) {
             if (ev.questionId() == null || !authoritative.containsKey(ev.questionId())) {
                 throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "权威答案已变更或删除");
             }
@@ -167,8 +182,6 @@ public class KnowledgeAuthorityVerifier {
                     || !recomputedEvidence.equalsIgnoreCase(ref.contentDigest())) {
                 throw new DomainException(ErrorCode.PROPOSAL_DIGEST_MISMATCH, "证据与权威答案不一致");
             }
-        }
-        return refs;
     }
 
     /**
@@ -192,6 +205,42 @@ public class KnowledgeAuthorityVerifier {
             if (latest.isEmpty()
                     || latest.get().revokedAt() != null
                     || latest.get().sourceRevision() != proposal.sourceEvidenceRevision()
+                    || latest.get().evidenceId() != ref.evidenceId()) {
+                throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "来源修订已变化");
+            }
+        }
+        Optional<KnowledgeStore.ClaimRow> active = activeTarget(userId, proposal);
+        if (proposal.targetClaimRevision() == 0) {
+            if (active.isPresent()) {
+                throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "目标知识已变化，不能仅刷新修订头后确认");
+            }
+            return;
+        }
+        if (active.isEmpty() || active.get().revision() != proposal.targetClaimRevision()) {
+            throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "目标知识已变化，不能仅刷新修订头后确认");
+        }
+    }
+
+    /**
+     * v5 proposals bind each evidence ref's own source revision.
+     * Refs are not required to share {@code proposal.sourceEvidenceRevision}.
+     */
+    public void assertPerEvidenceDependencies(long userId, KnowledgeStore.ProposalRow proposal, List<EvidenceRef> refs) {
+        if (proposal.targetClaimRevision() < 0) {
+            throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "提案目标修订非法");
+        }
+        if (refs == null || refs.isEmpty()) {
+            throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "提案缺少成对证据引用");
+        }
+        for (EvidenceRef ref : refs) {
+            if (ref.sourceRevision() < 1) {
+                throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "证据来源修订非法");
+            }
+            Optional<KnowledgeStore.EvidenceRow> latest = store.findLatestEvidence(
+                    userId, ref.sourceType(), ref.sourceRef());
+            if (latest.isEmpty()
+                    || latest.get().revokedAt() != null
+                    || latest.get().sourceRevision() != ref.sourceRevision()
                     || latest.get().evidenceId() != ref.evidenceId()) {
                 throw new DomainException(ErrorCode.STALE_KNOWLEDGE, "来源修订已变化");
             }

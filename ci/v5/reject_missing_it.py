@@ -165,6 +165,19 @@ required = {
         "proposalDependencyRevisionBinding",
         "knowledgeAuthorityConcurrency",
     ],
+    "MessageDittoIT": [
+        "sessionPersistsAndOwnerOnly",
+        "messageIdempotencyAndConflicts",
+        "contextUsesOnlyConfirmedOwnData",
+        "modelGatesRefuseWithoutConsentExportKillSwitchOrBudget",
+        "budgetLedgerConcurrencySettlementAndUnknownCharge",
+        "quarantineAndToolDenials",
+        "messageEvidenceRejectsAssistantForeignAndBadOutput",
+        "verticalConfirmStopAndLateResult",
+        "consentRevokeBlocksLateCommit",
+        "recoverableWriteLimitsAndM1M2Gates",
+        "flywayV32TablesExist",
+    ],
 }
 surefire_required = {
     "ProfileExtractionParserTest": [

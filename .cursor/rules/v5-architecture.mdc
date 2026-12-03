@@ -7,7 +7,7 @@ alwaysApply: true
 
 - Product: AI Relationship Intelligence Engine. Prefer vertical slices over horizontal layer dumps.
 - Canonical contract: `plans/v5/ARCHITECTURE-BASELINE.md` → locked V1.0 @ `98dea7a` / tag `ditto-v5-architecture-v1.0`.
-- Current milestone: **R10-M0**. Do not blind-continue old M02; next candidate is R10-M1 after M0 audit + start permit.
+- Current milestone: **R10-M3** Message Ditto execution is on `feature/v5-r10-m3-message-ditto`. Do not start R10-M4. Do not self-declare ACCEPTED.
 - Stay on the modular monolith (`api/aiditto-domain`, `api/aiditto-app`, `web/`). Do not introduce microservices or a multi-Agent mesh by default.
 - Four engines + six knowledge dims + five relationship dims + L0–L6 + constrained global match; empty match OK; hard boundaries.
 - Logical User Agent = persistent knowledge + event-driven workflows. LLM only at bounded nodes. Not a resident LLM.

@@ -44,6 +44,8 @@ public enum ErrorCode {
     CONSENT_REQUIRED(403, "该用途未授予授权"),
     CONSENT_PURPOSE_MISMATCH(403, "授权用途不匹配"),
     TRAINING_NOT_AUTHORIZED(403, "缺少全局训练授权"),
+    SESSION_CLOSED(409, "会话已停止"),
+    BUDGET_EXCEEDED(429, "模型预算已用尽"),
     SMS_TOO_FREQUENT(429, "发送太频繁"),
     EMAIL_TOO_FREQUENT(429, "发送太频繁"),
     AUTH_CODE_LOCKED(429, "错误次数太多，请稍后再试"),

@@ -20,6 +20,7 @@ import { MatchingConsentPage } from './MatchingConsentPage';
 import { VoicePage } from './VoicePage';
 import { WherePage } from './WherePage';
 import { YouPage } from './YouPage';
+import { DittoPage } from './DittoPage';
 import { KnowledgePage } from '../knowledge/KnowledgePage';
 import { ProposalPage } from '../knowledge/ProposalPage';
 import './app.css';
@@ -78,6 +79,7 @@ export function appRoutes() {
       {/* Consent center is reachable after login without full onboarding (purpose gates ≠ match pool). */}
       <Route path="/consents" element={<RequireLogin><ConsentsPage /></RequireLogin>} />
       {/* Knowledge center: login required; onboarding answers may be partial. */}
+      <Route path="/ditto" element={<RequireLogin><DittoPage /></RequireLogin>} />
       <Route path="/knowledge" element={<RequireLogin><KnowledgePage /></RequireLogin>} />
       <Route path="/knowledge/proposals/:id" element={<RequireLogin><ProposalPage /></RequireLogin>} />
       <Route path="/demo" element={<DemoPage />} />

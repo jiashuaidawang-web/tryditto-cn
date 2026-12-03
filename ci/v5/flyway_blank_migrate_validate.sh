@@ -245,6 +245,17 @@ print("v28_script_ok", v28[0][2], "checksum", v28[0][3])
 print("v29_script_ok", v29[0][2], "checksum", v29[0][3])
 print("v30_script_ok", v30[0][2], "checksum", v30[0][3])
 print("v31_script_ok", v31[0][2], "checksum", v31[0][3])
+if "32" not in versions:
+    print(f"::error title=flyway-history::V32 missing; versions={versions}")
+    raise SystemExit("V32 missing from flyway_schema_history")
+v32 = [r for r in rows if r[0] == "32"]
+if len(v32) != 1:
+    print(f"::error title=flyway-history::expected one V32 row, got {v32}")
+    raise SystemExit(f"expected one V32 row, got {v32}")
+if "v5_message_ditto" not in v32[0][2]:
+    print(f"::error title=flyway-history::V32 script unexpected: {v32[0]}")
+    raise SystemExit(f"V32 script is not message ditto: {v32[0][2]}")
+print("v32_script_ok", v32[0][2], "checksum", v32[0][3])
 PY
 
 psql -v ON_ERROR_STOP=1 -c "\dt public.v5_*" | tee "$META/flyway-v26-tables.txt"
@@ -274,6 +285,26 @@ if extra:
     raise SystemExit(f"research shadow tables present: {extra}")
 print("v26_v27_v29_tables_ok", ",".join(sorted(need)))
 (meta / "flyway-v27-table-names.txt").write_text("\n".join(sorted(n for n in names if n.startswith("v5_consent") or n == "v5_purpose_consent")) + "\n")
+PY
+
+psql -v ON_ERROR_STOP=1 -Atc \
+  "SELECT tablename FROM pg_tables WHERE schemaname='public' AND tablename IN
+   ('v5_ditto_session','v5_ditto_message','v5_ditto_turn','v5_ditto_idempotency','v5_budget_account','v5_logical_task_budget','v5_budget_reservation','v5_model_invocation','v5_cost_ledger')
+   ORDER BY 1;" | tee "$META/flyway-v32-table-names.txt"
+python3 - <<'PY' "$META"
+import pathlib, sys
+meta = pathlib.Path(sys.argv[1])
+names = [l.strip() for l in (meta / "flyway-v32-table-names.txt").read_text().splitlines() if l.strip()]
+need = {
+    "v5_ditto_session", "v5_ditto_message", "v5_ditto_turn", "v5_ditto_idempotency",
+    "v5_budget_account", "v5_logical_task_budget", "v5_budget_reservation",
+    "v5_model_invocation", "v5_cost_ledger",
+}
+missing = sorted(need - set(names))
+if missing:
+    print(f"::error title=flyway-tables::missing V32 tables={missing}; present={names}")
+    raise SystemExit(f"missing V32 message ditto tables: {missing}")
+print("v32_tables_ok", ",".join(sorted(need)))
 PY
 
 # V28 hardening column must exist on current projection.
