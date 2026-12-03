@@ -658,7 +658,18 @@ jobs:
           sudo apt-get install -y -qq postgresql-client >/dev/null
           chmod +x ci/v5/flyway_blank_migrate_validate.sh
           ci/v5/flyway_blank_migrate_validate.sh
-          (cd api && mvn -B -pl aiditto-app -am -DskipTests package)
+          attempt=1
+          while [ "$attempt" -le 4 ]; do
+            if (cd api && mvn -B -pl aiditto-app -am -DskipTests package); then
+              break
+            fi
+            if [ "$attempt" -eq 4 ]; then
+              exit 1
+            fi
+            echo "mvn package attempt ${attempt} failed; retrying" >&2
+            sleep $((attempt * 5))
+            attempt=$((attempt + 1))
+          done
       - name: Build frontend and install Playwright
         working-directory: web
         run: |
