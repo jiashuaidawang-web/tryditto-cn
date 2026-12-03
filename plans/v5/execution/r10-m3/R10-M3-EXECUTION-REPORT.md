@@ -1,6 +1,6 @@
 # R10-M3 execution
 
-Status: **`R10-M3_EXECUTION_COMPLETE_PENDING_AUDIT`** on `feature/v5-r10-m3-message-ditto`. Independent audit P1-01/P1-02 fixes are on this branch tip; green CI for the fix tip is required before re-audit. This file does not declare ACCEPTED.
+Status: **`R10-M3_EXECUTION_COMPLETE_PENDING_AUDIT`** on `feature/v5-r10-m3-message-ditto` @ `15325a6facdcbe6c3ac4409ff2eaf858d0e51f6d`. CI https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47031384001. This file does not declare ACCEPTED.
 
 Audit fixes:
 

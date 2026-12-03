@@ -2,9 +2,17 @@
 
 Status: **`R10-M3_EXECUTION_COMPLETE_PENDING_AUDIT`**. Not declared `ACCEPTED`.
 
-Independent audit fix round (P1-01 / P1-02). Product-tested tip and CI run id are filled after the green Actions run for this fix commit.
+Independent audit fix round (P1-01 / P1-02).
 
-Local evidence for the audit fix: `MessageDittoIT` 14/14; domain suite 663/663; focused `LogicalTaskIdentityTest` 2/2.
+testedCommit: `15325a6facdcbe6c3ac4409ff2eaf858d0e51f6d`
+
+CI runId: `47031384001`
+
+CI URL: https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47031384001
+
+Jobs green: `domain-compile-tests`, `postgres-flyway-it`, `frontend-build`, `consents-browser-e2e`, `knowledge-browser-e2e`, `ditto-browser-e2e`, `safety-gates-report`.
+
+Local evidence for the audit fix: `MessageDittoIT` 14/14; domain suite 663/663; focused `LogicalTaskIdentityTest` 2/2. Product fix commit `aecd560` is an ancestor of the tested tip.
 
 Semantic accuracy remains `UNRESOLVED`. Product effectiveness remains `NOT_RUN`. Production release remains `NO-GO`.
 
@@ -37,7 +45,8 @@ CI history for this branch:
 - `6954859` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47021191651 — backup proof still expected source head 31.
 - `54a5cad` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47022169781 — ITs green; restore head assertion still 31.
 - `668e57c` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47023513309 — full V5 CI green before audit fixes.
-- Audit fix tip and run: recorded after the next green V5 CI on this branch.
+- `aecd560` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47027480304 — product IT green; ditto-browser-e2e Maven package flake.
+- `15325a6` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47031384001 — full V5 CI green after audit fixes.
 
 ## Risks left open
 
