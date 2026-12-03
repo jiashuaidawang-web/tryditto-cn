@@ -256,7 +256,7 @@ jobs:
           if ! mvn -B -pl aiditto-app -am verify \
             -Dtest=TestDatabaseGuardTest,ProfileExtractionParserTest,ProfileAblationRunnerTest,V4VectorSyncTest,MatchLabFilterTest,ProductIntegrationSettingsTest \
             -Dsurefire.failIfNoSpecifiedTests=false \
-            -Dit.test=PublishSafetyIT,ConsentLegacyIT,MatchIT,RelationshipProfileIT,ProfileExtractionIT,FeedbackEventIT,ProfileLearningIT,StrategyEvaluationIT,MatchLabIT,ProductProfileIntegrationIT,AccountLifecycleIT,LegacyProductModeIT,PurposeConsentIT,PurposeConsentHardeningIT,PurposeConsentAuthorityIT,TrustedUserKnowledgeIT,MessageDittoIT \
+            -Dit.test=PublishSafetyIT,ConsentLegacyIT,MatchIT,RelationshipProfileIT,ProfileExtractionIT,FeedbackEventIT,ProfileLearningIT,StrategyEvaluationIT,MatchLabIT,ProductProfileIntegrationIT,AccountLifecycleIT,LegacyProductModeIT,PurposeConsentIT,PurposeConsentHardeningIT,PurposeConsentAuthorityIT,TrustedUserKnowledgeIT,MessageDittoIT,AdminControlPlaneIT \
             -Dfailsafe.failIfNoSpecifiedTests=true \
             -DforkCount=1 \
             -DreuseForks=false \
@@ -742,9 +742,183 @@ jobs:
             ci-meta/ditto-e2e-status.txt
             web/test-results/**
 
+
+  admin-frontend-build:
+    name: admin-frontend-build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: admin/package-lock.json
+      - name: Build admin SPA
+        working-directory: admin
+        run: |
+          set -eu
+          mkdir -p ../ci-meta
+          npm ci
+          npm run build
+          test -f dist/index.html
+          {
+            echo "commit=${GITHUB_SHA}"
+            echo "admin-frontend-build=ok"
+          } | tee ../ci-meta/admin-frontend-build.txt
+      - name: Upload admin dist evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v5-admin-frontend-build
+          if-no-files-found: warn
+          path: |
+            admin/dist/**
+            ci-meta/admin-frontend-build.txt
+
+  admin-browser-e2e:
+    name: admin-browser-e2e
+    needs: [postgres-flyway-it, admin-frontend-build]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: read
+      actions: write
+    env:
+      TEST_DB_URL: jdbc:postgresql://127.0.0.1:5432/aiditto_s01_test?stringtype=unspecified
+      TEST_DB_USER: aiditto_ci
+      TEST_DB_PASSWORD: ${{ github.run_id }}-${{ github.run_attempt }}
+      CI_META_DIR: ${{ github.workspace }}/ci-meta
+      ADMIN_BOOTSTRAP_ENABLED: "true"
+      ADMIN_BOOTSTRAP_USERNAME: admin01_ci
+      ADMIN_BOOTSTRAP_PASSWORD: Admin01-Ci-Bootstrap!
+      ADMIN_E2E_USERNAME: admin01_ci
+      ADMIN_E2E_PASSWORD: Admin01-Ci-Bootstrap!
+      ADMIN_API_PROXY: http://127.0.0.1:8080
+      ADMIN_WEB_BASE: http://127.0.0.1:4174
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: aiditto_ci
+          POSTGRES_PASSWORD: ${{ github.run_id }}-${{ github.run_attempt }}
+          POSTGRES_DB: aiditto_s01_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U aiditto_ci -d aiditto_s01_test"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: maven
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: admin/package-lock.json
+      - name: Mask the ephemeral database password
+        run: echo "::add-mask::${{ github.run_id }}-${{ github.run_attempt }}"
+      - name: Migrate disposable DB and package API
+        run: |
+          set -euo pipefail
+          mkdir -p ci-meta
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq postgresql-client >/dev/null
+          chmod +x ci/v5/flyway_blank_migrate_validate.sh
+          ci/v5/flyway_blank_migrate_validate.sh
+          (cd api && mvn -B -pl aiditto-app -am -DskipTests package)
+      - name: Build admin and install Playwright
+        working-directory: admin
+        run: |
+          set -eu
+          npm ci
+          npx playwright install --with-deps chromium
+          npm run build
+      - name: Start isolated API with admin bootstrap
+        working-directory: api
+        run: |
+          set -eu
+          DEMO_MODE=true DEMO_LOGIN_CODE=888888 \
+            SCHEDULER_ENABLED=false SYNTHETIC_AUTOLOAD=false \
+            INTEGRATION_MODE=LEGACY_ONLY INTEGRATION_ENVIRONMENT=ci \
+            ADMIN_BOOTSTRAP_ENABLED=true \
+            ADMIN_BOOTSTRAP_USERNAME=admin01_ci \
+            ADMIN_BOOTSTRAP_PASSWORD='Admin01-Ci-Bootstrap!' \
+            DB_URL="$TEST_DB_URL" DB_USERNAME="$TEST_DB_USER" DB_PASSWORD="$TEST_DB_PASSWORD" \
+            java -jar aiditto-app/target/aiditto-api.jar > ../ci-meta/admin-e2e-server.log 2>&1 &
+          echo $! > ../ci-meta/admin-e2e-server.pid
+          for _ in $(seq 1 60); do
+            if curl -sf -X POST http://127.0.0.1:8080/api/v5/admin/auth/bootstrap \
+              -H 'content-type: application/json' \
+              -d '{"force":true}' >/dev/null; then
+              exit 0
+            fi
+            sleep 5
+          done
+          tail -n 120 ../ci-meta/admin-e2e-server.log
+          exit 1
+      - name: Run admin Playwright E2E
+        working-directory: admin
+        env:
+          ADMIN_API_PROXY: http://127.0.0.1:8080
+          ADMIN_WEB_BASE: http://127.0.0.1:4174
+          ADMIN_E2E_USERNAME: admin01_ci
+          ADMIN_E2E_PASSWORD: Admin01-Ci-Bootstrap!
+        run: |
+          set -eu
+          npm run preview -- --host 127.0.0.1 > ../ci-meta/admin-e2e-web.log 2>&1 &
+          echo $! > ../ci-meta/admin-e2e-web.pid
+          ready=0
+          for _ in $(seq 1 30); do
+            if curl -sf -o /dev/null http://127.0.0.1:4174/login; then
+              ready=1
+              break
+            fi
+            sleep 2
+          done
+          test "$ready" = 1
+          curl -sf -X POST http://127.0.0.1:4174/api/v5/admin/auth/login \
+            -H 'content-type: application/json' \
+            -d '{"username":"admin01_ci","password":"Admin01-Ci-Bootstrap!"}' \
+            | tee ../ci-meta/admin-e2e-proxy-login.json >/dev/null
+          set +e
+          npx playwright test e2e/admin-control-plane.spec.ts --reporter=line > ../ci-meta/admin-e2e-playwright.log 2>&1
+          status=$?
+          set -e
+          if [ "$status" != 0 ]; then
+            grep -E 'Error:|Timeout|strict mode|not found|Received|PAGEERROR|CONSOLE' ../ci-meta/admin-e2e-playwright.log | head -n 20 | while IFS= read -r line; do
+              printf '::error title=admin-e2e::%s\n' "$(printf '%s' "$line" | tr '\r' ' ' | cut -c1-400)"
+            done
+            exit "$status"
+          fi
+          echo "ADMIN_BROWSER_E2E_OK" | tee ../ci-meta/admin-e2e-status.txt
+      - name: Upload admin E2E evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v5-admin-browser-e2e
+          if-no-files-found: warn
+          path: |
+            ci-meta/admin-e2e-*.log
+            ci-meta/admin-e2e-status.txt
+            admin/test-results/**
+
   safety-gates-report:
     name: safety-gates-report
-    needs: [domain-compile-tests, postgres-flyway-it, frontend-build, consents-browser-e2e, knowledge-browser-e2e, ditto-browser-e2e]
+    needs: [domain-compile-tests, postgres-flyway-it, frontend-build, admin-frontend-build, consents-browser-e2e, knowledge-browser-e2e, ditto-browser-e2e, admin-browser-e2e]
     if: always()
     runs-on: ubuntu-latest
     permissions:
@@ -770,6 +944,8 @@ jobs:
             echo "consents-browser-e2e=${{ needs.consents-browser-e2e.result }}"
             echo "knowledge-browser-e2e=${{ needs.knowledge-browser-e2e.result }}"
             echo "ditto-browser-e2e=${{ needs.ditto-browser-e2e.result }}"
+            echo "admin-frontend-build=${{ needs.admin-frontend-build.result }}"
+            echo "admin-browser-e2e=${{ needs.admin-browser-e2e.result }}"
             echo "qdrant-isolation=NOT_RUN"
             echo "qdrant-isolation-class=DECLARED_NOT_EXECUTED"
             echo "qdrant-isolation-note=M0 accepted without Qdrant IT; mandatory before first vector capability use and no later than R10-M4 exit. Prior attempt 46837519099 failed on Maven Central HTTP 429 (NOT_RUN), not vector logic."
@@ -797,6 +973,8 @@ jobs:
               "consents-browser-e2e=success",
               "knowledge-browser-e2e=success",
               "ditto-browser-e2e=success",
+              "admin-frontend-build=success",
+              "admin-browser-e2e=success",
           ]
           missing = [item for item in required if item not in text]
           if missing:

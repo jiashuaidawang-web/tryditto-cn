@@ -277,6 +277,18 @@ if "v5_message_ditto" not in v32[0][2]:
     print(f"::error title=flyway-history::V32 script unexpected: {v32[0]}")
     raise SystemExit(f"V32 script is not message ditto: {v32[0][2]}")
 print("v32_script_ok", v32[0][2], "checksum", v32[0][3])
+for ver, needle in (("33", "v5_admin_foundation"), ("34", "v5_admin_model_center"), ("35", "v5_admin_config_budget_policy")):
+    if ver not in versions:
+        print(f"::error title=flyway-history::V{ver} missing; versions={versions}")
+        raise SystemExit(f"V{ver} missing from flyway_schema_history")
+    rows_v = [r for r in rows if r[0] == ver]
+    if len(rows_v) != 1:
+        print(f"::error title=flyway-history::expected one V{ver} row, got {rows_v}")
+        raise SystemExit(f"expected one V{ver} row, got {rows_v}")
+    if needle not in rows_v[0][2]:
+        print(f"::error title=flyway-history::V{ver} script unexpected: {rows_v[0]}")
+        raise SystemExit(f"V{ver} script unexpected: {rows_v[0][2]}")
+    print(f"v{ver}_script_ok", rows_v[0][2], "checksum", rows_v[0][3])
 PY
 
 psql -v ON_ERROR_STOP=1 -c "\dt public.v5_*" | tee "$META/flyway-v26-tables.txt"
@@ -326,6 +338,29 @@ if missing:
     print(f"::error title=flyway-tables::missing V32 tables={missing}; present={names}")
     raise SystemExit(f"missing V32 message ditto tables: {missing}")
 print("v32_tables_ok", ",".join(sorted(need)))
+PY
+
+psql -v ON_ERROR_STOP=1 -Atc \
+  "SELECT tablename FROM pg_tables WHERE schemaname='public' AND tablename IN
+   ('v5_admin_principal','v5_admin_credential','v5_admin_session','v5_admin_role','v5_admin_permission',
+    'v5_admin_provider','v5_admin_model','v5_admin_model_route','v5_admin_prompt_version','v5_admin_output_schema',
+    'v5_admin_config_item','v5_admin_config_version','v5_admin_config_release','v5_admin_budget_policy','v5_admin_audit_event')
+   ORDER BY 1;" | tee "$META/flyway-v33-table-names.txt"
+python3 - <<'PY' "$META"
+import pathlib, sys
+meta = pathlib.Path(sys.argv[1])
+names = [l.strip() for l in (meta / "flyway-v33-table-names.txt").read_text().splitlines() if l.strip()]
+need = {
+    "v5_admin_principal", "v5_admin_credential", "v5_admin_session", "v5_admin_role", "v5_admin_permission",
+    "v5_admin_provider", "v5_admin_model", "v5_admin_model_route", "v5_admin_prompt_version", "v5_admin_output_schema",
+    "v5_admin_config_item", "v5_admin_config_version", "v5_admin_config_release", "v5_admin_budget_policy",
+    "v5_admin_audit_event",
+}
+missing = sorted(need - set(names))
+if missing:
+    print(f"::error title=flyway-tables::missing V33+ admin tables={missing}; present={names}")
+    raise SystemExit(f"missing V33+ admin tables: {missing}")
+print("v33_admin_tables_ok", ",".join(sorted(need)))
 PY
 
 # V28 hardening column must exist on current projection.

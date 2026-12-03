@@ -1,6 +1,7 @@
 package cn.aiditto.ditto;
 
 import cn.aiditto.account.UserLock;
+import cn.aiditto.admin.config.RuntimeConfigResolver;
 import cn.aiditto.domain.common.DomainException;
 import cn.aiditto.domain.common.ErrorCode;
 import cn.aiditto.domain.ditto.ClarificationCatalog;
@@ -47,6 +48,7 @@ public class DittoConversationFlow {
     private final BudgetLedger budget;
     private final DittoChatGateway gateway;
     private final DittoProperties properties;
+    private final RuntimeConfigResolver runtimeConfig;
     private final DittoRuntimeHooks hooks;
     private final UserLock userLock;
     private final TransactionTemplate tx;
@@ -55,8 +57,8 @@ public class DittoConversationFlow {
     public DittoConversationFlow(DittoSessionStore sessions, KnowledgeStore knowledge,
                                  MessageProposalService proposals, KnowledgeRevisionService revisions,
                                  BudgetLedger budget, DittoChatGateway gateway, DittoProperties properties,
-                                 DittoRuntimeHooks hooks, UserLock userLock, PlatformTransactionManager manager,
-                                 Clock clock) {
+                                 RuntimeConfigResolver runtimeConfig, DittoRuntimeHooks hooks, UserLock userLock,
+                                 PlatformTransactionManager manager, Clock clock) {
         this.sessions = sessions;
         this.knowledge = knowledge;
         this.proposals = proposals;
@@ -64,6 +66,7 @@ public class DittoConversationFlow {
         this.budget = budget;
         this.gateway = gateway;
         this.properties = properties;
+        this.runtimeConfig = runtimeConfig;
         this.hooks = hooks;
         this.userLock = userLock;
         this.tx = new TransactionTemplate(manager);
@@ -74,6 +77,9 @@ public class DittoConversationFlow {
         requireKey(idempotencyKey);
         if (!PURPOSE.equals(purpose)) {
             throw DomainException.invalid("purpose", "首期只开放 ONBOARDING_EXTEND");
+        }
+        if (!runtimeConfig.newSessionsAllowed()) {
+            throw new DomainException(ErrorCode.FORBIDDEN, "新会话已关闭");
         }
         String digest = KnowledgeDigests.sha256Hex(OPEN + "\n" + purpose);
         return tx.execute(status -> {
@@ -91,10 +97,11 @@ public class DittoConversationFlow {
             String budgetKey = budgetKey(userId);
             Optional<ClarificationCatalog.Target> target = selectTarget(userId);
             String reply = opening(target.orElse(null));
+            int maxTurns = runtimeConfig.maxTurns();
             sessions.insertSession(new DittoSessionStore.SessionRow(
                     sessionId, userId, PURPOSE, "OPEN", 1, now, now, null,
                     now.plus(properties.sessionTtlHours(), ChronoUnit.HOURS),
-                    0, properties.maxTurns(), budgetKey, 0, target.map(ClarificationCatalog.Target::questionId).orElse(null)));
+                    0, maxTurns, budgetKey, 0, target.map(ClarificationCatalog.Target::questionId).orElse(null)));
             long messageId = KnowledgeDigests.stableId(sessionId, "opening");
             sessions.insertMessage(assistant(messageId, sessionId, userId, 1, reply, "DETERMINISTIC", now));
             Map<String, Object> body = sessionBody(sessions.findSession(sessionId).orElseThrow(), false);
@@ -435,7 +442,7 @@ public class DittoConversationFlow {
         for (DittoOutputContract.ToolRequest request : parsed.toolRequests()) {
             Map<String, Object> row = new LinkedHashMap<>();
             row.put("name", request.name());
-            if (used >= properties.maxToolCalls()) {
+            if (used >= runtimeConfig.maxToolCalls()) {
                 row.put("outcome", "REJECTED");
                 row.put("reason", "TOOL_LIMIT");
                 out.add(row);

@@ -55,6 +55,16 @@ aiditto:
   demo-mode: ${DEMO_MODE:true}
   demo-login-code: ${DEMO_LOGIN_CODE:888888}
   admin-phones: ${ADMIN_PHONES:}
+  admin:
+    bootstrap-enabled: ${ADMIN_BOOTSTRAP_ENABLED:false}
+    session-ttl-hours: ${ADMIN_SESSION_TTL_HOURS:8}
+    max-login-failures: ${ADMIN_MAX_LOGIN_FAILURES:5}
+    lockout-minutes: ${ADMIN_LOCKOUT_MINUTES:15}
+    allowed-credential-refs: ${ADMIN_ALLOWED_CREDENTIAL_REFS:DITTO_LONGCAT_API_KEY}
+    allowed-provider-hosts: ${ADMIN_ALLOWED_PROVIDER_HOSTS:api.longcat.chat}
+    bootstrap-username: ${ADMIN_BOOTSTRAP_USERNAME:}
+    bootstrap-password: ${ADMIN_BOOTSTRAP_PASSWORD:}
+    environment: ${ADMIN_ENVIRONMENT:${INTEGRATION_ENVIRONMENT:}}
   invite-base: ${INVITE_BASE:jianyimian.cn}
   crypto:
     data-key: ${DATA_KEY:}

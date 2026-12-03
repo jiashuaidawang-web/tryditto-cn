@@ -29,8 +29,8 @@ public class BudgetLedger {
         if (budgetKey == null || budgetKey.isBlank() || version < 1 || limitTokens < 1) {
             throw new DomainException(ErrorCode.VALIDATION, "预算配置不完整");
         }
-        if (reason == null || reason.isBlank() || !reason.startsWith("DEV_TEST")) {
-            throw new DomainException(ErrorCode.VALIDATION, "调整预算需要开发测试原因");
+        if (!allowedBudgetReason(reason)) {
+            throw new DomainException(ErrorCode.VALIDATION, "调整预算需要 ADMIN_ 或 DEV_TEST 原因");
         }
         Integer existing = jdbc.queryForObject(
                 "SELECT COUNT(*) FROM v5_budget_account WHERE budget_key = ?", Integer.class, budgetKey);
@@ -50,8 +50,8 @@ public class BudgetLedger {
         if (newVersion <= account.budgetVersion()) {
             throw new DomainException(ErrorCode.VALIDATION, "新预算版本必须高于当前版本");
         }
-        if (reason == null || !reason.startsWith("DEV_TEST")) {
-            throw new DomainException(ErrorCode.VALIDATION, "调整预算需要开发测试原因");
+        if (!allowedBudgetReason(reason)) {
+            throw new DomainException(ErrorCode.VALIDATION, "调整预算需要 ADMIN_ 或 DEV_TEST 原因");
         }
         jdbc.update("""
                 UPDATE v5_budget_account
@@ -60,8 +60,31 @@ public class BudgetLedger {
                 """, newVersion, newLimit, reason, Timestamp.from(now), budgetKey);
     }
 
+    @Transactional
+    public void setBlocked(String budgetKey, boolean blocked, String reason, Instant now) {
+        if (!allowedBudgetReason(reason)) {
+            throw new DomainException(ErrorCode.VALIDATION, "调整预算需要 ADMIN_ 或 DEV_TEST 原因");
+        }
+        Account account = lock(budgetKey).orElseThrow(
+                () -> new DomainException(ErrorCode.BUDGET_EXCEEDED, "没有预算账本"));
+        jdbc.update("""
+                UPDATE v5_budget_account
+                   SET blocked = ?, revision_reason = ?, updated_at = ?
+                 WHERE budget_key = ?
+                """, blocked, reason, Timestamp.from(now), account.budgetKey());
+    }
+
+    public List<Account> listAccounts() {
+        return jdbc.query(ACCOUNT_SELECT + " ORDER BY budget_key", accountMapper());
+    }
+
     public Optional<Account> find(String budgetKey) {
         return lockless(budgetKey);
+    }
+
+    private static boolean allowedBudgetReason(String reason) {
+        return reason != null && !reason.isBlank()
+                && (reason.startsWith("DEV_TEST") || reason.startsWith("ADMIN_"));
     }
 
     @Transactional

@@ -182,6 +182,19 @@ required = {
         "executionAuthorityFailAndStaleRecovery",
         "flywayV32TablesExist",
     ],
+    "AdminControlPlaneIT": [
+        "userTokenCannotAccessAdminAndUnauthenticatedIs401",
+        "disabledAdminRejectedAndReadOnlyCannotPublish",
+        "noBudgetPermCannotReviseAndSecurityAuditorCannotPublish",
+        "proxyConsentConfirmEndpointsAbsentAndHardBan",
+        "secretsNotEchoedIllegalCredentialAndSsrfRejected",
+        "draftNotConsumedPublishCasIdempotencyRollbackAndResolver",
+        "publishThenDittoOpenConsumesMaxTurnsAndDisableSessions",
+        "hardGatePaidCallsStayZeroAndHardGateConfigRejected",
+        "budgetReviseDoesNotResetConsumedAndUnknownUncleared",
+        "overviewSafetyAuditAndLiveVerifiedRejected",
+        "costLedgerDoesNotCoerceUnavailableToZero",
+    ],
 }
 surefire_required = {
     "ProfileExtractionParserTest": [
