@@ -154,8 +154,8 @@ SQL
 HEAD_VER="$(psql -h "$PGHOST" -p "$PGPORT" -U "$PGUSER" -d "$SOURCE_DB" -Atc \
   "SELECT version FROM flyway_schema_history WHERE success AND version IS NOT NULL ORDER BY installed_rank DESC LIMIT 1;" \
   | tr -d '[:space:]')"
-if [[ "$HEAD_VER" != "31" ]]; then
-  announce_blocked "source schema head is '${HEAD_VER}', expected 31. Run Flyway through V31 before this proof."
+if [[ "$HEAD_VER" != "32" ]]; then
+  announce_blocked "source schema head is '${HEAD_VER}', expected 32. Run Flyway through V32 before this proof."
   exit 2
 fi
 
