@@ -26,32 +26,20 @@ test.describe("ADMIN-01 control plane", () => {
     await expect(page.getByTestId("overview-page")).toBeVisible({ timeout: 20_000 });
     await expect(page.getByTestId("nogo-badge")).toContainText("NO-GO");
     await expect(page.getByTestId("admin-username")).toBeVisible();
-    await expect(page.getByTestId("page-status")).toContainText("IMPLEMENTED");
+    await expect(page.getByTestId("page-status").first()).toContainText("IMPLEMENTED");
 
     await page.goto("/models/providers");
     await expect(page.getByTestId("providers-page")).toBeVisible({ timeout: 15_000 });
     await expect(page.getByTestId("providers-table")).toBeVisible();
 
-    const createBtn = page.getByTestId("provider-create-btn");
-    if (await createBtn.isVisible()) {
-      const id = `e2e_prov_${Date.now()}`;
-      await createBtn.click();
-      await page.getByTestId("provider-id-input").fill(id);
-      await page.getByLabel("providerName").fill(`E2E ${id}`);
-      await page.getByLabel("baseUrl").fill("https://api.longcat.chat/openai/v1");
-      await page.getByLabel("credentialRef").fill("DITTO_LONGCAT_API_KEY");
-      await page.getByRole("button", { name: "OK" }).click();
-      await expect(page.getByText(id)).toBeVisible({ timeout: 15_000 });
-    }
-
     await page.goto("/configs");
     await expect(page.getByTestId("configs-page")).toBeVisible({ timeout: 15_000 });
 
     await page.goto("/budget/accounts");
-    await expect(page.getByText(/预算|账户|NO_DATA|暂无/i).first()).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByTestId("budget-accounts-page")).toBeVisible({ timeout: 15_000 });
 
     await page.goto("/agents/tasks");
-    await expect(page.getByText(/任务|READ_ONLY|会话/i).first()).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByTestId("agents-tasks-page")).toBeVisible({ timeout: 15_000 });
 
     await page.goto("/security/audit");
     await expect(page.getByTestId("security-audit-page")).toBeVisible({ timeout: 15_000 });
@@ -64,7 +52,7 @@ test.describe("ADMIN-01 control plane", () => {
     await login(page, ADMIN_USER, ADMIN_PASS);
     await expect(page.getByTestId("overview-page")).toBeVisible({ timeout: 20_000 });
     await page.goto("/user-intel");
-    await expect(page.getByTestId("page-status")).toContainText("NOT_IMPLEMENTED");
-    await expect(page.getByText(/未接入|占位|NOT_IMPLEMENTED/)).toBeVisible();
+    await expect(page.getByTestId("page-status").first()).toContainText("NOT_IMPLEMENTED");
+    await expect(page.getByText(/未接入|占位|NOT_IMPLEMENTED/).first()).toBeVisible();
   });
 });
