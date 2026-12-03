@@ -209,7 +209,7 @@ test "$DST_SNAP" = "1"
 test "$SRC_FROZEN" = "$FROZEN"
 test "$DST_FROZEN" = "$FROZEN"
 test "$DST_COL" = "frozen_body"
-test "$DST_HEAD_VER" = "31"
+test "$DST_HEAD_VER" = "32"
 
 echo "RESTORE_PROOF_OK source=$SOURCE_DB restore=$RESTORE_DB revision_rows=$DST_HEAD snapshots=$DST_SNAP flyway_head=$DST_HEAD_VER"
 echo "LIMITATION: synthetic marker user ${MARKER} is not an Evidence-Proposal-Confirmation-Claim lineage."
