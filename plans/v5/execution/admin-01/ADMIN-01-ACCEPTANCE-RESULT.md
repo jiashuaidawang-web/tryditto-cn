@@ -12,7 +12,7 @@ Independent auditor may later set ACCEPTED* / reject — **not** this author.
 
 ```
 status: ADMIN-01_EXECUTION_COMPLETE_PENDING_AUDIT
-ci: PENDING_PUSH
+ci: IN_PROGRESS run 47047346225 @ 10da027
 auditor: TBD (independent)
 date: 2026-03-26 (evidence draft; tip SHA TBD after commit)
 production_release: NO-GO
@@ -34,7 +34,7 @@ IT class: [`AdminControlPlaneIT`](https://github.com/jiashuaidawang-web/tryditto
 
 ## Counterexamples A–AG → `AdminControlPlaneIT`
 
-Local method results are **not** CI-proven (`PENDING_PUSH`). Mapping is as-implemented.
+Local method results are **not** CI-proven (`IN_PROGRESS run 47047346225 @ 10da027`). Mapping is as-implemented.
 
 | ID | Counterexample | Method | Coverage note |
 | --- | --- | --- | --- |
@@ -70,7 +70,7 @@ Local method results are **not** CI-proven (`PENDING_PUSH`). Mapping is as-imple
 | AD | Arbitrary SQL admin endpoint | `proxyConsentConfirmEndpointsAbsentAndHardBan` | `/sql` → 403/404 |
 | AE | Arbitrary HTTP forward | `proxyConsentConfirmEndpointsAbsentAndHardBan` | `/http-proxy` → 403/404 |
 | AF | Overview Production GO / publishesMatch | `overviewSafetyAuditAndLiveVerifiedRejected` | NO-GO + UNRESOLVED + `publishesMatch=false` |
-| AG | Execution report claims ACCEPTED / Semantic resolved | This package | Explicitly **does not**; CI doc-grep optional after push — **PENDING_PUSH** |
+| AG | Execution report claims ACCEPTED / Semantic resolved | This package | Explicitly **does not**; CI doc-grep optional after push — **IN_PROGRESS run 47047346225 @ 10da027** |
 
 ---
 
@@ -113,8 +113,8 @@ Source: [`admin/src/layout/menuConfig.tsx`](https://github.com/jiashuaidawang-we
 
 | # | Criterion | State |
 | --- | --- | --- |
-| 1 | `admin-frontend-build` in CI | Workflow present; run **PENDING_PUSH** |
-| 2 | `admin-browser-e2e` green disposable | Spec + job present; run **PENDING_PUSH** |
+| 1 | `admin-frontend-build` in CI | Workflow present; run **IN_PROGRESS run 47047346225 @ 10da027** |
+| 2 | `admin-browser-e2e` green disposable | Spec + job present; run **IN_PROGRESS run 47047346225 @ 10da027** |
 | 3 | Admin auth ≠ user session; `/me` permissions | Implemented (IT A) |
 | 4 | Five roles enforced | Seed + IT C/D/E pattern |
 | 5 | LongCat seed + capability honesty | V34 seed |
@@ -133,7 +133,7 @@ Source: [`admin/src/layout/menuConfig.tsx`](https://github.com/jiashuaidawang-we
 
 ## Recorded limitations
 
-1. **CI not run** — `PENDING_PUSH`.
+1. **CI not run** — `IN_PROGRESS run 47047346225 @ 10da027`.
 2. **No MFA / SSO** — password + lockout / failed-attempt tables only.
 3. **Connect-test offline only** — no live LongCat socket.
 4. **Semantic Accuracy = UNRESOLVED**; Product Effectiveness = NOT_RUN.
