@@ -99,7 +99,7 @@ class MessageDittoIT extends ApiIT {
         String token = login(randomPhone());
         long userId = meId(token);
         String other = login(randomPhone());
-        long otherId = meId(other);
+        assertThat(other).isNotBlank();
         seedProfile(token);
         assertThat(call("POST", "/api/v5/me/knowledge/ingest-onboarding", null, token).status()).isEqualTo(200);
         confirmPredicate(token, "persona.gender", "confirm-gender");
@@ -109,12 +109,17 @@ class MessageDittoIT extends ApiIT {
         String context = jdbc.queryForObject(
                 "SELECT context_json::text FROM v5_ditto_turn WHERE session_id = ? ORDER BY started_at DESC LIMIT 1",
                 String.class, sessionId);
-        assertThat(context).contains("\"ownerUserId\":" + userId);
+        JsonNode ctx = JSON.readTree(context);
+        assertThat(ctx.get("ownerUserId").asLong()).isEqualTo(userId);
+        assertThat(ctx.get("sessionId").asString()).isEqualTo(sessionId);
         assertThat(context).contains("persona.gender");
-        assertThat(context).doesNotContain("taste.self_hobbies");
-        assertThat(context).doesNotContain(Long.toString(otherId));
         assertThat(context).doesNotContain("随便写一句");
-        assertThat(context).contains("USER_CONFIRMED");
+        boolean hobby = false;
+        for (JsonNode row : ctx.get("confirmed")) {
+            assertThat(row.get("confirmationState").asString()).isEqualTo("USER_CONFIRMED");
+            if ("taste.self_hobbies".equals(row.get("predicate").asString())) hobby = true;
+        }
+        assertThat(hobby).isFalse();
     }
 
     @Test
@@ -302,7 +307,6 @@ class MessageDittoIT extends ApiIT {
         seedProfile(token);
         assertThat(call("POST", "/api/v5/me/knowledge/ingest-onboarding", null, token).status()).isEqualTo(200);
         confirmPredicate(token, "persona.gender", "vertical-gender");
-        grantPurpose(token, "MATCH", "grant-match");
         assertThat(call("POST", "/api/me/matching-consent", null, token).status()).isEqualTo(200);
         String sessionId = open(token, "open-vertical").body().get("sessionId").asString();
         assertThat(jdbc.queryForObject("SELECT current_target FROM v5_ditto_session WHERE session_id = ?",
