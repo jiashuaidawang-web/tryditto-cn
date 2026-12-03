@@ -135,15 +135,36 @@ fi
 
 flyway_cmd() {
   local goal="$1"
-  (cd "$TOOL_DIR" && mvn -B "org.flywaydb:flyway-maven-plugin:12.4.0:${goal}" \
-    -Dflyway.url="$TEST_DB_URL" \
-    -Dflyway.user="$TEST_DB_USER" \
-    -Dflyway.password="$TEST_DB_PASSWORD" \
-    -Dflyway.locations="filesystem:$MIG_DIR" \
-    -Dflyway.schemas=public,sim \
-    -Dflyway.createSchemas=true \
-    -Dflyway.validateOnMigrate=true \
-    -Dflyway.baselineOnMigrate=false)
+  shift
+  local attempt=1
+  local max_attempts=4
+  local status=0
+  # Maven Central transfer flakes should not fail an otherwise green migrate.
+  while [ "$attempt" -le "$max_attempts" ]; do
+    set +e
+    (cd "$TOOL_DIR" && mvn -B "org.flywaydb:flyway-maven-plugin:12.4.0:${goal}" \
+      -Dflyway.url="$TEST_DB_URL" \
+      -Dflyway.user="$TEST_DB_USER" \
+      -Dflyway.password="$TEST_DB_PASSWORD" \
+      -Dflyway.locations="filesystem:$MIG_DIR" \
+      -Dflyway.schemas=public,sim \
+      -Dflyway.createSchemas=true \
+      -Dflyway.validateOnMigrate=true \
+      -Dflyway.baselineOnMigrate=false \
+      "$@")
+    status=$?
+    set -e
+    if [ "$status" -eq 0 ]; then
+      return 0
+    fi
+    if [ "$attempt" -eq "$max_attempts" ]; then
+      return "$status"
+    fi
+    echo "flyway_cmd ${goal} attempt ${attempt} failed with ${status}; retrying" >&2
+    sleep $((attempt * 5))
+    attempt=$((attempt + 1))
+  done
+  return "$status"
 }
 
 echo "=== flyway migrate (blank) ===" | tee "$META/flyway-migrate.log"
@@ -350,15 +371,7 @@ GRANT ALL ON SCHEMA public TO PUBLIC;
 GRANT ALL ON SCHEMA sim TO PUBLIC;
 SQL
 set +e
-(cd "$TOOL_DIR" && mvn -B "org.flywaydb:flyway-maven-plugin:12.4.0:migrate" \
-  -Dflyway.url="$TEST_DB_URL" \
-  -Dflyway.user="$TEST_DB_USER" \
-  -Dflyway.password="$TEST_DB_PASSWORD" \
-  -Dflyway.locations="filesystem:$MIG_DIR" \
-  -Dflyway.schemas=public,sim \
-  -Dflyway.createSchemas=true \
-  -Dflyway.validateOnMigrate=true \
-  -Dflyway.target=27) >>"$META/flyway-v27-to-v28.log" 2>&1
+flyway_cmd migrate -Dflyway.target=27 >>"$META/flyway-v27-to-v28.log" 2>&1
 T27=$?
 set -e
 echo "flyway_target27_exit=$T27" | tee -a "$META/flyway-v27-to-v28-status.txt"
@@ -368,15 +381,7 @@ psql -v ON_ERROR_STOP=1 -Atc \
   | tee "$META/flyway-after-target27.txt"
 test "$(tr -d '[:space:]' <"$META/flyway-after-target27.txt")" = "27"
 set +e
-(cd "$TOOL_DIR" && mvn -B "org.flywaydb:flyway-maven-plugin:12.4.0:migrate" \
-  -Dflyway.url="$TEST_DB_URL" \
-  -Dflyway.user="$TEST_DB_USER" \
-  -Dflyway.password="$TEST_DB_PASSWORD" \
-  -Dflyway.locations="filesystem:$MIG_DIR" \
-  -Dflyway.schemas=public,sim \
-  -Dflyway.createSchemas=true \
-  -Dflyway.validateOnMigrate=true \
-  -Dflyway.target=28) >>"$META/flyway-v27-to-v28.log" 2>&1
+flyway_cmd migrate -Dflyway.target=28 >>"$META/flyway-v27-to-v28.log" 2>&1
 T28=$?
 set -e
 echo "flyway_upgrade_to_v28_exit=$T28" | tee -a "$META/flyway-v27-to-v28-status.txt"
@@ -390,15 +395,7 @@ psql -v ON_ERROR_STOP=1 -Atc \
    WHERE table_schema='public' AND table_name='v5_purpose_consent' AND column_name='effective_at';" \
   | tee -a "$META/flyway-v28-effective-at.txt"
 set +e
-(cd "$TOOL_DIR" && mvn -B "org.flywaydb:flyway-maven-plugin:12.4.0:migrate" \
-  -Dflyway.url="$TEST_DB_URL" \
-  -Dflyway.user="$TEST_DB_USER" \
-  -Dflyway.password="$TEST_DB_PASSWORD" \
-  -Dflyway.locations="filesystem:$MIG_DIR" \
-  -Dflyway.schemas=public,sim \
-  -Dflyway.createSchemas=true \
-  -Dflyway.validateOnMigrate=true \
-  -Dflyway.target=29) >>"$META/flyway-v27-to-v28.log" 2>&1
+flyway_cmd migrate -Dflyway.target=29 >>"$META/flyway-v27-to-v28.log" 2>&1
 T29=$?
 set -e
 echo "flyway_upgrade_to_v29_exit=$T29" | tee -a "$META/flyway-v27-to-v28-status.txt"
@@ -412,15 +409,7 @@ psql -v ON_ERROR_STOP=1 -Atc \
   | tee "$META/flyway-v29-proposal-table.txt"
 test "$(tr -d '[:space:]' <"$META/flyway-v29-proposal-table.txt")" = "v5_knowledge_proposal"
 set +e
-(cd "$TOOL_DIR" && mvn -B "org.flywaydb:flyway-maven-plugin:12.4.0:migrate" \
-  -Dflyway.url="$TEST_DB_URL" \
-  -Dflyway.user="$TEST_DB_USER" \
-  -Dflyway.password="$TEST_DB_PASSWORD" \
-  -Dflyway.locations="filesystem:$MIG_DIR" \
-  -Dflyway.schemas=public,sim \
-  -Dflyway.createSchemas=true \
-  -Dflyway.validateOnMigrate=true \
-  -Dflyway.target=30) >>"$META/flyway-v27-to-v28.log" 2>&1
+flyway_cmd migrate -Dflyway.target=30 >>"$META/flyway-v27-to-v28.log" 2>&1
 T30=$?
 set -e
 echo "flyway_upgrade_to_v30_exit=$T30" | tee -a "$META/flyway-v27-to-v28-status.txt"
@@ -435,15 +424,7 @@ psql -v ON_ERROR_STOP=1 -Atc \
   | tee "$META/flyway-v30-frozen-body-after-upgrade.txt"
 test "$(tr -d '[:space:]' <"$META/flyway-v30-frozen-body-after-upgrade.txt")" = "frozen_body"
 set +e
-(cd "$TOOL_DIR" && mvn -B "org.flywaydb:flyway-maven-plugin:12.4.0:migrate" \
-  -Dflyway.url="$TEST_DB_URL" \
-  -Dflyway.user="$TEST_DB_USER" \
-  -Dflyway.password="$TEST_DB_PASSWORD" \
-  -Dflyway.locations="filesystem:$MIG_DIR" \
-  -Dflyway.schemas=public,sim \
-  -Dflyway.createSchemas=true \
-  -Dflyway.validateOnMigrate=true \
-  -Dflyway.target=31) >>"$META/flyway-v27-to-v28.log" 2>&1
+flyway_cmd migrate -Dflyway.target=31 >>"$META/flyway-v27-to-v28.log" 2>&1
 T31=$?
 set -e
 echo "flyway_upgrade_to_v31_exit=$T31" | tee -a "$META/flyway-v27-to-v28-status.txt"
@@ -456,6 +437,20 @@ psql -v ON_ERROR_STOP=1 -Atc \
   "SELECT indexname FROM pg_indexes WHERE schemaname='public' AND indexname='uq_v5_snapshot_user_purpose_kr_consent';" \
   | tee "$META/flyway-v31-dropped-index.txt"
 test ! -s "$META/flyway-v31-dropped-index.txt"
+set +e
+flyway_cmd migrate -Dflyway.target=32 >>"$META/flyway-v27-to-v28.log" 2>&1
+T32=$?
+set -e
+echo "flyway_upgrade_to_v32_exit=$T32" | tee -a "$META/flyway-v27-to-v28-status.txt"
+test "$T32" = 0
+psql -v ON_ERROR_STOP=1 -Atc \
+  "SELECT version FROM flyway_schema_history WHERE success AND version IS NOT NULL ORDER BY installed_rank DESC LIMIT 1;" \
+  | tee "$META/flyway-after-upgrade32.txt"
+test "$(tr -d '[:space:]' <"$META/flyway-after-upgrade32.txt")" = "32"
+psql -v ON_ERROR_STOP=1 -Atc \
+  "SELECT tablename FROM pg_tables WHERE schemaname='public' AND tablename='v5_ditto_session';" \
+  | tee "$META/flyway-v32-session-table-after-upgrade.txt"
+test "$(tr -d '[:space:]' <"$META/flyway-v32-session-table-after-upgrade.txt")" = "v5_ditto_session"
 
 unset PGPASSWORD
 trap - EXIT

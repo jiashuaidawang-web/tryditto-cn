@@ -22,7 +22,12 @@ External model calls: not executed. Embeddings: not executed. Training: not exec
 
 Browser: `web/e2e/ditto-message.spec.ts` on `/ditto`.
 
-CI run, tested commit, and URL are filled after the GitHub Actions run for the tip of `feature/v5-r10-m3-message-ditto`. Prior failed run on `45cdc75`: https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47015406063 (quarantine digest and budget INSERT placeholder count).
+CI history for this branch:
+
+- `45cdc75` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47015406063 — quarantine digest / budget INSERT placeholder count (product bugs; fixed in `9deced0`).
+- `9deced0` https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47020199212 — product ITs did not start; Flyway Maven plugin `12.4.0` failed to download from Maven Central (`PluginResolutionException`). Domain and frontend jobs were green.
+
+The tested tip, run id, and URL below are filled only after a green V5 CI run for this branch.
 
 ## Risks left open
 
