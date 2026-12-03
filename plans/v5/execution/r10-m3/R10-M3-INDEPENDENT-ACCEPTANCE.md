@@ -120,9 +120,10 @@ Also remain out of scope here: crash-complete auto-recovery, provider-transport 
 | --- | --- |
 | Prior eng HEAD | `1ed34e91c0ed9d0f6f1a8e3d0631ebf783d50491` (unchanged at integrate decision) |
 | Method | Fast-forward only into `feature/v5-engineering`; no force-push; no research merge |
-| Integrated SHA | _(filled after FF push)_ |
-| Eng CI | _(filled after mainline verify)_ |
-| Architecture tag | Untouched |
+| Integrated SHA | `88fd4dd858f0bf863bf642be4dcce391e24e5bd7` (docs acceptance tip; software tested `5cc4ac9`) |
+| Eng CI | `47036044666` **success** — https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47036044666 |
+| Jobs | domain-compile-tests, postgres-flyway-it, frontend-build, consents-browser-e2e, knowledge-browser-e2e, ditto-browser-e2e, safety-gates-report |
+| Architecture tag | Untouched (`98dea7a` / `ditto-v5-architecture-v1.0`) |
 
 ## Next
 

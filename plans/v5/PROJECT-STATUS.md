@@ -9,13 +9,14 @@ Volatile facts only. Long-lived constraints: root `AGENTS.md`, `.cursor/rules/`,
 | Architecture | **Ditto V5 Production Architecture V1.0** (`ARCHITECTURE_V1.0_LOCKED`) |
 | Architecture SHA | `98dea7abe36c993a94f17c40b77567fad0da7b5e` / tag `ditto-v5-architecture-v1.0` |
 | Current milestone | **R10-M3** `R10-M3_ACCEPTED_WITH_RECORDED_LIMITATIONS` |
-| Current task | Conditional FF integrate to `feature/v5-engineering`; next = Admin V1.0 / ADMIN-01 (await prompt) |
+| Current task | Next = Admin V1.0 / ADMIN-01 (await ChatGPT prompt) |
 | Last accepted | **R10-M3_ACCEPTED_WITH_RECORDED_LIMITATIONS** |
 | Next | Ditto Admin V1.0 Architecture & ADMIN-01 — wait for ChatGPT design prompt. Do not start M4 or LongCat联调. |
 | M3 CI | https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47034605956 success @ `5cc4ac9` |
-| Do not | Force-push; move architecture tag; prod match; real model; ADMIN-01 code in this step |
+| Engineering tip | `88fd4dd858f0bf863bf642be4dcce391e24e5bd7` — eng CI https://github.com/jiashuaidawang-web/tryditto-cn/actions/runs/47036044666 success |
+| Do not | Force-push; move architecture tag; prod match; real model; ADMIN-01 code without prompt |
 | Engineering parent (pre-FF) | `1ed34e91c0ed9d0f6f1a8e3d0631ebf783d50491` |
-| M3 work branch | `feature/v5-r10-m3-message-ditto` @ `5cc4ac9ab162dafa0beb4ee821105c73f7eab612` |
+| M3 work branch | `feature/v5-r10-m3-message-ditto` (same tip as eng after FF) |
 | Research contract | `research/r08-b-model-validation` @ locked SHA above |
 | Production matching | **NO-GO** / `LEGACY_ONLY` |
 | Semantic Accuracy | `UNRESOLVED` |
@@ -53,7 +54,7 @@ Production release blocked by acceptance gates. M2 lineage restore and CURRENT c
 
 ## Next actions
 
-1. Fast-forward M3 into `feature/v5-engineering` after this acceptance; verify mainline V5 CI.
+1. Mainline FF integrate complete (`1ed34e9` → `88fd4dd`) with green eng CI `47036044666`.
 2. Wait for Admin V1.0 / ADMIN-01 ChatGPT prompt. Do not start M4.
 3. Do not resume domestic model family / paid calls without approval.
 
